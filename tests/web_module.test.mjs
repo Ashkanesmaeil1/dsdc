@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.6.0/',import.meta.url);
+const root=new URL('../assets/0.6.1/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const script=search+'\n'+main;
@@ -149,7 +149,7 @@ for(const [q,id] of [['hat gezogen','ziehen.verb'],['ist gezogen','ziehen.verb']
 for(const [q,id] of [['ist gegangen','gehen.v'],['hat genommen','nehmen.verb'],['ist gekommen','kommen.verb'],['hat gegeben','geben.verb'],['ist geworden','werden.verb'],['hat gelassen','lassen.verb'],['nimm','nehmen.verb'],['gib','geben.verb'],['sieh','sehen.verb']]){
  input(q);assert.equal(nodes.entry.querySelector('.entry-block').dataset.entryId,id,q);
 }
-await playFour('lernen');await playFour('müssen');await playFour('einkaufen');
+await playFour('müssen');await playFour('einkaufen');
 input('Ärzte');assert.equal(title(),'Arzt');assert(nodes.entry.textContent.includes('Ärztin'));assert(nodes.entry.textContent.includes('Arztpraxis'));
 await playCurrent();await playCurrent();assert.deepEqual(recorded.slice(-2).map(x=>x.rate),[1,.70]);assert(recorded.at(-1).url.startsWith('data:audio/ogg;base64,'));assert(nodes.entry.textContent.includes('Kampy'));assert.equal(nodes.entry.querySelector('.voice-status').textContent,'');
 assert(!nodes.entry.textContent.includes('Normal (100 %)'));
@@ -180,6 +180,26 @@ for(const [q,id] of [['sprichst','sprechen.verb'],['hat gesprochen','sprechen.ve
 }
 assert(requests.some(u=>u.includes('assets/0.5.0/audio-')));
 assert(requests.some(u=>u.includes('assets/0.6.0/audio-new-060.json.gz')));
+// v0.6.1: new editorial group, two verstehen homographs remain distinct.
+for(const [word,id,expected,perfect,imperative] of [
+ ['lesen','lesen.verb',11,'hat gelesen','lies!'],['schreiben','schreiben.verb',11,'hat geschrieben','schreib(e)!'],
+ ['hören','horen.verb',10,'hat gehört','hör(e)!'],['verstehen','verstehen.verb',11,'hat verstanden','versteh(e)!'],
+ ['erklären','erklaren.verb',10,'hat erklärt','erklär(e)!'],['erzählen','erzahlen.verb',8,'hat erzählt','erzähl(e)!'],
+ ['zeigen','zeigen.verb',12,'hat gezeigt','zeig(e)!'],['lernen','lernen.v',10,'hat gelernt','lern(e)!']
+]){
+ input(word);const block=nodes.entry.querySelectorAll('.entry-block').find(b=>b.dataset.entryId===id);
+ assert(block,word);assert.equal(block.querySelectorAll('.sense').length,expected,word);
+ assert(block.querySelector('.conjugation').textContent.includes('Perfekt')&&block.querySelector('.conjugation').textContent.includes(perfect),word);
+ assert(block.textContent.includes('Imperativ: '+imperative),word);assert(block.textContent.includes('Jeuwre'),word);
+ const start=recorded.length;await block.querySelector('.speak-button').click();await block.querySelector('.speak-button').click();
+ assert.deepEqual(recorded.slice(start).map(x=>x.rate),[1,.7],word);
+ assert(recorded.slice(start).every(x=>x.url.startsWith('data:audio/ogg;base64,')&&x.pitch),word);
+}
+for(const [q,id] of [['liest','lesen.verb'],['hat gelesen','lesen.verb'],['hat geschrieben','schreiben.verb'],['hat gehört','horen.verb'],['verstände','verstehen.verb'],['hat verstanden','verstehen.verb'],['hat erklärt','erklaren.verb'],['hat erzählt','erzahlen.verb'],['hat gezeigt','zeigen.verb'],['hat gelernt','lernen.v']]){
+ input(q);assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),q);
+}
+input('verstehen');assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId==='verstehen.verb_2'));
+assert(requests.some(u=>u.includes('assets/0.6.1/audio-new-061.json.gz')));
 assert.deepEqual(logs,[]);
 console.log('PASS web module (compressed assets), 2284 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');

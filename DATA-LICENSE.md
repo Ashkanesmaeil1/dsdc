@@ -173,3 +173,27 @@ License: https://creativecommons.org/licenses/by-sa/4.0/ .
 Per-file source, author and license are also shown in the app.
 Original byte lengths and hashes checked against the Commons API; all eight
 Ogg Vorbis files decoded successfully. No audio was regenerated.
+
+## Learner-oriented editorial pass v0.6.1
+
+Eight independent revised German verb entries (lesen, schreiben, hören,
+verstehen, erklären, erzählen, zeigen, lernen), with originally formulated
+examples, case frames, collocations, expressions and complete conjugation.
+Earlier source provenance is retained. The IDS grammis grammatical
+references are noted on the applicable records; no proprietary dictionary
+definitions or example sentences were copied. Human editorial review pending.
+
+Eight native-speaker pronunciation recordings by Jeuwre are redistributed
+unmodified under CC BY-SA 4.0:
+[lesen](https://commons.wikimedia.org/wiki/File:De-lesen2.ogg),
+[schreiben](https://commons.wikimedia.org/wiki/File:De-schreiben2.ogg),
+[hören](https://commons.wikimedia.org/wiki/File:De-hören2.ogg),
+[verstehen](https://commons.wikimedia.org/wiki/File:De-verstehen2.ogg),
+[erklären](https://commons.wikimedia.org/wiki/File:De-erkl%C3%A4ren2.ogg),
+[erzählen](https://commons.wikimedia.org/wiki/File:De-erz%C3%A4hlen2.ogg),
+[zeigen](https://commons.wikimedia.org/wiki/File:De-zeigen2.ogg),
+[lernen](https://commons.wikimedia.org/wiki/File:De-lernen2.ogg).
+License: https://creativecommons.org/licenses/by-sa/4.0/ .
+Original byte counts and hashes verified against the Commons API; files
+decoded successfully. Per-file metadata is stored in the app and
+data-reports/v061_sources.json. No audio was regenerated.

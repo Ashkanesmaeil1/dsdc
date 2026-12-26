@@ -1,0 +1,87 @@
+{
+  "edited": [
+    {
+      "id": "lesen.verb",
+      "lemma": "lesen",
+      "previousSenses": 4,
+      "senses": 11,
+      "phrases": 4,
+      "examples": 26
+    },
+    {
+      "id": "schreiben.verb",
+      "lemma": "schreiben",
+      "previousSenses": 4,
+      "senses": 11,
+      "phrases": 5,
+      "examples": 27
+    },
+    {
+      "id": "horen.verb",
+      "lemma": "hören",
+      "previousSenses": 6,
+      "senses": 10,
+      "phrases": 4,
+      "examples": 24
+    },
+    {
+      "id": "verstehen.verb",
+      "lemma": "verstehen",
+      "previousSenses": 4,
+      "senses": 11,
+      "phrases": 5,
+      "examples": 27
+    },
+    {
+      "id": "erklaren.verb",
+      "lemma": "erklären",
+      "previousSenses": 3,
+      "senses": 10,
+      "phrases": 4,
+      "examples": 24
+    },
+    {
+      "id": "erzahlen.verb",
+      "lemma": "erzählen",
+      "previousSenses": 2,
+      "senses": 8,
+      "phrases": 4,
+      "examples": 20
+    },
+    {
+      "id": "zeigen.verb",
+      "lemma": "zeigen",
+      "previousSenses": 4,
+      "senses": 12,
+      "phrases": 4,
+      "examples": 28
+    },
+    {
+      "id": "lernen.v",
+      "lemma": "lernen",
+      "previousSenses": 3,
+      "senses": 10,
+      "phrases": 4,
+      "examples": 24
+    }
+  ],
+  "senses_added": 53,
+  "total_senses": 6957,
+  "total_examples": 1997,
+  "total_headwords": 2010,
+  "human_recordings": 57,
+  "synthetic_recordings": 1953,
+  "total_conjugation_tables": 68,
+  "total_phrases": 323,
+  "new_recordings": [
+    "lesen",
+    "schreiben",
+    "hören",
+    "verstehen",
+    "erklären",
+    "erzählen",
+    "zeigen",
+    "lernen"
+  ],
+  "notes": "Original educational draft; human linguistic review pending."
+}

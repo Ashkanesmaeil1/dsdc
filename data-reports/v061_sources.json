@@ -1,0 +1,98 @@
+[
+  {
+    "word": "lesen",
+    "fileName": "De-lesen2.ogg",
+    "bytes": 15845,
+    "sha256": "a8d352207b2e2da4fb6ab55b41051489224b0195854fd03f7a070648cef91e01",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-lesen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/De-lesen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "schreiben",
+    "fileName": "De-schreiben2.ogg",
+    "bytes": 16234,
+    "sha256": "e110a8ea6983cdffe3383ddf8c75b6bcf4d12a446bb3bf17a13309708799c738",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-schreiben2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/De-schreiben2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "hören",
+    "fileName": "De-hören2.ogg",
+    "bytes": 15487,
+    "sha256": "73c3f147e37ae58de7eeed7e6e783639500bb5e8c24608dbbd14e542562c9a3e",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-hören2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/De-h%C3%B6ren2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "verstehen",
+    "fileName": "De-verstehen2.ogg",
+    "bytes": 16982,
+    "sha256": "f5d8c83b35951ba16525c208199573a25eface5bc0647cc12f6fc5bb77a34431",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-verstehen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/De-verstehen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "erklären",
+    "fileName": "De-erklären2.ogg",
+    "bytes": 17556,
+    "sha256": "8223fa22bdd84c20d6f4e51d0e1dda68a3c686b393da33ed257144ba69f6d5ab",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-erklären2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/De-erkl%C3%A4ren2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "erzählen",
+    "fileName": "De-erzählen2.ogg",
+    "bytes": 17841,
+    "sha256": "c9d2e63d7c3dd758ef812034bf442b243300d6e86b7c972c47fd335d975dc690",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-erzählen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/De-erz%C3%A4hlen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "zeigen",
+    "fileName": "De-zeigen2.ogg",
+    "bytes": 18020,
+    "sha256": "0fb991780bc747d0d7e1a8173bcfdd763464bbf2ca033f9d4097bda2a3876db6",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-zeigen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/De-zeigen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "lernen",
+    "fileName": "De-lernen2.ogg",
+    "bytes": 17610,
+    "sha256": "ccfcf8a9f58c0e0a94d606151e9d5d396f107255bcc2987b772b0f9f7a23e0c4",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-lernen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/De-lernen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  }
+]

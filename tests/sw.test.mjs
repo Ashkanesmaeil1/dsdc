@@ -9,13 +9,13 @@ const self={registration:{scope:base},clients:{claim:async()=>{claimed=true}},ad
 vm.runInNewContext(fs.readFileSync(new URL('sw.js',root),'utf8'),{self,caches,URL,Response,fetch:network});
 const life=async n=>{let p;events[n]({waitUntil:x=>p=x});await p};
 const request=async(path,mode='cors')=>{let p;events.fetch({request:{method:'GET',url:new URL(path,base).href,mode},respondWith:x=>p=x});return p?await p:null};
-const old=await caches.open('dsdc:'+base+':0.5.0');await old.put('assets/0.5.0/audio-001.json.gz',resp('assets/0.5.0/audio-001.json.gz'));await caches.open('unrelated');await life('install');await life('activate');
-assert(claimed);assert(!(await caches.keys()).includes('dsdc:'+base+':0.5.0'));assert((await caches.keys()).includes('unrelated'));
-const asset='assets/0.5.0/audio-000.json.gz';const active=stores.get('dsdc:'+base+':0.6.0');
-assert(!active.has(key(asset)));assert(active.has(key('assets/0.5.0/audio-001.json.gz')));
+const old=await caches.open('dsdc:'+base+':0.6.0');await old.put('assets/0.5.0/audio-001.json.gz',resp('assets/0.5.0/audio-001.json.gz'));await old.put('assets/0.6.0/audio-new-060.json.gz',resp('assets/0.6.0/audio-new-060.json.gz'));await caches.open('unrelated');await life('install');await life('activate');
+assert(claimed);assert(!(await caches.keys()).includes('dsdc:'+base+':0.6.0'));assert((await caches.keys()).includes('unrelated'));
+const asset='assets/0.5.0/audio-000.json.gz';const active=stores.get('dsdc:'+base+':0.6.1');
+assert(!active.has(key(asset)));assert(active.has(key('assets/0.5.0/audio-001.json.gz')));assert(active.has(key('assets/0.6.0/audio-new-060.json.gz')));
 await request(asset);assert(active.has(key(asset)));
 offline=true;
-assert((await request('./','navigate')).ok);assert((await request('assets/0.6.0/dictionary.json.gz')).ok);assert((await request(asset)).ok);assert((await request('assets/0.5.0/audio-001.json.gz')).ok);
+assert((await request('./','navigate')).ok);assert((await request('assets/0.6.1/dictionary.json.gz')).ok);assert((await request(asset)).ok);assert((await request('assets/0.5.0/audio-001.json.gz')).ok);assert((await request('assets/0.6.0/audio-new-060.json.gz')).ok);
 assert.equal(await request('https://example.org/audio'),null);
 const manifest=JSON.parse(fs.readFileSync(new URL('manifest.webmanifest',root)));assert.equal(manifest.start_url,'./');assert.equal(manifest.scope,'./');assert.equal(manifest.display,'standalone');
 for(const icon of manifest.icons)assert(fs.existsSync(new URL(icon.src,root)));
