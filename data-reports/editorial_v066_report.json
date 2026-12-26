@@ -1,0 +1,85 @@
+{
+  "edited": [
+    {
+      "id": "essen.verb",
+      "lemma": "essen",
+      "previousSenses": 3,
+      "senses": 6,
+      "phrases": 4,
+      "examples": 16
+    },
+    {
+      "id": "trinken.verb",
+      "lemma": "trinken",
+      "previousSenses": 3,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "kochen.verb",
+      "lemma": "kochen",
+      "previousSenses": 5,
+      "senses": 8,
+      "phrases": 3,
+      "examples": 19
+    },
+    {
+      "id": "backen.verb",
+      "lemma": "backen",
+      "previousSenses": 0,
+      "senses": 5,
+      "phrases": 3,
+      "examples": 13
+    },
+    {
+      "id": "backen.verb_2",
+      "lemma": "backen",
+      "previousSenses": 0,
+      "senses": 2,
+      "phrases": 1,
+      "examples": 5
+    },
+    {
+      "id": "waschen.verb",
+      "lemma": "waschen",
+      "previousSenses": 1,
+      "senses": 8,
+      "phrases": 3,
+      "examples": 19
+    },
+    {
+      "id": "putzen.verb",
+      "lemma": "putzen",
+      "previousSenses": 0,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "duschen.verb",
+      "lemma": "duschen",
+      "previousSenses": 0,
+      "senses": 4,
+      "phrases": 2,
+      "examples": 10
+    },
+    {
+      "id": "anziehen.verb",
+      "lemma": "anziehen",
+      "previousSenses": 9,
+      "senses": 11,
+      "phrases": 3,
+      "examples": 25
+    }
+  ],
+  "new_headwords": [
+    "backen",
+    "putzen",
+    "duschen"
+  ],
+  "senses_added": 35,
+  "total_senses": 7115,
+  "total_examples": 2609,
+  "total_headwords": 2017
+}

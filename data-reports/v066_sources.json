@@ -1,0 +1,98 @@
+[
+  {
+    "word": "essen",
+    "fileName": "De-essen2.ogg",
+    "bytes": 14425,
+    "sha256": "c81a52738ee5911247f908753893e16e814d7ecfef218707794c62fbd8e70cae",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-essen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/De-essen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "trinken",
+    "fileName": "De-trinken2.ogg",
+    "bytes": 15942,
+    "sha256": "f0ff322259560f9f9073880dde133cdec89abf0412f1d0c279499827ae941b00",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-trinken2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/De-trinken2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "kochen",
+    "fileName": "De-kochen2.ogg",
+    "bytes": 15992,
+    "sha256": "05fc78bf0d0998a2882ed2a76137df4db14a936501fbc5254069ae82ee330aa4",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-kochen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/De-kochen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "backen",
+    "fileName": "De-backen2.ogg",
+    "bytes": 16215,
+    "sha256": "4215dc706381f5bd825600ad73d96d413256ee47e321c290785997cb7deb2741",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-backen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/De-backen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "waschen",
+    "fileName": "De-waschen2.ogg",
+    "bytes": 14787,
+    "sha256": "4d2994c6b652116cec208a095c053a49369c0ba7e22568c5e71afe82f814746c",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-waschen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/De-waschen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "putzen",
+    "fileName": "De-putzen2.ogg",
+    "bytes": 17944,
+    "sha256": "d731d419aafa2f837abac0d4d0ea4155b6d799163727a26c7aca1eada4ae440f",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-putzen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/De-putzen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "duschen",
+    "fileName": "De-duschen2.ogg",
+    "bytes": 16619,
+    "sha256": "c63604eb1dea4fad43f41c4f8621ef4a7095095ddb4a2c61c13e983522397a71",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-duschen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/De-duschen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "anziehen",
+    "fileName": "De-anziehen2.ogg",
+    "bytes": 17938,
+    "sha256": "621cd92a2711757db61d6469748deb3db82c20db0bf649c3ad5e31e05a4baa65",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-anziehen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/De-anziehen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  }
+]

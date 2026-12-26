@@ -265,3 +265,21 @@ https://commons.wikimedia.org/wiki/File:De-aufhören.ogg
 https://commons.wikimedia.org/wiki/File:De-schlafen2.ogg
 https://commons.wikimedia.org/wiki/File:De-aufwachen2.ogg
 Per-file original hashes and attribution in data-reports/v065_sources.json.
+
+## v0.6.6: food, cooking and personal care
+Three new headwords (backen, putzen, duschen) and five revised headwords
+(essen, trinken, kochen, waschen, anziehen); two separate records for backen
+(baking and regional adhesion), with different participles. Original learner
+definitions and examples, grammatical facts referenced via grammis where
+recorded in the entries. Linguistic review is pending.
+Eight unmodified Ogg recordings by Jeuwre under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/):
+https://commons.wikimedia.org/wiki/File:De-essen2.ogg
+https://commons.wikimedia.org/wiki/File:De-trinken2.ogg
+https://commons.wikimedia.org/wiki/File:De-kochen2.ogg
+https://commons.wikimedia.org/wiki/File:De-backen2.ogg
+https://commons.wikimedia.org/wiki/File:De-waschen2.ogg
+https://commons.wikimedia.org/wiki/File:De-putzen2.ogg
+https://commons.wikimedia.org/wiki/File:De-duschen2.ogg
+https://commons.wikimedia.org/wiki/File:De-anziehen2.ogg
+Original bytes, hashes and per-file attribution: data-reports/v066_sources.json.
