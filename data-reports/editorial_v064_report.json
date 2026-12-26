@@ -1,0 +1,85 @@
+{
+  "edited": [
+    {
+      "id": "bestellen.verb",
+      "lemma": "bestellen",
+      "previousSenses": 0,
+      "senses": 7,
+      "phrases": 4,
+      "examples": 18
+    },
+    {
+      "id": "reservieren.verb",
+      "lemma": "reservieren",
+      "previousSenses": 0,
+      "senses": 3,
+      "phrases": 3,
+      "examples": 9
+    },
+    {
+      "id": "buchen.verb",
+      "lemma": "buchen",
+      "previousSenses": 0,
+      "senses": 4,
+      "phrases": 3,
+      "examples": 11
+    },
+    {
+      "id": "mieten.verb",
+      "lemma": "mieten",
+      "previousSenses": 1,
+      "senses": 4,
+      "phrases": 3,
+      "examples": 11
+    },
+    {
+      "id": "kosten.verb",
+      "lemma": "kosten",
+      "previousSenses": 2,
+      "senses": 4,
+      "phrases": 3,
+      "examples": 11
+    },
+    {
+      "id": "kosten.verb_2",
+      "lemma": "kosten",
+      "previousSenses": 1,
+      "senses": 2,
+      "phrases": 1,
+      "examples": 5
+    },
+    {
+      "id": "verkaufen.verb",
+      "lemma": "verkaufen",
+      "previousSenses": 6,
+      "senses": 8,
+      "phrases": 3,
+      "examples": 19
+    },
+    {
+      "id": "wahlen.verb",
+      "lemma": "wählen",
+      "previousSenses": 3,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "probieren.verb",
+      "lemma": "probieren",
+      "previousSenses": 4,
+      "senses": 5,
+      "phrases": 3,
+      "examples": 13
+    }
+  ],
+  "new_headwords": [
+    "bestellen",
+    "reservieren",
+    "buchen"
+  ],
+  "senses_added": 26,
+  "total_senses": 7050,
+  "total_examples": 2353,
+  "total_headwords": 2013
+}

@@ -230,3 +230,21 @@ https://commons.wikimedia.org/wiki/File:De-besuchen2.ogg
 https://commons.wikimedia.org/wiki/File:De-anrufen.ogg
 https://commons.wikimedia.org/wiki/File:De-schicken2.ogg
 Original source metadata and verified hashes are in data-reports/v063_sources.json.
+
+## v0.6.4: shopping, reservations and travel
+Three independently authored headwords (bestellen, reservieren, buchen) and
+revised entries for mieten, kosten (both homonyms), verkaufen, wählen and
+probieren. The agricultural mieten homonym is preserved. Definitions and
+examples are original learner drafts, with grammatical facts checked against
+grammis where recorded in the entry provenance. Human review remains pending.
+Eight unmodified Ogg recordings by Jeuwre under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/):
+https://commons.wikimedia.org/wiki/File:De-bestellen2.ogg
+https://commons.wikimedia.org/wiki/File:De-reservieren.ogg
+https://commons.wikimedia.org/wiki/File:De-buchen.ogg
+https://commons.wikimedia.org/wiki/File:De-mieten2.ogg
+https://commons.wikimedia.org/wiki/File:De-kosten2.ogg
+https://commons.wikimedia.org/wiki/File:De-verkaufen2.ogg
+https://commons.wikimedia.org/wiki/File:De-wählen2.ogg
+https://commons.wikimedia.org/wiki/File:De-probieren.ogg
+Per-file original hashes and attribution in data-reports/v064_sources.json.

@@ -1,0 +1,98 @@
+[
+  {
+    "word": "bestellen",
+    "fileName": "De-bestellen2.ogg",
+    "bytes": 20629,
+    "sha256": "1db4c09799e1ab99d6e76128615bd1c60494b8d26b529be57dbc8797f7302a74",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-bestellen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/De-bestellen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "reservieren",
+    "fileName": "De-reservieren.ogg",
+    "bytes": 17757,
+    "sha256": "7487aa39b38c9f60f34005ddf89f517243a4e75db292521a329518184987ac63",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-reservieren.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/De-reservieren.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "buchen",
+    "fileName": "De-buchen.ogg",
+    "bytes": 14089,
+    "sha256": "658a061542b0213399c5b95438b27873d4afb6e5793d005c8299d1e09b2a34f3",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-buchen.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/De-buchen.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "mieten",
+    "fileName": "De-mieten2.ogg",
+    "bytes": 17334,
+    "sha256": "b1483b1d05f7704795c4d69eeecc008236c317d64960ca31d1bebd113cdbc267",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-mieten2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/De-mieten2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "kosten",
+    "fileName": "De-kosten2.ogg",
+    "bytes": 15628,
+    "sha256": "626421bbb6f3dc742d206baf9ba2b529a23ddda7200bc4a2bd9eea2c22cff4bd",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-kosten2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/De-kosten2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "verkaufen",
+    "fileName": "De-verkaufen2.ogg",
+    "bytes": 19579,
+    "sha256": "9f076d559606d1e9395544bc30d925b4443a1a55aa48f66702a1f8c4c5553602",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-verkaufen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/De-verkaufen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "wählen",
+    "fileName": "De-wählen2.ogg",
+    "bytes": 15677,
+    "sha256": "402cdde8d092a5b4af8d3ddb39b8684d30a929bfe30f17feb0b111f93bf89b10",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-wählen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/De-w%C3%A4hlen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "probieren",
+    "fileName": "De-probieren.ogg",
+    "bytes": 19672,
+    "sha256": "04f5deaed29254a4f654fa00648325020a24c227cd07725abb9f91c3be65d4fb",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-probieren.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/De-probieren.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  }
+]
