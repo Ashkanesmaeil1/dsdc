@@ -1,0 +1,98 @@
+[
+  {
+    "word": "helfen",
+    "fileName": "De-helfen2.ogg",
+    "bytes": 14293,
+    "sha256": "aabf901658ef83d4b59c9de32206968179b851f3abe5490fef9f41d42ed39f7f",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-helfen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/De-helfen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "bitten",
+    "fileName": "De-bitten2.ogg",
+    "bytes": 14943,
+    "sha256": "2247fc52714b6dd40dbe4b9724782b267d04b5f2a586abcacf255bae1d9ab785",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-bitten2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/De-bitten2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "danken",
+    "fileName": "De-danken2.ogg",
+    "bytes": 17937,
+    "sha256": "9a960334d2d1b71ef9bcd8b7a61a3f485b6a4517b4452106f2b95b78ac463b37",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-danken2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/De-danken2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "entschuldigen",
+    "fileName": "De-entschuldigen2.ogg",
+    "bytes": 22234,
+    "sha256": "5aed0b462cef5848bfd771a06a81bdf2401b2297b97abebf65e471c9ccdd0eb5",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-entschuldigen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/De-entschuldigen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "einladen",
+    "fileName": "De-einladen.ogg",
+    "bytes": 20355,
+    "sha256": "f340a88e756e19de5437b89c7a693433d0326d30abae46d95b80973c545e7f0b",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-einladen.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/De-einladen.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "besuchen",
+    "fileName": "De-besuchen2.ogg",
+    "bytes": 13598,
+    "sha256": "f3688059975533383d428b9ff8349bae7c2a177af5b0b7e4589467bc8c28ca00",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-besuchen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/De-besuchen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "anrufen",
+    "fileName": "De-anrufen.ogg",
+    "bytes": 17853,
+    "sha256": "6b9b66d21681c5091be5a645e8846820e6cf571161f680c458478f65fb7e9185",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-anrufen.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-anrufen.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "schicken",
+    "fileName": "De-schicken2.ogg",
+    "bytes": 14801,
+    "sha256": "326d5e4f103f2655def647756cc09526abef7dbffce017db615de8515d734119",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-schicken2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/De-schicken2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  }
+]

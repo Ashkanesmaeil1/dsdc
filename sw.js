@@ -1,4 +1,4 @@
-const VERSION='0.6.2';
+const VERSION='0.6.3';
 const PREFIX='dsdc:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const CORE=['./','./index.html','./manifest.webmanifest','./register-sw.js','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./assets/'+VERSION+'/main.mjs','./assets/'+VERSION+'/search.mjs','./assets/'+VERSION+'/dictionary.json.gz','./assets/'+VERSION+'/audio-index.json.gz'];

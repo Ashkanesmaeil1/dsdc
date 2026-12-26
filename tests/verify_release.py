@@ -1,14 +1,14 @@
-"""Verify deployed v0.6.2 archive, audio integrity and v0.6.1 regression."""
+"""Verify deployed v0.6.3 archive, audio integrity and v0.6.2 regression."""
 import gzip,json,base64,hashlib
 from pathlib import Path
 A=Path(__file__).resolve().parents[1]/'assets'
 def read(p):return json.loads(gzip.decompress(p.read_bytes()))
-prior=A/'0.6.1';current=A/'0.6.2'; old=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
+prior=A/'0.6.2';current=A/'0.6.3'; old=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
 oldIndex=read(prior/'audio-index.json.gz')['clips'];newIndex=read(current/'audio-index.json.gz')['clips']
-words=set('arbeiten brauchen wohnen leben kaufen bezahlen suchen warten'.split())
+words=set('helfen bitten danken entschuldigen einladen besuchen anrufen schicken'.split())
 assert len(data)==len(old)==2284 and len({e['lemma'] for e in data})==2010
-assert sum(len(e['senses']) for e in data)==6995
-assert sum(len(p['examples']) for e in data for p in e['senses']+e.get('phrases',[]))==2117
+assert sum(len(e['senses']) for e in data)==7024
+assert sum(len(p['examples']) for e in data for p in e['senses']+e.get('phrases',[]))==2241
 assert len(oldIndex)==len(newIndex)==2010
 oldMap={e['id']:e for e in old}
 for e in data:

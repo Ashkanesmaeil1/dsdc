@@ -1,0 +1,72 @@
+{
+  "edited": [
+    {
+      "id": "helfen.verb",
+      "lemma": "helfen",
+      "previousSenses": 2,
+      "senses": 8,
+      "phrases": 4,
+      "examples": 20
+    },
+    {
+      "id": "bitten.verb",
+      "lemma": "bitten",
+      "previousSenses": 2,
+      "senses": 7,
+      "phrases": 4,
+      "examples": 18
+    },
+    {
+      "id": "danken.verb",
+      "lemma": "danken",
+      "previousSenses": 3,
+      "senses": 5,
+      "phrases": 3,
+      "examples": 13
+    },
+    {
+      "id": "entschuldigen.verb",
+      "lemma": "entschuldigen",
+      "previousSenses": 3,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "einladen.verb",
+      "lemma": "einladen",
+      "previousSenses": 5,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "besuchen.verb",
+      "lemma": "besuchen",
+      "previousSenses": 3,
+      "senses": 7,
+      "phrases": 3,
+      "examples": 17
+    },
+    {
+      "id": "anrufen.v",
+      "lemma": "anrufen",
+      "previousSenses": 1,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "schicken.verb",
+      "lemma": "schicken",
+      "previousSenses": 5,
+      "senses": 8,
+      "phrases": 3,
+      "examples": 19
+    }
+  ],
+  "senses_added": 29,
+  "total_senses": 7024,
+  "total_examples": 2241,
+  "total_headwords": 2010
+}

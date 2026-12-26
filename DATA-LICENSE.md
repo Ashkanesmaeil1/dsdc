@@ -214,3 +214,19 @@ https://commons.wikimedia.org/wiki/File:De-suchen2.ogg
 https://commons.wikimedia.org/wiki/File:De-warten2.ogg
 Per-file hashes, URLs and attribution: data-reports/v062_sources.json.
 Original file hashes and successful decoding were verified.
+
+## v0.6.3 recordings and editorial content
+Eight independently edited verb entries: helfen, bitten, danken, entschuldigen,
+einladen, besuchen, anrufen and schicken. Grammatical facts were checked against
+grammis, with original definitions and example sentences. Human review remains pending.
+Eight original, unmodified Ogg recordings by Jeuwre, CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/):
+https://commons.wikimedia.org/wiki/File:De-helfen2.ogg
+https://commons.wikimedia.org/wiki/File:De-bitten2.ogg
+https://commons.wikimedia.org/wiki/File:De-danken2.ogg
+https://commons.wikimedia.org/wiki/File:De-entschuldigen2.ogg
+https://commons.wikimedia.org/wiki/File:De-einladen.ogg
+https://commons.wikimedia.org/wiki/File:De-besuchen2.ogg
+https://commons.wikimedia.org/wiki/File:De-anrufen.ogg
+https://commons.wikimedia.org/wiki/File:De-schicken2.ogg
+Original source metadata and verified hashes are in data-reports/v063_sources.json.
