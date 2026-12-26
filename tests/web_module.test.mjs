@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.5.0/',import.meta.url);
+const root=new URL('../assets/0.6.0/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const script=search+'\n'+main;
@@ -160,6 +160,26 @@ lastAudio.onerror();assert.equal(spoken.at(-1).rate,.70);assert.equal(spoken.at(
 const old=lastAudio;input('Haus');const n=spoken.length;old.onerror();assert.equal(spoken.length,n);
 assert(paused>0&&canceled>0);
 
+// v0.6.0: eight edited verbs; each has a full conjugation and the original recording.
+for(const [word,id,expected,perfect,imperative] of [
+ ['sprechen','sprechen.verb',11,'hat gesprochen','sprich!'],['sagen','sagen.verb',11,'hat gesagt','sag(e)!'],
+ ['fragen','fragen.verb',10,'hat gefragt','frag(e)!'],['antworten','antworten.verb',7,'hat geantwortet','antworte!'],
+ ['wissen','wissen.verb',10,'hat gewusst','wisse!'],['kennen','kennen.v',9,'hat gekannt','kenn(e)!'],
+ ['denken','denken.verb',11,'hat gedacht','denk(e)!'],['glauben','glauben.verb',10,'hat geglaubt','glaub(e)!']
+]){
+ input(word);const block=nodes.entry.querySelectorAll('.entry-block').find(b=>b.dataset.entryId===id);
+ assert(block,word);assert.equal(block.querySelectorAll('.sense').length,expected,word);
+ assert(block.querySelector('.conjugation').textContent.includes('Perfekt')&&block.querySelector('.conjugation').textContent.includes(perfect),word);
+ assert(block.textContent.includes('Imperativ: '+imperative),word);assert(block.textContent.includes('Jeuwre'),word);
+ const start=recorded.length;await block.querySelector('.speak-button').click();await block.querySelector('.speak-button').click();
+ assert.deepEqual(recorded.slice(start).map(x=>x.rate),[1,.7],word);
+ assert(recorded.slice(start).every(x=>x.url.startsWith('data:audio/ogg;base64,')&&x.pitch),word);
+}
+for(const [q,id] of [['sprichst','sprechen.verb'],['hat gesprochen','sprechen.verb'],['hat gesagt','sagen.verb'],['hat gefragt','fragen.verb'],['hat geantwortet','antworten.verb'],['wüsste','wissen.verb'],['hat gewusst','wissen.verb'],['hat gekannt','kennen.v'],['dächte','denken.verb'],['hat geglaubt','glauben.verb']]){
+ input(q);assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),q);
+}
+assert(requests.some(u=>u.includes('assets/0.5.0/audio-')));
+assert(requests.some(u=>u.includes('assets/0.6.0/audio-new-060.json.gz')));
 assert.deepEqual(logs,[]);
 console.log('PASS web module (compressed assets), 2284 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');

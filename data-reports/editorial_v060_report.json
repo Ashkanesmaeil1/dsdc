@@ -1,0 +1,86 @@
+{
+  "edited": [
+    {
+      "id": "sprechen.verb",
+      "lemma": "sprechen",
+      "previousSenses": 4,
+      "senses": 11,
+      "phrases": 6,
+      "examples": 28
+    },
+    {
+      "id": "sagen.verb",
+      "lemma": "sagen",
+      "previousSenses": 5,
+      "senses": 11,
+      "phrases": 5,
+      "examples": 27
+    },
+    {
+      "id": "fragen.verb",
+      "lemma": "fragen",
+      "previousSenses": 3,
+      "senses": 10,
+      "phrases": 4,
+      "examples": 24
+    },
+    {
+      "id": "antworten.verb",
+      "lemma": "antworten",
+      "previousSenses": 2,
+      "senses": 7,
+      "phrases": 3,
+      "examples": 17
+    },
+    {
+      "id": "wissen.verb",
+      "lemma": "wissen",
+      "previousSenses": 3,
+      "senses": 10,
+      "phrases": 7,
+      "examples": 27
+    },
+    {
+      "id": "kennen.v",
+      "lemma": "kennen",
+      "previousSenses": 2,
+      "senses": 9,
+      "phrases": 4,
+      "examples": 22
+    },
+    {
+      "id": "denken.verb",
+      "lemma": "denken",
+      "previousSenses": 3,
+      "senses": 11,
+      "phrases": 6,
+      "examples": 28
+    },
+    {
+      "id": "glauben.verb",
+      "lemma": "glauben",
+      "previousSenses": 3,
+      "senses": 10,
+      "phrases": 6,
+      "examples": 26
+    }
+  ],
+  "senses_added": 54,
+  "total_senses": 6904,
+  "total_examples": 1828,
+  "total_headwords": 2010,
+  "human_recordings": 49,
+  "synthetic_recordings": 1961,
+  "total_conjugation_tables": 64,
+  "new_recordings": [
+    "sprechen",
+    "sagen",
+    "fragen",
+    "antworten",
+    "wissen",
+    "kennen",
+    "denken",
+    "glauben"
+  ],
+  "notes": "Original educational draft; human linguistic review pending."
+}

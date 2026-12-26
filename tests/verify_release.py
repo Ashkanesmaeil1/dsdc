@@ -1,18 +1,35 @@
-"""Verify the deployed data archive and all audio references."""
-import gzip,json
+"""Verify deployed v0.6.0 archive, audio integrity and v0.5.0 regression."""
+import gzip,json,base64,hashlib
 from pathlib import Path
-A=Path(__file__).resolve().parents[1]/'assets'/'0.5.0'
-def read(name):return json.loads(gzip.decompress((A/name).read_bytes()))
-entries=read('dictionary.json.gz')
-index=read('audio-index.json.gz')['clips']
-assert len(entries)==2284 and len({e['lemma'] for e in entries})==2010
-assert sum(len(e['senses']) for e in entries)==6850
-packets={name:read(name) for name in set(index.values())}
-assert set().union(*(set(v) for v in packets.values()))==set(index)
-assert len(index)==2010
-for e in entries:
-    keys=[a['clipKey'] for a in e['pronunciation']['audio']] or [e['lemma']]
-    for key in keys:
-        url=packets[index[key]][key]
-        assert url.startswith(('data:audio/ogg;base64,','data:audio/mpeg;base64,'))
-print('PASS all records, audio packets and clip references')
+A=Path(__file__).resolve().parents[1]/'assets'
+def read(p):return json.loads(gzip.decompress(p.read_bytes()))
+prior=A/'0.5.0';current=A/'0.6.0'; old=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
+oldIndex=read(prior/'audio-index.json.gz')['clips'];newIndex=read(current/'audio-index.json.gz')['clips']
+words=set('sprechen sagen fragen antworten wissen kennen denken glauben'.split())
+assert len(data)==len(old)==2284 and len({e['lemma'] for e in data})==2010
+assert sum(len(e['senses']) for e in data)==6904
+assert sum(len(p['examples']) for e in data for p in e['senses']+e.get('phrases',[]))==1828
+assert len(oldIndex)==len(newIndex)==2010
+oldMap={e['id']:e for e in old}
+for e in data:
+ before=oldMap[e['id']]
+ if e['lemma'] not in words:assert e==before,e['id']
+ elif e['pos']!='verb':assert {k:v for k,v in e.items() if k!='pronunciation'}=={k:v for k,v in before.items() if k!='pronunciation'},e['id']
+ # All eight new entries have playable original recordings.
+ if e['lemma'] in words and e['pos']=='verb':
+  assert len(e['grammar']['conjugation'])==6 and all('perfect' in v for v in e['grammar']['conjugation'].values())
+  assert all(a['creator']=='Jeuwre' and a['license']=='CC BY-SA 4.0' for a in e['pronunciation']['audio'])
+oldPackets={name:read(prior/name) for name in set(oldIndex.values())}
+newPackets={name:read(current/name) for name in set(newIndex.values())}
+for key,name in newIndex.items():
+ clip=newPackets[name][key]
+ if key in oldIndex:assert clip==oldPackets[oldIndex[key]][key],key
+ else:
+  assert clip.startswith('data:audio/ogg;base64,') and base64.b64decode(clip.split(',')[1])[:4]==b'OggS'
+  assert key=='recording:'+hashlib.sha256(clip.encode()).hexdigest()
+assert set(oldIndex)-set(newIndex)==words
+assert len(set(newIndex)-set(oldIndex))==8
+for e in data:
+ keys=[a['clipKey'] for a in e['pronunciation']['audio']] or [e['lemma']]
+ for key in keys: assert key in newIndex,(e['id'],key)
+print('PASS unchanged lexical records and audio bytes outside the eight verbs; all 8 new licensed recordings and 2010 active pronunciations.')

@@ -1,10 +1,21 @@
-const VERSION='0.5.0';
+const VERSION='0.6.0';
 const PREFIX='dsdc:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const CORE=['./','./index.html','./manifest.webmanifest','./register-sw.js','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./assets/'+VERSION+'/main.mjs','./assets/'+VERSION+'/search.mjs','./assets/'+VERSION+'/dictionary.json.gz','./assets/'+VERSION+'/audio-index.json.gz'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
- for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);
+ const latest=await caches.open(CACHE);
+ for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE){
+  const previous=await caches.open(key);
+  // Retain previously heard immutable audio packs through upgrades.
+  for(const request of await previous.keys()){
+   const path=new URL(request.url).pathname;
+   if(/\/assets\/\d+\.\d+\.\d+\/audio-(?!index)[^/]+\.json\.gz$/.test(path)){
+    const response=await previous.match(request);if(response)await latest.put(request,response);
+   }
+  }
+  await caches.delete(key);
+ }
  await self.clients.claim();
 })()));
 self.addEventListener('fetch',event=>{
@@ -15,7 +26,7 @@ self.addEventListener('fetch',event=>{
   return;
  }
  // Immutable, versioned assets are cache-first. Audio packets are cached only after listening.
- if(url.pathname.includes('/assets/'+VERSION+'/')||CORE.some(path=>new URL(path,scope).pathname===url.pathname)){
+ if(url.pathname.startsWith(scope.pathname+'assets/')||CORE.some(path=>new URL(path,scope).pathname===url.pathname)){
   event.respondWith((async()=>{const cache=await caches.open(CACHE);const cached=await cache.match(req);if(cached)return cached;const response=await fetch(req);if(response.ok)await cache.put(req,response.clone());return response})());
  }
 });

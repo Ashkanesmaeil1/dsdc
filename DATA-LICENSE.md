@@ -149,3 +149,27 @@ The eight new original Ogg recordings (stehen, halten, stellen, setzen, ziehen, 
 ## v0.4.6
 The explanations, examples, collocations, idioms and grammatical tables for legen, liegen, sitzen, fallen, tragen, treffen, bleiben, fahren are independently authored learner content and remain editorial drafts. Prior attributed open data remain in the entries' provenance. Grammis references for regional auxiliary choices and fahren: https://grammis.ids-mannheim.de/kontrastive-grammatik/4147 , https://grammis.ids-mannheim.de/verbs/view/400765 , https://grammis.ids-mannheim.de/verbs/view/400897/ , https://grammis.ids-mannheim.de/verbs/view/400574/ and https://grammis.ids-mannheim.de/verbs/view/400575 .
 Eight additional original Ogg recordings are attributed to Jeuwre under CC BY-SA 4.0; unchanged media bytes, embedded as data URIs. Individual file source links, author, license and checksums appear in data/audio/v046_sources.json and data/audio/manifest.json and the app. Existing licenses continue to apply.
+
+## Learner-oriented editorial pass v0.6.0
+
+Eight independently authored revised German verb entries (sprechen, sagen,
+fragen, antworten, wissen, kennen, denken, glauben), with original examples,
+case frames, collocations, expressions and expanded conjugation tables.
+The earlier provenance remains; grammis is referenced for grammatical facts
+where listed. No commercial dictionary definitions or example sentences are
+copied. Human review of the drafts is still pending.
+
+Eight German native-speaker pronunciation files by Jeuwre, licensed
+CC BY-SA 4.0, are redistributed unmodified:
+[sprechen](https://commons.wikimedia.org/wiki/File:De-sprechen2.ogg),
+[sagen](https://commons.wikimedia.org/wiki/File:De-sagen2.ogg),
+[fragen](https://commons.wikimedia.org/wiki/File:De-fragen3.ogg),
+[antworten](https://commons.wikimedia.org/wiki/File:De-antworten2.ogg),
+[wissen](https://commons.wikimedia.org/wiki/File:De-wissen.ogg),
+[kennen](https://commons.wikimedia.org/wiki/File:De-kennen2.ogg),
+[denken](https://commons.wikimedia.org/wiki/File:De-denken2.ogg),
+[glauben](https://commons.wikimedia.org/wiki/File:De-glauben2.ogg).
+License: https://creativecommons.org/licenses/by-sa/4.0/ .
+Per-file source, author and license are also shown in the app.
+Original byte lengths and hashes checked against the Commons API; all eight
+Ogg Vorbis files decoded successfully. No audio was regenerated.

@@ -1,0 +1,98 @@
+[
+  {
+    "word": "sprechen",
+    "fileName": "De-sprechen2.ogg",
+    "bytes": 16824,
+    "sha256": "42fa1407b8aae99d7fb6af319e2056baab71d9b577b64db5787a61c8dd229c8b",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-sprechen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/De-sprechen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "sagen",
+    "fileName": "De-sagen2.ogg",
+    "bytes": 18806,
+    "sha256": "a2a1056d36ee0176219174bf04866e2389d54b07b32809005f42cf006078692c",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-sagen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/De-sagen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "fragen",
+    "fileName": "De-fragen3.ogg",
+    "bytes": 16357,
+    "sha256": "8786547544ad33d2b4820a56b267524463322ceb93c684a67ed901b55ac524a8",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-fragen3.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/De-fragen3.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "antworten",
+    "fileName": "De-antworten2.ogg",
+    "bytes": 16869,
+    "sha256": "6c1543fe30ff1733a3f9a140c40e51302e6ab2ac8dfbdba9581302dfcd8ef854",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-antworten2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/De-antworten2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "wissen",
+    "fileName": "De-wissen.ogg",
+    "bytes": 12123,
+    "sha256": "a4b4e8053de017b623c0ec1c5b89023957f86f09a01bb4e2ec3623e8907afd33",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-wissen.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/De-wissen.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "kennen",
+    "fileName": "De-kennen2.ogg",
+    "bytes": 16614,
+    "sha256": "1ee6f9af5517a767c0349a5ebea017d5b7ea8f82cadbf785e4a4f0aab9405193",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-kennen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/De-kennen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "denken",
+    "fileName": "De-denken2.ogg",
+    "bytes": 16287,
+    "sha256": "44872e1f7c52fa2a55b8fba86d0df477ada8d99de46fc1bb5cf0037672a6f029",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-denken2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/De-denken2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "glauben",
+    "fileName": "De-glauben2.ogg",
+    "bytes": 16560,
+    "sha256": "876e9c146d7dda5576fd07340e6661d05818f8d1374d772bef2181d0f6007510",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-glauben2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/De-glauben2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  }
+]
