@@ -1,22 +1,22 @@
-"""Verify deployed v0.6.1 archive, audio integrity and v0.6.0 regression."""
+"""Verify deployed v0.6.2 archive, audio integrity and v0.6.1 regression."""
 import gzip,json,base64,hashlib
 from pathlib import Path
 A=Path(__file__).resolve().parents[1]/'assets'
 def read(p):return json.loads(gzip.decompress(p.read_bytes()))
-prior=A/'0.6.0';current=A/'0.6.1'; old=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
+prior=A/'0.6.1';current=A/'0.6.2'; old=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
 oldIndex=read(prior/'audio-index.json.gz')['clips'];newIndex=read(current/'audio-index.json.gz')['clips']
-words=set('lesen schreiben hören verstehen erklären erzählen zeigen lernen'.split())
+words=set('arbeiten brauchen wohnen leben kaufen bezahlen suchen warten'.split())
 assert len(data)==len(old)==2284 and len({e['lemma'] for e in data})==2010
-assert sum(len(e['senses']) for e in data)==6957
-assert sum(len(p['examples']) for e in data for p in e['senses']+e.get('phrases',[]))==1997
+assert sum(len(e['senses']) for e in data)==6995
+assert sum(len(p['examples']) for e in data for p in e['senses']+e.get('phrases',[]))==2117
 assert len(oldIndex)==len(newIndex)==2010
 oldMap={e['id']:e for e in old}
 for e in data:
  before=oldMap[e['id']]
  if e['lemma'] not in words:assert e==before,e['id']
- elif e['pos']!='verb' or e['id']=='verstehen.verb_2':assert {k:v for k,v in e.items() if k!='pronunciation'}=={k:v for k,v in before.items() if k!='pronunciation'},e['id']
+ elif e['pos']!='verb':assert {k:v for k,v in e.items() if k!='pronunciation'}=={k:v for k,v in before.items() if k!='pronunciation'},e['id']
  # All eight new entries have playable original recordings.
- if e['lemma'] in words and e['pos']=='verb' and e['id']!='verstehen.verb_2':
+ if e['lemma'] in words and e['pos']=='verb':
   assert len(e['grammar']['conjugation'])==6 and all('perfect' in v for v in e['grammar']['conjugation'].values())
   assert all(a['creator']=='Jeuwre' and a['license']=='CC BY-SA 4.0' for a in e['pronunciation']['audio'])
 oldPackets={name:read(prior/name) for name in set(oldIndex.values())}

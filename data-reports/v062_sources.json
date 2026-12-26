@@ -1,0 +1,98 @@
+[
+  {
+    "word": "arbeiten",
+    "fileName": "De-arbeiten2.ogg",
+    "bytes": 17179,
+    "sha256": "a103077ef14ba8c1511df7fa4b2d963bc4005482528c293c3d00d8e295ccb5e9",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-arbeiten2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/De-arbeiten2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "brauchen",
+    "fileName": "De-brauchen2.ogg",
+    "bytes": 16476,
+    "sha256": "de7084a725c27719e491a24f40bdf9550686f50f4f992c85239114dc572052f3",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-brauchen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/De-brauchen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "wohnen",
+    "fileName": "De-wohnen2.ogg",
+    "bytes": 18141,
+    "sha256": "ce50dc3a237e06861a030936fda058afa51426a64c4aaf7682d328093c9dd0df",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-wohnen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/De-wohnen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "leben",
+    "fileName": "De-leben2.ogg",
+    "bytes": 18150,
+    "sha256": "ff1a52a4ee725a10781419639b3035649b1c20b9869f05664fc93827cd1fe547",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-leben2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/De-leben2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "kaufen",
+    "fileName": "De-kaufen2.ogg",
+    "bytes": 17483,
+    "sha256": "0fa08688f2b9141da592bebe386a935ca2bcca355eb4ffa8ed7feeffbff27e00",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-kaufen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/De-kaufen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "bezahlen",
+    "fileName": "De-bezahlen.ogg",
+    "bytes": 19238,
+    "sha256": "5a99c6d8d8e72ee803c7b2708977baee8cadbf2438c2459c6a05a7d28454b86a",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-bezahlen.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/De-bezahlen.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "suchen",
+    "fileName": "De-suchen2.ogg",
+    "bytes": 16553,
+    "sha256": "2391910147b2b5f9a1fd9716cf6afdf4e4b538ad16813ff10f5744e9054c42e6",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-suchen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-suchen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "warten",
+    "fileName": "De-warten2.ogg",
+    "bytes": 18586,
+    "sha256": "b501eae1ea2f8a377a33922cd4fb7fc4e0c4bab481fdc93682145e365e401d85",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-warten2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/De-warten2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  }
+]

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.6.1/',import.meta.url);
+const root=new URL('../assets/0.6.2/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const script=search+'\n'+main;
@@ -200,6 +200,20 @@ for(const [q,id] of [['liest','lesen.verb'],['hat gelesen','lesen.verb'],['hat g
 }
 input('verstehen');assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId==='verstehen.verb_2'));
 assert(requests.some(u=>u.includes('assets/0.6.1/audio-new-061.json.gz')));
+
+for(const [word,id,expected,perfect,imperative] of [
+ ['arbeiten','arbeiten.v',10,'hat gearbeitet','arbeite!'],['brauchen','brauchen.verb',8,'hat gebraucht','brauch(e)!'],['wohnen','wohnen.verb',6,'hat gewohnt','wohn(e)!'],['leben','leben.verb',11,'hat gelebt','leb(e)!'],['kaufen','kaufen.verb',7,'hat gekauft','kauf(e)!'],['bezahlen','bezahlen.verb',7,'hat bezahlt','bezahl(e)!'],['suchen','suchen.v',9,'hat gesucht','such(e)!'],['warten','warten.verb',7,'hat gewartet','warte!']
+]){
+ input(word);const block=nodes.entry.querySelectorAll('.entry-block').find(b=>b.dataset.entryId===id);
+ assert(block,word);assert.equal(block.querySelectorAll('.sense').length,expected,word);
+ assert(block.querySelector('.conjugation').textContent.includes('Perfekt')&&block.querySelector('.conjugation').textContent.includes(perfect),word);
+ assert(block.textContent.includes('Imperativ: '+imperative),word);assert(block.textContent.includes('Jeuwre'),word);
+ const start=recorded.length;await block.querySelector('.speak-button').click();await block.querySelector('.speak-button').click();
+ assert.deepEqual(recorded.slice(start).map(x=>x.rate),[1,.7],word);
+ assert(recorded.slice(start).every(x=>x.url.startsWith('data:audio/ogg;base64,')&&x.pitch),word);
+ input(perfect);assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),perfect);
+}
+assert(requests.some(u=>u.includes('assets/0.6.2/audio-new-062.json.gz')));
 assert.deepEqual(logs,[]);
 console.log('PASS web module (compressed assets), 2284 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');

@@ -1,0 +1,72 @@
+{
+  "edited": [
+    {
+      "id": "arbeiten.v",
+      "lemma": "arbeiten",
+      "previousSenses": 4,
+      "senses": 10,
+      "phrases": 4,
+      "examples": 24
+    },
+    {
+      "id": "brauchen.verb",
+      "lemma": "brauchen",
+      "previousSenses": 4,
+      "senses": 8,
+      "phrases": 4,
+      "examples": 20
+    },
+    {
+      "id": "wohnen.verb",
+      "lemma": "wohnen",
+      "previousSenses": 2,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "leben.verb",
+      "lemma": "leben",
+      "previousSenses": 5,
+      "senses": 11,
+      "phrases": 5,
+      "examples": 27
+    },
+    {
+      "id": "kaufen.verb",
+      "lemma": "kaufen",
+      "previousSenses": 2,
+      "senses": 7,
+      "phrases": 3,
+      "examples": 17
+    },
+    {
+      "id": "bezahlen.verb",
+      "lemma": "bezahlen",
+      "previousSenses": 4,
+      "senses": 7,
+      "phrases": 4,
+      "examples": 18
+    },
+    {
+      "id": "suchen.v",
+      "lemma": "suchen",
+      "previousSenses": 3,
+      "senses": 9,
+      "phrases": 4,
+      "examples": 22
+    },
+    {
+      "id": "warten.verb",
+      "lemma": "warten",
+      "previousSenses": 3,
+      "senses": 7,
+      "phrases": 4,
+      "examples": 18
+    }
+  ],
+  "senses_added": 38,
+  "total_senses": 6995,
+  "total_examples": 2117,
+  "total_headwords": 2010
+}

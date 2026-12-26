@@ -197,3 +197,20 @@ License: https://creativecommons.org/licenses/by-sa/4.0/ .
 Original byte counts and hashes verified against the Commons API; files
 decoded successfully. Per-file metadata is stored in the app and
 data-reports/v061_sources.json. No audio was regenerated.
+
+## v0.6.2 recordings and original editorial content
+The eight verb entries arbeiten, brauchen, wohnen, leben, kaufen, bezahlen,
+suchen and warten have independently authored definitions and examples, with
+grammis referenced for grammatical facts. These drafts require human review.
+Eight unmodified Ogg recordings by Jeuwre are licensed CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). Source URLs:
+https://commons.wikimedia.org/wiki/File:De-arbeiten2.ogg
+https://commons.wikimedia.org/wiki/File:De-brauchen2.ogg
+https://commons.wikimedia.org/wiki/File:De-wohnen2.ogg
+https://commons.wikimedia.org/wiki/File:De-leben2.ogg
+https://commons.wikimedia.org/wiki/File:De-kaufen2.ogg
+https://commons.wikimedia.org/wiki/File:De-bezahlen.ogg
+https://commons.wikimedia.org/wiki/File:De-suchen2.ogg
+https://commons.wikimedia.org/wiki/File:De-warten2.ogg
+Per-file hashes, URLs and attribution: data-reports/v062_sources.json.
+Original file hashes and successful decoding were verified.
