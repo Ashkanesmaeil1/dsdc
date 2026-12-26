@@ -1,0 +1,98 @@
+[
+  {
+    "word": "öffnen",
+    "fileName": "De-öffnen2.ogg",
+    "bytes": 17100,
+    "sha256": "ebb5d41195568b4759f6b995e8faa55032270936a5a26e0cb80940a4602d6f96",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-öffnen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/De-%C3%B6ffnen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "schließen",
+    "fileName": "De-schließen2.ogg",
+    "bytes": 15983,
+    "sha256": "6ed01daff73e551f6c7c27db9a70eafbf8e3f28f8d13f3b97e88aa4f64ffd09a",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-schließen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/De-schlie%C3%9Fen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "beginnen",
+    "fileName": "De-beginnen2.ogg",
+    "bytes": 16337,
+    "sha256": "31f60d9b05d949a02d78692d7a8a464710ec461cf5deb6d283621236ae26c3d6",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-beginnen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/De-beginnen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "enden",
+    "fileName": "De-enden2.ogg",
+    "bytes": 15732,
+    "sha256": "1dbab4965ed037ec9d677bdc5ed1ed7ffb0c755271c882d3fb3ff605225c76d3",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-enden2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/De-enden2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "aufstehen",
+    "fileName": "De-aufstehen2.ogg",
+    "bytes": 20721,
+    "sha256": "656121c7dab6cee0b81852a0db563337c98da4ae2a9695d343d3c0f7f19ca6d0",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-aufstehen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/De-aufstehen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "aufhören",
+    "fileName": "De-aufhören.ogg",
+    "bytes": 20662,
+    "sha256": "5fd4a491a9c24fbd88ec26c7966d64269228322faed2d5d03bd9e9f243da7f23",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-aufhören.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/De-aufh%C3%B6ren.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "schlafen",
+    "fileName": "De-schlafen2.ogg",
+    "bytes": 17924,
+    "sha256": "06cede01c7f165a316a93030094c1f68a57b48e24ec4af18f644d5c0e412375c",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-schlafen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-schlafen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  },
+  {
+    "word": "aufwachen",
+    "fileName": "De-aufwachen2.ogg",
+    "bytes": 17367,
+    "sha256": "d7d35fff3c1e44ccb16c2a37c959699a7fec3dbed4eaa0667cad4344add5cafc",
+    "creator": "Jeuwre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De-aufwachen2.ogg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/De-aufwachen2.ogg",
+    "modification": "none (original Ogg bytes; data URI embedding only)"
+  }
+]

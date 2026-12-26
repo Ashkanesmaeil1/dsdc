@@ -248,3 +248,20 @@ https://commons.wikimedia.org/wiki/File:De-verkaufen2.ogg
 https://commons.wikimedia.org/wiki/File:De-wählen2.ogg
 https://commons.wikimedia.org/wiki/File:De-probieren.ogg
 Per-file original hashes and attribution in data-reports/v064_sources.json.
+
+## v0.6.5: daily routines, beginnings and endings
+One independent new headword (aufwachen) and seven revised headwords: öffnen,
+schließen, beginnen, enden, aufstehen, aufhören, schlafen. Original learner
+definitions, examples and usage notes; grammatical facts checked against
+grammis where cited in the entries. Human editorial review remains pending.
+Eight unmodified Ogg recordings by Jeuwre under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/):
+https://commons.wikimedia.org/wiki/File:De-öffnen2.ogg
+https://commons.wikimedia.org/wiki/File:De-schließen2.ogg
+https://commons.wikimedia.org/wiki/File:De-beginnen2.ogg
+https://commons.wikimedia.org/wiki/File:De-enden2.ogg
+https://commons.wikimedia.org/wiki/File:De-aufstehen2.ogg
+https://commons.wikimedia.org/wiki/File:De-aufhören.ogg
+https://commons.wikimedia.org/wiki/File:De-schlafen2.ogg
+https://commons.wikimedia.org/wiki/File:De-aufwachen2.ogg
+Per-file original hashes and attribution in data-reports/v065_sources.json.
