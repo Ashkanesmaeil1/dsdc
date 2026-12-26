@@ -1,0 +1,151 @@
+# DSDC development data – provenance and reuse
+
+## Source-derived drafts
+
+The new imported definitions and selected grammatical fields are based on the
+**contributors to the German-language Wiktionary**; extraction by
+**Wiktextract (Tatu Ylonen) / Kaikki.org**, from the 2026-12-01 dewiktionary
+dump extracted 2026-12-18. Individual source-page attribution, extraction
+metadata and links to the source license are retained in each record and shown
+under **Quellen und Hinweise** in the app. Source text is available under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+and https://creativecommons.org/licenses/by-sa/4.0/legalcode .
+
+Source: https://de.wiktionary.org/ ;
+https://kaikki.org/dewiktionary/ ; https://kaikki.org/dewiktionary/rawdata.html ;
+https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use .
+
+Changes: filtered to German headwords, selected and normalized glosses, removed
+source examples/quotations, media, incomplete records and some reference-marked
+glosses, structured forms and labels, attached references, and added a small
+set of independently authored examples. The source-derived data and adaptations
+are offered under CC BY-SA 4.0, subject to any applicable source exceptions.
+The development data are provided as-is without warranty; individual source
+revisions/rights and linguistic completeness remain to be reviewed before
+public deployment. No Langenscheidt or Paragon code, database, definitions,
+example sentences, visual assets, trademarks or recordings were imported.
+
+## Frequency selection
+
+FrequencyWords (hermitdave), German 2018 list derived from OpenSubtitles2018:
+https://github.com/hermitdave/FrequencyWords
+https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt
+Content license CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.
+Transformation: retained a rank for prioritization, supplemented with an
+independent list of everyday learner terms, and selected 1,000 distinct
+headword spellings. Original frequency counts and source subtitles are not
+redistributed. Per-record attribution included.
+
+## Independent content and application code
+
+The original 42 DSDC entries are retained unchanged (independent draft
+definitions/examples). 81 original example sentences were added to selected
+source-based senses; one contradictory source definition was independently
+corrected. Source-derived adaptations are subject to the CC BY-SA 4.0 terms.
+Final licensing of the standalone application code (proposed MIT) and
+independent editorial dataset should be confirmed before publication.
+
+## Pronunciation recordings (v0.3.1)
+
+The two recordings are separate, unchanged works under their respective
+licenses, not the license of the dictionary text. Original Ogg bytes included
+in data/audio, with exact same bytes embedded for single-file use.
+
+- **De-Bank2.ogg** — Jeuwre; Wikimedia Commons; CC BY-SA 4.0 International.
+  Source and credit: https://commons.wikimedia.org/wiki/File:De-Bank2.ogg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+- **De-Arzt.ogg** — Kampy; Wikimedia Commons; CC BY-SA 3.0 Unported.
+  Source and credit: https://commons.wikimedia.org/wiki/File:De-Arzt.ogg
+  License: https://creativecommons.org/licenses/by-sa/3.0/
+
+Audio files are not modified. The original author attribution, individual
+license and file URLs are available in the app under Aussprache: Quelle und
+Lizenz, and in data/audio/manifest.json. No voice files from the reference
+commercial dictionary have been used. Other headwords use optional browser
+German text-to-speech, not a bundled recording; availability depends on the
+device/browser and installed German voices.
+
+## Synthetic audio recordings (v0.3.4)
+
+The remaining 1,026 headwords have newly rendered MP3 audio files generated
+using the German male **Thorsten-Voice Piper CC0** model (medium, 22.05 kHz)
+by Thorsten Müller. The author dedicates the model, checkpoints, configuration
+and samples to CC0 1.0; the source card describes training on the author's
+CC0 corpus and states commercial use is allowed. Source:
+https://huggingface.co/Thorsten-Voice/Piper-Thorsten-CC0/tree/f452178c9105bdcbd662c219756dc3a177b4f6d5 .
+License: https://creativecommons.org/publicdomain/zero/1.0/ .
+The model/configuration hashes and per-clip hashes are included in
+data/audio/synthetic.json, with source links shown under the entry's
+pronunciation credits. The original Bank and Arzt recordings and their
+licenses are unchanged. Synthetic clips are draft pronunciation aids and
+have not been individually listened to by an editor. Piper and model weights
+are generation-time dependencies, not redistributed in the app.
+
+## Vocabulary expansion v0.4.0
+
+972 distinct spellings were added using the same pinned, attributed
+Wiktionary/Wiktextract and FrequencyWords snapshots described above (1,057
+new source records). 45 independently edited learner entries, including 10
+new headwords, carry explicit v0.4.0 editorial provenance; previous source
+attribution is retained for applicable earlier lexical facts and links.
+Definitions and examples written for the editorial pass do not reproduce the
+proprietary reference dictionary. This is a development draft, not a
+human-verified dictionary. All 982 new synthetic recordings use the same
+CC0 Thorsten-Voice Piper model and attribution as v0.3.4. Prior audio is
+preserved byte for byte. No new code or model weights from third parties
+are shipped as runtime dependencies.
+
+## Learner-oriented editorial pass v0.4.1
+
+The 38 individually edited records use independently formulated definitions,
+examples, collocations, grammar explanations and fixed expressions. Earlier
+source metadata and licensing remain with applicable retained lexical facts.
+No new external source or media was imported. All 2,010 pronunciation clips
+and their individual citations are unchanged from v0.4.0. The new text is a
+development draft pending human linguistic and publication review.
+
+## v0.4.2
+- **De-bei2.ogg** — Jeuwre; Wikimedia Commons; CC BY-SA 4.0 International.
+  Source: https://commons.wikimedia.org/wiki/File:De-bei2.ogg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+  Original Ogg bytes unmodified; embedded in HTML as a data URI. Playback speed is
+  adjusted only at runtime. Replaces the corresponding synthetic clip.
+- New German definitions, examples and expressions for bei are independently
+  authored editorial drafts; prior applicable source attribution remains.
+  No commercial PRC/APK content is included.
+
+## v0.4.3
+The 12 additional original Ogg recordings (zu, in, mit, auf, für, von, an,
+aus, um, nach, vor, über) are all authored by **Jeuwre** and licensed
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+Each source file URL, individual attribution, checksum and license is listed
+in data/audio/v043_sources.json and data/audio/manifest.json, and is visible
+in the application's pronunciation credits. Original Ogg bytes are not
+transcoded; playback rate is adjusted at runtime.
+Case-government facts were checked against IDS grammis (see source register);
+no third-party definitions or examples were copied in this editorial pass.
+The entries remain an independent educational draft pending expert review.
+
+## v0.4.4
+Ten new native-speaker Ogg recordings by Jeuwre (gehen, machen, kommen,
+nehmen, geben, sein, haben, werden, sehen, lassen) use CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/ . The exact unmodified
+files, sources, creator, byte lengths and hashes are listed in
+data/audio/v044_sources.json and data/audio/manifest.json, with per-entry
+audio attribution. No commercial audio or database contents were imported.
+The newly composed usage definitions, sample sentences and idioms are
+independent drafts. The general rules for selecting the auxiliary and
+differentiating auxiliary functions were consulted in IDS grammis
+(https://grammis.ids-mannheim.de/kontrastive-grammatik/4147 and
+https://grammis.ids-mannheim.de/kontrastive-grammatik/3384).
+
+
+## v0.4.5
+The new learner text, examples, collocations, idioms and grammar tables for eight verbs are independently authored editorial drafts; no proprietary dictionary content or audio was imported. Existing attributed open-data provenance is retained. For the auxiliary choice, grammar reference: https://grammis.ids-mannheim.de/kontrastive-grammatik/4147 .
+The eight new original Ogg recordings (stehen, halten, stellen, setzen, ziehen, bringen, finden, laufen) are by Jeuwre, licensed CC BY-SA 4.0 and unchanged apart from data URI embedding. Individual source links and checksums are in data/audio/v045_sources.json and data/audio/manifest.json and the app. Existing licenses continue to apply.
+
+
+## v0.4.6
+The explanations, examples, collocations, idioms and grammatical tables for legen, liegen, sitzen, fallen, tragen, treffen, bleiben, fahren are independently authored learner content and remain editorial drafts. Prior attributed open data remain in the entries' provenance. Grammis references for regional auxiliary choices and fahren: https://grammis.ids-mannheim.de/kontrastive-grammatik/4147 , https://grammis.ids-mannheim.de/verbs/view/400765 , https://grammis.ids-mannheim.de/verbs/view/400897/ , https://grammis.ids-mannheim.de/verbs/view/400574/ and https://grammis.ids-mannheim.de/verbs/view/400575 .
+Eight additional original Ogg recordings are attributed to Jeuwre under CC BY-SA 4.0; unchanged media bytes, embedded as data URIs. Individual file source links, author, license and checksums appear in data/audio/v046_sources.json and data/audio/manifest.json and the app. Existing licenses continue to apply.
