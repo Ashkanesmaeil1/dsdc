@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.5 additional headword-only drafts
+
+The second acquisition batch uses the same pinned UniMorph and FrequencyWords source revisions/licenses as v0.9.4. Additionally extracted the lemma field from the ADJ paradigm rows, filtered to unique lowercase headwords with source attestation and a frequency rank, excluding existing headwords/forms and selected uncertain entries. The added 1,133 adjective, 1,247 verb and 2,620 noun records are all marked unreviewed headword drafts, without invented definitions, examples, IPA, conjugation or new bundled audio. Per-record attribution, source/license metadata, and selection ranks remain in the database and release report. The dictionary as a collection preserves the original license distinctions below.
+
 ## v0.9.4 headword-only drafts
 
 UniMorph German paradigms, snapshot d226d2112d3490d8f04ece10d4538123d4297a39: https://github.com/unimorph/deu/tree/d226d2112d3490d8f04ece10d4538123d4297a39 .

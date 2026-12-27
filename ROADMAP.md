@@ -2,14 +2,14 @@
 
 **Revised 27 December 2026: headword-first acceleration (owner decision).** Supersedes the paired expansion/repair pilot targets. Feature expansion remains frozen. Definitions, examples, and full grammar are a separate editorial phase **after** the 20,000 searchable headword milestone.
 
-## 1. Verified status (v0.9.4)
+## 1. Verified status (v0.9.5)
 
-| Metric | v0.9.3 | v0.9.4 | Target for acquisition |
+| Metric | v0.9.4 | v0.9.5 | Target for acquisition |
 |---|---:|---:|---:|
-| Unique NFC headwords | 2,167 | 5,000 | 20,000 |
-| Lexical records | 2,443 | 5,276 | report separately |
+| Unique NFC headwords | 5,000 | 10,000 | 20,000 |
+| Lexical records | 5,276 | 10,276 | report separately |
 | Unique headwords with definitions | 2,167 | 2,167 | report separately |
-| Headword-only drafts | 0 | 2,833 | report separately |
+| Headword-only drafts | 2,833 | 7,833 | report separately |
 | Existing senses | 7,383 | 7,383 | no existing senses removed |
 | Existing senses lacking examples | 5,769 | 5,769 | deferred for editorial phase |
 | Examples (including fixed phrases) | 3,940 | 3,940 | deferred for editorial phase |
@@ -22,7 +22,7 @@ The 20,000 target counts distinct NFC lemma spellings, never inflections or dupl
 | Milestone | Cumulative unique searchable headwords | Additional headwords |
 |---|---:|---:|
 | M1 v0.9.4 | 5,000 | +2,833 (complete) |
-| M2 | 10,000 | +5,000 |
+| M2 v0.9.5 | 10,000 | +5,000 (complete) |
 | M3 | 15,000 | +5,000 |
 | M4 | 20,000 | +5,000 |
 
@@ -32,9 +32,9 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 
 - Use attributable, reusable sources for lemma, word class, and available grammatical metadata. First bulk batch: German UniMorph candidate paradigms (English Wiktionary origin), ranked by the separate German FrequencyWords 2018 surface-form list, both with documented Creative Commons licenses. No Langenscheidt proprietary database extraction or redistribution. See DATA-LICENSE.md.
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
-- Process the remaining eligible UniMorph queue, then acquire additional open sources for adjectives, adverbs, other parts of speech, common mass/plural-only nouns, and missing headwords. Do not over-represent nouns or verbs in the final dictionary. Review candidate quality and deduplicate across sources. See `scripts/build_headword_batch.py` and the release report.
+- v0.9.5 adds 1,133 adjectives in addition to nouns and verbs. The filtered candidate pool has approximately 2,491 unselected rows before checking new collisions. Process the remaining eligible UniMorph queue and acquire additional open sources for adverbs, other parts of speech, common mass/plural-only nouns, and missing headwords. Do not over-represent nouns or verbs in the final dictionary. Review candidate quality and deduplicate across sources. See `scripts/build_headword_batch.py` and the release report.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- Scale gate at every 5,000 headwords: check initial transfer size, startup, search latency, and offline behavior. No production feature expansion to compensate for content gaps; minimal reliability and status display allowed. v0.9.4 initial payload 1,098,743 bytes; temporary 1.15 MB ceiling. Node host tests only, physical mobile benchmarking pending.
+- Scale gate at every 5,000 headwords: check initial transfer size, startup, search latency, and offline behavior. No production feature expansion to compensate for content gaps; minimal reliability and status display allowed. v0.9.5 initial payload 1,235,540 bytes; temporary 1.30 MB ceiling. Local exact search p95 ~0.011 ms; fuzzy search p95 ~165 ms in a 10-query sample (watch fuzzy search as the corpus grows). Node host tests only, physical mobile benchmarking pending.
 
 ## 4. Editorial phase (after acquisition)
 
@@ -65,3 +65,5 @@ Report headword count, fully defined headword count, headword-only draft count, 
 
 - v0.9.4 — headword acquisition milestone: +2,833 drafts (1,909 nouns, 924 verbs) from reusable sources; 5,000 searchable unique headwords. Existing meanings/examples and audio unchanged. 
 
+
+- v0.9.5 — +5,000 source-derived headword-only drafts (2,620 nouns, 1,247 verbs, 1,133 adjectives); milestone 10,000 searchable headwords. Prior records, meanings, examples, and audio unchanged.

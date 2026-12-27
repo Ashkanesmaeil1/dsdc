@@ -1,7 +1,15 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.4**. Independent German-language learner's dictionary.
+Current release: **v0.9.5**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.5 – 10,000 searchable headwords
+
+- 10,000 unique NFC headwords (10,276 lexical records): +5,000 draft lemmas, 2,620 nouns, 1,247 verbs and 1,133 adjectives. 7,833 total headword-only drafts; 2,167 headwords already have definitions. All 5,000 prior headwords and their lexical records are unchanged.
+- Source: UniMorph German noun, verb and adjective paradigms (including the lemma field of adjectival inflections) and FrequencyWords ranks, with unchanged pinned source revisions and licenses. A further conservative exclusion list rejects apparent names, cross-language terms, questionable inflected entries and orthographical duplicates. Automated selection is not linguistic certification. See DATA-LICENSE.md, data-reports/v095_headwords.json and scripts/build_headword_batch.py.
+- 7,383 existing senses, 5,769 senses without examples, 3,940 examples including fixed phrases; no meanings/examples or bundled audio added or removed. New drafts show their incomplete status and use device TTS; draft favorites excluded from spaced reviews until definitions are present.
+- Data invariants, 5,000 individual exact searches, DOM, audio regression, study, offline cache migration passed. Initial payload 1,235,540 bytes (temporary 1.30 MB ceiling). One local Node run: parsing ~466 ms, index build ~182 ms, exact draft query p50 ~0.005 ms / p95 ~0.011 ms, prefix p95 ~2.80 ms, fuzzy p95 ~165 ms (10 sample queries), wildcard p95 ~4.77 ms. These are local host observations, not phone performance. Real-device checks and independent linguistic review pending.
+- Next target: 15,000, then 20,000; only ~2,491 candidates remain in this release's filtered pool before further collision checks, so expand the reusable source pool for the next stage.
 
 ## v0.9.4 – headword acquisition acceleration
 
