@@ -1,7 +1,19 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.8.1**. Independent German-language learner's dictionary.
+Current release: **v0.9.0**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.0 – vocabulary-first editorial release
+
+Feature expansion is paused at the owner's request. This release adds 14 original noun entries and rewrites three sparse entries (Beruf, Entscheidung, Vertrag), without modifying learning functionality or the existing audio library.
+
+- 2,047 headwords; 2,323 records; 7,231 senses; 2,983 examples; 502 phrases; 120 conjugation tables.
+- 29 senses in the edited batch, each with three independently written examples and at least three collocations. Full noun case tables, grammatical patterns, useful related words and selected contrastive notes.
+- New words: Anmeldung, Antrag, Aufenthalt, Ausbildung, Auskunft, Behörde, Bescheinigung, Bewerbung, Formular, Frist, Gebühr, Kündigung, Prüfung, Voraussetzung.
+- New words use available German device speech synthesis; no new bundled recordings in this release. Offline lookup works after caching, but their audio availability depends on the device's installed voice.
+- All unrelated lexical records and original audio mappings are unchanged. Human linguistic review of draft material and real-device testing remain pending.
+- Baseline audit: 5,941 of 7,207 senses lacked examples before this batch. Content coverage takes priority. The goal is independent learner lexicography, not reproducing a commercial dictionary.
+- [Editorial standard](EDITORIAL_STANDARD.md).
 
 ## v0.8.1 – flashcards and spaced practice
 - **Lernen** displays the count of cards due now. Only favourite records are included, with separate cards for homonyms. Unreviewed favourites are due immediately.
@@ -40,4 +52,4 @@ python tests/browser_audio.py  # optional actual Chromium with Playwright instal
 
 ## Deployment
 
-GitHub Pages serves this directory directly from main. Test before committing; deploy matching HTML, versioned data and service worker together. Retain immutable v0.5.0, v0.6.0, v0.6.1, v0.6.2, v0.6.3, v0.6.4, v0.6.5, v0.6.6, v0.6.7, v0.6.8, v0.6.9 v0.7.0 v0.7.1 and v0.8.0 assets: later releases reuse their audio packets. No backend or API keys are required.
+GitHub Pages serves this directory directly from main. Test before committing; deploy matching HTML, versioned data and service worker together. Retain immutable v0.5.0, v0.6.0, v0.6.1, v0.6.2, v0.6.3, v0.6.4, v0.6.5, v0.6.6, v0.6.7, v0.6.8, v0.6.9 v0.7.0 v0.7.1 v0.8.0 and v0.8.1 assets: later releases reuse their audio packets. No backend or API keys are required.

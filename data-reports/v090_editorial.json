@@ -1,0 +1,155 @@
+[
+  {
+    "id": "antrag.noun",
+    "lemma": "Antrag",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  },
+  {
+    "id": "anmeldung.noun",
+    "lemma": "Anmeldung",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 3,
+    "oldExamples": 0,
+    "newExamples": 9
+  },
+  {
+    "id": "bewerbung.noun",
+    "lemma": "Bewerbung",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  },
+  {
+    "id": "ausbildung.noun",
+    "lemma": "Ausbildung",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  },
+  {
+    "id": "voraussetzung.noun",
+    "lemma": "Voraussetzung",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  },
+  {
+    "id": "behoerde.noun",
+    "lemma": "Behörde",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 1,
+    "oldExamples": 0,
+    "newExamples": 3
+  },
+  {
+    "id": "bescheinigung.noun",
+    "lemma": "Bescheinigung",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 1,
+    "oldExamples": 0,
+    "newExamples": 3
+  },
+  {
+    "id": "formular.noun",
+    "lemma": "Formular",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 1,
+    "oldExamples": 0,
+    "newExamples": 3
+  },
+  {
+    "id": "frist.noun",
+    "lemma": "Frist",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 1,
+    "oldExamples": 0,
+    "newExamples": 3
+  },
+  {
+    "id": "gebuehr.noun",
+    "lemma": "Gebühr",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 1,
+    "oldExamples": 0,
+    "newExamples": 3
+  },
+  {
+    "id": "auskunft.noun",
+    "lemma": "Auskunft",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  },
+  {
+    "id": "aufenthalt.noun",
+    "lemma": "Aufenthalt",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  },
+  {
+    "id": "pruefung.noun",
+    "lemma": "Prüfung",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  },
+  {
+    "id": "kuendigung.noun",
+    "lemma": "Kündigung",
+    "new": true,
+    "oldSenses": 0,
+    "newSenses": 1,
+    "oldExamples": 0,
+    "newExamples": 3
+  },
+  {
+    "id": "vertrag.noun",
+    "lemma": "Vertrag",
+    "new": false,
+    "oldSenses": 1,
+    "newSenses": 1,
+    "oldExamples": 0,
+    "newExamples": 3
+  },
+  {
+    "id": "entscheidung.noun",
+    "lemma": "Entscheidung",
+    "new": false,
+    "oldSenses": 3,
+    "newSenses": 3,
+    "oldExamples": 0,
+    "newExamples": 9
+  },
+  {
+    "id": "beruf.noun",
+    "lemma": "Beruf",
+    "new": false,
+    "oldSenses": 1,
+    "newSenses": 2,
+    "oldExamples": 0,
+    "newExamples": 6
+  }
+]

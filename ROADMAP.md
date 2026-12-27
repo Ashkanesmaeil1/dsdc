@@ -5,7 +5,9 @@
 - v0.7.0 – initial pronunciation upgrade: ten common headwords, original media and 132 MP3 compatibility copies, retry resilience and cache migration. v0.7.1 – 12 additional verified recordings, compatibility packet reuse and legacy synthetic fallback. 17 deferred recordings and real-device checks remain.
 - v0.8.0 – local favourites and opened-word history (complete); offline persistence, no backend.
 - v0.8.1 – flashcards, due review queue, local progress and four-level spaced practice based on favourites (complete; real-device testing pending).
-- v0.8.2 – learning statistics and export/import of local learning data; continue deferred pronunciation work when source availability permits.
+- Feature expansion paused at v0.8.1 by owner request. Learning statistics and export/import are deferred.
+- v0.9.0 – vocabulary-first editorial phase: 14 new everyday/administrative nouns and 3 enriched existing nouns, 87 original examples.
+- Subsequent releases: prioritized frequently used A1–B2 vocabulary, fix senses without examples, expand valency, collocations, usage contrasts and licensed audio. Preserve stable IDs and existing functionality. See EDITORIAL_STANDARD.md.
 - v1.0.0 – quality checks and stable release.
 
 Owner-approved deployment: test changes first, then commit directly to main; verify the published GitHub Pages build. Preserve release history for rollback.

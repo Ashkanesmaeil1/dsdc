@@ -1,4 +1,4 @@
-import {createStudyStore} from '../assets/0.8.1/study.mjs';
+import {createStudyStore} from '../assets/0.9.0/study.mjs';
 import assert from 'node:assert/strict';
 const ids=new Set(Array.from({length:120},(_,i)=>'id'+i));
 let raw='{"favorites":["id0","id0","bad",12],"history":["id1","bad","id1"]}';
