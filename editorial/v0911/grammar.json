@@ -1,0 +1,325 @@
+{
+  "Vergebung": {
+    "article": "die"
+  },
+  "Unschuld": {
+    "article": "die",
+    "plural": null
+  },
+  "Schießerei": {
+    "article": "die"
+  },
+  "Moral": {
+    "article": "die",
+    "plural": null
+  },
+  "Weisheit": {
+    "article": "die"
+  },
+  "Mutti": {
+    "article": "die",
+    "plural": "Muttis"
+  },
+  "Zivilisation": {
+    "article": "die"
+  },
+  "Auswahl": {
+    "article": "die"
+  },
+  "Besprechung": {
+    "article": "die"
+  },
+  "Option": {
+    "article": "die"
+  },
+  "Einsamkeit": {
+    "article": "die"
+  },
+  "Mahlzeit": {
+    "article": "die"
+  },
+  "Ablenkung": {
+    "article": "die"
+  },
+  "Anweisung": {
+    "article": "die"
+  },
+  "Illusion": {
+    "article": "die"
+  },
+  "Dummheit": {
+    "article": "die"
+  },
+  "Vermutung": {
+    "article": "die",
+    "plural": "Vermutungen"
+  },
+  "Überwachung": {
+    "article": "die"
+  },
+  "Verzweiflung": {
+    "article": "die"
+  },
+  "Logik": {
+    "article": "die"
+  },
+  "Blutung": {
+    "article": "die"
+  },
+  "Neugier": {
+    "article": "die"
+  },
+  "Befragung": {
+    "article": "die"
+  },
+  "Sirene": {
+    "article": "die"
+  },
+  "Versuchung": {
+    "article": "die"
+  },
+  "Strahlung": {
+    "article": "die"
+  },
+  "Abwechslung": {
+    "article": "die"
+  },
+  "Mathe": {
+    "article": "die",
+    "plural": null
+  },
+  "Ofen": {
+    "article": "der"
+  },
+  "Zentimeter": {
+    "article": "der",
+    "plural": "Zentimeter"
+  },
+  "Kommentar": {
+    "article": "der"
+  },
+  "Laptop": {
+    "article": "der"
+  },
+  "Champion": {
+    "article": "der",
+    "plural": "Champions"
+  },
+  "Mangel": {
+    "article": "der",
+    "plural": "Mängel",
+    "note": "Der Mangel bedeutet das Fehlen von etwas. Die Mangel ist ein Gerät zum Glätten von Wäsche."
+  },
+  "Gin": {
+    "article": "der",
+    "plural": null
+  },
+  "Liter": {
+    "article": "der"
+  },
+  "Keks": {
+    "article": "der"
+  },
+  "Herzschlag": {
+    "article": "der",
+    "plural": "Herzschläge"
+  },
+  "Treffpunkt": {
+    "article": "der"
+  },
+  "Biest": {
+    "article": "das",
+    "plural": "Biester"
+  },
+  "Kokain": {
+    "article": "das",
+    "plural": null
+  },
+  "Gehalt": {
+    "article": "das",
+    "plural": "Gehälter",
+    "note": "Das Gehalt ist die Vergütung. Der Gehalt (Plural Gehalte) bezeichnet den Anteil eines Stoffes oder den Inhalt."
+  },
+  "Golf": {
+    "article": "das",
+    "plural": null,
+    "note": "Das Golf bezeichnet die Sportart. Der Golf (Plural Golfe) ist eine große Meeresbucht."
+  },
+  "Level": {
+    "article": "das",
+    "plural": "Level / Levels"
+  },
+  "Echo": {
+    "article": "das",
+    "plural": "Echos"
+  },
+  "Gate": {
+    "article": "das",
+    "plural": "Gates"
+  },
+  "Geisel": {
+    "article": "die",
+    "plural": "Geiseln"
+  },
+  "Marsch": {
+    "article": "der",
+    "plural": "Märsche",
+    "note": "Der Marsch bedeutet das Gehen in einer Gruppe. Die Marsch ist eine Landschaftsform."
+  },
+  "Deutsch": {
+    "plural": null,
+    "note": "Die Sprache wird gewöhnlich im Singular verwendet."
+  },
+  "Russisch": {
+    "plural": null,
+    "note": "Die Sprache wird gewöhnlich im Singular verwendet."
+  },
+  "Eigentum": {
+    "plural": null
+  },
+  "Schach": {
+    "plural": null
+  },
+  "Krach": {
+    "plural": null
+  },
+  "Hall": {
+    "plural": null
+  },
+  "Reif": {
+    "plural": null
+  },
+  "Gelb": {
+    "plural": null
+  },
+  "Braun": {
+    "plural": null
+  },
+  "Austausch": {
+    "plural": null
+  },
+  "Speck": {
+    "plural": null
+  },
+  "Schrott": {
+    "plural": null
+  },
+  "Zusammenarbeit": {
+    "plural": null
+  },
+  "Freizeit": {
+    "plural": null
+  },
+  "Regie": {
+    "plural": null
+  },
+  "Werkstatt": {
+    "plural": "Werkstätten"
+  },
+  "Trennung": {
+    "plural": "Trennungen"
+  },
+  "Rückzug": {
+    "plural": "Rückzüge"
+  },
+  "Saison": {
+    "plural": "Saisons"
+  },
+  "Torte": {
+    "plural": "Torten"
+  },
+  "Demokratie": {
+    "plural": "Demokratien"
+  },
+  "Lkw": {
+    "plural": "Lkw / Lkws"
+  },
+  "Single": {
+    "plural": "Singles"
+  },
+  "Action": {
+    "plural": null
+  },
+  "Spezies": {
+    "plural": "Spezies"
+  },
+  "Bock": {
+    "plural": "Böcke",
+    "note": "In „Bock auf etwas haben“ gewöhnlich ohne Plural; umgangssprachlich. Der Bock bezeichnet auch ein männliches Tier."
+  },
+  "Status": {
+    "plural": "Status"
+  },
+  "Tank": {
+    "plural": "Tanks"
+  },
+  "Burg": {
+    "plural": "Burgen"
+  },
+  "Raub": {
+    "plural": null
+  },
+  "Greif": {
+    "plural": "Greife"
+  },
+  "Wurm": {
+    "plural": "Würmer"
+  },
+  "Kasten": {
+    "plural": "Kästen"
+  },
+  "Pastor": {
+    "plural": "Pastoren / Pastöre"
+  },
+  "Unbekannte": {
+    "article": "die",
+    "plural": "Unbekannten",
+    "note": "Substantiviertes Adjektiv: eine Unbekannte, die Unbekannte; die Unbekannten (Plural mit bestimmtem Artikel)."
+  },
+  "Gefangener": {
+    "plural": "Gefangenen",
+    "note": "Substantiviertes Adjektiv: ein Gefangener, der Gefangene; die Gefangenen (Plural mit bestimmtem Artikel)."
+  },
+  "Süßigkeiten": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Süßigkeiten"
+  },
+  "Geschwister": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Geschwister"
+  },
+  "Pommes": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Pommes"
+  },
+  "Kaugummi": {
+    "note": "Der oder das Kaugummi; beide Artikel sind gebräuchlich."
+  },
+  "Oktober": {
+    "plural": null,
+    "note": "Als Monatsname gewöhnlich im Singular."
+  },
+  "November": {
+    "plural": null,
+    "note": "Als Monatsname gewöhnlich im Singular."
+  },
+  "Dezember": {
+    "plural": null,
+    "note": "Als Monatsname gewöhnlich im Singular."
+  },
+  "Januar": {
+    "plural": null,
+    "note": "Als Monatsname gewöhnlich im Singular."
+  },
+  "März": {
+    "plural": null,
+    "note": "Als Monatsname gewöhnlich im Singular."
+  },
+  "Februar": {
+    "plural": null,
+    "note": "Als Monatsname gewöhnlich im Singular."
+  }
+}

@@ -10,7 +10,7 @@ The existing pinned FrequencyWords German list is required as a local input for 
 python scripts/bulk_editorial.py plan --prior assets/0.9.10 --ranks full-ranks.txt --count 1000 --dest editorial/next
 ```
 
-Outputs include a single queue plus disjoint queues for nouns, verbs, adjectives and adverbs. Writers can process those queues independently. Each input line is `lemma|definition|example`, using Unicode NFC and original natural German text. Supply one first-pass meaning and an example that illustrates it. Pass additional input files when the groups are merged. Keep grammar fixes in a JSON mapping keyed by lemma; allowed corrections cover article, plural, genitive and optional note. For a future homonym split or a complete morphological table, use dedicated editorial changes. Recheck any questionable imported grammar.
+Outputs include a single queue plus disjoint queues for nouns, verbs, adjectives and adverbs. Writers can process those queues independently. Each input line is `lemma|definition|example`, using Unicode NFC and original natural German text. Supply one first-pass meaning and an example that illustrates it. Pass additional input files when the groups are merged. Keep grammar fixes in a JSON mapping keyed by lemma; allowed corrections cover article, plural, genitive and optional note. For a plural-only noun, set `pluralOnly: true` with article `die` and the plural form; no singular gender is assigned. For a future homonym split or a complete morphological table, use dedicated editorial changes. Recheck any questionable imported grammar.
 
 ## Reproduce the pilot
 
@@ -34,3 +34,12 @@ node tests/web_module.test.mjs
 ```
 
 Inspect the output, verify unchanged records, record metrics and test on real devices when available. Automated checks do not validate linguistic truth. Avoid describing first-pass definitions as complete dictionary articles. The remaining editorial passes cover additional meanings, examples, grammar, collocations, pronunciation and independent human review.
+
+
+## Reproduce the 1,000-word batch (v0.9.11)
+
+```sh
+python scripts/bulk_editorial.py build --prior assets/0.9.10   --queue editorial/v0911/queue.json --input editorial/v0911/batch*.psv   --grammar editorial/v0911/grammar.json --release 0.9.11   --out assets/0.9.11 --report data-reports/v0911_meanings.json
+```
+
+The ten authored shards contain exactly 100 entries each. The queue retains the original source-ranked IDs, and the build checks all POS groups in parallel before changing data. The selected grammar file adds the plural-only handling for Geschwister, Pommes and Süßigkeiten. It documents cases such as Gefangener, which needs the article and inflection explained in a note because the underlying spelling is the indefinite adjectival form. The 1,000 selected definitions are still first-pass work.

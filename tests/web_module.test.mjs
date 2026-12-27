@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.10/',import.meta.url);
+const root=new URL('../assets/0.9.11/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -648,3 +648,20 @@ bulk['study-learn'].click();assert.equal(bulk['study-learn'].textContent,'Lernen
 bulk.results.querySelector('.learn-primary').click();bulk.entry.querySelector('.learn-primary').click();
 assert(bulk.entry.textContent.includes('Anerkennung für eine Leistung'));
 console.log('PASS v0.9.10 500-word pilot content, corrected articles, original drafts and flashcard');
+
+for(const [q,article,plural] of [['Ofen','der','Öfen'],['Gehalt','das','Gehälter'],['Echo','das','Echos'],['Geschwister','die','Geschwister'],['Süßigkeiten','die','Süßigkeiten'],['Mangel','der','Mängel'],['Geisel','die','Geiseln'],['Gate','das','Gates']]){
+ input(q);const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ assert(block.textContent.includes(plural),q);
+ assert.equal(block.querySelectorAll('.sense').length,1,q);
+ assert.equal(block.querySelectorAll('.example').length,1,q);
+}
+input('Gefangener');assert(nodes.entry.textContent.includes('der Gefangene'));
+input('Gehälter');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='gehalt.noun'));
+input('besagt');assert(nodes.entry.querySelector('.definition').textContent.includes('vorhergehenden'));
+records.set('dsdc-study-v1',JSON.stringify({favorites:['zentrum.noun','postkarte.noun'],history:['zentrum.noun'],reviews:{}}));
+const expandedReview=await setupStudy();
+expandedReview['study-learn'].click();assert.equal(expandedReview['study-learn'].textContent,'Lernen (1)');
+expandedReview.results.querySelector('.learn-primary').click();expandedReview.entry.querySelector('.learn-primary').click();
+assert(expandedReview.entry.textContent.includes('Der zentrale Bereich'));
+console.log('PASS v0.9.11 1000 first meanings, plural-only nouns, homonym grammar fixes and retained study data');

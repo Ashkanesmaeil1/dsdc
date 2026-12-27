@@ -1,11 +1,11 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.9.10/search.mjs';
-const base=new URL('../assets/0.9.10/',import.meta.url);
-import {hydrateDictionary} from '../assets/0.9.10/dictionary.mjs';
+import {createSearch} from '../assets/0.9.11/search.mjs';
+const base=new URL('../assets/0.9.11/',import.meta.url);
+import {hydrateDictionary} from '../assets/0.9.11/dictionary.mjs';
 const read=name=>JSON.parse(zlib.gunzipSync(fs.readFileSync(new URL(name,base))));
-let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.9.10');const parseMs=performance.now()-start;
+let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.9.11');const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;
 const report=JSON.parse(fs.readFileSync(new URL('../data-reports/v097_headwords.json',import.meta.url),'utf8'));
 const ids=new Set(report.entries.map(x=>x.id)), times=[];
@@ -46,7 +46,19 @@ for(const e of pilot.entries) {
 }
 console.log('PASS all 500 pilot entries and indexed forms');
 const core=read('dictionary-core.json.gz'),content=read('dictionary-content.json.gz');
-assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.9.10'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.9.10'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.9.10'));
+assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.9.11'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.9.11'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.9.11'));
 console.log('PASS packed data mismatched, missing and duplicate article rejection');
+const expanded=JSON.parse(fs.readFileSync(new URL('../data-reports/v0911_meanings.json',import.meta.url),'utf8'));
+let newForms=0;
+for(const e of expanded.entries) {
+ const result=lookup(e.lemma,{grouped:false}).find(x=>x.entry.id===e.id);
+ assert(result&&result.entry.senses.length===1&&result.entry.senses[0].examples.length===1,e.id);
+ for(const form of result.entry.forms){
+  assert(lookup(form.text,{grouped:false}).some(x=>x.entry.id===e.id),e.id+' '+form.text);
+  newForms++;
+ }
+}
+assert.equal(expanded.entries.length,1000);
+console.log('PASS all 1000 new meaning drafts and their indexed forms',newForms);

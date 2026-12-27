@@ -1,7 +1,13 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.10**. Independent German-language learner's dictionary.
+Current release: **v0.9.11**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.11 – 1,000-word initial-definition batch
+
+1,000 additional headwords (590 nouns, 241 verbs, 154 adjectives and 15 adverbs) have one independently written German learner meaning and an original example each. First-definition coverage reaches 3,887 of 20,000 headwords, with 16,113 still awaiting initial definitions. The older 5,769 senses without examples remain a separate editorial queue. 94 selected grammar patches correct articles, plurals and related notes, including plural-only nouns. The content is marked as unreviewed first-pass drafts.
+
+The [queue](editorial/v0911/queue.json), ten source files in [editorial/v0911](editorial/v0911), [grammar corrections](editorial/v0911/grammar.json) and [report](data-reports/v0911_meanings.json) make the batch reproducible. The original record IDs and provenance are preserved. Packed data remains offline-capable; initial payload increased only 55,750 bytes to 1,434,587 bytes including code and initial data. All 20,000 spelling queries, 1,000 new entries and 442 indexed forms, the packed data round trip, corrupt pack checks, DOM, existing study data and simulated offline behavior passed. Human lexical review and real-device testing remain pending. No new product feature or audio.
 
 ## v0.9.10 – Accelerated first-definition pilot
 

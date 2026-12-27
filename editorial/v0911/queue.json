@@ -1,0 +1,9207 @@
+[
+  {
+    "id": "vollständig.adj",
+    "lemma": "vollständig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4667
+  },
+  {
+    "id": "psychiater.noun",
+    "lemma": "Psychiater",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Psychiater"
+    },
+    "rank": 4668
+  },
+  {
+    "id": "kummer.noun",
+    "lemma": "Kummer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 4672
+  },
+  {
+    "id": "partei.noun",
+    "lemma": "Partei",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Parteien"
+    },
+    "rank": 4675
+  },
+  {
+    "id": "zentrum.noun",
+    "lemma": "Zentrum",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Zentren"
+    },
+    "rank": 4676
+  },
+  {
+    "id": "testament.noun",
+    "lemma": "Testament",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Testamente"
+    },
+    "rank": 4677
+  },
+  {
+    "id": "entfernung.noun",
+    "lemma": "Entfernung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Entfernungen"
+    },
+    "rank": 4678
+  },
+  {
+    "id": "verlegen.v",
+    "lemma": "verlegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4681
+  },
+  {
+    "id": "heroin.noun",
+    "lemma": "Heroin",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 4682
+  },
+  {
+    "id": "gelände.noun",
+    "lemma": "Gelände",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gelände"
+    },
+    "rank": 4684
+  },
+  {
+    "id": "kutsche.noun",
+    "lemma": "Kutsche",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kutschen"
+    },
+    "rank": 4685
+  },
+  {
+    "id": "stabil.adj",
+    "lemma": "stabil",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4688
+  },
+  {
+    "id": "ausgeschlossen.adj",
+    "lemma": "ausgeschlossen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4689
+  },
+  {
+    "id": "single.noun",
+    "lemma": "Single",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Single / Singles"
+    },
+    "rank": 4693
+  },
+  {
+    "id": "bestand.noun",
+    "lemma": "Bestand",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bestände"
+    },
+    "rank": 4697
+  },
+  {
+    "id": "erbe.noun",
+    "lemma": "Erbe",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Erben"
+    },
+    "rank": 4699
+  },
+  {
+    "id": "zuständig.adj",
+    "lemma": "zuständig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4704
+  },
+  {
+    "id": "losgehen.v",
+    "lemma": "losgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4705
+  },
+  {
+    "id": "brutal.adj",
+    "lemma": "brutal",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4708
+  },
+  {
+    "id": "action.noun",
+    "lemma": "Action",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Actions"
+    },
+    "rank": 4713
+  },
+  {
+    "id": "zusammenarbeiten.v",
+    "lemma": "zusammenarbeiten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4714
+  },
+  {
+    "id": "kanone.noun",
+    "lemma": "Kanone",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kanonen"
+    },
+    "rank": 4718
+  },
+  {
+    "id": "eklig.adj",
+    "lemma": "eklig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4719
+  },
+  {
+    "id": "öffentlich.adj",
+    "lemma": "öffentlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4723
+  },
+  {
+    "id": "marine.noun",
+    "lemma": "Marine",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Marinen"
+    },
+    "rank": 4725
+  },
+  {
+    "id": "brillant.noun",
+    "lemma": "Brillant",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Brillanten"
+    },
+    "rank": 4726
+  },
+  {
+    "id": "köder.noun",
+    "lemma": "Köder",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Köder"
+    },
+    "rank": 4727
+  },
+  {
+    "id": "vorgehen.v",
+    "lemma": "vorgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4730
+  },
+  {
+    "id": "kleinigkeit.noun",
+    "lemma": "Kleinigkeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kleinigkeiten"
+    },
+    "rank": 4731
+  },
+  {
+    "id": "kissen.noun",
+    "lemma": "Kissen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kissen"
+    },
+    "rank": 4732
+  },
+  {
+    "id": "geisel.noun",
+    "lemma": "Geisel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Geisel / Geiseln"
+    },
+    "rank": 4734
+  },
+  {
+    "id": "gerecht.adj",
+    "lemma": "gerecht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4735
+  },
+  {
+    "id": "trost.noun",
+    "lemma": "Trost",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 4736
+  },
+  {
+    "id": "spinner.noun",
+    "lemma": "Spinner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Spinner"
+    },
+    "rank": 4741
+  },
+  {
+    "id": "vergebung.noun",
+    "lemma": "Vergebung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Vergebungen"
+    },
+    "rank": 4742
+  },
+  {
+    "id": "vieh.noun",
+    "lemma": "Vieh",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 4743
+  },
+  {
+    "id": "gefesselt.adj",
+    "lemma": "gefesselt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4746
+  },
+  {
+    "id": "angehen.v",
+    "lemma": "angehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4750
+  },
+  {
+    "id": "ekelhaft.adj",
+    "lemma": "ekelhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4751
+  },
+  {
+    "id": "salat.noun",
+    "lemma": "Salat",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Salate"
+    },
+    "rank": 4752
+  },
+  {
+    "id": "schicht.noun",
+    "lemma": "Schicht",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schichten"
+    },
+    "rank": 4753
+  },
+  {
+    "id": "intelligent.adj",
+    "lemma": "intelligent",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4754
+  },
+  {
+    "id": "verhältnis.noun",
+    "lemma": "Verhältnis",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Verhältnisse"
+    },
+    "rank": 4756
+  },
+  {
+    "id": "brieftasche.noun",
+    "lemma": "Brieftasche",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Brieftaschen"
+    },
+    "rank": 4758
+  },
+  {
+    "id": "eventuell.adj",
+    "lemma": "eventuell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4761
+  },
+  {
+    "id": "methode.noun",
+    "lemma": "Methode",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Methoden"
+    },
+    "rank": 4763
+  },
+  {
+    "id": "gelangen.v",
+    "lemma": "gelangen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4764
+  },
+  {
+    "id": "gespannt.adj",
+    "lemma": "gespannt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4765
+  },
+  {
+    "id": "vernunft.noun",
+    "lemma": "Vernunft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 4766
+  },
+  {
+    "id": "zurückgehen.v",
+    "lemma": "zurückgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4767
+  },
+  {
+    "id": "drama.noun",
+    "lemma": "Drama",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Dramen"
+    },
+    "rank": 4769
+  },
+  {
+    "id": "klingeln.v",
+    "lemma": "klingeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4772
+  },
+  {
+    "id": "sprung.noun",
+    "lemma": "Sprung",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sprünge"
+    },
+    "rank": 4774
+  },
+  {
+    "id": "anständig.adj",
+    "lemma": "anständig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4775
+  },
+  {
+    "id": "gangster.noun",
+    "lemma": "Gangster",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gangster"
+    },
+    "rank": 4776
+  },
+  {
+    "id": "ofen.noun",
+    "lemma": "Ofen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Öfen"
+    },
+    "rank": 4779
+  },
+  {
+    "id": "cowboy.noun",
+    "lemma": "Cowboy",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Cowboys"
+    },
+    "rank": 4780
+  },
+  {
+    "id": "endgültig.adj",
+    "lemma": "endgültig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4781
+  },
+  {
+    "id": "deutsch.noun",
+    "lemma": "Deutsch",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Deutsche"
+    },
+    "rank": 4784
+  },
+  {
+    "id": "wodka.noun",
+    "lemma": "Wodka",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wodkas"
+    },
+    "rank": 4786
+  },
+  {
+    "id": "respektieren.v",
+    "lemma": "respektieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4789
+  },
+  {
+    "id": "riskant.adj",
+    "lemma": "riskant",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4790
+  },
+  {
+    "id": "lohn.noun",
+    "lemma": "Lohn",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Löhne"
+    },
+    "rank": 4791
+  },
+  {
+    "id": "zustimmen.v",
+    "lemma": "zustimmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4793
+  },
+  {
+    "id": "schnaps.noun",
+    "lemma": "Schnaps",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schnäpse"
+    },
+    "rank": 4794
+  },
+  {
+    "id": "stufe.noun",
+    "lemma": "Stufe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Stufen"
+    },
+    "rank": 4796
+  },
+  {
+    "id": "scheune.noun",
+    "lemma": "Scheune",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Scheunen"
+    },
+    "rank": 4798
+  },
+  {
+    "id": "spaziergang.noun",
+    "lemma": "Spaziergang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Spaziergänge"
+    },
+    "rank": 4801
+  },
+  {
+    "id": "zettel.noun",
+    "lemma": "Zettel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Zettel"
+    },
+    "rank": 4803
+  },
+  {
+    "id": "kotzen.v",
+    "lemma": "kotzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4804
+  },
+  {
+    "id": "blödmann.noun",
+    "lemma": "Blödmann",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Blödmänner"
+    },
+    "rank": 4805
+  },
+  {
+    "id": "hurra.noun",
+    "lemma": "Hurra",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Hurras"
+    },
+    "rank": 4806
+  },
+  {
+    "id": "vorfahren.v",
+    "lemma": "vorfahren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4809
+  },
+  {
+    "id": "nutzlos.adj",
+    "lemma": "nutzlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4810
+  },
+  {
+    "id": "nochmals.adv",
+    "lemma": "nochmals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 4813
+  },
+  {
+    "id": "faul.adj",
+    "lemma": "faul",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4816
+  },
+  {
+    "id": "aussuchen.v",
+    "lemma": "aussuchen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4820
+  },
+  {
+    "id": "fabelhaft.adj",
+    "lemma": "fabelhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4824
+  },
+  {
+    "id": "klinge.noun",
+    "lemma": "Klinge",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Klingen"
+    },
+    "rank": 4825
+  },
+  {
+    "id": "leistung.noun",
+    "lemma": "Leistung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Leistungen"
+    },
+    "rank": 4826
+  },
+  {
+    "id": "beileid.noun",
+    "lemma": "Beileid",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 4827
+  },
+  {
+    "id": "durchführen.v",
+    "lemma": "durchführen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4829
+  },
+  {
+    "id": "eröffnen.v",
+    "lemma": "eröffnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4831
+  },
+  {
+    "id": "unschuld.noun",
+    "lemma": "Unschuld",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 4832
+  },
+  {
+    "id": "stoßen.v",
+    "lemma": "stoßen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4834
+  },
+  {
+    "id": "genügend.adj",
+    "lemma": "genügend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4837
+  },
+  {
+    "id": "gestatten.v",
+    "lemma": "gestatten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4839
+  },
+  {
+    "id": "biest.noun",
+    "lemma": "Biest",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Biester"
+    },
+    "rank": 4841
+  },
+  {
+    "id": "butter.noun",
+    "lemma": "Butter",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 4847
+  },
+  {
+    "id": "nachbarschaft.noun",
+    "lemma": "Nachbarschaft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nachbarschaften"
+    },
+    "rank": 4848
+  },
+  {
+    "id": "saft.noun",
+    "lemma": "Saft",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Säfte"
+    },
+    "rank": 4853
+  },
+  {
+    "id": "begehen.v",
+    "lemma": "begehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4854
+  },
+  {
+    "id": "hauptquartier.noun",
+    "lemma": "Hauptquartier",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Hauptquartiere"
+    },
+    "rank": 4855
+  },
+  {
+    "id": "werkstatt.noun",
+    "lemma": "Werkstatt",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 4858
+  },
+  {
+    "id": "überreden.v",
+    "lemma": "überreden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4859
+  },
+  {
+    "id": "schläger.noun",
+    "lemma": "Schläger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schläger"
+    },
+    "rank": 4862
+  },
+  {
+    "id": "geschieden.adj",
+    "lemma": "geschieden",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4865
+  },
+  {
+    "id": "assistentin.noun",
+    "lemma": "Assistentin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Assistentinnen"
+    },
+    "rank": 4866
+  },
+  {
+    "id": "wettbewerb.noun",
+    "lemma": "Wettbewerb",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wettbewerbe"
+    },
+    "rank": 4867
+  },
+  {
+    "id": "sieger.noun",
+    "lemma": "Sieger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sieger"
+    },
+    "rank": 4869
+  },
+  {
+    "id": "verfassung.noun",
+    "lemma": "Verfassung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Verfassungen"
+    },
+    "rank": 4870
+  },
+  {
+    "id": "fußball.noun",
+    "lemma": "Fußball",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fußbälle"
+    },
+    "rank": 4872
+  },
+  {
+    "id": "quietschen.v",
+    "lemma": "quietschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4875
+  },
+  {
+    "id": "füttern.v",
+    "lemma": "füttern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4876
+  },
+  {
+    "id": "gürtel.noun",
+    "lemma": "Gürtel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gürtel"
+    },
+    "rank": 4877
+  },
+  {
+    "id": "menschlich.adj",
+    "lemma": "menschlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4879
+  },
+  {
+    "id": "eigenartig.adj",
+    "lemma": "eigenartig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4880
+  },
+  {
+    "id": "kabel.noun",
+    "lemma": "Kabel",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kabel"
+    },
+    "rank": 4883
+  },
+  {
+    "id": "leine.noun",
+    "lemma": "Leine",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Leinen"
+    },
+    "rank": 4892
+  },
+  {
+    "id": "beschreibung.noun",
+    "lemma": "Beschreibung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Beschreibungen"
+    },
+    "rank": 4893
+  },
+  {
+    "id": "beschädigt.adj",
+    "lemma": "beschädigt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4895
+  },
+  {
+    "id": "grundstück.noun",
+    "lemma": "Grundstück",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Grundstücke"
+    },
+    "rank": 4896
+  },
+  {
+    "id": "turm.noun",
+    "lemma": "Turm",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Türme"
+    },
+    "rank": 4899
+  },
+  {
+    "id": "mine.noun",
+    "lemma": "Mine",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Minen"
+    },
+    "rank": 4900
+  },
+  {
+    "id": "sauerstoff.noun",
+    "lemma": "Sauerstoff",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 4901
+  },
+  {
+    "id": "baden.v",
+    "lemma": "baden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4910
+  },
+  {
+    "id": "knacken.v",
+    "lemma": "knacken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4911
+  },
+  {
+    "id": "panzer.noun",
+    "lemma": "Panzer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Panzer"
+    },
+    "rank": 4913
+  },
+  {
+    "id": "stimmengewirr.noun",
+    "lemma": "Stimmengewirr",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 4917
+  },
+  {
+    "id": "zerstörung.noun",
+    "lemma": "Zerstörung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zerstörungen"
+    },
+    "rank": 4918
+  },
+  {
+    "id": "sanft.adj",
+    "lemma": "sanft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4921
+  },
+  {
+    "id": "kloster.noun",
+    "lemma": "Kloster",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Klöster"
+    },
+    "rank": 4922
+  },
+  {
+    "id": "charmant.adj",
+    "lemma": "charmant",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4923
+  },
+  {
+    "id": "aufbauen.v",
+    "lemma": "aufbauen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4924
+  },
+  {
+    "id": "anlass.noun",
+    "lemma": "Anlass",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Anlässe"
+    },
+    "rank": 4926
+  },
+  {
+    "id": "verlieben.v",
+    "lemma": "verlieben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4928
+  },
+  {
+    "id": "atmosphäre.noun",
+    "lemma": "Atmosphäre",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Atmosphären"
+    },
+    "rank": 4929
+  },
+  {
+    "id": "leber.noun",
+    "lemma": "Leber",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Lebern"
+    },
+    "rank": 4932
+  },
+  {
+    "id": "begegnen.v",
+    "lemma": "begegnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4934
+  },
+  {
+    "id": "dämlich.adj",
+    "lemma": "dämlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4935
+  },
+  {
+    "id": "krawatte.noun",
+    "lemma": "Krawatte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Krawatten"
+    },
+    "rank": 4936
+  },
+  {
+    "id": "alpha.noun",
+    "lemma": "Alpha",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Alphas"
+    },
+    "rank": 4940
+  },
+  {
+    "id": "faust.noun",
+    "lemma": "Faust",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Fäuste"
+    },
+    "rank": 4943
+  },
+  {
+    "id": "auftreten.v",
+    "lemma": "auftreten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4944
+  },
+  {
+    "id": "blatt.noun",
+    "lemma": "Blatt",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Blätter"
+    },
+    "rank": 4946
+  },
+  {
+    "id": "niedlich.adj",
+    "lemma": "niedlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4950
+  },
+  {
+    "id": "klage.noun",
+    "lemma": "Klage",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Klagen"
+    },
+    "rank": 4952
+  },
+  {
+    "id": "akt.noun",
+    "lemma": "Akt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Akte"
+    },
+    "rank": 4955
+  },
+  {
+    "id": "schießerei.noun",
+    "lemma": "Schießerei",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Schießereien"
+    },
+    "rank": 4956
+  },
+  {
+    "id": "anwältin.noun",
+    "lemma": "Anwältin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Anwältinnen"
+    },
+    "rank": 4957
+  },
+  {
+    "id": "frisur.noun",
+    "lemma": "Frisur",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Frisuren"
+    },
+    "rank": 4959
+  },
+  {
+    "id": "spruch.noun",
+    "lemma": "Spruch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sprüche"
+    },
+    "rank": 4960
+  },
+  {
+    "id": "moral.noun",
+    "lemma": "Moral",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Moralen"
+    },
+    "rank": 4962
+  },
+  {
+    "id": "fröhlich.adj",
+    "lemma": "fröhlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4965
+  },
+  {
+    "id": "spezies.noun",
+    "lemma": "Spezies",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Spezien / Spezies"
+    },
+    "rank": 4966
+  },
+  {
+    "id": "oktober.noun",
+    "lemma": "Oktober",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Oktober"
+    },
+    "rank": 4967
+  },
+  {
+    "id": "schachtel.noun",
+    "lemma": "Schachtel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schachteln"
+    },
+    "rank": 4968
+  },
+  {
+    "id": "brunnen.noun",
+    "lemma": "Brunnen",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Brunnen"
+    },
+    "rank": 4974
+  },
+  {
+    "id": "lampe.noun",
+    "lemma": "Lampe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Lampen"
+    },
+    "rank": 4977
+  },
+  {
+    "id": "eigentum.noun",
+    "lemma": "Eigentum",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Eigentume / Eigentümer"
+    },
+    "rank": 4980
+  },
+  {
+    "id": "diebstahl.noun",
+    "lemma": "Diebstahl",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Diebstähle"
+    },
+    "rank": 4981
+  },
+  {
+    "id": "spenden.v",
+    "lemma": "spenden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4982
+  },
+  {
+    "id": "betrieb.noun",
+    "lemma": "Betrieb",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Betriebe"
+    },
+    "rank": 4983
+  },
+  {
+    "id": "absurd.adj",
+    "lemma": "absurd",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4985
+  },
+  {
+    "id": "gegensatz.noun",
+    "lemma": "Gegensatz",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gegensätze"
+    },
+    "rank": 4986
+  },
+  {
+    "id": "frühling.noun",
+    "lemma": "Frühling",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Frühlinge"
+    },
+    "rank": 4987
+  },
+  {
+    "id": "dünn.adj",
+    "lemma": "dünn",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 4988
+  },
+  {
+    "id": "ausland.noun",
+    "lemma": "Ausland",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 4989
+  },
+  {
+    "id": "entwicklung.noun",
+    "lemma": "Entwicklung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Entwicklungen"
+    },
+    "rank": 4991
+  },
+  {
+    "id": "vergehen.v",
+    "lemma": "vergehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4992
+  },
+  {
+    "id": "ahnen.v",
+    "lemma": "ahnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4993
+  },
+  {
+    "id": "verbessern.v",
+    "lemma": "verbessern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 4994
+  },
+  {
+    "id": "herzog.noun",
+    "lemma": "Herzog",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Herzöge"
+    },
+    "rank": 4995
+  },
+  {
+    "id": "diskussion.noun",
+    "lemma": "Diskussion",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Diskussionen"
+    },
+    "rank": 4996
+  },
+  {
+    "id": "gehalt.noun",
+    "lemma": "Gehalt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gehalte / Gehälter"
+    },
+    "rank": 4997
+  },
+  {
+    "id": "freak.noun",
+    "lemma": "Freak",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Freaks"
+    },
+    "rank": 4999
+  },
+  {
+    "id": "glocke.noun",
+    "lemma": "Glocke",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Glocken"
+    },
+    "rank": 5000
+  },
+  {
+    "id": "forschung.noun",
+    "lemma": "Forschung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Forschungen"
+    },
+    "rank": 5001
+  },
+  {
+    "id": "geradeaus.adj",
+    "lemma": "geradeaus",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5002
+  },
+  {
+    "id": "tödlich.adj",
+    "lemma": "tödlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5007
+  },
+  {
+    "id": "oberfläche.noun",
+    "lemma": "Oberfläche",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Oberflächen"
+    },
+    "rank": 5010
+  },
+  {
+    "id": "gitarre.noun",
+    "lemma": "Gitarre",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gitarren"
+    },
+    "rank": 5011
+  },
+  {
+    "id": "bedienen.v",
+    "lemma": "bedienen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5012
+  },
+  {
+    "id": "politiker.noun",
+    "lemma": "Politiker",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Politiker"
+    },
+    "rank": 5016
+  },
+  {
+    "id": "werkzeug.noun",
+    "lemma": "Werkzeug",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Werkzeuge"
+    },
+    "rank": 5026
+  },
+  {
+    "id": "neffe.noun",
+    "lemma": "Neffe",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Neffen"
+    },
+    "rank": 5028
+  },
+  {
+    "id": "bevölkerung.noun",
+    "lemma": "Bevölkerung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bevölkerungen"
+    },
+    "rank": 5033
+  },
+  {
+    "id": "durchziehen.v",
+    "lemma": "durchziehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5036
+  },
+  {
+    "id": "flieger.noun",
+    "lemma": "Flieger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Flieger"
+    },
+    "rank": 5041
+  },
+  {
+    "id": "beherrschen.v",
+    "lemma": "beherrschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5043
+  },
+  {
+    "id": "detail.noun",
+    "lemma": "Detail",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Details"
+    },
+    "rank": 5045
+  },
+  {
+    "id": "ausgewählt.adj",
+    "lemma": "ausgewählt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5046
+  },
+  {
+    "id": "schriftsteller.noun",
+    "lemma": "Schriftsteller",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schriftsteller"
+    },
+    "rank": 5048
+  },
+  {
+    "id": "andererseits.adv",
+    "lemma": "andererseits",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 5051
+  },
+  {
+    "id": "üblich.adj",
+    "lemma": "üblich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5055
+  },
+  {
+    "id": "entführen.v",
+    "lemma": "entführen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5056
+  },
+  {
+    "id": "box.noun",
+    "lemma": "Box",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Boxen"
+    },
+    "rank": 5059
+  },
+  {
+    "id": "feige.adj",
+    "lemma": "feige",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5065
+  },
+  {
+    "id": "bewährung.noun",
+    "lemma": "Bewährung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bewährungen"
+    },
+    "rank": 5068
+  },
+  {
+    "id": "umgeben.v",
+    "lemma": "umgeben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5070
+  },
+  {
+    "id": "berater.noun",
+    "lemma": "Berater",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Berater"
+    },
+    "rank": 5071
+  },
+  {
+    "id": "zoo.noun",
+    "lemma": "Zoo",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Zoos"
+    },
+    "rank": 5074
+  },
+  {
+    "id": "gedicht.noun",
+    "lemma": "Gedicht",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gedichte"
+    },
+    "rank": 5075
+  },
+  {
+    "id": "vorschlagen.v",
+    "lemma": "vorschlagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5078
+  },
+  {
+    "id": "baseball.noun",
+    "lemma": "Baseball",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Baseballs"
+    },
+    "rank": 5080
+  },
+  {
+    "id": "locken.v",
+    "lemma": "locken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5081
+  },
+  {
+    "id": "trennung.noun",
+    "lemma": "Trennung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 5083
+  },
+  {
+    "id": "lautsprecher.noun",
+    "lemma": "Lautsprecher",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Lautsprecher"
+    },
+    "rank": 5084
+  },
+  {
+    "id": "umwerfend.adj",
+    "lemma": "umwerfend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5086
+  },
+  {
+    "id": "kanzlei.noun",
+    "lemma": "Kanzlei",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kanzleien"
+    },
+    "rank": 5087
+  },
+  {
+    "id": "anschlag.noun",
+    "lemma": "Anschlag",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Anschläge"
+    },
+    "rank": 5092
+  },
+  {
+    "id": "timing.noun",
+    "lemma": "Timing",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Timings"
+    },
+    "rank": 5093
+  },
+  {
+    "id": "etage.noun",
+    "lemma": "Etage",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Etagen"
+    },
+    "rank": 5097
+  },
+  {
+    "id": "objekt.noun",
+    "lemma": "Objekt",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Objekte"
+    },
+    "rank": 5101
+  },
+  {
+    "id": "kokain.noun",
+    "lemma": "Kokain",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 5104
+  },
+  {
+    "id": "strategie.noun",
+    "lemma": "Strategie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Strategien"
+    },
+    "rank": 5105
+  },
+  {
+    "id": "genosse.noun",
+    "lemma": "Genosse",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Genossen"
+    },
+    "rank": 5113
+  },
+  {
+    "id": "ungut.adj",
+    "lemma": "ungut",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5114
+  },
+  {
+    "id": "verteilen.v",
+    "lemma": "verteilen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5115
+  },
+  {
+    "id": "fuchs.noun",
+    "lemma": "Fuchs",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Füchse"
+    },
+    "rank": 5116
+  },
+  {
+    "id": "aktiv.adj",
+    "lemma": "aktiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5124
+  },
+  {
+    "id": "überfahren.v",
+    "lemma": "überfahren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5132
+  },
+  {
+    "id": "logisch.adj",
+    "lemma": "logisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5133
+  },
+  {
+    "id": "episode.noun",
+    "lemma": "Episode",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Episoden"
+    },
+    "rank": 5137
+  },
+  {
+    "id": "engagiert.adj",
+    "lemma": "engagiert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5138
+  },
+  {
+    "id": "golf.noun",
+    "lemma": "Golf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Golfe / Golfs"
+    },
+    "rank": 5146
+  },
+  {
+    "id": "schmeißen.v",
+    "lemma": "schmeißen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5148
+  },
+  {
+    "id": "verschaffen.v",
+    "lemma": "verschaffen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5154
+  },
+  {
+    "id": "persönlichkeit.noun",
+    "lemma": "Persönlichkeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Persönlichkeiten"
+    },
+    "rank": 5158
+  },
+  {
+    "id": "streichen.v",
+    "lemma": "streichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5160
+  },
+  {
+    "id": "weisheit.noun",
+    "lemma": "Weisheit",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Weisheiten"
+    },
+    "rank": 5162
+  },
+  {
+    "id": "erhöhen.v",
+    "lemma": "erhöhen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5170
+  },
+  {
+    "id": "premierminister.noun",
+    "lemma": "Premierminister",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Premierminister"
+    },
+    "rank": 5179
+  },
+  {
+    "id": "übernachten.v",
+    "lemma": "übernachten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5181
+  },
+  {
+    "id": "kredit.noun",
+    "lemma": "Kredit",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kredite"
+    },
+    "rank": 5186
+  },
+  {
+    "id": "legal.adj",
+    "lemma": "legal",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5189
+  },
+  {
+    "id": "jubel.noun",
+    "lemma": "Jubel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 5191
+  },
+  {
+    "id": "lehren.v",
+    "lemma": "lehren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5196
+  },
+  {
+    "id": "präsentieren.v",
+    "lemma": "präsentieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5198
+  },
+  {
+    "id": "nacken.noun",
+    "lemma": "Nacken",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Nacken"
+    },
+    "rank": 5199
+  },
+  {
+    "id": "auflegen.v",
+    "lemma": "auflegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5200
+  },
+  {
+    "id": "vergangen.adj",
+    "lemma": "vergangen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5201
+  },
+  {
+    "id": "sprengen.v",
+    "lemma": "sprengen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5206
+  },
+  {
+    "id": "einsperren.v",
+    "lemma": "einsperren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5207
+  },
+  {
+    "id": "zusammenhang.noun",
+    "lemma": "Zusammenhang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Zusammenhänge"
+    },
+    "rank": 5209
+  },
+  {
+    "id": "breit.adj",
+    "lemma": "breit",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5213
+  },
+  {
+    "id": "pfeife.noun",
+    "lemma": "Pfeife",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pfeifen"
+    },
+    "rank": 5214
+  },
+  {
+    "id": "tauchen.v",
+    "lemma": "tauchen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5223
+  },
+  {
+    "id": "verdanken.v",
+    "lemma": "verdanken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5224
+  },
+  {
+    "id": "nadel.noun",
+    "lemma": "Nadel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nadeln"
+    },
+    "rank": 5225
+  },
+  {
+    "id": "apfel.noun",
+    "lemma": "Apfel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Äpfel"
+    },
+    "rank": 5228
+  },
+  {
+    "id": "behilflich.adj",
+    "lemma": "behilflich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5229
+  },
+  {
+    "id": "dreckskerl.noun",
+    "lemma": "Dreckskerl",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Dreckskerle"
+    },
+    "rank": 5230
+  },
+  {
+    "id": "heirat.noun",
+    "lemma": "Heirat",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Heiraten"
+    },
+    "rank": 5236
+  },
+  {
+    "id": "exakt.adj",
+    "lemma": "exakt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5237
+  },
+  {
+    "id": "widerstehen.v",
+    "lemma": "widerstehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5238
+  },
+  {
+    "id": "zurückgelassen.adj",
+    "lemma": "zurückgelassen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5240
+  },
+  {
+    "id": "sau.noun",
+    "lemma": "Sau",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sauen / Säue"
+    },
+    "rank": 5244
+  },
+  {
+    "id": "trinkgeld.noun",
+    "lemma": "Trinkgeld",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Trinkgelder"
+    },
+    "rank": 5248
+  },
+  {
+    "id": "ermitteln.v",
+    "lemma": "ermitteln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5249
+  },
+  {
+    "id": "sorte.noun",
+    "lemma": "Sorte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sorten"
+    },
+    "rank": 5252
+  },
+  {
+    "id": "vereinbarung.noun",
+    "lemma": "Vereinbarung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Vereinbarungen"
+    },
+    "rank": 5259
+  },
+  {
+    "id": "harmlos.adj",
+    "lemma": "harmlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5260
+  },
+  {
+    "id": "datum.noun",
+    "lemma": "Datum",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Daten"
+    },
+    "rank": 5267
+  },
+  {
+    "id": "bezug.noun",
+    "lemma": "Bezug",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bezüge"
+    },
+    "rank": 5268
+  },
+  {
+    "id": "marsch.noun",
+    "lemma": "Marsch",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Marschen / Märsche"
+    },
+    "rank": 5271
+  },
+  {
+    "id": "benötigt.adj",
+    "lemma": "benötigt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5272
+  },
+  {
+    "id": "ermittlung.noun",
+    "lemma": "Ermittlung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ermittlungen"
+    },
+    "rank": 5273
+  },
+  {
+    "id": "unbekannt.adj",
+    "lemma": "unbekannt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5275
+  },
+  {
+    "id": "brett.noun",
+    "lemma": "Brett",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Bretter"
+    },
+    "rank": 5277
+  },
+  {
+    "id": "rasen.v",
+    "lemma": "rasen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5290
+  },
+  {
+    "id": "reiter.noun",
+    "lemma": "Reiter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Reiter"
+    },
+    "rank": 5295
+  },
+  {
+    "id": "empfinden.v",
+    "lemma": "empfinden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5296
+  },
+  {
+    "id": "quasi.adv",
+    "lemma": "quasi",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 5304
+  },
+  {
+    "id": "hupen.v",
+    "lemma": "hupen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5307
+  },
+  {
+    "id": "ausdrücken.v",
+    "lemma": "ausdrücken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5310
+  },
+  {
+    "id": "schuppen.v",
+    "lemma": "schuppen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5318
+  },
+  {
+    "id": "einrichtung.noun",
+    "lemma": "Einrichtung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Einrichtungen"
+    },
+    "rank": 5323
+  },
+  {
+    "id": "november.noun",
+    "lemma": "November",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "November"
+    },
+    "rank": 5324
+  },
+  {
+    "id": "aufgebracht.adj",
+    "lemma": "aufgebracht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5331
+  },
+  {
+    "id": "alternative.noun",
+    "lemma": "Alternative",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Alternativen"
+    },
+    "rank": 5332
+  },
+  {
+    "id": "experte.noun",
+    "lemma": "Experte",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Experten"
+    },
+    "rank": 5333
+  },
+  {
+    "id": "prinzip.noun",
+    "lemma": "Prinzip",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Prinzipien"
+    },
+    "rank": 5335
+  },
+  {
+    "id": "ozean.noun",
+    "lemma": "Ozean",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ozeane"
+    },
+    "rank": 5340
+  },
+  {
+    "id": "gelungen.adj",
+    "lemma": "gelungen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5341
+  },
+  {
+    "id": "abschaum.noun",
+    "lemma": "Abschaum",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 5344
+  },
+  {
+    "id": "riss.noun",
+    "lemma": "Riss",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Risse"
+    },
+    "rank": 5351
+  },
+  {
+    "id": "bremsen.v",
+    "lemma": "bremsen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5352
+  },
+  {
+    "id": "häufig.adj",
+    "lemma": "häufig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5353
+  },
+  {
+    "id": "aktivieren.v",
+    "lemma": "aktivieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5354
+  },
+  {
+    "id": "anstrengend.adj",
+    "lemma": "anstrengend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5356
+  },
+  {
+    "id": "verschwörung.noun",
+    "lemma": "Verschwörung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Verschwörungen"
+    },
+    "rank": 5359
+  },
+  {
+    "id": "kellner.noun",
+    "lemma": "Kellner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kellner"
+    },
+    "rank": 5360
+  },
+  {
+    "id": "lkw.noun",
+    "lemma": "Lkw",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 5366
+  },
+  {
+    "id": "fürst.noun",
+    "lemma": "Fürst",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fürsten"
+    },
+    "rank": 5369
+  },
+  {
+    "id": "gebet.noun",
+    "lemma": "Gebet",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gebete"
+    },
+    "rank": 5373
+  },
+  {
+    "id": "ausrede.noun",
+    "lemma": "Ausrede",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ausreden"
+    },
+    "rank": 5379
+  },
+  {
+    "id": "tüte.noun",
+    "lemma": "Tüte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Tüten"
+    },
+    "rank": 5381
+  },
+  {
+    "id": "unfassbar.adj",
+    "lemma": "unfassbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5384
+  },
+  {
+    "id": "herrin.noun",
+    "lemma": "Herrin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Herrinnen"
+    },
+    "rank": 5385
+  },
+  {
+    "id": "fordern.v",
+    "lemma": "fordern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5389
+  },
+  {
+    "id": "dezember.noun",
+    "lemma": "Dezember",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Dezember"
+    },
+    "rank": 5394
+  },
+  {
+    "id": "anspruch.noun",
+    "lemma": "Anspruch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ansprüche"
+    },
+    "rank": 5395
+  },
+  {
+    "id": "unsichtbar.adj",
+    "lemma": "unsichtbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5398
+  },
+  {
+    "id": "handtuch.noun",
+    "lemma": "Handtuch",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Handtücher"
+    },
+    "rank": 5403
+  },
+  {
+    "id": "doof.adj",
+    "lemma": "doof",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5407
+  },
+  {
+    "id": "wertvoll.adj",
+    "lemma": "wertvoll",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5408
+  },
+  {
+    "id": "kardinal.noun",
+    "lemma": "Kardinal",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kardinäle"
+    },
+    "rank": 5409
+  },
+  {
+    "id": "kommunikation.noun",
+    "lemma": "Kommunikation",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kommunikationen"
+    },
+    "rank": 5411
+  },
+  {
+    "id": "operieren.v",
+    "lemma": "operieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5412
+  },
+  {
+    "id": "unnötig.adj",
+    "lemma": "unnötig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5420
+  },
+  {
+    "id": "analyse.noun",
+    "lemma": "Analyse",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Analysen"
+    },
+    "rank": 5422
+  },
+  {
+    "id": "hochzeitstag.noun",
+    "lemma": "Hochzeitstag",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hochzeitstage"
+    },
+    "rank": 5423
+  },
+  {
+    "id": "melodie.noun",
+    "lemma": "Melodie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Melodien"
+    },
+    "rank": 5424
+  },
+  {
+    "id": "wehren.v",
+    "lemma": "wehren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5425
+  },
+  {
+    "id": "zurückrufen.v",
+    "lemma": "zurückrufen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5428
+  },
+  {
+    "id": "rente.noun",
+    "lemma": "Rente",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Renten"
+    },
+    "rank": 5429
+  },
+  {
+    "id": "zeremonie.noun",
+    "lemma": "Zeremonie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zeremonien"
+    },
+    "rank": 5430
+  },
+  {
+    "id": "platte.noun",
+    "lemma": "Platte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Platten"
+    },
+    "rank": 5431
+  },
+  {
+    "id": "ersatz.noun",
+    "lemma": "Ersatz",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ersätze"
+    },
+    "rank": 5433
+  },
+  {
+    "id": "mütze.noun",
+    "lemma": "Mütze",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mützen"
+    },
+    "rank": 5434
+  },
+  {
+    "id": "zeugin.noun",
+    "lemma": "Zeugin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zeuginnen"
+    },
+    "rank": 5436
+  },
+  {
+    "id": "russisch.noun",
+    "lemma": "Russisch",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Russische"
+    },
+    "rank": 5440
+  },
+  {
+    "id": "elend.adj",
+    "lemma": "elend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5448
+  },
+  {
+    "id": "ungeheuer.noun",
+    "lemma": "Ungeheuer",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Ungeheuer"
+    },
+    "rank": 5451
+  },
+  {
+    "id": "fit.adj",
+    "lemma": "fit",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5452
+  },
+  {
+    "id": "ansicht.noun",
+    "lemma": "Ansicht",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ansichten"
+    },
+    "rank": 5454
+  },
+  {
+    "id": "zentimeter.noun",
+    "lemma": "Zentimeter",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 5459
+  },
+  {
+    "id": "anlage.noun",
+    "lemma": "Anlage",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Anlagen"
+    },
+    "rank": 5463
+  },
+  {
+    "id": "autounfall.noun",
+    "lemma": "Autounfall",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Autounfälle"
+    },
+    "rank": 5465
+  },
+  {
+    "id": "gefangener.noun",
+    "lemma": "Gefangener",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 5466
+  },
+  {
+    "id": "trip.noun",
+    "lemma": "Trip",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Trips"
+    },
+    "rank": 5471
+  },
+  {
+    "id": "unwahrscheinlich.adj",
+    "lemma": "unwahrscheinlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5481
+  },
+  {
+    "id": "steak.noun",
+    "lemma": "Steak",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Steaks"
+    },
+    "rank": 5482
+  },
+  {
+    "id": "japaner.noun",
+    "lemma": "Japaner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Japaner"
+    },
+    "rank": 5483
+  },
+  {
+    "id": "spritze.noun",
+    "lemma": "Spritze",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Spritzen"
+    },
+    "rank": 5484
+  },
+  {
+    "id": "fesseln.v",
+    "lemma": "fesseln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5486
+  },
+  {
+    "id": "umarmen.v",
+    "lemma": "umarmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5487
+  },
+  {
+    "id": "schneide.noun",
+    "lemma": "Schneide",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schneiden"
+    },
+    "rank": 5496
+  },
+  {
+    "id": "musiker.noun",
+    "lemma": "Musiker",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Musiker"
+    },
+    "rank": 5499
+  },
+  {
+    "id": "reichweite.noun",
+    "lemma": "Reichweite",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Reichweiten"
+    },
+    "rank": 5500
+  },
+  {
+    "id": "beleidigen.v",
+    "lemma": "beleidigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5505
+  },
+  {
+    "id": "schach.noun",
+    "lemma": "Schach",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Schachs"
+    },
+    "rank": 5512
+  },
+  {
+    "id": "explodieren.v",
+    "lemma": "explodieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5513
+  },
+  {
+    "id": "kater.noun",
+    "lemma": "Kater",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kater"
+    },
+    "rank": 5514
+  },
+  {
+    "id": "beeinflussen.v",
+    "lemma": "beeinflussen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5519
+  },
+  {
+    "id": "hinfahren.v",
+    "lemma": "hinfahren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5521
+  },
+  {
+    "id": "bedingung.noun",
+    "lemma": "Bedingung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bedingungen"
+    },
+    "rank": 5522
+  },
+  {
+    "id": "top.noun",
+    "lemma": "Top",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Tops"
+    },
+    "rank": 5524
+  },
+  {
+    "id": "ärgern.v",
+    "lemma": "ärgern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5528
+  },
+  {
+    "id": "konkurrenz.noun",
+    "lemma": "Konkurrenz",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Konkurrenzen"
+    },
+    "rank": 5530
+  },
+  {
+    "id": "unsicher.adj",
+    "lemma": "unsicher",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5533
+  },
+  {
+    "id": "festung.noun",
+    "lemma": "Festung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Festungen"
+    },
+    "rank": 5534
+  },
+  {
+    "id": "detektiv.noun",
+    "lemma": "Detektiv",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Detektive"
+    },
+    "rank": 5536
+  },
+  {
+    "id": "pastor.noun",
+    "lemma": "Pastor",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Pastoren / Pastöre"
+    },
+    "rank": 5537
+  },
+  {
+    "id": "kratzer.noun",
+    "lemma": "Kratzer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kratzer"
+    },
+    "rank": 5538
+  },
+  {
+    "id": "gruselig.adj",
+    "lemma": "gruselig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5541
+  },
+  {
+    "id": "intelligenz.noun",
+    "lemma": "Intelligenz",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Intelligenzen"
+    },
+    "rank": 5544
+  },
+  {
+    "id": "mutti.noun",
+    "lemma": "Mutti",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 5547
+  },
+  {
+    "id": "rückzug.noun",
+    "lemma": "Rückzug",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 5550
+  },
+  {
+    "id": "bude.noun",
+    "lemma": "Bude",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Buden"
+    },
+    "rank": 5555
+  },
+  {
+    "id": "metall.noun",
+    "lemma": "Metall",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Metalle"
+    },
+    "rank": 5556
+  },
+  {
+    "id": "nüchtern.adj",
+    "lemma": "nüchtern",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5559
+  },
+  {
+    "id": "verwundet.adj",
+    "lemma": "verwundet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5565
+  },
+  {
+    "id": "beeindrucken.v",
+    "lemma": "beeindrucken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5574
+  },
+  {
+    "id": "egoistisch.adj",
+    "lemma": "egoistisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5577
+  },
+  {
+    "id": "ranch.noun",
+    "lemma": "Ranch",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ranches / Ranchs"
+    },
+    "rank": 5580
+  },
+  {
+    "id": "gerücht.noun",
+    "lemma": "Gerücht",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gerüchte"
+    },
+    "rank": 5582
+  },
+  {
+    "id": "ablenken.v",
+    "lemma": "ablenken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5588
+  },
+  {
+    "id": "anwesend.adj",
+    "lemma": "anwesend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5590
+  },
+  {
+    "id": "umlegen.v",
+    "lemma": "umlegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5591
+  },
+  {
+    "id": "gehorchen.v",
+    "lemma": "gehorchen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5593
+  },
+  {
+    "id": "räuber.noun",
+    "lemma": "Räuber",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Räuber"
+    },
+    "rank": 5596
+  },
+  {
+    "id": "adler.noun",
+    "lemma": "Adler",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Adler"
+    },
+    "rank": 5597
+  },
+  {
+    "id": "süßigkeiten.noun",
+    "lemma": "Süßigkeiten",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Süßigkeiten"
+    },
+    "rank": 5598
+  },
+  {
+    "id": "zurückziehen.v",
+    "lemma": "zurückziehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5600
+  },
+  {
+    "id": "sonnenuntergang.noun",
+    "lemma": "Sonnenuntergang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sonnenuntergänge"
+    },
+    "rank": 5602
+  },
+  {
+    "id": "oper.noun",
+    "lemma": "Oper",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Opern"
+    },
+    "rank": 5603
+  },
+  {
+    "id": "agentur.noun",
+    "lemma": "Agentur",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Agenturen"
+    },
+    "rank": 5604
+  },
+  {
+    "id": "krach.noun",
+    "lemma": "Krach",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kräche"
+    },
+    "rank": 5607
+  },
+  {
+    "id": "ablehnen.v",
+    "lemma": "ablehnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5609
+  },
+  {
+    "id": "pfeil.noun",
+    "lemma": "Pfeil",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Pfeile"
+    },
+    "rank": 5611
+  },
+  {
+    "id": "unbekannte.noun",
+    "lemma": "Unbekannte",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 5612
+  },
+  {
+    "id": "aussprechen.v",
+    "lemma": "aussprechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5613
+  },
+  {
+    "id": "emotional.adj",
+    "lemma": "emotional",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5615
+  },
+  {
+    "id": "belästigen.v",
+    "lemma": "belästigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5616
+  },
+  {
+    "id": "kälte.noun",
+    "lemma": "Kälte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 5617
+  },
+  {
+    "id": "sektor.noun",
+    "lemma": "Sektor",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sektoren"
+    },
+    "rank": 5618
+  },
+  {
+    "id": "häuptling.noun",
+    "lemma": "Häuptling",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Häuptlinge"
+    },
+    "rank": 5623
+  },
+  {
+    "id": "märz.noun",
+    "lemma": "März",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Märze"
+    },
+    "rank": 5624
+  },
+  {
+    "id": "frosch.noun",
+    "lemma": "Frosch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Frösche"
+    },
+    "rank": 5629
+  },
+  {
+    "id": "vorübergehend.adj",
+    "lemma": "vorübergehend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5630
+  },
+  {
+    "id": "republik.noun",
+    "lemma": "Republik",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Republiken"
+    },
+    "rank": 5642
+  },
+  {
+    "id": "silber.noun",
+    "lemma": "Silber",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 5645
+  },
+  {
+    "id": "umschlag.noun",
+    "lemma": "Umschlag",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Umschläge"
+    },
+    "rank": 5647
+  },
+  {
+    "id": "hinsicht.noun",
+    "lemma": "Hinsicht",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 5649
+  },
+  {
+    "id": "ereignis.noun",
+    "lemma": "Ereignis",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Ereignisse"
+    },
+    "rank": 5650
+  },
+  {
+    "id": "vergraben.v",
+    "lemma": "vergraben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5652
+  },
+  {
+    "id": "gebunden.adj",
+    "lemma": "gebunden",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5653
+  },
+  {
+    "id": "ente.noun",
+    "lemma": "Ente",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Enten"
+    },
+    "rank": 5655
+  },
+  {
+    "id": "kommentar.noun",
+    "lemma": "Kommentar",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Kommentare"
+    },
+    "rank": 5657
+  },
+  {
+    "id": "zivilisation.noun",
+    "lemma": "Zivilisation",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Zivilisationen"
+    },
+    "rank": 5664
+  },
+  {
+    "id": "verhaftung.noun",
+    "lemma": "Verhaftung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Verhaftungen"
+    },
+    "rank": 5667
+  },
+  {
+    "id": "meldung.noun",
+    "lemma": "Meldung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Meldungen"
+    },
+    "rank": 5668
+  },
+  {
+    "id": "pfeifen.v",
+    "lemma": "pfeifen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5670
+  },
+  {
+    "id": "hall.noun",
+    "lemma": "Hall",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Halle"
+    },
+    "rank": 5671
+  },
+  {
+    "id": "versetzen.v",
+    "lemma": "versetzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5675
+  },
+  {
+    "id": "ziege.noun",
+    "lemma": "Ziege",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ziegen"
+    },
+    "rank": 5676
+  },
+  {
+    "id": "löwe.noun",
+    "lemma": "Löwe",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Löwen"
+    },
+    "rank": 5677
+  },
+  {
+    "id": "privatsphäre.noun",
+    "lemma": "Privatsphäre",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Privatsphären"
+    },
+    "rank": 5682
+  },
+  {
+    "id": "büßen.v",
+    "lemma": "büßen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5684
+  },
+  {
+    "id": "eid.noun",
+    "lemma": "Eid",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Eide"
+    },
+    "rank": 5686
+  },
+  {
+    "id": "unterscheiden.v",
+    "lemma": "unterscheiden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5689
+  },
+  {
+    "id": "telegramm.noun",
+    "lemma": "Telegramm",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Telegramme"
+    },
+    "rank": 5691
+  },
+  {
+    "id": "babysitter.noun",
+    "lemma": "Babysitter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Babysitter"
+    },
+    "rank": 5693
+  },
+  {
+    "id": "pfad.noun",
+    "lemma": "Pfad",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Pfade"
+    },
+    "rank": 5694
+  },
+  {
+    "id": "abschalten.v",
+    "lemma": "abschalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5698
+  },
+  {
+    "id": "wellen.v",
+    "lemma": "wellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5699
+  },
+  {
+    "id": "besoffen.adj",
+    "lemma": "besoffen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5700
+  },
+  {
+    "id": "abschließen.v",
+    "lemma": "abschließen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5702
+  },
+  {
+    "id": "assistent.noun",
+    "lemma": "Assistent",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Assistenten"
+    },
+    "rank": 5705
+  },
+  {
+    "id": "ketten.v",
+    "lemma": "ketten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5706
+  },
+  {
+    "id": "pille.noun",
+    "lemma": "Pille",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pillen"
+    },
+    "rank": 5712
+  },
+  {
+    "id": "bock.noun",
+    "lemma": "Bock",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bock / Böcke"
+    },
+    "rank": 5713
+  },
+  {
+    "id": "korb.noun",
+    "lemma": "Korb",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Körbe"
+    },
+    "rank": 5714
+  },
+  {
+    "id": "bedauern.v",
+    "lemma": "bedauern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5717
+  },
+  {
+    "id": "aufrichtig.adj",
+    "lemma": "aufrichtig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5720
+  },
+  {
+    "id": "versorgen.v",
+    "lemma": "versorgen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5722
+  },
+  {
+    "id": "sperren.v",
+    "lemma": "sperren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5723
+  },
+  {
+    "id": "naiv.adj",
+    "lemma": "naiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5724
+  },
+  {
+    "id": "mauern.v",
+    "lemma": "mauern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5725
+  },
+  {
+    "id": "erweisen.v",
+    "lemma": "erweisen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5727
+  },
+  {
+    "id": "zurücklassen.v",
+    "lemma": "zurücklassen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5728
+  },
+  {
+    "id": "feststellen.v",
+    "lemma": "feststellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5731
+  },
+  {
+    "id": "quartier.noun",
+    "lemma": "Quartier",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Quartiere"
+    },
+    "rank": 5734
+  },
+  {
+    "id": "neidisch.adj",
+    "lemma": "neidisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5736
+  },
+  {
+    "id": "aushalten.v",
+    "lemma": "aushalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5743
+  },
+  {
+    "id": "einschlafen.v",
+    "lemma": "einschlafen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5744
+  },
+  {
+    "id": "laptop.noun",
+    "lemma": "Laptop",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Laptops"
+    },
+    "rank": 5746
+  },
+  {
+    "id": "arrangieren.v",
+    "lemma": "arrangieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5747
+  },
+  {
+    "id": "status.noun",
+    "lemma": "Status",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Status / Statusse"
+    },
+    "rank": 5753
+  },
+  {
+    "id": "zweifellos.adj",
+    "lemma": "zweifellos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5756
+  },
+  {
+    "id": "skandal.noun",
+    "lemma": "Skandal",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Skandale"
+    },
+    "rank": 5759
+  },
+  {
+    "id": "angebracht.adj",
+    "lemma": "angebracht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5760
+  },
+  {
+    "id": "papierkram.noun",
+    "lemma": "Papierkram",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 5763
+  },
+  {
+    "id": "gemeinschaft.noun",
+    "lemma": "Gemeinschaft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gemeinschaften"
+    },
+    "rank": 5765
+  },
+  {
+    "id": "instinkt.noun",
+    "lemma": "Instinkt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Instinkte"
+    },
+    "rank": 5766
+  },
+  {
+    "id": "narbe.noun",
+    "lemma": "Narbe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Narben"
+    },
+    "rank": 5768
+  },
+  {
+    "id": "kombination.noun",
+    "lemma": "Kombination",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kombinationen"
+    },
+    "rank": 5769
+  },
+  {
+    "id": "ausprobieren.v",
+    "lemma": "ausprobieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5771
+  },
+  {
+    "id": "zutritt.noun",
+    "lemma": "Zutritt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 5782
+  },
+  {
+    "id": "vergewaltigung.noun",
+    "lemma": "Vergewaltigung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Vergewaltigungen"
+    },
+    "rank": 5783
+  },
+  {
+    "id": "streich.noun",
+    "lemma": "Streich",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Streiche"
+    },
+    "rank": 5787
+  },
+  {
+    "id": "reif.noun",
+    "lemma": "Reif",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Reife"
+    },
+    "rank": 5791
+  },
+  {
+    "id": "nest.noun",
+    "lemma": "Nest",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Nester"
+    },
+    "rank": 5795
+  },
+  {
+    "id": "verklagen.v",
+    "lemma": "verklagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5798
+  },
+  {
+    "id": "helm.noun",
+    "lemma": "Helm",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Helme"
+    },
+    "rank": 5799
+  },
+  {
+    "id": "vergleichen.v",
+    "lemma": "vergleichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5801
+  },
+  {
+    "id": "bemerken.v",
+    "lemma": "bemerken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5803
+  },
+  {
+    "id": "herbst.noun",
+    "lemma": "Herbst",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Herbste"
+    },
+    "rank": 5804
+  },
+  {
+    "id": "zurückholen.v",
+    "lemma": "zurückholen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5806
+  },
+  {
+    "id": "stamm.noun",
+    "lemma": "Stamm",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Stämme"
+    },
+    "rank": 5808
+  },
+  {
+    "id": "auswahl.noun",
+    "lemma": "Auswahl",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Auswahlen"
+    },
+    "rank": 5809
+  },
+  {
+    "id": "sichergehen.v",
+    "lemma": "sichergehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5811
+  },
+  {
+    "id": "antreten.v",
+    "lemma": "antreten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5812
+  },
+  {
+    "id": "vorstand.noun",
+    "lemma": "Vorstand",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vorstände"
+    },
+    "rank": 5814
+  },
+  {
+    "id": "organisieren.v",
+    "lemma": "organisieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5817
+  },
+  {
+    "id": "tank.noun",
+    "lemma": "Tank",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tanke / Tanks"
+    },
+    "rank": 5818
+  },
+  {
+    "id": "besprechung.noun",
+    "lemma": "Besprechung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Besprechungen"
+    },
+    "rank": 5820
+  },
+  {
+    "id": "studium.noun",
+    "lemma": "Studium",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Studien"
+    },
+    "rank": 5821
+  },
+  {
+    "id": "kreditkarte.noun",
+    "lemma": "Kreditkarte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kreditkarten"
+    },
+    "rank": 5823
+  },
+  {
+    "id": "profil.noun",
+    "lemma": "Profil",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Profile"
+    },
+    "rank": 5825
+  },
+  {
+    "id": "donner.noun",
+    "lemma": "Donner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Donner"
+    },
+    "rank": 5826
+  },
+  {
+    "id": "schrecken.v",
+    "lemma": "schrecken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5828
+  },
+  {
+    "id": "stall.noun",
+    "lemma": "Stall",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ställe"
+    },
+    "rank": 5829
+  },
+  {
+    "id": "geschäftsmann.noun",
+    "lemma": "Geschäftsmann",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Geschäftsleute / Geschäftsmänner"
+    },
+    "rank": 5837
+  },
+  {
+    "id": "champion.noun",
+    "lemma": "Champion",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 5841
+  },
+  {
+    "id": "unverständlich.adj",
+    "lemma": "unverständlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5842
+  },
+  {
+    "id": "ermorden.v",
+    "lemma": "ermorden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5843
+  },
+  {
+    "id": "rühren.v",
+    "lemma": "rühren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5848
+  },
+  {
+    "id": "unterbrochen.adj",
+    "lemma": "unterbrochen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5850
+  },
+  {
+    "id": "angesicht.noun",
+    "lemma": "Angesicht",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Angesichter"
+    },
+    "rank": 5851
+  },
+  {
+    "id": "anlügen.v",
+    "lemma": "anlügen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5856
+  },
+  {
+    "id": "stattfinden.v",
+    "lemma": "stattfinden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5858
+  },
+  {
+    "id": "fortschritt.noun",
+    "lemma": "Fortschritt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fortschritte"
+    },
+    "rank": 5860
+  },
+  {
+    "id": "feierabend.noun",
+    "lemma": "Feierabend",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Feierabende"
+    },
+    "rank": 5862
+  },
+  {
+    "id": "spannend.adj",
+    "lemma": "spannend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5865
+  },
+  {
+    "id": "einnehmen.v",
+    "lemma": "einnehmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5867
+  },
+  {
+    "id": "passwort.noun",
+    "lemma": "Passwort",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Passwörter"
+    },
+    "rank": 5869
+  },
+  {
+    "id": "würstchen.noun",
+    "lemma": "Würstchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Würstchen"
+    },
+    "rank": 5870
+  },
+  {
+    "id": "mittlerweile.adv",
+    "lemma": "mittlerweile",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 5871
+  },
+  {
+    "id": "beurteilen.v",
+    "lemma": "beurteilen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5878
+  },
+  {
+    "id": "käufer.noun",
+    "lemma": "Käufer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Käufer"
+    },
+    "rank": 5879
+  },
+  {
+    "id": "werft.noun",
+    "lemma": "Werft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Werften"
+    },
+    "rank": 5885
+  },
+  {
+    "id": "kätzchen.noun",
+    "lemma": "Kätzchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kätzchen"
+    },
+    "rank": 5888
+  },
+  {
+    "id": "option.noun",
+    "lemma": "Option",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Optionen"
+    },
+    "rank": 5889
+  },
+  {
+    "id": "aufstellen.v",
+    "lemma": "aufstellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5892
+  },
+  {
+    "id": "anzahl.noun",
+    "lemma": "Anzahl",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 5906
+  },
+  {
+    "id": "anhänger.noun",
+    "lemma": "Anhänger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Anhänger"
+    },
+    "rank": 5909
+  },
+  {
+    "id": "vorkommen.v",
+    "lemma": "vorkommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5911
+  },
+  {
+    "id": "festnehmen.v",
+    "lemma": "festnehmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5912
+  },
+  {
+    "id": "kern.noun",
+    "lemma": "Kern",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kerne"
+    },
+    "rank": 5915
+  },
+  {
+    "id": "anschließen.v",
+    "lemma": "anschließen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5918
+  },
+  {
+    "id": "erfindung.noun",
+    "lemma": "Erfindung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Erfindungen"
+    },
+    "rank": 5921
+  },
+  {
+    "id": "einsamkeit.noun",
+    "lemma": "Einsamkeit",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Einsamkeiten"
+    },
+    "rank": 5927
+  },
+  {
+    "id": "umgekehrt.adj",
+    "lemma": "umgekehrt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5933
+  },
+  {
+    "id": "ausgesprochen.adj",
+    "lemma": "ausgesprochen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5936
+  },
+  {
+    "id": "beseitigen.v",
+    "lemma": "beseitigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5937
+  },
+  {
+    "id": "burg.noun",
+    "lemma": "Burg",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Burgen / Bürge"
+    },
+    "rank": 5938
+  },
+  {
+    "id": "ausführen.v",
+    "lemma": "ausführen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5939
+  },
+  {
+    "id": "ersparen.v",
+    "lemma": "ersparen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5944
+  },
+  {
+    "id": "frech.adj",
+    "lemma": "frech",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5946
+  },
+  {
+    "id": "einziehen.v",
+    "lemma": "einziehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5947
+  },
+  {
+    "id": "genehmigung.noun",
+    "lemma": "Genehmigung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Genehmigungen"
+    },
+    "rank": 5950
+  },
+  {
+    "id": "tankstelle.noun",
+    "lemma": "Tankstelle",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Tankstellen"
+    },
+    "rank": 5951
+  },
+  {
+    "id": "schneider.noun",
+    "lemma": "Schneider",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schneider"
+    },
+    "rank": 5954
+  },
+  {
+    "id": "gelb.noun",
+    "lemma": "Gelb",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gelbs"
+    },
+    "rank": 5955
+  },
+  {
+    "id": "gefährden.v",
+    "lemma": "gefährden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5957
+  },
+  {
+    "id": "erhöht.adj",
+    "lemma": "erhöht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5960
+  },
+  {
+    "id": "gelten.v",
+    "lemma": "gelten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5964
+  },
+  {
+    "id": "möglichst.adv",
+    "lemma": "möglichst",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 5967
+  },
+  {
+    "id": "münze.noun",
+    "lemma": "Münze",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Münzen"
+    },
+    "rank": 5968
+  },
+  {
+    "id": "saison.noun",
+    "lemma": "Saison",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 5970
+  },
+  {
+    "id": "partnerin.noun",
+    "lemma": "Partnerin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Partnerinnen"
+    },
+    "rank": 5972
+  },
+  {
+    "id": "haltung.noun",
+    "lemma": "Haltung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Haltungen"
+    },
+    "rank": 5973
+  },
+  {
+    "id": "vollidiot.noun",
+    "lemma": "Vollidiot",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vollidioten"
+    },
+    "rank": 5974
+  },
+  {
+    "id": "minus.noun",
+    "lemma": "Minus",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Minusse"
+    },
+    "rank": 5977
+  },
+  {
+    "id": "ruhestand.noun",
+    "lemma": "Ruhestand",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 5981
+  },
+  {
+    "id": "kai.noun",
+    "lemma": "Kai",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kais"
+    },
+    "rank": 5983
+  },
+  {
+    "id": "bewachen.v",
+    "lemma": "bewachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5984
+  },
+  {
+    "id": "anhörung.noun",
+    "lemma": "Anhörung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Anhörungen"
+    },
+    "rank": 5987
+  },
+  {
+    "id": "dreckig.adj",
+    "lemma": "dreckig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 5990
+  },
+  {
+    "id": "verbreiten.v",
+    "lemma": "verbreiten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5991
+  },
+  {
+    "id": "first.noun",
+    "lemma": "First",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Firste"
+    },
+    "rank": 5995
+  },
+  {
+    "id": "schenke.noun",
+    "lemma": "Schenke",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schenken"
+    },
+    "rank": 5996
+  },
+  {
+    "id": "erholen.v",
+    "lemma": "erholen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 5998
+  },
+  {
+    "id": "beschweren.v",
+    "lemma": "beschweren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6002
+  },
+  {
+    "id": "gauner.noun",
+    "lemma": "Gauner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gauner"
+    },
+    "rank": 6004
+  },
+  {
+    "id": "verursachen.v",
+    "lemma": "verursachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6005
+  },
+  {
+    "id": "produkt.noun",
+    "lemma": "Produkt",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Produkte"
+    },
+    "rank": 6007
+  },
+  {
+    "id": "tafel.noun",
+    "lemma": "Tafel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Tafeln"
+    },
+    "rank": 6009
+  },
+  {
+    "id": "kacke.noun",
+    "lemma": "Kacke",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6010
+  },
+  {
+    "id": "regelmäßig.adj",
+    "lemma": "regelmäßig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6013
+  },
+  {
+    "id": "geschrei.noun",
+    "lemma": "Geschrei",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 6014
+  },
+  {
+    "id": "ruder.noun",
+    "lemma": "Ruder",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Ruder"
+    },
+    "rank": 6015
+  },
+  {
+    "id": "kaninchen.noun",
+    "lemma": "Kaninchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kaninchen"
+    },
+    "rank": 6020
+  },
+  {
+    "id": "orange.adj",
+    "lemma": "orange",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6022
+  },
+  {
+    "id": "befolgen.v",
+    "lemma": "befolgen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6027
+  },
+  {
+    "id": "veröffentlicht.adj",
+    "lemma": "veröffentlicht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6034
+  },
+  {
+    "id": "mahlzeit.noun",
+    "lemma": "Mahlzeit",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Mahlzeiten"
+    },
+    "rank": 6036
+  },
+  {
+    "id": "aufbrechen.v",
+    "lemma": "aufbrechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6040
+  },
+  {
+    "id": "kenntnis.noun",
+    "lemma": "Kenntnis",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kenntnisse"
+    },
+    "rank": 6043
+  },
+  {
+    "id": "sanitäter.noun",
+    "lemma": "Sanitäter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sanitäter"
+    },
+    "rank": 6047
+  },
+  {
+    "id": "überraschend.adj",
+    "lemma": "überraschend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6048
+  },
+  {
+    "id": "verhör.noun",
+    "lemma": "Verhör",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Verhöre"
+    },
+    "rank": 6052
+  },
+  {
+    "id": "klagen.v",
+    "lemma": "klagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6054
+  },
+  {
+    "id": "gratis.adj",
+    "lemma": "gratis",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6057
+  },
+  {
+    "id": "beschäftigen.v",
+    "lemma": "beschäftigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6061
+  },
+  {
+    "id": "funkgerät.noun",
+    "lemma": "Funkgerät",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Funkgeräte"
+    },
+    "rank": 6066
+  },
+  {
+    "id": "angemessen.adj",
+    "lemma": "angemessen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6069
+  },
+  {
+    "id": "ohnehin.adv",
+    "lemma": "ohnehin",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6070
+  },
+  {
+    "id": "orden.noun",
+    "lemma": "Orden",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Orden"
+    },
+    "rank": 6072
+  },
+  {
+    "id": "abhängen.v",
+    "lemma": "abhängen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6076
+  },
+  {
+    "id": "zögern.v",
+    "lemma": "zögern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6080
+  },
+  {
+    "id": "bezeichnen.v",
+    "lemma": "bezeichnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6081
+  },
+  {
+    "id": "bedeckt.adj",
+    "lemma": "bedeckt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6085
+  },
+  {
+    "id": "begeben.v",
+    "lemma": "begeben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6089
+  },
+  {
+    "id": "verständlich.adj",
+    "lemma": "verständlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6090
+  },
+  {
+    "id": "winkel.noun",
+    "lemma": "Winkel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Winkel"
+    },
+    "rank": 6096
+  },
+  {
+    "id": "boxen.v",
+    "lemma": "boxen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6099
+  },
+  {
+    "id": "torte.noun",
+    "lemma": "Torte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6100
+  },
+  {
+    "id": "austausch.noun",
+    "lemma": "Austausch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Austausche / Austäusche"
+    },
+    "rank": 6101
+  },
+  {
+    "id": "aufregen.v",
+    "lemma": "aufregen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6102
+  },
+  {
+    "id": "vermuten.v",
+    "lemma": "vermuten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6103
+  },
+  {
+    "id": "geheimdienst.noun",
+    "lemma": "Geheimdienst",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Geheimdienste"
+    },
+    "rank": 6104
+  },
+  {
+    "id": "überzeugend.adj",
+    "lemma": "überzeugend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6108
+  },
+  {
+    "id": "genick.noun",
+    "lemma": "Genick",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Genicke"
+    },
+    "rank": 6110
+  },
+  {
+    "id": "autorität.noun",
+    "lemma": "Autorität",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Autoritäten"
+    },
+    "rank": 6112
+  },
+  {
+    "id": "schinken.noun",
+    "lemma": "Schinken",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schinken"
+    },
+    "rank": 6113
+  },
+  {
+    "id": "fetten.v",
+    "lemma": "fetten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6118
+  },
+  {
+    "id": "hai.noun",
+    "lemma": "Hai",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Haie"
+    },
+    "rank": 6119
+  },
+  {
+    "id": "binden.v",
+    "lemma": "binden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6120
+  },
+  {
+    "id": "erpressung.noun",
+    "lemma": "Erpressung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Erpressungen"
+    },
+    "rank": 6121
+  },
+  {
+    "id": "derzeit.adv",
+    "lemma": "derzeit",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6122
+  },
+  {
+    "id": "sammlung.noun",
+    "lemma": "Sammlung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sammlungen"
+    },
+    "rank": 6126
+  },
+  {
+    "id": "ergreifen.v",
+    "lemma": "ergreifen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6130
+  },
+  {
+    "id": "bewohner.noun",
+    "lemma": "Bewohner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bewohner"
+    },
+    "rank": 6133
+  },
+  {
+    "id": "schwachkopf.noun",
+    "lemma": "Schwachkopf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schwachköpfe"
+    },
+    "rank": 6138
+  },
+  {
+    "id": "kündigen.v",
+    "lemma": "kündigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6143
+  },
+  {
+    "id": "dealer.noun",
+    "lemma": "Dealer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Dealer"
+    },
+    "rank": 6145
+  },
+  {
+    "id": "januar.noun",
+    "lemma": "Januar",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Januare"
+    },
+    "rank": 6148
+  },
+  {
+    "id": "priorität.noun",
+    "lemma": "Priorität",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Prioritäten"
+    },
+    "rank": 6150
+  },
+  {
+    "id": "beförderung.noun",
+    "lemma": "Beförderung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Beförderungen"
+    },
+    "rank": 6151
+  },
+  {
+    "id": "eifersucht.noun",
+    "lemma": "Eifersucht",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6153
+  },
+  {
+    "id": "kürze.noun",
+    "lemma": "Kürze",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6157
+  },
+  {
+    "id": "polen.v",
+    "lemma": "polen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6158
+  },
+  {
+    "id": "erbärmlich.adj",
+    "lemma": "erbärmlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6159
+  },
+  {
+    "id": "durchmachen.v",
+    "lemma": "durchmachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6166
+  },
+  {
+    "id": "ufer.noun",
+    "lemma": "Ufer",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Ufer"
+    },
+    "rank": 6174
+  },
+  {
+    "id": "ausgebildet.adj",
+    "lemma": "ausgebildet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6180
+  },
+  {
+    "id": "bezirk.noun",
+    "lemma": "Bezirk",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bezirke"
+    },
+    "rank": 6181
+  },
+  {
+    "id": "qualität.noun",
+    "lemma": "Qualität",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Qualitäten"
+    },
+    "rank": 6186
+  },
+  {
+    "id": "henker.noun",
+    "lemma": "Henker",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Henker"
+    },
+    "rank": 6187
+  },
+  {
+    "id": "versichern.v",
+    "lemma": "versichern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6189
+  },
+  {
+    "id": "scheibe.noun",
+    "lemma": "Scheibe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Scheiben"
+    },
+    "rank": 6197
+  },
+  {
+    "id": "konferenz.noun",
+    "lemma": "Konferenz",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Konferenzen"
+    },
+    "rank": 6201
+  },
+  {
+    "id": "sonnenaufgang.noun",
+    "lemma": "Sonnenaufgang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sonnenaufgänge"
+    },
+    "rank": 6206
+  },
+  {
+    "id": "braun.noun",
+    "lemma": "Braun",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Braun"
+    },
+    "rank": 6208
+  },
+  {
+    "id": "paranoid.adj",
+    "lemma": "paranoid",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6210
+  },
+  {
+    "id": "weltraum.noun",
+    "lemma": "Weltraum",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 6211
+  },
+  {
+    "id": "vorbild.noun",
+    "lemma": "Vorbild",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Vorbilder"
+    },
+    "rank": 6213
+  },
+  {
+    "id": "wandern.v",
+    "lemma": "wandern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6215
+  },
+  {
+    "id": "frost.noun",
+    "lemma": "Frost",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fröste"
+    },
+    "rank": 6217
+  },
+  {
+    "id": "kabine.noun",
+    "lemma": "Kabine",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kabinen"
+    },
+    "rank": 6220
+  },
+  {
+    "id": "chefin.noun",
+    "lemma": "Chefin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Chefinnen"
+    },
+    "rank": 6221
+  },
+  {
+    "id": "römer.noun",
+    "lemma": "Römer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Römer"
+    },
+    "rank": 6223
+  },
+  {
+    "id": "datenbank.noun",
+    "lemma": "Datenbank",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Datenbanken"
+    },
+    "rank": 6227
+  },
+  {
+    "id": "bunker.noun",
+    "lemma": "Bunker",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bunker"
+    },
+    "rank": 6234
+  },
+  {
+    "id": "löffel.noun",
+    "lemma": "Löffel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Löffel"
+    },
+    "rank": 6236
+  },
+  {
+    "id": "abhängig.adj",
+    "lemma": "abhängig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6240
+  },
+  {
+    "id": "geeignet.adj",
+    "lemma": "geeignet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6243
+  },
+  {
+    "id": "hindern.v",
+    "lemma": "hindern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6244
+  },
+  {
+    "id": "fahrstuhl.noun",
+    "lemma": "Fahrstuhl",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fahrstühle"
+    },
+    "rank": 6245
+  },
+  {
+    "id": "flagge.noun",
+    "lemma": "Flagge",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Flaggen"
+    },
+    "rank": 6248
+  },
+  {
+    "id": "italiener.noun",
+    "lemma": "Italiener",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Italiener"
+    },
+    "rank": 6251
+  },
+  {
+    "id": "disziplin.noun",
+    "lemma": "Disziplin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6252
+  },
+  {
+    "id": "kongress.noun",
+    "lemma": "Kongress",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kongresse"
+    },
+    "rank": 6255
+  },
+  {
+    "id": "schirm.noun",
+    "lemma": "Schirm",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schirme"
+    },
+    "rank": 6258
+  },
+  {
+    "id": "charme.noun",
+    "lemma": "Charme",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 6260
+  },
+  {
+    "id": "vorlesen.v",
+    "lemma": "vorlesen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6261
+  },
+  {
+    "id": "mitfahren.v",
+    "lemma": "mitfahren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6263
+  },
+  {
+    "id": "anzeigen.v",
+    "lemma": "anzeigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6265
+  },
+  {
+    "id": "empfindlich.adj",
+    "lemma": "empfindlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6268
+  },
+  {
+    "id": "reichlich.adj",
+    "lemma": "reichlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6276
+  },
+  {
+    "id": "mode.noun",
+    "lemma": "Mode",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Moden"
+    },
+    "rank": 6278
+  },
+  {
+    "id": "hahn.noun",
+    "lemma": "Hahn",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hähne"
+    },
+    "rank": 6282
+  },
+  {
+    "id": "krachen.v",
+    "lemma": "krachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6284
+  },
+  {
+    "id": "versammlung.noun",
+    "lemma": "Versammlung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Versammlungen"
+    },
+    "rank": 6286
+  },
+  {
+    "id": "folter.noun",
+    "lemma": "Folter",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Foltern"
+    },
+    "rank": 6287
+  },
+  {
+    "id": "speck.noun",
+    "lemma": "Speck",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Specke"
+    },
+    "rank": 6288
+  },
+  {
+    "id": "verbreitet.adj",
+    "lemma": "verbreitet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6291
+  },
+  {
+    "id": "saal.noun",
+    "lemma": "Saal",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Säle"
+    },
+    "rank": 6296
+  },
+  {
+    "id": "wirtschaft.noun",
+    "lemma": "Wirtschaft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wirtschaften"
+    },
+    "rank": 6297
+  },
+  {
+    "id": "fremd.adj",
+    "lemma": "fremd",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6298
+  },
+  {
+    "id": "mehrmals.adv",
+    "lemma": "mehrmals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6299
+  },
+  {
+    "id": "abbrechen.v",
+    "lemma": "abbrechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6303
+  },
+  {
+    "id": "seife.noun",
+    "lemma": "Seife",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Seifen"
+    },
+    "rank": 6304
+  },
+  {
+    "id": "zwerg.noun",
+    "lemma": "Zwerg",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Zwerge"
+    },
+    "rank": 6306
+  },
+  {
+    "id": "ablenkung.noun",
+    "lemma": "Ablenkung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Ablenkungen"
+    },
+    "rank": 6311
+  },
+  {
+    "id": "herrscher.noun",
+    "lemma": "Herrscher",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Herrscher"
+    },
+    "rank": 6313
+  },
+  {
+    "id": "überstehen.v",
+    "lemma": "überstehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6314
+  },
+  {
+    "id": "sprengstoff.noun",
+    "lemma": "Sprengstoff",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sprengstoffe"
+    },
+    "rank": 6315
+  },
+  {
+    "id": "erdbeben.noun",
+    "lemma": "Erdbeben",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Erdbeben"
+    },
+    "rank": 6317
+  },
+  {
+    "id": "level.noun",
+    "lemma": "Level",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 6318
+  },
+  {
+    "id": "gleichgewicht.noun",
+    "lemma": "Gleichgewicht",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gleichgewichte"
+    },
+    "rank": 6326
+  },
+  {
+    "id": "schalter.noun",
+    "lemma": "Schalter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schalter"
+    },
+    "rank": 6327
+  },
+  {
+    "id": "zuneigung.noun",
+    "lemma": "Zuneigung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zuneigungen"
+    },
+    "rank": 6329
+  },
+  {
+    "id": "rollstuhl.noun",
+    "lemma": "Rollstuhl",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Rollstühle"
+    },
+    "rank": 6330
+  },
+  {
+    "id": "mischen.v",
+    "lemma": "mischen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6332
+  },
+  {
+    "id": "hauptstadt.noun",
+    "lemma": "Hauptstadt",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Hauptstädte"
+    },
+    "rank": 6333
+  },
+  {
+    "id": "umsehen.v",
+    "lemma": "umsehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6337
+  },
+  {
+    "id": "dosis.noun",
+    "lemma": "Dosis",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Dosen"
+    },
+    "rank": 6345
+  },
+  {
+    "id": "ernähren.v",
+    "lemma": "ernähren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6348
+  },
+  {
+    "id": "hacken.v",
+    "lemma": "hacken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6349
+  },
+  {
+    "id": "kammer.noun",
+    "lemma": "Kammer",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kammern"
+    },
+    "rank": 6350
+  },
+  {
+    "id": "bezaubernd.adj",
+    "lemma": "bezaubernd",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6353
+  },
+  {
+    "id": "wiederholt.adj",
+    "lemma": "wiederholt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6354
+  },
+  {
+    "id": "tattoo.noun",
+    "lemma": "Tattoo",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Tattoos"
+    },
+    "rank": 6356
+  },
+  {
+    "id": "finsternis.noun",
+    "lemma": "Finsternis",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Finsternisse"
+    },
+    "rank": 6360
+  },
+  {
+    "id": "gelehrt.adj",
+    "lemma": "gelehrt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6364
+  },
+  {
+    "id": "transporter.noun",
+    "lemma": "Transporter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Transporter"
+    },
+    "rank": 6375
+  },
+  {
+    "id": "moderne.noun",
+    "lemma": "Moderne",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6377
+  },
+  {
+    "id": "abzug.noun",
+    "lemma": "Abzug",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Abzüge"
+    },
+    "rank": 6381
+  },
+  {
+    "id": "becher.noun",
+    "lemma": "Becher",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Becher"
+    },
+    "rank": 6383
+  },
+  {
+    "id": "sicherstellen.v",
+    "lemma": "sicherstellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6384
+  },
+  {
+    "id": "anweisung.noun",
+    "lemma": "Anweisung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Anweisungen"
+    },
+    "rank": 6386
+  },
+  {
+    "id": "klettern.v",
+    "lemma": "klettern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6387
+  },
+  {
+    "id": "geste.noun",
+    "lemma": "Geste",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gesten"
+    },
+    "rank": 6389
+  },
+  {
+    "id": "privatleben.noun",
+    "lemma": "Privatleben",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 6391
+  },
+  {
+    "id": "zusammenarbeit.noun",
+    "lemma": "Zusammenarbeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zusammenarbeiten"
+    },
+    "rank": 6392
+  },
+  {
+    "id": "hinauf.adv",
+    "lemma": "hinauf",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6393
+  },
+  {
+    "id": "sicherheitsdienst.noun",
+    "lemma": "Sicherheitsdienst",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sicherheitsdienste"
+    },
+    "rank": 6396
+  },
+  {
+    "id": "kaugummi.noun",
+    "lemma": "Kaugummi",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kaugummis"
+    },
+    "rank": 6397
+  },
+  {
+    "id": "weltkrieg.noun",
+    "lemma": "Weltkrieg",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Weltkriege"
+    },
+    "rank": 6398
+  },
+  {
+    "id": "garantieren.v",
+    "lemma": "garantieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6402
+  },
+  {
+    "id": "kommunizieren.v",
+    "lemma": "kommunizieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6406
+  },
+  {
+    "id": "khan.noun",
+    "lemma": "Khan",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Khane"
+    },
+    "rank": 6413
+  },
+  {
+    "id": "standort.noun",
+    "lemma": "Standort",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Standorte"
+    },
+    "rank": 6416
+  },
+  {
+    "id": "leugnen.v",
+    "lemma": "leugnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6418
+  },
+  {
+    "id": "landung.noun",
+    "lemma": "Landung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Landungen"
+    },
+    "rank": 6420
+  },
+  {
+    "id": "begleitung.noun",
+    "lemma": "Begleitung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Begleitungen"
+    },
+    "rank": 6424
+  },
+  {
+    "id": "echo.noun",
+    "lemma": "Echo",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Echo / Echos"
+    },
+    "rank": 6427
+  },
+  {
+    "id": "herstellen.v",
+    "lemma": "herstellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6428
+  },
+  {
+    "id": "lokal.noun",
+    "lemma": "Lokal",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Lokale"
+    },
+    "rank": 6430
+  },
+  {
+    "id": "sklave.noun",
+    "lemma": "Sklave",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sklaven"
+    },
+    "rank": 6431
+  },
+  {
+    "id": "honig.noun",
+    "lemma": "Honig",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Honige"
+    },
+    "rank": 6432
+  },
+  {
+    "id": "verkehrt.adj",
+    "lemma": "verkehrt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6434
+  },
+  {
+    "id": "segeln.v",
+    "lemma": "segeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6436
+  },
+  {
+    "id": "verurteilen.v",
+    "lemma": "verurteilen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6443
+  },
+  {
+    "id": "februar.noun",
+    "lemma": "Februar",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Februare"
+    },
+    "rank": 6445
+  },
+  {
+    "id": "begegnung.noun",
+    "lemma": "Begegnung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Begegnungen"
+    },
+    "rank": 6449
+  },
+  {
+    "id": "feuerwehr.noun",
+    "lemma": "Feuerwehr",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Feuerwehren"
+    },
+    "rank": 6451
+  },
+  {
+    "id": "grauen.v",
+    "lemma": "grauen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6456
+  },
+  {
+    "id": "wärter.noun",
+    "lemma": "Wärter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wärter"
+    },
+    "rank": 6457
+  },
+  {
+    "id": "vertreter.noun",
+    "lemma": "Vertreter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vertreter"
+    },
+    "rank": 6459
+  },
+  {
+    "id": "heilig.adj",
+    "lemma": "heilig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6465
+  },
+  {
+    "id": "gewaltig.adj",
+    "lemma": "gewaltig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6470
+  },
+  {
+    "id": "knoten.v",
+    "lemma": "knoten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6471
+  },
+  {
+    "id": "klarstellen.v",
+    "lemma": "klarstellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6473
+  },
+  {
+    "id": "hinrichtung.noun",
+    "lemma": "Hinrichtung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Hinrichtungen"
+    },
+    "rank": 6475
+  },
+  {
+    "id": "überwinden.v",
+    "lemma": "überwinden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6476
+  },
+  {
+    "id": "ablegen.v",
+    "lemma": "ablegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6477
+  },
+  {
+    "id": "drohen.v",
+    "lemma": "drohen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6481
+  },
+  {
+    "id": "entgehen.v",
+    "lemma": "entgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6483
+  },
+  {
+    "id": "hausmeister.noun",
+    "lemma": "Hausmeister",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hausmeister"
+    },
+    "rank": 6485
+  },
+  {
+    "id": "helikopter.noun",
+    "lemma": "Helikopter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Helikopter"
+    },
+    "rank": 6486
+  },
+  {
+    "id": "check.noun",
+    "lemma": "Check",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Checks"
+    },
+    "rank": 6492
+  },
+  {
+    "id": "bogen.noun",
+    "lemma": "Bogen",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bögen"
+    },
+    "rank": 6494
+  },
+  {
+    "id": "duft.noun",
+    "lemma": "Duft",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Düfte"
+    },
+    "rank": 6495
+  },
+  {
+    "id": "schein.noun",
+    "lemma": "Schein",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Scheine"
+    },
+    "rank": 6499
+  },
+  {
+    "id": "kellnerin.noun",
+    "lemma": "Kellnerin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kellnerinnen"
+    },
+    "rank": 6501
+  },
+  {
+    "id": "vertraulich.adj",
+    "lemma": "vertraulich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6502
+  },
+  {
+    "id": "insgesamt.adv",
+    "lemma": "insgesamt",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6503
+  },
+  {
+    "id": "ächzen.v",
+    "lemma": "ächzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6504
+  },
+  {
+    "id": "platt.adj",
+    "lemma": "platt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6507
+  },
+  {
+    "id": "aufrecht.adj",
+    "lemma": "aufrecht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6508
+  },
+  {
+    "id": "mangel.noun",
+    "lemma": "Mangel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mangeln / Mängel"
+    },
+    "rank": 6512
+  },
+  {
+    "id": "hobby.noun",
+    "lemma": "Hobby",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Hobbys"
+    },
+    "rank": 6515
+  },
+  {
+    "id": "nachtisch.noun",
+    "lemma": "Nachtisch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Nachtische"
+    },
+    "rank": 6518
+  },
+  {
+    "id": "kollegin.noun",
+    "lemma": "Kollegin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kolleginnen"
+    },
+    "rank": 6519
+  },
+  {
+    "id": "reichtum.noun",
+    "lemma": "Reichtum",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Reichtümer"
+    },
+    "rank": 6524
+  },
+  {
+    "id": "überaus.adv",
+    "lemma": "überaus",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6525
+  },
+  {
+    "id": "beamen.v",
+    "lemma": "beamen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6527
+  },
+  {
+    "id": "haftbefehl.noun",
+    "lemma": "Haftbefehl",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Haftbefehle"
+    },
+    "rank": 6528
+  },
+  {
+    "id": "buchstäblich.adj",
+    "lemma": "buchstäblich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6530
+  },
+  {
+    "id": "erfinden.v",
+    "lemma": "erfinden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6535
+  },
+  {
+    "id": "ernte.noun",
+    "lemma": "Ernte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ernten"
+    },
+    "rank": 6536
+  },
+  {
+    "id": "kamin.noun",
+    "lemma": "Kamin",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kamine"
+    },
+    "rank": 6537
+  },
+  {
+    "id": "weste.noun",
+    "lemma": "Weste",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Westen"
+    },
+    "rank": 6539
+  },
+  {
+    "id": "kennzeichen.noun",
+    "lemma": "Kennzeichen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kennzeichen"
+    },
+    "rank": 6541
+  },
+  {
+    "id": "würdig.adj",
+    "lemma": "würdig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6550
+  },
+  {
+    "id": "gratulieren.v",
+    "lemma": "gratulieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6552
+  },
+  {
+    "id": "schwager.noun",
+    "lemma": "Schwager",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schwäger"
+    },
+    "rank": 6553
+  },
+  {
+    "id": "föderation.noun",
+    "lemma": "Föderation",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Föderationen"
+    },
+    "rank": 6556
+  },
+  {
+    "id": "dose.noun",
+    "lemma": "Dose",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Dosen"
+    },
+    "rank": 6557
+  },
+  {
+    "id": "wärme.noun",
+    "lemma": "Wärme",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6558
+  },
+  {
+    "id": "magazin.noun",
+    "lemma": "Magazin",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Magazine"
+    },
+    "rank": 6560
+  },
+  {
+    "id": "klemme.noun",
+    "lemma": "Klemme",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Klemmen"
+    },
+    "rank": 6561
+  },
+  {
+    "id": "verstoßen.v",
+    "lemma": "verstoßen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6565
+  },
+  {
+    "id": "kräftig.adj",
+    "lemma": "kräftig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6568
+  },
+  {
+    "id": "formel.noun",
+    "lemma": "Formel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Formeln"
+    },
+    "rank": 6573
+  },
+  {
+    "id": "hervor.adv",
+    "lemma": "hervor",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6575
+  },
+  {
+    "id": "wegwerfen.v",
+    "lemma": "wegwerfen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6577
+  },
+  {
+    "id": "spinne.noun",
+    "lemma": "Spinne",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Spinnen"
+    },
+    "rank": 6578
+  },
+  {
+    "id": "tumor.noun",
+    "lemma": "Tumor",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tumore / Tumoren"
+    },
+    "rank": 6579
+  },
+  {
+    "id": "bezahlung.noun",
+    "lemma": "Bezahlung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bezahlungen"
+    },
+    "rank": 6580
+  },
+  {
+    "id": "päckchen.noun",
+    "lemma": "Päckchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Päckchen"
+    },
+    "rank": 6581
+  },
+  {
+    "id": "grob.adj",
+    "lemma": "grob",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6582
+  },
+  {
+    "id": "nagel.noun",
+    "lemma": "Nagel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Nägel"
+    },
+    "rank": 6583
+  },
+  {
+    "id": "starren.v",
+    "lemma": "starren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6585
+  },
+  {
+    "id": "vertreiben.v",
+    "lemma": "vertreiben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6586
+  },
+  {
+    "id": "gitter.noun",
+    "lemma": "Gitter",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gitter"
+    },
+    "rank": 6593
+  },
+  {
+    "id": "erobern.v",
+    "lemma": "erobern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6595
+  },
+  {
+    "id": "gin.noun",
+    "lemma": "Gin",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 6596
+  },
+  {
+    "id": "spinnen.v",
+    "lemma": "spinnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6597
+  },
+  {
+    "id": "gestalt.noun",
+    "lemma": "Gestalt",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gestalten"
+    },
+    "rank": 6598
+  },
+  {
+    "id": "liter.noun",
+    "lemma": "Liter",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Liter"
+    },
+    "rank": 6599
+  },
+  {
+    "id": "illusion.noun",
+    "lemma": "Illusion",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Illusionen"
+    },
+    "rank": 6602
+  },
+  {
+    "id": "plaudern.v",
+    "lemma": "plaudern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6603
+  },
+  {
+    "id": "welle.noun",
+    "lemma": "Welle",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wellen"
+    },
+    "rank": 6605
+  },
+  {
+    "id": "haft.noun",
+    "lemma": "Haft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6607
+  },
+  {
+    "id": "spannung.noun",
+    "lemma": "Spannung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Spannungen"
+    },
+    "rank": 6609
+  },
+  {
+    "id": "bestimmung.noun",
+    "lemma": "Bestimmung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bestimmungen"
+    },
+    "rank": 6612
+  },
+  {
+    "id": "tresor.noun",
+    "lemma": "Tresor",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tresore"
+    },
+    "rank": 6613
+  },
+  {
+    "id": "fischer.noun",
+    "lemma": "Fischer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fischer"
+    },
+    "rank": 6616
+  },
+  {
+    "id": "lehre.noun",
+    "lemma": "Lehre",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Lehren"
+    },
+    "rank": 6618
+  },
+  {
+    "id": "schrott.noun",
+    "lemma": "Schrott",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schrotte"
+    },
+    "rank": 6621
+  },
+  {
+    "id": "vorhang.noun",
+    "lemma": "Vorhang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vorhänge"
+    },
+    "rank": 6626
+  },
+  {
+    "id": "mitspielen.v",
+    "lemma": "mitspielen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6627
+  },
+  {
+    "id": "aufgelöst.adj",
+    "lemma": "aufgelöst",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6630
+  },
+  {
+    "id": "lagerhaus.noun",
+    "lemma": "Lagerhaus",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Lagerhäuser"
+    },
+    "rank": 6637
+  },
+  {
+    "id": "raub.noun",
+    "lemma": "Raub",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Raube"
+    },
+    "rank": 6638
+  },
+  {
+    "id": "verdorben.adj",
+    "lemma": "verdorben",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6644
+  },
+  {
+    "id": "produktion.noun",
+    "lemma": "Produktion",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Produktionen"
+    },
+    "rank": 6645
+  },
+  {
+    "id": "schräg.adj",
+    "lemma": "schräg",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6650
+  },
+  {
+    "id": "bereden.v",
+    "lemma": "bereden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6656
+  },
+  {
+    "id": "einmischen.v",
+    "lemma": "einmischen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6658
+  },
+  {
+    "id": "futter.noun",
+    "lemma": "Futter",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Futter"
+    },
+    "rank": 6660
+  },
+  {
+    "id": "verknallt.adj",
+    "lemma": "verknallt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6661
+  },
+  {
+    "id": "beschuldigen.v",
+    "lemma": "beschuldigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6663
+  },
+  {
+    "id": "sexuell.adj",
+    "lemma": "sexuell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6667
+  },
+  {
+    "id": "kinderspiel.noun",
+    "lemma": "Kinderspiel",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kinderspiele"
+    },
+    "rank": 6668
+  },
+  {
+    "id": "dummheit.noun",
+    "lemma": "Dummheit",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Dummheiten"
+    },
+    "rank": 6671
+  },
+  {
+    "id": "karre.noun",
+    "lemma": "Karre",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Karren"
+    },
+    "rank": 6674
+  },
+  {
+    "id": "abziehen.v",
+    "lemma": "abziehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6675
+  },
+  {
+    "id": "bedarf.noun",
+    "lemma": "Bedarf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bedarfe"
+    },
+    "rank": 6676
+  },
+  {
+    "id": "inhalt.noun",
+    "lemma": "Inhalt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Inhalte"
+    },
+    "rank": 6679
+  },
+  {
+    "id": "dankbarkeit.noun",
+    "lemma": "Dankbarkeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6680
+  },
+  {
+    "id": "messe.noun",
+    "lemma": "Messe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Messen"
+    },
+    "rank": 6687
+  },
+  {
+    "id": "anwesen.noun",
+    "lemma": "Anwesen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Anwesen"
+    },
+    "rank": 6688
+  },
+  {
+    "id": "pommes.noun",
+    "lemma": "Pommes",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pommes"
+    },
+    "rank": 6692
+  },
+  {
+    "id": "anerkennung.noun",
+    "lemma": "Anerkennung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Anerkennungen"
+    },
+    "rank": 6696
+  },
+  {
+    "id": "galaxie.noun",
+    "lemma": "Galaxie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Galaxien"
+    },
+    "rank": 6698
+  },
+  {
+    "id": "vermutung.noun",
+    "lemma": "Vermutung",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 6699
+  },
+  {
+    "id": "überwachung.noun",
+    "lemma": "Überwachung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Überwachungen"
+    },
+    "rank": 6701
+  },
+  {
+    "id": "unabhängig.adj",
+    "lemma": "unabhängig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6702
+  },
+  {
+    "id": "fernhalten.v",
+    "lemma": "fernhalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6704
+  },
+  {
+    "id": "statue.noun",
+    "lemma": "Statue",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Statuen"
+    },
+    "rank": 6705
+  },
+  {
+    "id": "bestätigung.noun",
+    "lemma": "Bestätigung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bestätigungen"
+    },
+    "rank": 6706
+  },
+  {
+    "id": "finale.noun",
+    "lemma": "Finale",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Finale"
+    },
+    "rank": 6708
+  },
+  {
+    "id": "verzweiflung.noun",
+    "lemma": "Verzweiflung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Verzweiflungen"
+    },
+    "rank": 6709
+  },
+  {
+    "id": "deprimiert.adj",
+    "lemma": "deprimiert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6711
+  },
+  {
+    "id": "erteilen.v",
+    "lemma": "erteilen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6712
+  },
+  {
+    "id": "rahmen.noun",
+    "lemma": "Rahmen",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Rahmen"
+    },
+    "rank": 6714
+  },
+  {
+    "id": "jubeln.v",
+    "lemma": "jubeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6725
+  },
+  {
+    "id": "servieren.v",
+    "lemma": "servieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6729
+  },
+  {
+    "id": "weltweit.adj",
+    "lemma": "weltweit",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6730
+  },
+  {
+    "id": "fotografieren.v",
+    "lemma": "fotografieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6731
+  },
+  {
+    "id": "niederlage.noun",
+    "lemma": "Niederlage",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Niederlagen"
+    },
+    "rank": 6732
+  },
+  {
+    "id": "schwächen.v",
+    "lemma": "schwächen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6734
+  },
+  {
+    "id": "bemühen.v",
+    "lemma": "bemühen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6737
+  },
+  {
+    "id": "logik.noun",
+    "lemma": "Logik",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 6738
+  },
+  {
+    "id": "beschaffen.v",
+    "lemma": "beschaffen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6742
+  },
+  {
+    "id": "außergewöhnlich.adj",
+    "lemma": "außergewöhnlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6745
+  },
+  {
+    "id": "durchhalten.v",
+    "lemma": "durchhalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6748
+  },
+  {
+    "id": "kooperieren.v",
+    "lemma": "kooperieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6751
+  },
+  {
+    "id": "greif.noun",
+    "lemma": "Greif",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Greife / Greifen"
+    },
+    "rank": 6753
+  },
+  {
+    "id": "anfall.noun",
+    "lemma": "Anfall",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Anfälle"
+    },
+    "rank": 6757
+  },
+  {
+    "id": "mitbekommen.v",
+    "lemma": "mitbekommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6767
+  },
+  {
+    "id": "gate.noun",
+    "lemma": "Gate",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gaten / Gates"
+    },
+    "rank": 6768
+  },
+  {
+    "id": "ingenieur.noun",
+    "lemma": "Ingenieur",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ingenieure"
+    },
+    "rank": 6770
+  },
+  {
+    "id": "andenken.v",
+    "lemma": "andenken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6772
+  },
+  {
+    "id": "eintreten.v",
+    "lemma": "eintreten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6773
+  },
+  {
+    "id": "zustimmung.noun",
+    "lemma": "Zustimmung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zustimmungen"
+    },
+    "rank": 6775
+  },
+  {
+    "id": "besagt.adj",
+    "lemma": "besagt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6776
+  },
+  {
+    "id": "flamme.noun",
+    "lemma": "Flamme",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Flammen"
+    },
+    "rank": 6778
+  },
+  {
+    "id": "dokument.noun",
+    "lemma": "Dokument",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Dokumente"
+    },
+    "rank": 6780
+  },
+  {
+    "id": "auswendig.adj",
+    "lemma": "auswendig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6787
+  },
+  {
+    "id": "pfannkuchen.noun",
+    "lemma": "Pfannkuchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Pfannkuchen"
+    },
+    "rank": 6793
+  },
+  {
+    "id": "hase.noun",
+    "lemma": "Hase",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hasen"
+    },
+    "rank": 6794
+  },
+  {
+    "id": "summen.v",
+    "lemma": "summen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6801
+  },
+  {
+    "id": "blutung.noun",
+    "lemma": "Blutung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Blutungen"
+    },
+    "rank": 6802
+  },
+  {
+    "id": "hilflos.adj",
+    "lemma": "hilflos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6805
+  },
+  {
+    "id": "staatsanwaltschaft.noun",
+    "lemma": "Staatsanwaltschaft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Staatsanwaltschaften"
+    },
+    "rank": 6806
+  },
+  {
+    "id": "ehrlichkeit.noun",
+    "lemma": "Ehrlichkeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6807
+  },
+  {
+    "id": "messen.v",
+    "lemma": "messen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6808
+  },
+  {
+    "id": "stur.adj",
+    "lemma": "stur",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6810
+  },
+  {
+    "id": "weiterleben.v",
+    "lemma": "weiterleben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6812
+  },
+  {
+    "id": "aufspüren.v",
+    "lemma": "aufspüren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6813
+  },
+  {
+    "id": "keks.noun",
+    "lemma": "Keks",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Kekse"
+    },
+    "rank": 6814
+  },
+  {
+    "id": "speziell.adj",
+    "lemma": "speziell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6819
+  },
+  {
+    "id": "neugier.noun",
+    "lemma": "Neugier",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 6820
+  },
+  {
+    "id": "ausgefallen.adj",
+    "lemma": "ausgefallen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6822
+  },
+  {
+    "id": "entdeckung.noun",
+    "lemma": "Entdeckung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Entdeckungen"
+    },
+    "rank": 6827
+  },
+  {
+    "id": "betteln.v",
+    "lemma": "betteln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6829
+  },
+  {
+    "id": "blond.adj",
+    "lemma": "blond",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6830
+  },
+  {
+    "id": "herkunft.noun",
+    "lemma": "Herkunft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Herkünfte"
+    },
+    "rank": 6838
+  },
+  {
+    "id": "annahme.noun",
+    "lemma": "Annahme",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Annahmen"
+    },
+    "rank": 6839
+  },
+  {
+    "id": "gestank.noun",
+    "lemma": "Gestank",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 6841
+  },
+  {
+    "id": "truthahn.noun",
+    "lemma": "Truthahn",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Truthähne"
+    },
+    "rank": 6843
+  },
+  {
+    "id": "gefüllt.adj",
+    "lemma": "gefüllt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6844
+  },
+  {
+    "id": "bereithalten.v",
+    "lemma": "bereithalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6845
+  },
+  {
+    "id": "tagsüber.adv",
+    "lemma": "tagsüber",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6850
+  },
+  {
+    "id": "feucht.adj",
+    "lemma": "feucht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6851
+  },
+  {
+    "id": "jeans.noun",
+    "lemma": "Jeans",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Jeans"
+    },
+    "rank": 6852
+  },
+  {
+    "id": "befragung.noun",
+    "lemma": "Befragung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Befragungen"
+    },
+    "rank": 6853
+  },
+  {
+    "id": "depp.noun",
+    "lemma": "Depp",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Deppen"
+    },
+    "rank": 6858
+  },
+  {
+    "id": "ausschau.noun",
+    "lemma": "Ausschau",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6861
+  },
+  {
+    "id": "bellen.v",
+    "lemma": "bellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6863
+  },
+  {
+    "id": "manipulieren.v",
+    "lemma": "manipulieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6864
+  },
+  {
+    "id": "studie.noun",
+    "lemma": "Studie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Studien"
+    },
+    "rank": 6865
+  },
+  {
+    "id": "knurren.v",
+    "lemma": "knurren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6867
+  },
+  {
+    "id": "abwesenheit.noun",
+    "lemma": "Abwesenheit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Abwesenheiten"
+    },
+    "rank": 6869
+  },
+  {
+    "id": "bestellung.noun",
+    "lemma": "Bestellung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bestellungen"
+    },
+    "rank": 6873
+  },
+  {
+    "id": "sehnsucht.noun",
+    "lemma": "Sehnsucht",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sehnsüchte"
+    },
+    "rank": 6879
+  },
+  {
+    "id": "demokratie.noun",
+    "lemma": "Demokratie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 6881
+  },
+  {
+    "id": "aggressiv.adj",
+    "lemma": "aggressiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6892
+  },
+  {
+    "id": "ausleihen.v",
+    "lemma": "ausleihen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6893
+  },
+  {
+    "id": "schlucken.v",
+    "lemma": "schlucken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6895
+  },
+  {
+    "id": "wesentlich.adj",
+    "lemma": "wesentlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6896
+  },
+  {
+    "id": "satan.noun",
+    "lemma": "Satan",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Satane"
+    },
+    "rank": 6898
+  },
+  {
+    "id": "erben.v",
+    "lemma": "erben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6899
+  },
+  {
+    "id": "sirene.noun",
+    "lemma": "Sirene",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Sirenen"
+    },
+    "rank": 6905
+  },
+  {
+    "id": "ritual.noun",
+    "lemma": "Ritual",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Rituale"
+    },
+    "rank": 6907
+  },
+  {
+    "id": "pflanze.noun",
+    "lemma": "Pflanze",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pflanzen"
+    },
+    "rank": 6909
+  },
+  {
+    "id": "freundchen.noun",
+    "lemma": "Freundchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Freundchen"
+    },
+    "rank": 6916
+  },
+  {
+    "id": "verprügeln.v",
+    "lemma": "verprügeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6921
+  },
+  {
+    "id": "garderobe.noun",
+    "lemma": "Garderobe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Garderoben"
+    },
+    "rank": 6923
+  },
+  {
+    "id": "streifen.v",
+    "lemma": "streifen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6924
+  },
+  {
+    "id": "wirt.noun",
+    "lemma": "Wirt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wirte"
+    },
+    "rank": 6928
+  },
+  {
+    "id": "kasten.noun",
+    "lemma": "Kasten",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kasten / Kästen"
+    },
+    "rank": 6929
+  },
+  {
+    "id": "zeichnen.v",
+    "lemma": "zeichnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6930
+  },
+  {
+    "id": "scheitern.v",
+    "lemma": "scheitern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6932
+  },
+  {
+    "id": "salon.noun",
+    "lemma": "Salon",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Salons"
+    },
+    "rank": 6935
+  },
+  {
+    "id": "demnächst.adv",
+    "lemma": "demnächst",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 6937
+  },
+  {
+    "id": "auslösen.v",
+    "lemma": "auslösen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6940
+  },
+  {
+    "id": "durchsuchungsbefehl.noun",
+    "lemma": "Durchsuchungsbefehl",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Durchsuchungsbefehle"
+    },
+    "rank": 6944
+  },
+  {
+    "id": "allmählich.adj",
+    "lemma": "allmählich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6945
+  },
+  {
+    "id": "benommen.adj",
+    "lemma": "benommen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6946
+  },
+  {
+    "id": "vortrag.noun",
+    "lemma": "Vortrag",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vorträge"
+    },
+    "rank": 6949
+  },
+  {
+    "id": "erpressen.v",
+    "lemma": "erpressen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6954
+  },
+  {
+    "id": "ängstlich.adj",
+    "lemma": "ängstlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 6960
+  },
+  {
+    "id": "durchbruch.noun",
+    "lemma": "Durchbruch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Durchbrüche"
+    },
+    "rank": 6963
+  },
+  {
+    "id": "chor.noun",
+    "lemma": "Chor",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Chöre"
+    },
+    "rank": 6972
+  },
+  {
+    "id": "zuschlagen.v",
+    "lemma": "zuschlagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6973
+  },
+  {
+    "id": "kampagne.noun",
+    "lemma": "Kampagne",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kampagnen"
+    },
+    "rank": 6975
+  },
+  {
+    "id": "reinigen.v",
+    "lemma": "reinigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6979
+  },
+  {
+    "id": "quälen.v",
+    "lemma": "quälen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6982
+  },
+  {
+    "id": "berufung.noun",
+    "lemma": "Berufung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Berufungen"
+    },
+    "rank": 6983
+  },
+  {
+    "id": "knöchel.noun",
+    "lemma": "Knöchel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Knöchel"
+    },
+    "rank": 6985
+  },
+  {
+    "id": "zeitplan.noun",
+    "lemma": "Zeitplan",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Zeitpläne"
+    },
+    "rank": 6986
+  },
+  {
+    "id": "versuchung.noun",
+    "lemma": "Versuchung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Versuchungen"
+    },
+    "rank": 6991
+  },
+  {
+    "id": "beitrag.noun",
+    "lemma": "Beitrag",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Beiträge"
+    },
+    "rank": 6993
+  },
+  {
+    "id": "argument.noun",
+    "lemma": "Argument",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Argumente"
+    },
+    "rank": 6995
+  },
+  {
+    "id": "flüstern.v",
+    "lemma": "flüstern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 6997
+  },
+  {
+    "id": "meile.noun",
+    "lemma": "Meile",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Meilen"
+    },
+    "rank": 6999
+  },
+  {
+    "id": "hamburger.noun",
+    "lemma": "Hamburger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hamburger"
+    },
+    "rank": 7000
+  },
+  {
+    "id": "fähnrich.noun",
+    "lemma": "Fähnrich",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fähnriche"
+    },
+    "rank": 7003
+  },
+  {
+    "id": "türklingel.noun",
+    "lemma": "Türklingel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Türklingeln"
+    },
+    "rank": 7005
+  },
+  {
+    "id": "fell.noun",
+    "lemma": "Fell",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Felle"
+    },
+    "rank": 7009
+  },
+  {
+    "id": "sonnenschein.noun",
+    "lemma": "Sonnenschein",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 7010
+  },
+  {
+    "id": "bräutigam.noun",
+    "lemma": "Bräutigam",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bräutigame"
+    },
+    "rank": 7015
+  },
+  {
+    "id": "drohung.noun",
+    "lemma": "Drohung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Drohungen"
+    },
+    "rank": 7022
+  },
+  {
+    "id": "wende.noun",
+    "lemma": "Wende",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wenden"
+    },
+    "rank": 7024
+  },
+  {
+    "id": "einzigartig.adj",
+    "lemma": "einzigartig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7027
+  },
+  {
+    "id": "übertreiben.v",
+    "lemma": "übertreiben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7031
+  },
+  {
+    "id": "bischof.noun",
+    "lemma": "Bischof",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bischöfe"
+    },
+    "rank": 7033
+  },
+  {
+    "id": "ausstehen.v",
+    "lemma": "ausstehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7035
+  },
+  {
+    "id": "geschwister.noun",
+    "lemma": "Geschwister",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Geschwister"
+    },
+    "rank": 7036
+  },
+  {
+    "id": "zurücktreten.v",
+    "lemma": "zurücktreten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7038
+  },
+  {
+    "id": "axt.noun",
+    "lemma": "Axt",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Äxte"
+    },
+    "rank": 7041
+  },
+  {
+    "id": "händler.noun",
+    "lemma": "Händler",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Händler"
+    },
+    "rank": 7043
+  },
+  {
+    "id": "überdenken.v",
+    "lemma": "überdenken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7045
+  },
+  {
+    "id": "dampf.noun",
+    "lemma": "Dampf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Dämpfe"
+    },
+    "rank": 7052
+  },
+  {
+    "id": "loyal.adj",
+    "lemma": "loyal",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7054
+  },
+  {
+    "id": "wurzeln.v",
+    "lemma": "wurzeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7055
+  },
+  {
+    "id": "aufhängen.v",
+    "lemma": "aufhängen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7056
+  },
+  {
+    "id": "wurm.noun",
+    "lemma": "Wurm",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Würme / Würmer"
+    },
+    "rank": 7057
+  },
+  {
+    "id": "kerze.noun",
+    "lemma": "Kerze",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kerzen"
+    },
+    "rank": 7059
+  },
+  {
+    "id": "loslegen.v",
+    "lemma": "loslegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7061
+  },
+  {
+    "id": "besatzung.noun",
+    "lemma": "Besatzung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Besatzungen"
+    },
+    "rank": 7064
+  },
+  {
+    "id": "befürchten.v",
+    "lemma": "befürchten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7068
+  },
+  {
+    "id": "schmerzhaft.adj",
+    "lemma": "schmerzhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7070
+  },
+  {
+    "id": "zittern.v",
+    "lemma": "zittern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7073
+  },
+  {
+    "id": "standpunkt.noun",
+    "lemma": "Standpunkt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Standpunkte"
+    },
+    "rank": 7074
+  },
+  {
+    "id": "visier.noun",
+    "lemma": "Visier",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Visiere"
+    },
+    "rank": 7075
+  },
+  {
+    "id": "rang.noun",
+    "lemma": "Rang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ränge"
+    },
+    "rank": 7076
+  },
+  {
+    "id": "beutel.noun",
+    "lemma": "Beutel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Beutel"
+    },
+    "rank": 7084
+  },
+  {
+    "id": "drängen.v",
+    "lemma": "drängen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7085
+  },
+  {
+    "id": "klient.noun",
+    "lemma": "Klient",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Klienten"
+    },
+    "rank": 7087
+  },
+  {
+    "id": "veranda.noun",
+    "lemma": "Veranda",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Veranden"
+    },
+    "rank": 7089
+  },
+  {
+    "id": "strahlung.noun",
+    "lemma": "Strahlung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Strahlungen"
+    },
+    "rank": 7092
+  },
+  {
+    "id": "unendlich.adj",
+    "lemma": "unendlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7094
+  },
+  {
+    "id": "schiss.noun",
+    "lemma": "Schiss",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schisse"
+    },
+    "rank": 7099
+  },
+  {
+    "id": "schwangerschaft.noun",
+    "lemma": "Schwangerschaft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schwangerschaften"
+    },
+    "rank": 7101
+  },
+  {
+    "id": "nonne.noun",
+    "lemma": "Nonne",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nonnen"
+    },
+    "rank": 7106
+  },
+  {
+    "id": "feuerwerk.noun",
+    "lemma": "Feuerwerk",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Feuerwerke"
+    },
+    "rank": 7111
+  },
+  {
+    "id": "abwechslung.noun",
+    "lemma": "Abwechslung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Abwechslungen"
+    },
+    "rank": 7115
+  },
+  {
+    "id": "gelegentlich.adj",
+    "lemma": "gelegentlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7119
+  },
+  {
+    "id": "braten.v",
+    "lemma": "braten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7121
+  },
+  {
+    "id": "angelegt.adj",
+    "lemma": "angelegt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7122
+  },
+  {
+    "id": "herzschlag.noun",
+    "lemma": "Herzschlag",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 7127
+  },
+  {
+    "id": "glücklicherweise.adj",
+    "lemma": "glücklicherweise",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7128
+  },
+  {
+    "id": "heilung.noun",
+    "lemma": "Heilung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Heilungen"
+    },
+    "rank": 7129
+  },
+  {
+    "id": "profit.noun",
+    "lemma": "Profit",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Profite"
+    },
+    "rank": 7132
+  },
+  {
+    "id": "brüllen.v",
+    "lemma": "brüllen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7133
+  },
+  {
+    "id": "verschieden.adj",
+    "lemma": "verschieden",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7134
+  },
+  {
+    "id": "stadtrat.noun",
+    "lemma": "Stadtrat",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Stadträte"
+    },
+    "rank": 7138
+  },
+  {
+    "id": "pressekonferenz.noun",
+    "lemma": "Pressekonferenz",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pressekonferenzen"
+    },
+    "rank": 7139
+  },
+  {
+    "id": "regie.noun",
+    "lemma": "Regie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Regien"
+    },
+    "rank": 7145
+  },
+  {
+    "id": "allergisch.adj",
+    "lemma": "allergisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7149
+  },
+  {
+    "id": "schweizer.noun",
+    "lemma": "Schweizer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schweizer"
+    },
+    "rank": 7150
+  },
+  {
+    "id": "gasse.noun",
+    "lemma": "Gasse",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gassen"
+    },
+    "rank": 7152
+  },
+  {
+    "id": "gefecht.noun",
+    "lemma": "Gefecht",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gefechte"
+    },
+    "rank": 7160
+  },
+  {
+    "id": "pension.noun",
+    "lemma": "Pension",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pensionen"
+    },
+    "rank": 7163
+  },
+  {
+    "id": "strich.noun",
+    "lemma": "Strich",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Striche"
+    },
+    "rank": 7164
+  },
+  {
+    "id": "lippenstift.noun",
+    "lemma": "Lippenstift",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Lippenstifte"
+    },
+    "rank": 7165
+  },
+  {
+    "id": "stab.noun",
+    "lemma": "Stab",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Stäbe"
+    },
+    "rank": 7166
+  },
+  {
+    "id": "maler.noun",
+    "lemma": "Maler",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Maler"
+    },
+    "rank": 7169
+  },
+  {
+    "id": "boxer.noun",
+    "lemma": "Boxer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Boxer"
+    },
+    "rank": 7171
+  },
+  {
+    "id": "ausstellung.noun",
+    "lemma": "Ausstellung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ausstellungen"
+    },
+    "rank": 7173
+  },
+  {
+    "id": "tragisch.adj",
+    "lemma": "tragisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7174
+  },
+  {
+    "id": "rasch.adj",
+    "lemma": "rasch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7175
+  },
+  {
+    "id": "polizistin.noun",
+    "lemma": "Polizistin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Polizistinnen"
+    },
+    "rank": 7177
+  },
+  {
+    "id": "aufheben.v",
+    "lemma": "aufheben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7182
+  },
+  {
+    "id": "fleißig.adj",
+    "lemma": "fleißig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7184
+  },
+  {
+    "id": "freizeit.noun",
+    "lemma": "Freizeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Freizeiten"
+    },
+    "rank": 7185
+  },
+  {
+    "id": "elegant.adj",
+    "lemma": "elegant",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7186
+  },
+  {
+    "id": "dolch.noun",
+    "lemma": "Dolch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Dolche"
+    },
+    "rank": 7187
+  },
+  {
+    "id": "eindringen.v",
+    "lemma": "eindringen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7189
+  },
+  {
+    "id": "auszeit.noun",
+    "lemma": "Auszeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Auszeiten"
+    },
+    "rank": 7190
+  },
+  {
+    "id": "vergeuden.v",
+    "lemma": "vergeuden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7194
+  },
+  {
+    "id": "blass.adj",
+    "lemma": "blass",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7196
+  },
+  {
+    "id": "konzept.noun",
+    "lemma": "Konzept",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Konzepte"
+    },
+    "rank": 7197
+  },
+  {
+    "id": "keineswegs.adv",
+    "lemma": "keineswegs",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 7199
+  },
+  {
+    "id": "faden.noun",
+    "lemma": "Faden",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fäden"
+    },
+    "rank": 7200
+  },
+  {
+    "id": "blase.noun",
+    "lemma": "Blase",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Blasen"
+    },
+    "rank": 7204
+  },
+  {
+    "id": "treffpunkt.noun",
+    "lemma": "Treffpunkt",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Treffpunkte"
+    },
+    "rank": 7205
+  },
+  {
+    "id": "schrift.noun",
+    "lemma": "Schrift",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schriften"
+    },
+    "rank": 7206
+  },
+  {
+    "id": "mathe.noun",
+    "lemma": "Mathe",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 7207
+  },
+  {
+    "id": "körperlich.adj",
+    "lemma": "körperlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7211
+  },
+  {
+    "id": "konzentration.noun",
+    "lemma": "Konzentration",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Konzentrationen"
+    },
+    "rank": 7212
+  },
+  {
+    "id": "draht.noun",
+    "lemma": "Draht",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Drähte"
+    },
+    "rank": 7214
+  },
+  {
+    "id": "reinigung.noun",
+    "lemma": "Reinigung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Reinigungen"
+    },
+    "rank": 7221
+  },
+  {
+    "id": "ersticken.v",
+    "lemma": "ersticken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7232
+  },
+  {
+    "id": "farmer.noun",
+    "lemma": "Farmer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Farmer"
+    },
+    "rank": 7233
+  },
+  {
+    "id": "batterie.noun",
+    "lemma": "Batterie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Batterien"
+    },
+    "rank": 7234
+  },
+  {
+    "id": "obst.noun",
+    "lemma": "Obst",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 7235
+  },
+  {
+    "id": "badewanne.noun",
+    "lemma": "Badewanne",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Badewannen"
+    },
+    "rank": 7236
+  },
+  {
+    "id": "droge.noun",
+    "lemma": "Droge",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Drogen"
+    },
+    "rank": 7238
+  }
+]

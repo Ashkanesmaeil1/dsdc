@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.11 1,000-word batch
+
+The 1,000 learner definitions and 1,000 example sentences (editorial/v0911/batch01.psv through batch10.psv) and 94 selected grammar patches were independently written for DSDC and are labeled unreviewed first-pass drafts. The existing FrequencyWords dataset informed priority, with the previous attribution and CC BY-SA 4.0 terms retained. The packed source table reconstructs and preserves exact prior record provenance. No third-party definitions, examples or audio were imported.
+
 ## v0.9.10 accelerated first-definition pilot
 
 The 500 learner meanings and 500 examples in editorial/v0910/initial.psv and selected updates in editorial/v0910/grammar.json were independently authored for DSDC and are unreviewed initial drafts. The existing FrequencyWords list informed the queue selection. Earlier source data, attribution, licenses and review status are preserved in the packed source table, referenced losslessly by each entry. All content is reconstructed locally. The queue and report retain the frequency-derived prioritization and applicable CC BY-SA 4.0 attribution under the earlier source terms. No imported third-party definitions, examples or audio were added.

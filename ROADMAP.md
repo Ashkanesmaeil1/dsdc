@@ -2,20 +2,20 @@
 
 **Editorial phase active.** Acquisition reached 20,000 searchable spellings in v0.9.7. Feature expansion remains paused. The current priority is useful German definitions for the existing vocabulary.
 
-## 1. Verified status (v0.9.10)
+## 1. Verified status (v0.9.11)
 
-| Metric | v0.9.9 | v0.9.10 |
+| Metric | v0.9.10 | v0.9.11 |
 |---|---:|---:|
 | Unique NFC headwords | 20,000 | 20,000 |
 | Lexical records | 20,278 | 20,278 |
-| Headwords with at least one definition | 2,387 | 2,887 |
-| Headword-only drafts | 17,613 | 17,113 |
-| Senses | 7,756 | 8,256 |
+| Headwords with at least one definition | 2,887 | 3,887 |
+| Headword-only drafts | 17,113 | 16,113 |
+| Senses | 8,256 | 9,256 |
 | Senses lacking examples | 5,769 | 5,769 |
-| Examples including phrases | 5,059 | 5,559 |
+| Examples including phrases | 5,559 | 6,559 |
 | Human / active bundled synthetic recordings | 144 / 1,890 | unchanged |
 
-The accelerated pilot defines 500 additional spellings with one independently authored learner meaning and one illustrative sentence each. These first-pass drafts need further senses, at least two additional example sentences for the typical sense, fuller grammar, collocations and independent language review. All 500 are searchable and their original IDs and source metadata remain intact. Next target: 1,000 initial definitions, scaled toward 2,000 only after quality and size checks. The workload estimates at these sizes are conditional (18 or 9 remaining batches), not a guarantee of production throughput.
+The accelerated batch defines 1,000 additional spellings with one independently authored learner meaning and one illustrative sentence each. 94 selected grammar patches include plural-only nouns and a number of homonym-related article/plural corrections. All 1,000 are searchable and earlier records and source metadata remain intact. 19.435% of the headwords have at least one meaning. First-pass drafts still need further senses, fuller grammar, more examples, collocations and independent language review. Next target: 2,000 initial definitions subject to content quality and the payload budget. At that capacity, 9 batches would cover the remaining 16,113, excluding later enrichment.
 
 ## 2. Acquisition milestones
 
@@ -34,7 +34,7 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
 - Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The meaning phase began with 17,833 drafts. Review questionable lemmas and grammar during editing.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- The packed dictionary now separates searchable record data and article content. Deduplicated provenance retains exact original metadata. Both packs load in parallel, are cached on installation, and are reassembled locally. Initial payload is 1,378,837 bytes (previously 1,620,329). The 1.65 MB budget remains; measure real-device startup before changing loading behavior.
+- The packed dictionary now separates searchable record data and article content. Deduplicated provenance retains exact original metadata. Both packs load in parallel, are cached on installation, and are reassembled locally. Initial payload is 1,434,587 bytes (previously 1,378,837), leaving 215,413 bytes under the 1.65 MB test budget. The 1.65 MB budget remains; measure real-device startup before changing loading behavior.
 
 ## 4. Editorial phase (accelerated, in progress)
 
@@ -78,3 +78,5 @@ Report headword count, fully defined headword count, headword-only draft count, 
 - v0.9.9 — 120 more defined headwords, 213 senses, 639 examples, two homonym splits. Search tests cover all spellings and 164 indexed forms in this batch.
 
 - v0.9.10 — 500 first-pass meanings and 500 examples, 44 selected grammar patches, reusable bulk pipeline and split compressed dictionary. All 20,000 unique spellings retained.
+
+- v0.9.11 — 1,000 initial meanings and examples, 94 selected grammar patches, complete predecessor integrity, all 20,000 spellings and 442 indexed forms in the new batch tested.

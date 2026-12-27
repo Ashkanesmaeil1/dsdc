@@ -115,8 +115,10 @@ def grammar_patch(entry, patch):
     grammar = entry['grammar']
     if 'article' in patch:
         grammar['article'] = patch['article']
-        if entry['lemma'] != 'Ferien':
+        if not patch.get('pluralOnly') and entry['lemma'] != 'Ferien':
             grammar['gender'] = {'der':'masculine','die':'feminine','das':'neuter'}[patch['article']]
+    if patch.get('pluralOnly'):
+        grammar.pop('gender',None)
     if 'plural' in patch:
         grammar['plural'] = patch['plural']
         entry['forms'] = [form for form in entry['forms'] if form['tag'] != 'plural']
@@ -165,11 +167,14 @@ def apply(entries, queue, inputs, patches, release):
     if set(texts)!=set(words) or not set(patches)<=set(words):
         raise ValueError('missing/unexpected material: '+str(set(words)^set(texts)))
     for word,patch in patches.items():
-        if not isinstance(patch,dict) or not set(patch)<={'article','plural','genitive','note'}:
+        if not isinstance(patch,dict) or not set(patch)<={'article','plural','genitive','note','pluralOnly'}:
             raise ValueError('unknown grammar patch: '+word)
         if 'article' in patch and patch['article'] not in ('die','der','das'):
             raise ValueError('invalid article: '+word)
+        if 'pluralOnly' in patch and (patch['pluralOnly'] is not True or patch.get('article')!='die' or not patch.get('plural')):
+            raise ValueError('invalid plural-only noun: '+word)
         for key,value in patch.items():
+            if key=='pluralOnly': continue
             if key!='plural' or value is not None:
                 if not isinstance(value,str) or not value.strip():
                     raise ValueError('empty grammar patch: '+word)
