@@ -1,19 +1,19 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.9.5/search.mjs';
-const base=new URL('../assets/0.9.5/',import.meta.url);
+import {createSearch} from '../assets/0.9.6/search.mjs';
+const base=new URL('../assets/0.9.6/',import.meta.url);
 const bytes=fs.readFileSync(new URL('dictionary.json.gz',base));
 let start=performance.now();const entries=JSON.parse(zlib.gunzipSync(bytes));const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;
-const report=JSON.parse(fs.readFileSync(new URL('../data-reports/v095_headwords.json',import.meta.url),'utf8'));
+const report=JSON.parse(fs.readFileSync(new URL('../data-reports/v096_headwords.json',import.meta.url),'utf8'));
 const ids=new Set(report.entries.map(x=>x.id)), times=[];
 for(const e of entries.filter(x=>ids.has(x.id))){
  const t=performance.now(), results=lookup(e.lemma);
  assert(results.some(r=>r.entry.id===e.id),'missing '+e.lemma);
  times.push(performance.now()-t);
 }
-assert.equal(times.length,5000);assert.equal(lookup('').total,10000);
+assert.equal(times.length,5000);assert.equal(lookup('').total,15000);
 assert.equal(lookup('freiwillig')[0].entry.pos,'adjective');
 assert.equal(lookup('Monate').some(r=>r.entry.id==='monat.noun'),true);
 times.sort((a,b)=>a-b);

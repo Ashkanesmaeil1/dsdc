@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.5/',import.meta.url);
+const root=new URL('../assets/0.9.6/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -30,10 +30,10 @@ class UtteranceStub{constructor(word){this.text=word}}
 const synth={getVoices:()=>[{lang:'en-US',name:'English'},{lang:'de-DE',name:'Microsoft Katja',voiceURI:'katja',localService:true},{lang:'de-DE',name:'Microsoft Stefan',voiceURI:'stefan',localService:true}],cancel:()=>{canceled++},speak:u=>spoken.push(u)};
 const context={URL,Response,Blob,TextDecoder,DecompressionStream,fetch:mockFetch,document:{getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>nodes.results.querySelectorAll(s)},window:{matchMedia:()=>({matches:false}),scrollTo(){},Audio:AudioStub,SpeechSynthesisUtterance:UtteranceStub,speechSynthesis:synth},console:{error:e=>logs.push(String(e))}};
 vm.runInNewContext(script,context);await context.ready;assert.equal(requests.length,2);
-assert.equal(nodes.count.textContent,'10000 Treffer · 50 angezeigt');
+assert.equal(nodes.count.textContent,'15000 Treffer · 50 angezeigt');
 const input=(q,mode='normal')=>{nodes.query.value=q;nodes.mode.value=mode;nodes.query.handlers.input()};
 const title=()=>nodes.entry.querySelector('.headword')?.textContent;
-assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'10000 Treffer · 100 angezeigt');
+assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'15000 Treffer · 100 angezeigt');
 input('haus');assert.equal(title(),'Haus');assert(nodes.count.textContent.includes('Treffer'));assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert.equal(nodes.entry.querySelectorAll('.sense').length,10);assert.equal(nodes.entry.querySelectorAll('.phrase-item').length,7);assert(nodes.entry.querySelector('.declension'));assert(nodes.entry.querySelector('.collocations'));
 const compound=nodes.entry.querySelector('.compound-list').querySelector('.ref');compound.click();assert.equal(title(),'Haus·dach');
 input('zu Hause');assert.equal(title(),'Haus');
@@ -45,7 +45,7 @@ nodes.entry.querySelector('.ref').click();assert.equal(title(),'lau·fen');
 input('gescheft','similar');assert.equal(nodes.results.querySelector('.result').querySelector('.result-name').textContent,'Geschäft');
 input('*schaft','wildcard');assert(nodes.results.querySelectorAll('.result-name').some(x=>x.textContent==='Freundschaft'));
 input('unknownzz');assert.equal(nodes.count.textContent,'0 Treffer');assert(nodes.entry.textContent.includes('Keine Treffer'));
-nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'10000 Treffer · 50 angezeigt');
+nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'15000 Treffer · 50 angezeigt');
 input('Haus');nodes.results.querySelector('.result').click();assert.equal(nodes.layout.dataset.detailOpen,'true');nodes.entry.querySelector('.back').click();assert.equal(nodes.layout.dataset.detailOpen,'false');
 
 input('Bank');assert.equal(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='Bank').length,1);assert.equal(nodes.entry.querySelectorAll('.entry-block').length,3);
@@ -430,7 +430,7 @@ const afterAlt=recorded.length;await original.onerror();assert.equal(recorded.le
 assert(requests.some(u=>u.includes('assets/0.7.0/audio-new-070.json.gz')));
 assert(requests.some(u=>u.includes('assets/0.7.0/audio-compat-')));
 assert.deepEqual(logs,[]);
-console.log('PASS web module (compressed assets), 10276 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
+console.log('PASS web module (compressed assets), 15276 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');
 
 // Second isolated runtime: simulate a browser that cannot play Ogg.
@@ -589,3 +589,11 @@ input('Postkarte');assert.equal(title(),'Postkarte');assert.equal(nodes.entry.qu
 input('Postkarten');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='postkarte.noun'));
 input('behindern');assert.equal(title(),'behindern');assert(nodes.entry.textContent.includes('Verb'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'behindern');
 console.log('PASS v0.9.5 adjective, noun and verb display, plural search, draft labels, device TTS');
+
+input('Glück');assert.equal(title(),'Glück');assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert(nodes.entry.textContent.includes('OdeNet'));assert(nodes.entry.textContent.includes('German-GSD'));assert(nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
+input('Leute');assert.equal(title(),'Leute');assert(nodes.entry.textContent.includes('die Leute'));
+input('Verfügung');assert.equal(title(),'Verfügung');assert(nodes.entry.textContent.includes('Verfügungen'));
+input('Verfügungen');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='verfügung.noun'));
+input('stets');assert.equal(title(),'stets');assert(nodes.entry.textContent.includes('Adverb'));assert(nodes.entry.textContent.includes('Quellenimport'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'stets');
+input('begrüßen');assert.equal(title(),'begrüßen');assert(nodes.entry.textContent.includes('Verb'));
+console.log('PASS v0.9.6 multisource nouns, plural-only entries, adverbs, verbs, provenance and device TTS');

@@ -1,7 +1,15 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.5**. Independent German-language learner's dictionary.
+Current release: **v0.9.6**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.6 – 15,000 searchable headwords
+
+- 15,000 unique NFC headwords (15,276 lexical records): +5,000 explicitly incomplete headword drafts (3,314 nouns, 931 adjectives, 613 verbs, 142 adverbs), with the prior 10,000 headwords and all existing meanings, examples, audio and IDs unchanged. 12,833 headword-only drafts; 2,167 headwords have prior definitions.
+- New acquisition pipeline cross-checks compatible lemma/POS evidence in at least two datasets per new headword: UniMorph, OdeNet 1.3 and Universal Dependencies German-GSD. FrequencyWords supplies approximate rank where available; otherwise at least two GSD attestations. Source counts overlap (3,392 UniMorph, 4,703 OdeNet, 3,322 GSD); 2,337 new nouns have supported articles and 2,033 have supported plural forms. Missing grammar is not guessed. The source annotations are not linguistically certified; the words remain draft entries.
+- Provenance, pinned source revisions and CC BY-SA licenses: DATA-LICENSE.md; reproducible importer scripts/build_multisource_headwords.py; selection data-reports/v096_headwords.json. No source meanings/example sentences or bundled audio added.
+- Data invariants, all individual 5,000 headword queries, DOM, audio, study, offline cache migration passed. Initial payload 1,397,495 bytes (temporary 1.50 MB ceiling). Host Node sample: parse ~178 ms, indexing ~194 ms, exact p95 ~0.011 ms, prefix p95 ~4.15 ms, fuzzy p95 ~91.75 ms (10 queries), wildcard p95 ~5.94 ms. Real-device timing and linguistic review pending. 
+- Next milestone: 20,000. Current multi-source candidate pool 5,514 before selection; only approximately 514 remain before further collision checks. Extend the licensed candidate input with additional corpora/dictionaries; do not pad the target with repeated forms.
 
 ## v0.9.5 – 10,000 searchable headwords
 
