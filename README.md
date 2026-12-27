@@ -1,7 +1,15 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.8**. Independent German-language learner's dictionary.
+Current release: **v0.9.9**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.9 – Second German meaning batch
+
+120 previously empty headwords now have 213 German meanings, 639 unique examples and 639 collocation slots. These 74 nouns, 31 verbs, 12 adjectives and 3 adverbs bring coverage to 2,387 of 20,000 spellings. The remaining 17,613 headword drafts and 5,769 older senses without examples are separate queues. The new content awaits human review.
+
+Searching for Schilde and Schilder opens the matching article for der Schild or das Schild. Schock also has two records. All earlier IDs remain available. The 122 entries in the [report](data-reports/v099_meanings.json) include both added records. In the [editorial input](editorial/v099/meanings.psv), #2 identifies the second record for a spelling. Rebuild with `python scripts/build_meanings_v099.py` and the retained v0.9.8 assets.
+
+Data checks, 20,000 exact searches, 164 indexed forms, simulated offline upgrades, previous favorites, flashcards, DOM and audio regressions passed. Initial payload totals 1,620,329 bytes. Local Node measurements for the 95th percentile were about 0.023 ms for 5,000 exact queries and 99 ms for ten fuzzy queries. Device testing, fuller morphology and IPA remain pending.
 
 ## v0.9.8 – First German meaning batch
 

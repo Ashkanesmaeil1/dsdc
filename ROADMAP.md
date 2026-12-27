@@ -2,20 +2,20 @@
 
 **Editorial phase active.** Acquisition reached 20,000 searchable spellings in v0.9.7. Feature expansion remains paused. The current priority is useful German definitions for the existing vocabulary.
 
-## 1. Verified status (v0.9.8)
+## 1. Verified status (v0.9.9)
 
-| Metric | v0.9.7 | v0.9.8 |
+| Metric | v0.9.8 | v0.9.9 |
 |---|---:|---:|
 | Unique NFC headwords | 20,000 | 20,000 |
-| Lexical records | 20,276 | 20,276 |
-| Headwords with at least one definition | 2,167 | 2,267 |
-| Headword-only drafts | 17,833 | 17,733 |
-| Senses | 7,383 | 7,543 |
+| Lexical records | 20,276 | 20,278 |
+| Headwords with at least one definition | 2,267 | 2,387 |
+| Headword-only drafts | 17,733 | 17,613 |
+| Senses | 7,543 | 7,756 |
 | Senses lacking examples | 5,769 | 5,769 |
-| Examples including phrases | 3,940 | 4,420 |
+| Examples including phrases | 4,420 | 5,059 |
 | Human / active bundled synthetic recordings | 144 / 1,890 | unchanged |
 
-The first 100 ranked drafts now have 160 original German meanings. Each new sense has three examples and three collocations. Definitions are editorial drafts awaiting independent language review. Continue in order of frequency and practical usefulness, keeping the example backlog separate. Drafts become eligible for spaced reviews when their first meaning is added.
+The second batch covers 120 previously undefined spellings. The two extra records separate different articles and plurals for Schild and Schock. All 213 new senses have three examples and three collocations each. Independent German review remains pending. Continue prioritizing useful, frequent headwords and track missing examples separately. Newly defined favorites become eligible for study.
 
 ## 2. Acquisition milestones
 
@@ -34,7 +34,7 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
 - Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The meaning phase began with 17,833 drafts. Review questionable lemmas and grammar during editing.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- Initial payload is 1,588,786 bytes. The temporary test ceiling increased from 1.50 to 1.65 MB. Check device startup and fuzzy latency before substantial content growth.
+- Initial payload is 1,620,329 bytes, with 29,671 bytes left to the 1.65 MB test threshold. Check compression and loading strategy before another batch of similar size. Check device startup and fuzzy latency before substantial content growth.
 
 ## 4. Editorial phase (in progress)
 
@@ -73,3 +73,5 @@ Report headword count, fully defined headword count, headword-only draft count, 
 - v0.9.7 — acquisition milestone reached with 3,188 new nouns, 875 verbs, 924 adjectives and 13 adverbs. All 20,000 exact spellings tested.
 
 - v0.9.8 — 100 newly defined headwords, 160 senses, 480 new examples. All 20,000 spellings and existing review IDs retained.
+
+- v0.9.9 — 120 more defined headwords, 213 senses, 639 examples, two homonym splits. Search tests cover all spellings and 164 indexed forms in this batch.

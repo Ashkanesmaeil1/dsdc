@@ -1,8 +1,8 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.9.8/search.mjs';
-const base=new URL('../assets/0.9.8/',import.meta.url);
+import {createSearch} from '../assets/0.9.9/search.mjs';
+const base=new URL('../assets/0.9.9/',import.meta.url);
 const bytes=fs.readFileSync(new URL('dictionary.json.gz',base));
 let start=performance.now();const entries=JSON.parse(zlib.gunzipSync(bytes));const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;
@@ -26,3 +26,13 @@ const spellings=new Set(entries.map(e=>e.lemma.normalize('NFC')));
 assert.equal(spellings.size,20000);
 for(const word of spellings) assert.equal(lookup(word)[0]?.entry.lemma.normalize('NFC'),word,word);
 console.log('PASS all 20,000 exact spellings rank first');
+const meaningBatch=JSON.parse(fs.readFileSync(new URL('../data-reports/v099_meanings.json',import.meta.url),'utf8'));
+const editedIds=new Set(meaningBatch.entries.map(x=>x.id));
+let checkedForms=0;
+for(const entry of entries.filter(e=>editedIds.has(e.id))){
+ for(const {text} of entry.forms){
+  assert(lookup(text,{grouped:false}).some(r=>r.entry.id===entry.id),entry.id+' missing form '+text);
+  checkedForms++;
+ }
+}
+console.log('PASS indexed forms in meaning batch',checkedForms);

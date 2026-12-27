@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.9 German definitions
+
+The definitions, examples, collocations, notes and selected grammatical updates in editorial/v099/meanings.psv and scripts/build_meanings_v099.py were written for DSDC. They are marked as original drafts awaiting independent review. The existing FrequencyWords list informed prioritization. The underlying data and license metadata are preserved, including for the two additional homonym records. No third-party definitions, examples or recordings were imported. See data-reports/v099_meanings.json for the affected records.
+
 ## v0.9.8 German definitions
 
 The 100 selected headword drafts retain all previous source and license metadata. The new German definitions, patterns, examples, selected grammar corrections and usage notes were independently written for DSDC. They are recorded as original drafts pending human review. The existing FrequencyWords list guided editorial priority. See editorial/v098/meanings.psv and data-reports/v098_meanings.json. No third-party definition, example or recording was imported in this batch.

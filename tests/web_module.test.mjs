@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.8/',import.meta.url);
+const root=new URL('../assets/0.9.9/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -430,7 +430,7 @@ const afterAlt=recorded.length;await original.onerror();assert.equal(recorded.le
 assert(requests.some(u=>u.includes('assets/0.7.0/audio-new-070.json.gz')));
 assert(requests.some(u=>u.includes('assets/0.7.0/audio-compat-')));
 assert.deepEqual(logs,[]);
-console.log('PASS web module (compressed assets), 20276 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
+console.log('PASS web module (compressed assets), 20278 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');
 
 // Second isolated runtime: simulate a browser that cannot play Ogg.
@@ -613,3 +613,24 @@ assert.equal(upgraded.entry.querySelector('.flashcard-word').textContent,'das Gl
 upgraded.entry.querySelector('.learn-primary').click();
 assert(upgraded.entry.textContent.includes('Ein günstiger Zufall'));assert(upgraded.entry.textContent.includes('Ein tiefes Gefühl'));
 console.log('PASS v0.9.8 original definitions, grammar, inflections and previously saved draft becoming reviewable');
+
+for (const [form,id,article] of [['Schilder','schild.noun_2','das'],['Schilde','schild.noun','der'],['Schocks','schock.noun','der'],['Schocke','schock.noun_2','das']]){
+ input(form);
+ const first=nodes.entry.querySelector('.entry-block');
+ assert.equal(first.dataset.entryId,id,form);
+ assert.equal(first.querySelector('.article-word').textContent,article);
+ assert.equal(nodes.entry.querySelectorAll('.homonym-tab').length,2);
+}
+for(const [form,word] of [['nachgesehen','nachsehen'],['rausgefunden','rausfinden'],['reingegangen','reingehen'],['überfiel','überfallen'],['wandte','wenden'],['gewendet','wenden']]){
+ input(form);assert.equal(title(),word,form);
+}
+input('Aufnahme');assert.equal(nodes.entry.querySelectorAll('.sense').length,5);assert.equal(nodes.entry.querySelectorAll('.example').length,15);
+input('Bauer');assert(nodes.entry.querySelector('.declension').textContent.includes('dem Bauern'));
+records.set('dsdc-study-v1',JSON.stringify({favorites:['bestehen.v','postkarte.noun'],history:['bestehen.v'],reviews:{}}));
+const batch2=await setupStudy();
+assert.equal(batch2['study-favorites'].textContent,'Favoriten (2)');
+batch2['study-learn'].click();assert.equal(batch2['study-learn'].textContent,'Lernen (1)');
+batch2.results.querySelector('.learn-primary').click();
+batch2.entry.querySelector('.learn-primary').click();
+assert(batch2.entry.textContent.includes('Bei einer Prüfung'));assert(batch2.entry.textContent.includes('Sich aus bestimmten Teilen'));
+console.log('PASS v0.9.9 homonym plurals and articles, verb forms, declension and previously saved draft in review');

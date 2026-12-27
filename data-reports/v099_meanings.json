@@ -1,0 +1,629 @@
+{
+  "version": "0.9.9",
+  "headwords": 20000,
+  "records": 20278,
+  "definedHeadwords": 2387,
+  "headwordDrafts": 17613,
+  "senses": 7756,
+  "emptySenses": 5769,
+  "examples": 5059,
+  "newByPos": {
+    "noun": 76,
+    "adjective": 12,
+    "verb": 31,
+    "adverb": 3
+  },
+  "newSenses": 213,
+  "entries": [
+    {
+      "id": "roman.noun",
+      "lemma": "Roman",
+      "newSenses": 1
+    },
+    {
+      "id": "pünktlich.adj",
+      "lemma": "pünktlich",
+      "newSenses": 1
+    },
+    {
+      "id": "erfüllen.v",
+      "lemma": "erfüllen",
+      "newSenses": 3
+    },
+    {
+      "id": "basis.noun",
+      "lemma": "Basis",
+      "newSenses": 2
+    },
+    {
+      "id": "schock.noun",
+      "lemma": "Schock",
+      "newSenses": 1
+    },
+    {
+      "id": "schock.noun_2",
+      "lemma": "Schock",
+      "newSenses": 1
+    },
+    {
+      "id": "empfang.noun",
+      "lemma": "Empfang",
+      "newSenses": 5
+    },
+    {
+      "id": "titel.noun",
+      "lemma": "Titel",
+      "newSenses": 3
+    },
+    {
+      "id": "stil.noun",
+      "lemma": "Stil",
+      "newSenses": 2
+    },
+    {
+      "id": "einfluss.noun",
+      "lemma": "Einfluss",
+      "newSenses": 1
+    },
+    {
+      "id": "sparen.v",
+      "lemma": "sparen",
+      "newSenses": 3
+    },
+    {
+      "id": "erstaunlich.adj",
+      "lemma": "erstaunlich",
+      "newSenses": 1
+    },
+    {
+      "id": "schwachsinn.noun",
+      "lemma": "Schwachsinn",
+      "newSenses": 1
+    },
+    {
+      "id": "daneben.adv",
+      "lemma": "daneben",
+      "newSenses": 3
+    },
+    {
+      "id": "wüste.noun",
+      "lemma": "Wüste",
+      "newSenses": 1
+    },
+    {
+      "id": "prüfen.v",
+      "lemma": "prüfen",
+      "newSenses": 2
+    },
+    {
+      "id": "gabe.noun",
+      "lemma": "Gabe",
+      "newSenses": 2
+    },
+    {
+      "id": "erscheinen.v",
+      "lemma": "erscheinen",
+      "newSenses": 3
+    },
+    {
+      "id": "besiegen.v",
+      "lemma": "besiegen",
+      "newSenses": 2
+    },
+    {
+      "id": "angelegenheit.noun",
+      "lemma": "Angelegenheit",
+      "newSenses": 1
+    },
+    {
+      "id": "dienstag.noun",
+      "lemma": "Dienstag",
+      "newSenses": 1
+    },
+    {
+      "id": "fürchten.v",
+      "lemma": "fürchten",
+      "newSenses": 2
+    },
+    {
+      "id": "angestellt.adj",
+      "lemma": "angestellt",
+      "newSenses": 1
+    },
+    {
+      "id": "training.noun",
+      "lemma": "Training",
+      "newSenses": 1
+    },
+    {
+      "id": "rausfinden.v",
+      "lemma": "rausfinden",
+      "newSenses": 1
+    },
+    {
+      "id": "rauskommen.v",
+      "lemma": "rauskommen",
+      "newSenses": 3
+    },
+    {
+      "id": "planet.noun",
+      "lemma": "Planet",
+      "newSenses": 1
+    },
+    {
+      "id": "suppe.noun",
+      "lemma": "Suppe",
+      "newSenses": 1
+    },
+    {
+      "id": "erwischen.v",
+      "lemma": "erwischen",
+      "newSenses": 3
+    },
+    {
+      "id": "vorteil.noun",
+      "lemma": "Vorteil",
+      "newSenses": 1
+    },
+    {
+      "id": "rosa.adj",
+      "lemma": "rosa",
+      "newSenses": 1
+    },
+    {
+      "id": "tour.noun",
+      "lemma": "Tour",
+      "newSenses": 2
+    },
+    {
+      "id": "französisch.noun",
+      "lemma": "Französisch",
+      "newSenses": 2
+    },
+    {
+      "id": "gouverneur.noun",
+      "lemma": "Gouverneur",
+      "newSenses": 1
+    },
+    {
+      "id": "stern.noun",
+      "lemma": "Stern",
+      "newSenses": 3
+    },
+    {
+      "id": "gedächtnis.noun",
+      "lemma": "Gedächtnis",
+      "newSenses": 1
+    },
+    {
+      "id": "wirklichkeit.noun",
+      "lemma": "Wirklichkeit",
+      "newSenses": 1
+    },
+    {
+      "id": "kreis.noun",
+      "lemma": "Kreis",
+      "newSenses": 4
+    },
+    {
+      "id": "bestehen.v",
+      "lemma": "bestehen",
+      "newSenses": 5
+    },
+    {
+      "id": "staatsanwalt.noun",
+      "lemma": "Staatsanwalt",
+      "newSenses": 1
+    },
+    {
+      "id": "ewigkeit.noun",
+      "lemma": "Ewigkeit",
+      "newSenses": 2
+    },
+    {
+      "id": "störung.noun",
+      "lemma": "Störung",
+      "newSenses": 2
+    },
+    {
+      "id": "hässlich.adj",
+      "lemma": "hässlich",
+      "newSenses": 2
+    },
+    {
+      "id": "tiger.noun",
+      "lemma": "Tiger",
+      "newSenses": 1
+    },
+    {
+      "id": "zigarette.noun",
+      "lemma": "Zigarette",
+      "newSenses": 1
+    },
+    {
+      "id": "mutig.adj",
+      "lemma": "mutig",
+      "newSenses": 1
+    },
+    {
+      "id": "ausruhen.v",
+      "lemma": "ausruhen",
+      "newSenses": 1
+    },
+    {
+      "id": "hauptmann.noun",
+      "lemma": "Hauptmann",
+      "newSenses": 1
+    },
+    {
+      "id": "not.noun",
+      "lemma": "Not",
+      "newSenses": 2
+    },
+    {
+      "id": "unglück.noun",
+      "lemma": "Unglück",
+      "newSenses": 2
+    },
+    {
+      "id": "eng.adj",
+      "lemma": "eng",
+      "newSenses": 2
+    },
+    {
+      "id": "üben.v",
+      "lemma": "üben",
+      "newSenses": 2
+    },
+    {
+      "id": "wissenschaftler.noun",
+      "lemma": "Wissenschaftler",
+      "newSenses": 1
+    },
+    {
+      "id": "reaktion.noun",
+      "lemma": "Reaktion",
+      "newSenses": 2
+    },
+    {
+      "id": "mitarbeiter.noun",
+      "lemma": "Mitarbeiter",
+      "newSenses": 1
+    },
+    {
+      "id": "stöhnen.v",
+      "lemma": "stöhnen",
+      "newSenses": 2
+    },
+    {
+      "id": "identität.noun",
+      "lemma": "Identität",
+      "newSenses": 2
+    },
+    {
+      "id": "hirn.noun",
+      "lemma": "Hirn",
+      "newSenses": 1
+    },
+    {
+      "id": "leiten.v",
+      "lemma": "leiten",
+      "newSenses": 3
+    },
+    {
+      "id": "donnerstag.noun",
+      "lemma": "Donnerstag",
+      "newSenses": 1
+    },
+    {
+      "id": "unheimlich.adj",
+      "lemma": "unheimlich",
+      "newSenses": 2
+    },
+    {
+      "id": "jahrhundert.noun",
+      "lemma": "Jahrhundert",
+      "newSenses": 1
+    },
+    {
+      "id": "diener.noun",
+      "lemma": "Diener",
+      "newSenses": 1
+    },
+    {
+      "id": "extrem.noun",
+      "lemma": "Extrem",
+      "newSenses": 1
+    },
+    {
+      "id": "sicht.noun",
+      "lemma": "Sicht",
+      "newSenses": 3
+    },
+    {
+      "id": "sport.noun",
+      "lemma": "Sport",
+      "newSenses": 2
+    },
+    {
+      "id": "text.noun",
+      "lemma": "Text",
+      "newSenses": 2
+    },
+    {
+      "id": "nebenan.adv",
+      "lemma": "nebenan",
+      "newSenses": 1
+    },
+    {
+      "id": "lektion.noun",
+      "lemma": "Lektion",
+      "newSenses": 2
+    },
+    {
+      "id": "staub.noun",
+      "lemma": "Staub",
+      "newSenses": 1
+    },
+    {
+      "id": "dutzend.noun",
+      "lemma": "Dutzend",
+      "newSenses": 2
+    },
+    {
+      "id": "ratte.noun",
+      "lemma": "Ratte",
+      "newSenses": 1
+    },
+    {
+      "id": "mitleid.noun",
+      "lemma": "Mitleid",
+      "newSenses": 1
+    },
+    {
+      "id": "auftritt.noun",
+      "lemma": "Auftritt",
+      "newSenses": 2
+    },
+    {
+      "id": "gegner.noun",
+      "lemma": "Gegner",
+      "newSenses": 2
+    },
+    {
+      "id": "linie.noun",
+      "lemma": "Linie",
+      "newSenses": 4
+    },
+    {
+      "id": "bedrohung.noun",
+      "lemma": "Bedrohung",
+      "newSenses": 1
+    },
+    {
+      "id": "bauer.noun",
+      "lemma": "Bauer",
+      "newSenses": 2
+    },
+    {
+      "id": "kreuz.noun",
+      "lemma": "Kreuz",
+      "newSenses": 3
+    },
+    {
+      "id": "nachsehen.v",
+      "lemma": "nachsehen",
+      "newSenses": 3
+    },
+    {
+      "id": "leidenschaft.noun",
+      "lemma": "Leidenschaft",
+      "newSenses": 2
+    },
+    {
+      "id": "bereuen.v",
+      "lemma": "bereuen",
+      "newSenses": 1
+    },
+    {
+      "id": "spieler.noun",
+      "lemma": "Spieler",
+      "newSenses": 1
+    },
+    {
+      "id": "steuern.v",
+      "lemma": "steuern",
+      "newSenses": 2
+    },
+    {
+      "id": "graf.noun",
+      "lemma": "Graf",
+      "newSenses": 1
+    },
+    {
+      "id": "überfallen.v",
+      "lemma": "überfallen",
+      "newSenses": 2
+    },
+    {
+      "id": "umdrehen.v",
+      "lemma": "umdrehen",
+      "newSenses": 3
+    },
+    {
+      "id": "kilo.noun",
+      "lemma": "Kilo",
+      "newSenses": 1
+    },
+    {
+      "id": "negativ.adj",
+      "lemma": "negativ",
+      "newSenses": 3
+    },
+    {
+      "id": "schild.noun",
+      "lemma": "Schild",
+      "newSenses": 1
+    },
+    {
+      "id": "schild.noun_2",
+      "lemma": "Schild",
+      "newSenses": 1
+    },
+    {
+      "id": "verbrennen.v",
+      "lemma": "verbrennen",
+      "newSenses": 3
+    },
+    {
+      "id": "identifizieren.v",
+      "lemma": "identifizieren",
+      "newSenses": 2
+    },
+    {
+      "id": "lehrerin.noun",
+      "lemma": "Lehrerin",
+      "newSenses": 1
+    },
+    {
+      "id": "zentrale.noun",
+      "lemma": "Zentrale",
+      "newSenses": 2
+    },
+    {
+      "id": "jäger.noun",
+      "lemma": "Jäger",
+      "newSenses": 1
+    },
+    {
+      "id": "wenden.v",
+      "lemma": "wenden",
+      "newSenses": 4
+    },
+    {
+      "id": "unglücklich.adj",
+      "lemma": "unglücklich",
+      "newSenses": 2
+    },
+    {
+      "id": "pfarrer.noun",
+      "lemma": "Pfarrer",
+      "newSenses": 1
+    },
+    {
+      "id": "zauber.noun",
+      "lemma": "Zauber",
+      "newSenses": 2
+    },
+    {
+      "id": "berühren.v",
+      "lemma": "berühren",
+      "newSenses": 2
+    },
+    {
+      "id": "hafen.noun",
+      "lemma": "Hafen",
+      "newSenses": 1
+    },
+    {
+      "id": "verschwenden.v",
+      "lemma": "verschwenden",
+      "newSenses": 1
+    },
+    {
+      "id": "kindheit.noun",
+      "lemma": "Kindheit",
+      "newSenses": 1
+    },
+    {
+      "id": "vermeiden.v",
+      "lemma": "vermeiden",
+      "newSenses": 1
+    },
+    {
+      "id": "fabrik.noun",
+      "lemma": "Fabrik",
+      "newSenses": 1
+    },
+    {
+      "id": "jungfrau.noun",
+      "lemma": "Jungfrau",
+      "newSenses": 2
+    },
+    {
+      "id": "angenehm.adj",
+      "lemma": "angenehm",
+      "newSenses": 1
+    },
+    {
+      "id": "daheim.adv",
+      "lemma": "daheim",
+      "newSenses": 1
+    },
+    {
+      "id": "klauen.v",
+      "lemma": "klauen",
+      "newSenses": 1
+    },
+    {
+      "id": "geruch.noun",
+      "lemma": "Geruch",
+      "newSenses": 1
+    },
+    {
+      "id": "klingen.v",
+      "lemma": "klingen",
+      "newSenses": 2
+    },
+    {
+      "id": "abmachung.noun",
+      "lemma": "Abmachung",
+      "newSenses": 1
+    },
+    {
+      "id": "appetit.noun",
+      "lemma": "Appetit",
+      "newSenses": 1
+    },
+    {
+      "id": "fan.noun",
+      "lemma": "Fan",
+      "newSenses": 1
+    },
+    {
+      "id": "verbergen.v",
+      "lemma": "verbergen",
+      "newSenses": 2
+    },
+    {
+      "id": "berühmt.adj",
+      "lemma": "berühmt",
+      "newSenses": 1
+    },
+    {
+      "id": "reingehen.v",
+      "lemma": "reingehen",
+      "newSenses": 2
+    },
+    {
+      "id": "korrektur.noun",
+      "lemma": "Korrektur",
+      "newSenses": 2
+    },
+    {
+      "id": "betreten.v",
+      "lemma": "betreten",
+      "newSenses": 1
+    },
+    {
+      "id": "rausholen.v",
+      "lemma": "rausholen",
+      "newSenses": 2
+    },
+    {
+      "id": "aufnahme.noun",
+      "lemma": "Aufnahme",
+      "newSenses": 5
+    }
+  ]
+}
