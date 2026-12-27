@@ -1,0 +1,36 @@
+# DSDC accelerated editorial workflow
+
+The owner approved increasing the coverage of previously undefined headwords before completing all sense distinctions and examples. A pilot contains one meaningful German definition and one original example per headword. The first pass remains an editorial draft. This workflow accepts authored input. It does not invent or automatically certify definitions.
+
+## Prepare a batch
+
+The existing pinned FrequencyWords German list is required as a local input for planning (see DATA-LICENSE.md). One line per original ranked token, including blank lines for excluded tokens. The plan only selects current headword drafts without senses. Rank approximates surface-form frequency, so it is not a CEFR level. Exclude uncertain candidates for subsequent review using the optional list.
+
+```sh
+python scripts/bulk_editorial.py plan --prior assets/0.9.10 --ranks full-ranks.txt --count 1000 --dest editorial/next
+```
+
+Outputs include a single queue plus disjoint queues for nouns, verbs, adjectives and adverbs. Writers can process those queues independently. Each input line is `lemma|definition|example`, using Unicode NFC and original natural German text. Supply one first-pass meaning and an example that illustrates it. Pass additional input files when the groups are merged. Keep grammar fixes in a JSON mapping keyed by lemma; allowed corrections cover article, plural, genitive and optional note. For a future homonym split or a complete morphological table, use dedicated editorial changes. Recheck any questionable imported grammar.
+
+## Reproduce the pilot
+
+```sh
+python scripts/bulk_editorial.py build --prior assets/0.9.9 \
+  --queue editorial/v0910/queue.json --input editorial/v0910/initial.psv \
+  --grammar editorial/v0910/grammar.json --release 0.9.10 \
+  --out assets/0.9.10 --report data-reports/v0910_meanings.json
+```
+
+The tool validates disjoint POS groups concurrently, rejects missing or extra rows, stale IDs, invalid entries and repeated examples, and applies all changes after validation. It preserves existing records and provenance. A Python pack round trip is checked before writing. It emits a deterministic compressed core and content pack plus a report. Source attribution and any known grammar are preserved in the core. The two gzip files share a schema and release identifier. The browser hydrates them into the existing data model and rejects incompatible or incomplete article packs. Keep the release decoder, app entry module, index and service worker in sync, retain previous versioned assets and run the regression suite.
+
+## Release checks
+
+```sh
+python tests/verify_release.py
+node tests/sw.test.mjs
+node tests/study.test.mjs
+node tests/headwords.test.mjs
+node tests/web_module.test.mjs
+```
+
+Inspect the output, verify unchanged records, record metrics and test on real devices when available. Automated checks do not validate linguistic truth. Avoid describing first-pass definitions as complete dictionary articles. The remaining editorial passes cover additional meanings, examples, grammar, collocations, pronunciation and independent human review.

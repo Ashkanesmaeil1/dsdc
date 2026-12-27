@@ -2,20 +2,20 @@
 
 **Editorial phase active.** Acquisition reached 20,000 searchable spellings in v0.9.7. Feature expansion remains paused. The current priority is useful German definitions for the existing vocabulary.
 
-## 1. Verified status (v0.9.9)
+## 1. Verified status (v0.9.10)
 
-| Metric | v0.9.8 | v0.9.9 |
+| Metric | v0.9.9 | v0.9.10 |
 |---|---:|---:|
 | Unique NFC headwords | 20,000 | 20,000 |
-| Lexical records | 20,276 | 20,278 |
-| Headwords with at least one definition | 2,267 | 2,387 |
-| Headword-only drafts | 17,733 | 17,613 |
-| Senses | 7,543 | 7,756 |
+| Lexical records | 20,278 | 20,278 |
+| Headwords with at least one definition | 2,387 | 2,887 |
+| Headword-only drafts | 17,613 | 17,113 |
+| Senses | 7,756 | 8,256 |
 | Senses lacking examples | 5,769 | 5,769 |
-| Examples including phrases | 4,420 | 5,059 |
+| Examples including phrases | 5,059 | 5,559 |
 | Human / active bundled synthetic recordings | 144 / 1,890 | unchanged |
 
-The second batch covers 120 previously undefined spellings. The two extra records separate different articles and plurals for Schild and Schock. All 213 new senses have three examples and three collocations each. Independent German review remains pending. Continue prioritizing useful, frequent headwords and track missing examples separately. Newly defined favorites become eligible for study.
+The accelerated pilot defines 500 additional spellings with one independently authored learner meaning and one illustrative sentence each. These first-pass drafts need further senses, at least two additional example sentences for the typical sense, fuller grammar, collocations and independent language review. All 500 are searchable and their original IDs and source metadata remain intact. Next target: 1,000 initial definitions, scaled toward 2,000 only after quality and size checks. The workload estimates at these sizes are conditional (18 or 9 remaining batches), not a guarantee of production throughput.
 
 ## 2. Acquisition milestones
 
@@ -34,14 +34,15 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
 - Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The meaning phase began with 17,833 drafts. Review questionable lemmas and grammar during editing.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- Initial payload is 1,620,329 bytes, with 29,671 bytes left to the 1.65 MB test threshold. Check compression and loading strategy before another batch of similar size. Check device startup and fuzzy latency before substantial content growth.
+- The packed dictionary now separates searchable record data and article content. Deduplicated provenance retains exact original metadata. Both packs load in parallel, are cached on installation, and are reassembled locally. Initial payload is 1,378,837 bytes (previously 1,620,329). The 1.65 MB budget remains; measure real-device startup before changing loading behavior.
 
-## 4. Editorial phase (in progress)
+## 4. Editorial phase (accelerated, in progress)
 
-1. Prioritize definitions for the headword-only drafts and preserve all existing senses. Validate POS, gender, plural, conjugation, IPA, register and actual meaning with permitted sources. Independently author learner-oriented German meanings with natural original examples.  
-2. Address the older empty-example backlog (5,769 as of v0.9.4), then complete examples for new definitions. Aim for three original examples per common sense, useful collocations and explicit usage patterns, including grammar/case government. Rare meanings may have documented exceptions. 
-3. Independent German linguistic review; report definition coverage, sense-example coverage, vocabulary review status, and audio coverage. A v1.0.0 quality release must not be described as complete solely because 20,000 headwords exist.
-4. Resume selected product feature development only after owner approval. 
+1. Cover the undefined headwords with one clear, independent German meaning and one original example each. Keep existing definitions, examples, IDs, and source attribution. Mark these initial drafts as incomplete and review ambiguous lemmas and grammar. Use the reproducible bulk plan and POS queues; validate all supplied editorial inputs before applying a batch.
+2. Add further common senses, register, noun morphology, verb forms and government. Separate homonyms when justified. Full articles retain the editorial standard (three examples per typical sense, collocations, usage notes).
+3. Repair the separate older empty-example backlog of 5,769 senses and add the outstanding examples to first-pass meanings.
+4. Complete related words, expressions, IPA and audio; independent German linguistic review and device testing. Track the first-definition coverage separately from article completeness.
+5. Resume selected product feature development only after owner approval.
 
 ## 5. Release gate
 
@@ -75,3 +76,5 @@ Report headword count, fully defined headword count, headword-only draft count, 
 - v0.9.8 — 100 newly defined headwords, 160 senses, 480 new examples. All 20,000 spellings and existing review IDs retained.
 
 - v0.9.9 — 120 more defined headwords, 213 senses, 639 examples, two homonym splits. Search tests cover all spellings and 164 indexed forms in this batch.
+
+- v0.9.10 — 500 first-pass meanings and 500 examples, 44 selected grammar patches, reusable bulk pipeline and split compressed dictionary. All 20,000 unique spellings retained.

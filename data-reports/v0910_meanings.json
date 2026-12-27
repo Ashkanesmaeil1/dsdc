@@ -1,0 +1,3024 @@
+{
+  "version": "0.9.10",
+  "headwords": 20000,
+  "records": 20278,
+  "definedHeadwords": 2887,
+  "headwordDrafts": 17113,
+  "senses": 8256,
+  "emptySenses": 5769,
+  "examples": 5559,
+  "newHeadwords": 500,
+  "newSenses": 500,
+  "newExamples": 500,
+  "newByPos": {
+    "noun": 291,
+    "adverb": 17,
+    "verb": 119,
+    "adjective": 73
+  },
+  "grammarPatched": 44,
+  "entries": [
+    {
+      "id": "manager.noun",
+      "lemma": "Manager",
+      "pos": "noun",
+      "rank": 3427
+    },
+    {
+      "id": "stellung.noun",
+      "lemma": "Stellung",
+      "pos": "noun",
+      "rank": 3428
+    },
+    {
+      "id": "höhle.noun",
+      "lemma": "Höhle",
+      "pos": "noun",
+      "rank": 3429
+    },
+    {
+      "id": "schokolade.noun",
+      "lemma": "Schokolade",
+      "pos": "noun",
+      "rank": 3430
+    },
+    {
+      "id": "ausgerechnet.adv",
+      "lemma": "ausgerechnet",
+      "pos": "adverb",
+      "rank": 3434
+    },
+    {
+      "id": "beibringen.v",
+      "lemma": "beibringen",
+      "pos": "verb",
+      "rank": 3436
+    },
+    {
+      "id": "belohnung.noun",
+      "lemma": "Belohnung",
+      "pos": "noun",
+      "rank": 3439
+    },
+    {
+      "id": "garage.noun",
+      "lemma": "Garage",
+      "pos": "noun",
+      "rank": 3442
+    },
+    {
+      "id": "ruhen.v",
+      "lemma": "ruhen",
+      "pos": "verb",
+      "rank": 3446
+    },
+    {
+      "id": "telefonieren.v",
+      "lemma": "telefonieren",
+      "pos": "verb",
+      "rank": 3453
+    },
+    {
+      "id": "funk.noun",
+      "lemma": "Funk",
+      "pos": "noun",
+      "rank": 3456
+    },
+    {
+      "id": "uni.noun",
+      "lemma": "Uni",
+      "pos": "noun",
+      "rank": 3461
+    },
+    {
+      "id": "informieren.v",
+      "lemma": "informieren",
+      "pos": "verb",
+      "rank": 3464
+    },
+    {
+      "id": "jugend.noun",
+      "lemma": "Jugend",
+      "pos": "noun",
+      "rank": 3465
+    },
+    {
+      "id": "feier.noun",
+      "lemma": "Feier",
+      "pos": "noun",
+      "rank": 3466
+    },
+    {
+      "id": "benzin.noun",
+      "lemma": "Benzin",
+      "pos": "noun",
+      "rank": 3469
+    },
+    {
+      "id": "mauer.noun",
+      "lemma": "Mauer",
+      "pos": "noun",
+      "rank": 3476
+    },
+    {
+      "id": "erneut.adj",
+      "lemma": "erneut",
+      "pos": "adjective",
+      "rank": 3477
+    },
+    {
+      "id": "flügel.noun",
+      "lemma": "Flügel",
+      "pos": "noun",
+      "rank": 3478
+    },
+    {
+      "id": "schluck.noun",
+      "lemma": "Schluck",
+      "pos": "noun",
+      "rank": 3479
+    },
+    {
+      "id": "hierbleiben.v",
+      "lemma": "hierbleiben",
+      "pos": "verb",
+      "rank": 3480
+    },
+    {
+      "id": "abschluss.noun",
+      "lemma": "Abschluss",
+      "pos": "noun",
+      "rank": 3481
+    },
+    {
+      "id": "dummkopf.noun",
+      "lemma": "Dummkopf",
+      "pos": "noun",
+      "rank": 3485
+    },
+    {
+      "id": "weitergehen.v",
+      "lemma": "weitergehen",
+      "pos": "verb",
+      "rank": 3489
+    },
+    {
+      "id": "technik.noun",
+      "lemma": "Technik",
+      "pos": "noun",
+      "rank": 3490
+    },
+    {
+      "id": "anzeige.noun",
+      "lemma": "Anzeige",
+      "pos": "noun",
+      "rank": 3496
+    },
+    {
+      "id": "ergebnis.noun",
+      "lemma": "Ergebnis",
+      "pos": "noun",
+      "rank": 3499
+    },
+    {
+      "id": "eile.noun",
+      "lemma": "Eile",
+      "pos": "noun",
+      "rank": 3507
+    },
+    {
+      "id": "verhandeln.v",
+      "lemma": "verhandeln",
+      "pos": "verb",
+      "rank": 3511
+    },
+    {
+      "id": "nützlich.adj",
+      "lemma": "nützlich",
+      "pos": "adjective",
+      "rank": 3513
+    },
+    {
+      "id": "gentleman.noun",
+      "lemma": "Gentleman",
+      "pos": "noun",
+      "rank": 3515
+    },
+    {
+      "id": "warnung.noun",
+      "lemma": "Warnung",
+      "pos": "noun",
+      "rank": 3519
+    },
+    {
+      "id": "gemeinde.noun",
+      "lemma": "Gemeinde",
+      "pos": "noun",
+      "rank": 3520
+    },
+    {
+      "id": "gewöhnlich.adj",
+      "lemma": "gewöhnlich",
+      "pos": "adjective",
+      "rank": 3523
+    },
+    {
+      "id": "seil.noun",
+      "lemma": "Seil",
+      "pos": "noun",
+      "rank": 3524
+    },
+    {
+      "id": "bär.noun",
+      "lemma": "Bär",
+      "pos": "noun",
+      "rank": 3525
+    },
+    {
+      "id": "ware.noun",
+      "lemma": "Ware",
+      "pos": "noun",
+      "rank": 3529
+    },
+    {
+      "id": "figur.noun",
+      "lemma": "Figur",
+      "pos": "noun",
+      "rank": 3532
+    },
+    {
+      "id": "roboter.noun",
+      "lemma": "Roboter",
+      "pos": "noun",
+      "rank": 3534
+    },
+    {
+      "id": "anschauen.v",
+      "lemma": "anschauen",
+      "pos": "verb",
+      "rank": 3535
+    },
+    {
+      "id": "kürzlich.adv",
+      "lemma": "kürzlich",
+      "pos": "adverb",
+      "rank": 3536
+    },
+    {
+      "id": "material.noun",
+      "lemma": "Material",
+      "pos": "noun",
+      "rank": 3537
+    },
+    {
+      "id": "einfallen.v",
+      "lemma": "einfallen",
+      "pos": "verb",
+      "rank": 3542
+    },
+    {
+      "id": "käfig.noun",
+      "lemma": "Käfig",
+      "pos": "noun",
+      "rank": 3543
+    },
+    {
+      "id": "fantasie.noun",
+      "lemma": "Fantasie",
+      "pos": "noun",
+      "rank": 3544
+    },
+    {
+      "id": "satz.noun",
+      "lemma": "Satz",
+      "pos": "noun",
+      "rank": 3546
+    },
+    {
+      "id": "kommissar.noun",
+      "lemma": "Kommissar",
+      "pos": "noun",
+      "rank": 3547
+    },
+    {
+      "id": "exzellenz.noun",
+      "lemma": "Exzellenz",
+      "pos": "noun",
+      "rank": 3548
+    },
+    {
+      "id": "nass.adj",
+      "lemma": "nass",
+      "pos": "adjective",
+      "rank": 3550
+    },
+    {
+      "id": "rächen.v",
+      "lemma": "rächen",
+      "pos": "verb",
+      "rank": 3551
+    },
+    {
+      "id": "womöglich.adv",
+      "lemma": "womöglich",
+      "pos": "adverb",
+      "rank": 3552
+    },
+    {
+      "id": "begrüßen.v",
+      "lemma": "begrüßen",
+      "pos": "verb",
+      "rank": 3553
+    },
+    {
+      "id": "überraschen.v",
+      "lemma": "überraschen",
+      "pos": "verb",
+      "rank": 3556
+    },
+    {
+      "id": "führung.noun",
+      "lemma": "Führung",
+      "pos": "noun",
+      "rank": 3559
+    },
+    {
+      "id": "palast.noun",
+      "lemma": "Palast",
+      "pos": "noun",
+      "rank": 3569
+    },
+    {
+      "id": "graben.v",
+      "lemma": "graben",
+      "pos": "verb",
+      "rank": 3570
+    },
+    {
+      "id": "kette.noun",
+      "lemma": "Kette",
+      "pos": "noun",
+      "rank": 3571
+    },
+    {
+      "id": "auftauchen.v",
+      "lemma": "auftauchen",
+      "pos": "verb",
+      "rank": 3572
+    },
+    {
+      "id": "bekämpfen.v",
+      "lemma": "bekämpfen",
+      "pos": "verb",
+      "rank": 3578
+    },
+    {
+      "id": "lärm.noun",
+      "lemma": "Lärm",
+      "pos": "noun",
+      "rank": 3579
+    },
+    {
+      "id": "arbeiter.noun",
+      "lemma": "Arbeiter",
+      "pos": "noun",
+      "rank": 3582
+    },
+    {
+      "id": "humor.noun",
+      "lemma": "Humor",
+      "pos": "noun",
+      "rank": 3584
+    },
+    {
+      "id": "betrachten.v",
+      "lemma": "betrachten",
+      "pos": "verb",
+      "rank": 3585
+    },
+    {
+      "id": "organisation.noun",
+      "lemma": "Organisation",
+      "pos": "noun",
+      "rank": 3587
+    },
+    {
+      "id": "widerstand.noun",
+      "lemma": "Widerstand",
+      "pos": "noun",
+      "rank": 3588
+    },
+    {
+      "id": "studio.noun",
+      "lemma": "Studio",
+      "pos": "noun",
+      "rank": 3590
+    },
+    {
+      "id": "bescheuert.adj",
+      "lemma": "bescheuert",
+      "pos": "adjective",
+      "rank": 3593
+    },
+    {
+      "id": "weggehen.v",
+      "lemma": "weggehen",
+      "pos": "verb",
+      "rank": 3594
+    },
+    {
+      "id": "teller.noun",
+      "lemma": "Teller",
+      "pos": "noun",
+      "rank": 3595
+    },
+    {
+      "id": "original.noun",
+      "lemma": "Original",
+      "pos": "noun",
+      "rank": 3596
+    },
+    {
+      "id": "revolution.noun",
+      "lemma": "Revolution",
+      "pos": "noun",
+      "rank": 3597
+    },
+    {
+      "id": "mädel.noun",
+      "lemma": "Mädel",
+      "pos": "noun",
+      "rank": 3599
+    },
+    {
+      "id": "verbinden.v",
+      "lemma": "verbinden",
+      "pos": "verb",
+      "rank": 3600
+    },
+    {
+      "id": "wäsche.noun",
+      "lemma": "Wäsche",
+      "pos": "noun",
+      "rank": 3604
+    },
+    {
+      "id": "rätsel.noun",
+      "lemma": "Rätsel",
+      "pos": "noun",
+      "rank": 3605
+    },
+    {
+      "id": "bibel.noun",
+      "lemma": "Bibel",
+      "pos": "noun",
+      "rank": 3609
+    },
+    {
+      "id": "kopie.noun",
+      "lemma": "Kopie",
+      "pos": "noun",
+      "rank": 3612
+    },
+    {
+      "id": "ungewöhnlich.adj",
+      "lemma": "ungewöhnlich",
+      "pos": "adjective",
+      "rank": 3618
+    },
+    {
+      "id": "höhe.noun",
+      "lemma": "Höhe",
+      "pos": "noun",
+      "rank": 3619
+    },
+    {
+      "id": "beschreiben.v",
+      "lemma": "beschreiben",
+      "pos": "verb",
+      "rank": 3621
+    },
+    {
+      "id": "notwendig.adj",
+      "lemma": "notwendig",
+      "pos": "adjective",
+      "rank": 3623
+    },
+    {
+      "id": "ignorieren.v",
+      "lemma": "ignorieren",
+      "pos": "verb",
+      "rank": 3625
+    },
+    {
+      "id": "deck.noun",
+      "lemma": "Deck",
+      "pos": "noun",
+      "rank": 3627
+    },
+    {
+      "id": "narr.noun",
+      "lemma": "Narr",
+      "pos": "noun",
+      "rank": 3628
+    },
+    {
+      "id": "höchstens.adv",
+      "lemma": "höchstens",
+      "pos": "adverb",
+      "rank": 3630
+    },
+    {
+      "id": "übersehen.v",
+      "lemma": "übersehen",
+      "pos": "verb",
+      "rank": 3631
+    },
+    {
+      "id": "darunter.adv",
+      "lemma": "darunter",
+      "pos": "adverb",
+      "rank": 3633
+    },
+    {
+      "id": "außen.adv",
+      "lemma": "außen",
+      "pos": "adverb",
+      "rank": 3634
+    },
+    {
+      "id": "einzig.adj",
+      "lemma": "einzig",
+      "pos": "adjective",
+      "rank": 3635
+    },
+    {
+      "id": "spielchen.noun",
+      "lemma": "Spielchen",
+      "pos": "noun",
+      "rank": 3638
+    },
+    {
+      "id": "fahrrad.noun",
+      "lemma": "Fahrrad",
+      "pos": "noun",
+      "rank": 3640
+    },
+    {
+      "id": "bequem.adj",
+      "lemma": "bequem",
+      "pos": "adjective",
+      "rank": 3644
+    },
+    {
+      "id": "rauch.noun",
+      "lemma": "Rauch",
+      "pos": "noun",
+      "rank": 3645
+    },
+    {
+      "id": "hubschrauber.noun",
+      "lemma": "Hubschrauber",
+      "pos": "noun",
+      "rank": 3651
+    },
+    {
+      "id": "erstmal.adv",
+      "lemma": "erstmal",
+      "pos": "adverb",
+      "rank": 3653
+    },
+    {
+      "id": "kollege.noun",
+      "lemma": "Kollege",
+      "pos": "noun",
+      "rank": 3654
+    },
+    {
+      "id": "haken.v",
+      "lemma": "haken",
+      "pos": "verb",
+      "rank": 3662
+    },
+    {
+      "id": "sünde.noun",
+      "lemma": "Sünde",
+      "pos": "noun",
+      "rank": 3664
+    },
+    {
+      "id": "militär.noun",
+      "lemma": "Militär",
+      "pos": "noun",
+      "rank": 3665
+    },
+    {
+      "id": "anzeichen.noun",
+      "lemma": "Anzeichen",
+      "pos": "noun",
+      "rank": 3667
+    },
+    {
+      "id": "hintergrund.noun",
+      "lemma": "Hintergrund",
+      "pos": "noun",
+      "rank": 3669
+    },
+    {
+      "id": "erwähnen.v",
+      "lemma": "erwähnen",
+      "pos": "verb",
+      "rank": 3670
+    },
+    {
+      "id": "tipp.noun",
+      "lemma": "Tipp",
+      "pos": "noun",
+      "rank": 3671
+    },
+    {
+      "id": "reißen.v",
+      "lemma": "reißen",
+      "pos": "verb",
+      "rank": 3672
+    },
+    {
+      "id": "genial.adj",
+      "lemma": "genial",
+      "pos": "adjective",
+      "rank": 3674
+    },
+    {
+      "id": "kram.noun",
+      "lemma": "Kram",
+      "pos": "noun",
+      "rank": 3676
+    },
+    {
+      "id": "zunächst.adv",
+      "lemma": "zunächst",
+      "pos": "adverb",
+      "rank": 3681
+    },
+    {
+      "id": "typisch.adj",
+      "lemma": "typisch",
+      "pos": "adjective",
+      "rank": 3683
+    },
+    {
+      "id": "technologie.noun",
+      "lemma": "Technologie",
+      "pos": "noun",
+      "rank": 3686
+    },
+    {
+      "id": "ruinieren.v",
+      "lemma": "ruinieren",
+      "pos": "verb",
+      "rank": 3688
+    },
+    {
+      "id": "umso.adv",
+      "lemma": "umso",
+      "pos": "adverb",
+      "rank": 3691
+    },
+    {
+      "id": "unhöflich.adj",
+      "lemma": "unhöflich",
+      "pos": "adjective",
+      "rank": 3695
+    },
+    {
+      "id": "safe.noun",
+      "lemma": "Safe",
+      "pos": "noun",
+      "rank": 3696
+    },
+    {
+      "id": "universität.noun",
+      "lemma": "Universität",
+      "pos": "noun",
+      "rank": 3698
+    },
+    {
+      "id": "mai.noun",
+      "lemma": "Mai",
+      "pos": "noun",
+      "rank": 3699
+    },
+    {
+      "id": "heben.v",
+      "lemma": "heben",
+      "pos": "verb",
+      "rank": 3700
+    },
+    {
+      "id": "katastrophe.noun",
+      "lemma": "Katastrophe",
+      "pos": "noun",
+      "rank": 3703
+    },
+    {
+      "id": "meeting.noun",
+      "lemma": "Meeting",
+      "pos": "noun",
+      "rank": 3709
+    },
+    {
+      "id": "mitmachen.v",
+      "lemma": "mitmachen",
+      "pos": "verb",
+      "rank": 3713
+    },
+    {
+      "id": "tauschen.v",
+      "lemma": "tauschen",
+      "pos": "verb",
+      "rank": 3714
+    },
+    {
+      "id": "einstellen.v",
+      "lemma": "einstellen",
+      "pos": "verb",
+      "rank": 3718
+    },
+    {
+      "id": "reagieren.v",
+      "lemma": "reagieren",
+      "pos": "verb",
+      "rank": 3719
+    },
+    {
+      "id": "verwandeln.v",
+      "lemma": "verwandeln",
+      "pos": "verb",
+      "rank": 3721
+    },
+    {
+      "id": "senden.v",
+      "lemma": "senden",
+      "pos": "verb",
+      "rank": 3723
+    },
+    {
+      "id": "reporter.noun",
+      "lemma": "Reporter",
+      "pos": "noun",
+      "rank": 3725
+    },
+    {
+      "id": "abgeben.v",
+      "lemma": "abgeben",
+      "pos": "verb",
+      "rank": 3726
+    },
+    {
+      "id": "anhören.v",
+      "lemma": "anhören",
+      "pos": "verb",
+      "rank": 3729
+    },
+    {
+      "id": "bibliothek.noun",
+      "lemma": "Bibliothek",
+      "pos": "noun",
+      "rank": 3730
+    },
+    {
+      "id": "hinsetzen.v",
+      "lemma": "hinsetzen",
+      "pos": "verb",
+      "rank": 3732
+    },
+    {
+      "id": "motiv.noun",
+      "lemma": "Motiv",
+      "pos": "noun",
+      "rank": 3735
+    },
+    {
+      "id": "schalten.v",
+      "lemma": "schalten",
+      "pos": "verb",
+      "rank": 3737
+    },
+    {
+      "id": "gewöhnen.v",
+      "lemma": "gewöhnen",
+      "pos": "verb",
+      "rank": 3739
+    },
+    {
+      "id": "gewicht.noun",
+      "lemma": "Gewicht",
+      "pos": "noun",
+      "rank": 3742
+    },
+    {
+      "id": "schieben.v",
+      "lemma": "schieben",
+      "pos": "verb",
+      "rank": 3745
+    },
+    {
+      "id": "weich.adj",
+      "lemma": "weich",
+      "pos": "adjective",
+      "rank": 3747
+    },
+    {
+      "id": "drachen.noun",
+      "lemma": "Drachen",
+      "pos": "noun",
+      "rank": 3750
+    },
+    {
+      "id": "erschöpft.adj",
+      "lemma": "erschöpft",
+      "pos": "adjective",
+      "rank": 3752
+    },
+    {
+      "id": "spanisch.adj",
+      "lemma": "spanisch",
+      "pos": "adjective",
+      "rank": 3755
+    },
+    {
+      "id": "verrat.noun",
+      "lemma": "Verrat",
+      "pos": "noun",
+      "rank": 3756
+    },
+    {
+      "id": "legende.noun",
+      "lemma": "Legende",
+      "pos": "noun",
+      "rank": 3759
+    },
+    {
+      "id": "taub.adj",
+      "lemma": "taub",
+      "pos": "adjective",
+      "rank": 3760
+    },
+    {
+      "id": "konzert.noun",
+      "lemma": "Konzert",
+      "pos": "noun",
+      "rank": 3762
+    },
+    {
+      "id": "vergleich.noun",
+      "lemma": "Vergleich",
+      "pos": "noun",
+      "rank": 3767
+    },
+    {
+      "id": "herzlich.adj",
+      "lemma": "herzlich",
+      "pos": "adjective",
+      "rank": 3769
+    },
+    {
+      "id": "besucher.noun",
+      "lemma": "Besucher",
+      "pos": "noun",
+      "rank": 3773
+    },
+    {
+      "id": "großzügig.adj",
+      "lemma": "großzügig",
+      "pos": "adjective",
+      "rank": 3775
+    },
+    {
+      "id": "leihen.v",
+      "lemma": "leihen",
+      "pos": "verb",
+      "rank": 3778
+    },
+    {
+      "id": "scheiden.v",
+      "lemma": "scheiden",
+      "pos": "verb",
+      "rank": 3779
+    },
+    {
+      "id": "einstellung.noun",
+      "lemma": "Einstellung",
+      "pos": "noun",
+      "rank": 3780
+    },
+    {
+      "id": "köstlich.adj",
+      "lemma": "köstlich",
+      "pos": "adjective",
+      "rank": 3781
+    },
+    {
+      "id": "laune.noun",
+      "lemma": "Laune",
+      "pos": "noun",
+      "rank": 3792
+    },
+    {
+      "id": "asche.noun",
+      "lemma": "Asche",
+      "pos": "noun",
+      "rank": 3795
+    },
+    {
+      "id": "weihnachtsmann.noun",
+      "lemma": "Weihnachtsmann",
+      "pos": "noun",
+      "rank": 3800
+    },
+    {
+      "id": "hervorragend.adj",
+      "lemma": "hervorragend",
+      "pos": "adjective",
+      "rank": 3801
+    },
+    {
+      "id": "verärgert.adj",
+      "lemma": "verärgert",
+      "pos": "adjective",
+      "rank": 3803
+    },
+    {
+      "id": "puppe.noun",
+      "lemma": "Puppe",
+      "pos": "noun",
+      "rank": 3804
+    },
+    {
+      "id": "überfall.noun",
+      "lemma": "Überfall",
+      "pos": "noun",
+      "rank": 3805
+    },
+    {
+      "id": "unwichtig.adj",
+      "lemma": "unwichtig",
+      "pos": "adjective",
+      "rank": 3806
+    },
+    {
+      "id": "übung.noun",
+      "lemma": "Übung",
+      "pos": "noun",
+      "rank": 3809
+    },
+    {
+      "id": "schwäche.noun",
+      "lemma": "Schwäche",
+      "pos": "noun",
+      "rank": 3813
+    },
+    {
+      "id": "couch.noun",
+      "lemma": "Couch",
+      "pos": "noun",
+      "rank": 3814
+    },
+    {
+      "id": "cousine.noun",
+      "lemma": "Cousine",
+      "pos": "noun",
+      "rank": 3815
+    },
+    {
+      "id": "ausdruck.noun",
+      "lemma": "Ausdruck",
+      "pos": "noun",
+      "rank": 3821
+    },
+    {
+      "id": "pleite.noun",
+      "lemma": "Pleite",
+      "pos": "noun",
+      "rank": 3822
+    },
+    {
+      "id": "beleidigt.adj",
+      "lemma": "beleidigt",
+      "pos": "adjective",
+      "rank": 3823
+    },
+    {
+      "id": "knopf.noun",
+      "lemma": "Knopf",
+      "pos": "noun",
+      "rank": 3824
+    },
+    {
+      "id": "heimlich.adj",
+      "lemma": "heimlich",
+      "pos": "adjective",
+      "rank": 3836
+    },
+    {
+      "id": "eingehen.v",
+      "lemma": "eingehen",
+      "pos": "verb",
+      "rank": 3837
+    },
+    {
+      "id": "rad.noun",
+      "lemma": "Rad",
+      "pos": "noun",
+      "rank": 3838
+    },
+    {
+      "id": "mächtig.adj",
+      "lemma": "mächtig",
+      "pos": "adjective",
+      "rank": 3840
+    },
+    {
+      "id": "sinnlos.adj",
+      "lemma": "sinnlos",
+      "pos": "adjective",
+      "rank": 3842
+    },
+    {
+      "id": "versaut.adj",
+      "lemma": "versaut",
+      "pos": "adjective",
+      "rank": 3843
+    },
+    {
+      "id": "netz.noun",
+      "lemma": "Netz",
+      "pos": "noun",
+      "rank": 3844
+    },
+    {
+      "id": "atem.noun",
+      "lemma": "Atem",
+      "pos": "noun",
+      "rank": 3845
+    },
+    {
+      "id": "anstellen.v",
+      "lemma": "anstellen",
+      "pos": "verb",
+      "rank": 3846
+    },
+    {
+      "id": "flotte.noun",
+      "lemma": "Flotte",
+      "pos": "noun",
+      "rank": 3848
+    },
+    {
+      "id": "umgebung.noun",
+      "lemma": "Umgebung",
+      "pos": "noun",
+      "rank": 3849
+    },
+    {
+      "id": "beteiligt.adj",
+      "lemma": "beteiligt",
+      "pos": "adjective",
+      "rank": 3851
+    },
+    {
+      "id": "entwickeln.v",
+      "lemma": "entwickeln",
+      "pos": "verb",
+      "rank": 3853
+    },
+    {
+      "id": "schämen.v",
+      "lemma": "schämen",
+      "pos": "verb",
+      "rank": 3854
+    },
+    {
+      "id": "durchsuchen.v",
+      "lemma": "durchsuchen",
+      "pos": "verb",
+      "rank": 3857
+    },
+    {
+      "id": "sender.noun",
+      "lemma": "Sender",
+      "pos": "noun",
+      "rank": 3865
+    },
+    {
+      "id": "ausreden.v",
+      "lemma": "ausreden",
+      "pos": "verb",
+      "rank": 3871
+    },
+    {
+      "id": "romantisch.adj",
+      "lemma": "romantisch",
+      "pos": "adjective",
+      "rank": 3880
+    },
+    {
+      "id": "bedanken.v",
+      "lemma": "bedanken",
+      "pos": "verb",
+      "rank": 3884
+    },
+    {
+      "id": "pilot.noun",
+      "lemma": "Pilot",
+      "pos": "noun",
+      "rank": 3886
+    },
+    {
+      "id": "reizend.adj",
+      "lemma": "reizend",
+      "pos": "adjective",
+      "rank": 3889
+    },
+    {
+      "id": "leib.noun",
+      "lemma": "Leib",
+      "pos": "noun",
+      "rank": 3892
+    },
+    {
+      "id": "lieferung.noun",
+      "lemma": "Lieferung",
+      "pos": "noun",
+      "rank": 3898
+    },
+    {
+      "id": "botschafter.noun",
+      "lemma": "Botschafter",
+      "pos": "noun",
+      "rank": 3899
+    },
+    {
+      "id": "studieren.v",
+      "lemma": "studieren",
+      "pos": "verb",
+      "rank": 3900
+    },
+    {
+      "id": "knarre.noun",
+      "lemma": "Knarre",
+      "pos": "noun",
+      "rank": 3905
+    },
+    {
+      "id": "sekretärin.noun",
+      "lemma": "Sekretärin",
+      "pos": "noun",
+      "rank": 3906
+    },
+    {
+      "id": "phase.noun",
+      "lemma": "Phase",
+      "pos": "noun",
+      "rank": 3907
+    },
+    {
+      "id": "versehen.v",
+      "lemma": "versehen",
+      "pos": "verb",
+      "rank": 3910
+    },
+    {
+      "id": "treu.adj",
+      "lemma": "treu",
+      "pos": "adjective",
+      "rank": 3912
+    },
+    {
+      "id": "museum.noun",
+      "lemma": "Museum",
+      "pos": "noun",
+      "rank": 3915
+    },
+    {
+      "id": "albtraum.noun",
+      "lemma": "Albtraum",
+      "pos": "noun",
+      "rank": 3916
+    },
+    {
+      "id": "existieren.v",
+      "lemma": "existieren",
+      "pos": "verb",
+      "rank": 3920
+    },
+    {
+      "id": "proben.v",
+      "lemma": "proben",
+      "pos": "verb",
+      "rank": 3922
+    },
+    {
+      "id": "beschissen.adj",
+      "lemma": "beschissen",
+      "pos": "adjective",
+      "rank": 3923
+    },
+    {
+      "id": "personal.noun",
+      "lemma": "Personal",
+      "pos": "noun",
+      "rank": 3925
+    },
+    {
+      "id": "bewaffnet.adj",
+      "lemma": "bewaffnet",
+      "pos": "adjective",
+      "rank": 3927
+    },
+    {
+      "id": "fällen.v",
+      "lemma": "fällen",
+      "pos": "verb",
+      "rank": 3928
+    },
+    {
+      "id": "wecken.v",
+      "lemma": "wecken",
+      "pos": "verb",
+      "rank": 3929
+    },
+    {
+      "id": "wirkung.noun",
+      "lemma": "Wirkung",
+      "pos": "noun",
+      "rank": 3930
+    },
+    {
+      "id": "amüsieren.v",
+      "lemma": "amüsieren",
+      "pos": "verb",
+      "rank": 3936
+    },
+    {
+      "id": "ordentlich.adj",
+      "lemma": "ordentlich",
+      "pos": "adjective",
+      "rank": 3937
+    },
+    {
+      "id": "weglaufen.v",
+      "lemma": "weglaufen",
+      "pos": "verb",
+      "rank": 3938
+    },
+    {
+      "id": "leutnant.noun",
+      "lemma": "Leutnant",
+      "pos": "noun",
+      "rank": 3943
+    },
+    {
+      "id": "zauberer.noun",
+      "lemma": "Zauberer",
+      "pos": "noun",
+      "rank": 3944
+    },
+    {
+      "id": "abstand.noun",
+      "lemma": "Abstand",
+      "pos": "noun",
+      "rank": 3949
+    },
+    {
+      "id": "bewusstsein.noun",
+      "lemma": "Bewusstsein",
+      "pos": "noun",
+      "rank": 3950
+    },
+    {
+      "id": "treffer.noun",
+      "lemma": "Treffer",
+      "pos": "noun",
+      "rank": 3953
+    },
+    {
+      "id": "abnehmen.v",
+      "lemma": "abnehmen",
+      "pos": "verb",
+      "rank": 3954
+    },
+    {
+      "id": "tempel.noun",
+      "lemma": "Tempel",
+      "pos": "noun",
+      "rank": 3957
+    },
+    {
+      "id": "august.noun",
+      "lemma": "August",
+      "pos": "noun",
+      "rank": 3960
+    },
+    {
+      "id": "unangenehm.adj",
+      "lemma": "unangenehm",
+      "pos": "adjective",
+      "rank": 3962
+    },
+    {
+      "id": "ausrüstung.noun",
+      "lemma": "Ausrüstung",
+      "pos": "noun",
+      "rank": 3963
+    },
+    {
+      "id": "segen.noun",
+      "lemma": "Segen",
+      "pos": "noun",
+      "rank": 3964
+    },
+    {
+      "id": "kehle.noun",
+      "lemma": "Kehle",
+      "pos": "noun",
+      "rank": 3967
+    },
+    {
+      "id": "krone.noun",
+      "lemma": "Krone",
+      "pos": "noun",
+      "rank": 3968
+    },
+    {
+      "id": "ladung.noun",
+      "lemma": "Ladung",
+      "pos": "noun",
+      "rank": 3978
+    },
+    {
+      "id": "hell.adj",
+      "lemma": "hell",
+      "pos": "adjective",
+      "rank": 3980
+    },
+    {
+      "id": "kapitel.noun",
+      "lemma": "Kapitel",
+      "pos": "noun",
+      "rank": 3982
+    },
+    {
+      "id": "alibi.noun",
+      "lemma": "Alibi",
+      "pos": "noun",
+      "rank": 3985
+    },
+    {
+      "id": "bestie.noun",
+      "lemma": "Bestie",
+      "pos": "noun",
+      "rank": 3987
+    },
+    {
+      "id": "beute.noun",
+      "lemma": "Beute",
+      "pos": "noun",
+      "rank": 3991
+    },
+    {
+      "id": "bau.noun",
+      "lemma": "Bau",
+      "pos": "noun",
+      "rank": 3992
+    },
+    {
+      "id": "brennen.v",
+      "lemma": "brennen",
+      "pos": "verb",
+      "rank": 3993
+    },
+    {
+      "id": "durst.noun",
+      "lemma": "Durst",
+      "pos": "noun",
+      "rank": 3995
+    },
+    {
+      "id": "schmutzig.adj",
+      "lemma": "schmutzig",
+      "pos": "adjective",
+      "rank": 3998
+    },
+    {
+      "id": "liebhaber.noun",
+      "lemma": "Liebhaber",
+      "pos": "noun",
+      "rank": 3999
+    },
+    {
+      "id": "ersetzen.v",
+      "lemma": "ersetzen",
+      "pos": "verb",
+      "rank": 4000
+    },
+    {
+      "id": "juli.noun",
+      "lemma": "Juli",
+      "pos": "noun",
+      "rank": 4001
+    },
+    {
+      "id": "verfahren.v",
+      "lemma": "verfahren",
+      "pos": "verb",
+      "rank": 4002
+    },
+    {
+      "id": "stiefel.noun",
+      "lemma": "Stiefel",
+      "pos": "noun",
+      "rank": 4004
+    },
+    {
+      "id": "allzu.adv",
+      "lemma": "allzu",
+      "pos": "adverb",
+      "rank": 4006
+    },
+    {
+      "id": "camp.noun",
+      "lemma": "Camp",
+      "pos": "noun",
+      "rank": 4007
+    },
+    {
+      "id": "hitze.noun",
+      "lemma": "Hitze",
+      "pos": "noun",
+      "rank": 4010
+    },
+    {
+      "id": "spielzeug.noun",
+      "lemma": "Spielzeug",
+      "pos": "noun",
+      "rank": 4011
+    },
+    {
+      "id": "wolle.noun",
+      "lemma": "Wolle",
+      "pos": "noun",
+      "rank": 4014
+    },
+    {
+      "id": "zone.noun",
+      "lemma": "Zone",
+      "pos": "noun",
+      "rank": 4018
+    },
+    {
+      "id": "trocken.adj",
+      "lemma": "trocken",
+      "pos": "adjective",
+      "rank": 4019
+    },
+    {
+      "id": "heulen.v",
+      "lemma": "heulen",
+      "pos": "verb",
+      "rank": 4029
+    },
+    {
+      "id": "entschlossen.adj",
+      "lemma": "entschlossen",
+      "pos": "adjective",
+      "rank": 4030
+    },
+    {
+      "id": "paket.noun",
+      "lemma": "Paket",
+      "pos": "noun",
+      "rank": 4031
+    },
+    {
+      "id": "ausweg.noun",
+      "lemma": "Ausweg",
+      "pos": "noun",
+      "rank": 4038
+    },
+    {
+      "id": "schmuck.noun",
+      "lemma": "Schmuck",
+      "pos": "noun",
+      "rank": 4040
+    },
+    {
+      "id": "ausgang.noun",
+      "lemma": "Ausgang",
+      "pos": "noun",
+      "rank": 4041
+    },
+    {
+      "id": "illegal.adj",
+      "lemma": "illegal",
+      "pos": "adjective",
+      "rank": 4045
+    },
+    {
+      "id": "ferien.noun",
+      "lemma": "Ferien",
+      "pos": "noun",
+      "rank": 4046
+    },
+    {
+      "id": "steuer.noun",
+      "lemma": "Steuer",
+      "pos": "noun",
+      "rank": 4051
+    },
+    {
+      "id": "raumschiff.noun",
+      "lemma": "Raumschiff",
+      "pos": "noun",
+      "rank": 4054
+    },
+    {
+      "id": "klavier.noun",
+      "lemma": "Klavier",
+      "pos": "noun",
+      "rank": 4058
+    },
+    {
+      "id": "hauptsache.noun",
+      "lemma": "Hauptsache",
+      "pos": "noun",
+      "rank": 4059
+    },
+    {
+      "id": "admiral.noun",
+      "lemma": "Admiral",
+      "pos": "noun",
+      "rank": 4060
+    },
+    {
+      "id": "strecke.noun",
+      "lemma": "Strecke",
+      "pos": "noun",
+      "rank": 4063
+    },
+    {
+      "id": "version.noun",
+      "lemma": "Version",
+      "pos": "noun",
+      "rank": 4065
+    },
+    {
+      "id": "hilfreich.adj",
+      "lemma": "hilfreich",
+      "pos": "adjective",
+      "rank": 4066
+    },
+    {
+      "id": "jahrelang.adj",
+      "lemma": "jahrelang",
+      "pos": "adjective",
+      "rank": 4069
+    },
+    {
+      "id": "küste.noun",
+      "lemma": "Küste",
+      "pos": "noun",
+      "rank": 4071
+    },
+    {
+      "id": "baron.noun",
+      "lemma": "Baron",
+      "pos": "noun",
+      "rank": 4072
+    },
+    {
+      "id": "flur.noun",
+      "lemma": "Flur",
+      "pos": "noun",
+      "rank": 4081
+    },
+    {
+      "id": "rettung.noun",
+      "lemma": "Rettung",
+      "pos": "noun",
+      "rank": 4083
+    },
+    {
+      "id": "widerlich.adj",
+      "lemma": "widerlich",
+      "pos": "adjective",
+      "rank": 4084
+    },
+    {
+      "id": "laster.noun",
+      "lemma": "Laster",
+      "pos": "noun",
+      "rank": 4087
+    },
+    {
+      "id": "sozusagen.adv",
+      "lemma": "sozusagen",
+      "pos": "adverb",
+      "rank": 4088
+    },
+    {
+      "id": "mittwoch.noun",
+      "lemma": "Mittwoch",
+      "pos": "noun",
+      "rank": 4089
+    },
+    {
+      "id": "abwarten.v",
+      "lemma": "abwarten",
+      "pos": "verb",
+      "rank": 4091
+    },
+    {
+      "id": "vision.noun",
+      "lemma": "Vision",
+      "pos": "noun",
+      "rank": 4098
+    },
+    {
+      "id": "schauspielerin.noun",
+      "lemma": "Schauspielerin",
+      "pos": "noun",
+      "rank": 4099
+    },
+    {
+      "id": "friedhof.noun",
+      "lemma": "Friedhof",
+      "pos": "noun",
+      "rank": 4104
+    },
+    {
+      "id": "irrtum.noun",
+      "lemma": "Irrtum",
+      "pos": "noun",
+      "rank": 4105
+    },
+    {
+      "id": "trainieren.v",
+      "lemma": "trainieren",
+      "pos": "verb",
+      "rank": 4110
+    },
+    {
+      "id": "gegenwart.noun",
+      "lemma": "Gegenwart",
+      "pos": "noun",
+      "rank": 4111
+    },
+    {
+      "id": "zurückbringen.v",
+      "lemma": "zurückbringen",
+      "pos": "verb",
+      "rank": 4112
+    },
+    {
+      "id": "protokoll.noun",
+      "lemma": "Protokoll",
+      "pos": "noun",
+      "rank": 4114
+    },
+    {
+      "id": "durchaus.adv",
+      "lemma": "durchaus",
+      "pos": "adverb",
+      "rank": 4116
+    },
+    {
+      "id": "grausam.adj",
+      "lemma": "grausam",
+      "pos": "adjective",
+      "rank": 4117
+    },
+    {
+      "id": "verwickelt.adj",
+      "lemma": "verwickelt",
+      "pos": "adjective",
+      "rank": 4119
+    },
+    {
+      "id": "schmecken.v",
+      "lemma": "schmecken",
+      "pos": "verb",
+      "rank": 4120
+    },
+    {
+      "id": "ansonsten.adv",
+      "lemma": "ansonsten",
+      "pos": "adverb",
+      "rank": 4125
+    },
+    {
+      "id": "wade.noun",
+      "lemma": "Wade",
+      "pos": "noun",
+      "rank": 4126
+    },
+    {
+      "id": "missverständnis.noun",
+      "lemma": "Missverständnis",
+      "pos": "noun",
+      "rank": 4127
+    },
+    {
+      "id": "motorrad.noun",
+      "lemma": "Motorrad",
+      "pos": "noun",
+      "rank": 4129
+    },
+    {
+      "id": "diskutieren.v",
+      "lemma": "diskutieren",
+      "pos": "verb",
+      "rank": 4138
+    },
+    {
+      "id": "pinkeln.v",
+      "lemma": "pinkeln",
+      "pos": "verb",
+      "rank": 4139
+    },
+    {
+      "id": "huhn.noun",
+      "lemma": "Huhn",
+      "pos": "noun",
+      "rank": 4140
+    },
+    {
+      "id": "erheben.v",
+      "lemma": "erheben",
+      "pos": "verb",
+      "rank": 4141
+    },
+    {
+      "id": "paradies.noun",
+      "lemma": "Paradies",
+      "pos": "noun",
+      "rank": 4142
+    },
+    {
+      "id": "tagebuch.noun",
+      "lemma": "Tagebuch",
+      "pos": "noun",
+      "rank": 4143
+    },
+    {
+      "id": "jenseits.noun",
+      "lemma": "Jenseits",
+      "pos": "noun",
+      "rank": 4145
+    },
+    {
+      "id": "apartment.noun",
+      "lemma": "Apartment",
+      "pos": "noun",
+      "rank": 4147
+    },
+    {
+      "id": "enttäuschen.v",
+      "lemma": "enttäuschen",
+      "pos": "verb",
+      "rank": 4153
+    },
+    {
+      "id": "führerschein.noun",
+      "lemma": "Führerschein",
+      "pos": "noun",
+      "rank": 4158
+    },
+    {
+      "id": "enkel.noun",
+      "lemma": "Enkel",
+      "pos": "noun",
+      "rank": 4162
+    },
+    {
+      "id": "stift.noun",
+      "lemma": "Stift",
+      "pos": "noun",
+      "rank": 4164
+    },
+    {
+      "id": "interview.noun",
+      "lemma": "Interview",
+      "pos": "noun",
+      "rank": 4165
+    },
+    {
+      "id": "aussicht.noun",
+      "lemma": "Aussicht",
+      "pos": "noun",
+      "rank": 4168
+    },
+    {
+      "id": "wiederkommen.v",
+      "lemma": "wiederkommen",
+      "pos": "verb",
+      "rank": 4170
+    },
+    {
+      "id": "werbung.noun",
+      "lemma": "Werbung",
+      "pos": "noun",
+      "rank": 4171
+    },
+    {
+      "id": "teppich.noun",
+      "lemma": "Teppich",
+      "pos": "noun",
+      "rank": 4176
+    },
+    {
+      "id": "handel.noun",
+      "lemma": "Handel",
+      "pos": "noun",
+      "rank": 4178
+    },
+    {
+      "id": "trainer.noun",
+      "lemma": "Trainer",
+      "pos": "noun",
+      "rank": 4181
+    },
+    {
+      "id": "kämpfer.noun",
+      "lemma": "Kämpfer",
+      "pos": "noun",
+      "rank": 4185
+    },
+    {
+      "id": "bedenken.v",
+      "lemma": "bedenken",
+      "pos": "verb",
+      "rank": 4187
+    },
+    {
+      "id": "sitzung.noun",
+      "lemma": "Sitzung",
+      "pos": "noun",
+      "rank": 4188
+    },
+    {
+      "id": "tapfer.adj",
+      "lemma": "tapfer",
+      "pos": "adjective",
+      "rank": 4193
+    },
+    {
+      "id": "experiment.noun",
+      "lemma": "Experiment",
+      "pos": "noun",
+      "rank": 4194
+    },
+    {
+      "id": "abhalten.v",
+      "lemma": "abhalten",
+      "pos": "verb",
+      "rank": 4199
+    },
+    {
+      "id": "löschen.v",
+      "lemma": "löschen",
+      "pos": "verb",
+      "rank": 4204
+    },
+    {
+      "id": "mies.adj",
+      "lemma": "mies",
+      "pos": "adjective",
+      "rank": 4207
+    },
+    {
+      "id": "sarg.noun",
+      "lemma": "Sarg",
+      "pos": "noun",
+      "rank": 4208
+    },
+    {
+      "id": "vertragen.v",
+      "lemma": "vertragen",
+      "pos": "verb",
+      "rank": 4210
+    },
+    {
+      "id": "tradition.noun",
+      "lemma": "Tradition",
+      "pos": "noun",
+      "rank": 4215
+    },
+    {
+      "id": "fähigkeit.noun",
+      "lemma": "Fähigkeit",
+      "pos": "noun",
+      "rank": 4220
+    },
+    {
+      "id": "attraktiv.adj",
+      "lemma": "attraktiv",
+      "pos": "adjective",
+      "rank": 4221
+    },
+    {
+      "id": "begriff.noun",
+      "lemma": "Begriff",
+      "pos": "noun",
+      "rank": 4222
+    },
+    {
+      "id": "mitteilen.v",
+      "lemma": "mitteilen",
+      "pos": "verb",
+      "rank": 4226
+    },
+    {
+      "id": "gemütlich.adj",
+      "lemma": "gemütlich",
+      "pos": "adjective",
+      "rank": 4228
+    },
+    {
+      "id": "muster.noun",
+      "lemma": "Muster",
+      "pos": "noun",
+      "rank": 4229
+    },
+    {
+      "id": "überwachen.v",
+      "lemma": "überwachen",
+      "pos": "verb",
+      "rank": 4231
+    },
+    {
+      "id": "vorbeikommen.v",
+      "lemma": "vorbeikommen",
+      "pos": "verb",
+      "rank": 4237
+    },
+    {
+      "id": "gewinner.noun",
+      "lemma": "Gewinner",
+      "pos": "noun",
+      "rank": 4241
+    },
+    {
+      "id": "verständnis.noun",
+      "lemma": "Verständnis",
+      "pos": "noun",
+      "rank": 4242
+    },
+    {
+      "id": "papst.noun",
+      "lemma": "Papst",
+      "pos": "noun",
+      "rank": 4245
+    },
+    {
+      "id": "toast.noun",
+      "lemma": "Toast",
+      "pos": "noun",
+      "rank": 4246
+    },
+    {
+      "id": "einsetzen.v",
+      "lemma": "einsetzen",
+      "pos": "verb",
+      "rank": 4250
+    },
+    {
+      "id": "gewinn.noun",
+      "lemma": "Gewinn",
+      "pos": "noun",
+      "rank": 4251
+    },
+    {
+      "id": "schüchtern.adj",
+      "lemma": "schüchtern",
+      "pos": "adjective",
+      "rank": 4252
+    },
+    {
+      "id": "pflanzen.v",
+      "lemma": "pflanzen",
+      "pos": "verb",
+      "rank": 4254
+    },
+    {
+      "id": "modell.noun",
+      "lemma": "Modell",
+      "pos": "noun",
+      "rank": 4261
+    },
+    {
+      "id": "heftig.adj",
+      "lemma": "heftig",
+      "pos": "adjective",
+      "rank": 4264
+    },
+    {
+      "id": "vorfall.noun",
+      "lemma": "Vorfall",
+      "pos": "noun",
+      "rank": 4265
+    },
+    {
+      "id": "motel.noun",
+      "lemma": "Motel",
+      "pos": "noun",
+      "rank": 4266
+    },
+    {
+      "id": "zirkus.noun",
+      "lemma": "Zirkus",
+      "pos": "noun",
+      "rank": 4271
+    },
+    {
+      "id": "ruhm.noun",
+      "lemma": "Ruhm",
+      "pos": "noun",
+      "rank": 4272
+    },
+    {
+      "id": "zurzeit.adv",
+      "lemma": "zurzeit",
+      "pos": "adverb",
+      "rank": 4273
+    },
+    {
+      "id": "ausmachen.v",
+      "lemma": "ausmachen",
+      "pos": "verb",
+      "rank": 4274
+    },
+    {
+      "id": "geschwindigkeit.noun",
+      "lemma": "Geschwindigkeit",
+      "pos": "noun",
+      "rank": 4279
+    },
+    {
+      "id": "beliebt.adj",
+      "lemma": "beliebt",
+      "pos": "adjective",
+      "rank": 4280
+    },
+    {
+      "id": "betrüger.noun",
+      "lemma": "Betrüger",
+      "pos": "noun",
+      "rank": 4282
+    },
+    {
+      "id": "märchen.noun",
+      "lemma": "Märchen",
+      "pos": "noun",
+      "rank": 4284
+    },
+    {
+      "id": "wille.noun",
+      "lemma": "Wille",
+      "pos": "noun",
+      "rank": 4287
+    },
+    {
+      "id": "hügel.noun",
+      "lemma": "Hügel",
+      "pos": "noun",
+      "rank": 4288
+    },
+    {
+      "id": "königreich.noun",
+      "lemma": "Königreich",
+      "pos": "noun",
+      "rank": 4289
+    },
+    {
+      "id": "kehren.v",
+      "lemma": "kehren",
+      "pos": "verb",
+      "rank": 4291
+    },
+    {
+      "id": "gesichert.adj",
+      "lemma": "gesichert",
+      "pos": "adjective",
+      "rank": 4294
+    },
+    {
+      "id": "block.noun",
+      "lemma": "Block",
+      "pos": "noun",
+      "rank": 4297
+    },
+    {
+      "id": "kofferraum.noun",
+      "lemma": "Kofferraum",
+      "pos": "noun",
+      "rank": 4300
+    },
+    {
+      "id": "bursche.noun",
+      "lemma": "Bursche",
+      "pos": "noun",
+      "rank": 4302
+    },
+    {
+      "id": "geständnis.noun",
+      "lemma": "Geständnis",
+      "pos": "noun",
+      "rank": 4304
+    },
+    {
+      "id": "begreifen.v",
+      "lemma": "begreifen",
+      "pos": "verb",
+      "rank": 4306
+    },
+    {
+      "id": "blitz.noun",
+      "lemma": "Blitz",
+      "pos": "noun",
+      "rank": 4308
+    },
+    {
+      "id": "furcht.noun",
+      "lemma": "Furcht",
+      "pos": "noun",
+      "rank": 4310
+    },
+    {
+      "id": "verteilt.adj",
+      "lemma": "verteilt",
+      "pos": "adjective",
+      "rank": 4313
+    },
+    {
+      "id": "faszinierend.adj",
+      "lemma": "faszinierend",
+      "pos": "adjective",
+      "rank": 4315
+    },
+    {
+      "id": "aufmerksam.adj",
+      "lemma": "aufmerksam",
+      "pos": "adjective",
+      "rank": 4316
+    },
+    {
+      "id": "aufregung.noun",
+      "lemma": "Aufregung",
+      "pos": "noun",
+      "rank": 4317
+    },
+    {
+      "id": "entführung.noun",
+      "lemma": "Entführung",
+      "pos": "noun",
+      "rank": 4321
+    },
+    {
+      "id": "treue.noun",
+      "lemma": "Treue",
+      "pos": "noun",
+      "rank": 4324
+    },
+    {
+      "id": "felsen.noun",
+      "lemma": "Felsen",
+      "pos": "noun",
+      "rank": 4325
+    },
+    {
+      "id": "zorn.noun",
+      "lemma": "Zorn",
+      "pos": "noun",
+      "rank": 4328
+    },
+    {
+      "id": "bestimmen.v",
+      "lemma": "bestimmen",
+      "pos": "verb",
+      "rank": 4330
+    },
+    {
+      "id": "zurückgeben.v",
+      "lemma": "zurückgeben",
+      "pos": "verb",
+      "rank": 4332
+    },
+    {
+      "id": "generation.noun",
+      "lemma": "Generation",
+      "pos": "noun",
+      "rank": 4335
+    },
+    {
+      "id": "ausrichten.v",
+      "lemma": "ausrichten",
+      "pos": "verb",
+      "rank": 4337
+    },
+    {
+      "id": "ausnahme.noun",
+      "lemma": "Ausnahme",
+      "pos": "noun",
+      "rank": 4338
+    },
+    {
+      "id": "herrlich.adj",
+      "lemma": "herrlich",
+      "pos": "adjective",
+      "rank": 4340
+    },
+    {
+      "id": "stürzen.v",
+      "lemma": "stürzen",
+      "pos": "verb",
+      "rank": 4341
+    },
+    {
+      "id": "herausforderung.noun",
+      "lemma": "Herausforderung",
+      "pos": "noun",
+      "rank": 4342
+    },
+    {
+      "id": "gefälligst.adv",
+      "lemma": "gefälligst",
+      "pos": "adverb",
+      "rank": 4343
+    },
+    {
+      "id": "tempo.noun",
+      "lemma": "Tempo",
+      "pos": "noun",
+      "rank": 4347
+    },
+    {
+      "id": "unterbrechen.v",
+      "lemma": "unterbrechen",
+      "pos": "verb",
+      "rank": 4348
+    },
+    {
+      "id": "täuschen.v",
+      "lemma": "täuschen",
+      "pos": "verb",
+      "rank": 4354
+    },
+    {
+      "id": "tal.noun",
+      "lemma": "Tal",
+      "pos": "noun",
+      "rank": 4355
+    },
+    {
+      "id": "witwe.noun",
+      "lemma": "Witwe",
+      "pos": "noun",
+      "rank": 4358
+    },
+    {
+      "id": "sichern.v",
+      "lemma": "sichern",
+      "pos": "verb",
+      "rank": 4359
+    },
+    {
+      "id": "gerede.noun",
+      "lemma": "Gerede",
+      "pos": "noun",
+      "rank": 4360
+    },
+    {
+      "id": "betrug.noun",
+      "lemma": "Betrug",
+      "pos": "noun",
+      "rank": 4361
+    },
+    {
+      "id": "trauer.noun",
+      "lemma": "Trauer",
+      "pos": "noun",
+      "rank": 4362
+    },
+    {
+      "id": "anwesenheit.noun",
+      "lemma": "Anwesenheit",
+      "pos": "noun",
+      "rank": 4363
+    },
+    {
+      "id": "bilden.v",
+      "lemma": "bilden",
+      "pos": "verb",
+      "rank": 4364
+    },
+    {
+      "id": "ausflug.noun",
+      "lemma": "Ausflug",
+      "pos": "noun",
+      "rank": 4366
+    },
+    {
+      "id": "verlaufen.v",
+      "lemma": "verlaufen",
+      "pos": "verb",
+      "rank": 4368
+    },
+    {
+      "id": "rand.noun",
+      "lemma": "Rand",
+      "pos": "noun",
+      "rank": 4369
+    },
+    {
+      "id": "rechnen.v",
+      "lemma": "rechnen",
+      "pos": "verb",
+      "rank": 4371
+    },
+    {
+      "id": "aufzug.noun",
+      "lemma": "Aufzug",
+      "pos": "noun",
+      "rank": 4372
+    },
+    {
+      "id": "befragen.v",
+      "lemma": "befragen",
+      "pos": "verb",
+      "rank": 4373
+    },
+    {
+      "id": "wegnehmen.v",
+      "lemma": "wegnehmen",
+      "pos": "verb",
+      "rank": 4374
+    },
+    {
+      "id": "abschied.noun",
+      "lemma": "Abschied",
+      "pos": "noun",
+      "rank": 4375
+    },
+    {
+      "id": "benötigen.v",
+      "lemma": "benötigen",
+      "pos": "verb",
+      "rank": 4376
+    },
+    {
+      "id": "amt.noun",
+      "lemma": "Amt",
+      "pos": "noun",
+      "rank": 4378
+    },
+    {
+      "id": "daumen.noun",
+      "lemma": "Daumen",
+      "pos": "noun",
+      "rank": 4382
+    },
+    {
+      "id": "bestrafen.v",
+      "lemma": "bestrafen",
+      "pos": "verb",
+      "rank": 4383
+    },
+    {
+      "id": "gestehen.v",
+      "lemma": "gestehen",
+      "pos": "verb",
+      "rank": 4389
+    },
+    {
+      "id": "riesig.adj",
+      "lemma": "riesig",
+      "pos": "adjective",
+      "rank": 4393
+    },
+    {
+      "id": "koma.noun",
+      "lemma": "Koma",
+      "pos": "noun",
+      "rank": 4395
+    },
+    {
+      "id": "marke.noun",
+      "lemma": "Marke",
+      "pos": "noun",
+      "rank": 4399
+    },
+    {
+      "id": "höflich.adj",
+      "lemma": "höflich",
+      "pos": "adjective",
+      "rank": 4402
+    },
+    {
+      "id": "absichtlich.adj",
+      "lemma": "absichtlich",
+      "pos": "adjective",
+      "rank": 4406
+    },
+    {
+      "id": "verschlossen.adj",
+      "lemma": "verschlossen",
+      "pos": "adjective",
+      "rank": 4408
+    },
+    {
+      "id": "gesang.noun",
+      "lemma": "Gesang",
+      "pos": "noun",
+      "rank": 4410
+    },
+    {
+      "id": "religion.noun",
+      "lemma": "Religion",
+      "pos": "noun",
+      "rank": 4413
+    },
+    {
+      "id": "unterschrift.noun",
+      "lemma": "Unterschrift",
+      "pos": "noun",
+      "rank": 4415
+    },
+    {
+      "id": "vorhaben.v",
+      "lemma": "vorhaben",
+      "pos": "verb",
+      "rank": 4424
+    },
+    {
+      "id": "kultur.noun",
+      "lemma": "Kultur",
+      "pos": "noun",
+      "rank": 4425
+    },
+    {
+      "id": "nichte.noun",
+      "lemma": "Nichte",
+      "pos": "noun",
+      "rank": 4429
+    },
+    {
+      "id": "verzichten.v",
+      "lemma": "verzichten",
+      "pos": "verb",
+      "rank": 4430
+    },
+    {
+      "id": "existenz.noun",
+      "lemma": "Existenz",
+      "pos": "noun",
+      "rank": 4433
+    },
+    {
+      "id": "drehbuch.noun",
+      "lemma": "Drehbuch",
+      "pos": "noun",
+      "rank": 4434
+    },
+    {
+      "id": "football.noun",
+      "lemma": "Football",
+      "pos": "noun",
+      "rank": 4435
+    },
+    {
+      "id": "ohnmächtig.adj",
+      "lemma": "ohnmächtig",
+      "pos": "adjective",
+      "rank": 4437
+    },
+    {
+      "id": "zaun.noun",
+      "lemma": "Zaun",
+      "pos": "noun",
+      "rank": 4438
+    },
+    {
+      "id": "privat.adj",
+      "lemma": "privat",
+      "pos": "adjective",
+      "rank": 4442
+    },
+    {
+      "id": "wächter.noun",
+      "lemma": "Wächter",
+      "pos": "noun",
+      "rank": 4448
+    },
+    {
+      "id": "eimer.noun",
+      "lemma": "Eimer",
+      "pos": "noun",
+      "rank": 4449
+    },
+    {
+      "id": "blasen.v",
+      "lemma": "blasen",
+      "pos": "verb",
+      "rank": 4450
+    },
+    {
+      "id": "rakete.noun",
+      "lemma": "Rakete",
+      "pos": "noun",
+      "rank": 4451
+    },
+    {
+      "id": "salz.noun",
+      "lemma": "Salz",
+      "pos": "noun",
+      "rank": 4452
+    },
+    {
+      "id": "unfair.adj",
+      "lemma": "unfair",
+      "pos": "adjective",
+      "rank": 4453
+    },
+    {
+      "id": "esel.noun",
+      "lemma": "Esel",
+      "pos": "noun",
+      "rank": 4455
+    },
+    {
+      "id": "krankenschwester.noun",
+      "lemma": "Krankenschwester",
+      "pos": "noun",
+      "rank": 4456
+    },
+    {
+      "id": "symbol.noun",
+      "lemma": "Symbol",
+      "pos": "noun",
+      "rank": 4457
+    },
+    {
+      "id": "unterwäsche.noun",
+      "lemma": "Unterwäsche",
+      "pos": "noun",
+      "rank": 4460
+    },
+    {
+      "id": "engländer.noun",
+      "lemma": "Engländer",
+      "pos": "noun",
+      "rank": 4463
+    },
+    {
+      "id": "verhungern.v",
+      "lemma": "verhungern",
+      "pos": "verb",
+      "rank": 4471
+    },
+    {
+      "id": "september.noun",
+      "lemma": "September",
+      "pos": "noun",
+      "rank": 4474
+    },
+    {
+      "id": "übertrieben.adj",
+      "lemma": "übertrieben",
+      "pos": "adjective",
+      "rank": 4480
+    },
+    {
+      "id": "heilmittel.noun",
+      "lemma": "Heilmittel",
+      "pos": "noun",
+      "rank": 4481
+    },
+    {
+      "id": "apparat.noun",
+      "lemma": "Apparat",
+      "pos": "noun",
+      "rank": 4482
+    },
+    {
+      "id": "friedlich.adj",
+      "lemma": "friedlich",
+      "pos": "adjective",
+      "rank": 4484
+    },
+    {
+      "id": "zuschauer.noun",
+      "lemma": "Zuschauer",
+      "pos": "noun",
+      "rank": 4486
+    },
+    {
+      "id": "teenager.noun",
+      "lemma": "Teenager",
+      "pos": "noun",
+      "rank": 4487
+    },
+    {
+      "id": "geliefert.adj",
+      "lemma": "geliefert",
+      "pos": "adjective",
+      "rank": 4488
+    },
+    {
+      "id": "maus.noun",
+      "lemma": "Maus",
+      "pos": "noun",
+      "rank": 4491
+    },
+    {
+      "id": "lediglich.adv",
+      "lemma": "lediglich",
+      "pos": "adverb",
+      "rank": 4492
+    },
+    {
+      "id": "charakter.noun",
+      "lemma": "Charakter",
+      "pos": "noun",
+      "rank": 4493
+    },
+    {
+      "id": "krass.adj",
+      "lemma": "krass",
+      "pos": "adjective",
+      "rank": 4495
+    },
+    {
+      "id": "staffel.noun",
+      "lemma": "Staffel",
+      "pos": "noun",
+      "rank": 4504
+    },
+    {
+      "id": "einbruch.noun",
+      "lemma": "Einbruch",
+      "pos": "noun",
+      "rank": 4507
+    },
+    {
+      "id": "beißen.v",
+      "lemma": "beißen",
+      "pos": "verb",
+      "rank": 4509
+    },
+    {
+      "id": "stammen.v",
+      "lemma": "stammen",
+      "pos": "verb",
+      "rank": 4511
+    },
+    {
+      "id": "kostüm.noun",
+      "lemma": "Kostüm",
+      "pos": "noun",
+      "rank": 4514
+    },
+    {
+      "id": "grüßen.v",
+      "lemma": "grüßen",
+      "pos": "verb",
+      "rank": 4516
+    },
+    {
+      "id": "versagen.v",
+      "lemma": "versagen",
+      "pos": "verb",
+      "rank": 4517
+    },
+    {
+      "id": "entdecken.v",
+      "lemma": "entdecken",
+      "pos": "verb",
+      "rank": 4525
+    },
+    {
+      "id": "thron.noun",
+      "lemma": "Thron",
+      "pos": "noun",
+      "rank": 4527
+    },
+    {
+      "id": "zelt.noun",
+      "lemma": "Zelt",
+      "pos": "noun",
+      "rank": 4529
+    },
+    {
+      "id": "akzent.noun",
+      "lemma": "Akzent",
+      "pos": "noun",
+      "rank": 4530
+    },
+    {
+      "id": "truppe.noun",
+      "lemma": "Truppe",
+      "pos": "noun",
+      "rank": 4531
+    },
+    {
+      "id": "übertragen.v",
+      "lemma": "übertragen",
+      "pos": "verb",
+      "rank": 4532
+    },
+    {
+      "id": "kompliment.noun",
+      "lemma": "Kompliment",
+      "pos": "noun",
+      "rank": 4533
+    },
+    {
+      "id": "erschrecken.v",
+      "lemma": "erschrecken",
+      "pos": "verb",
+      "rank": 4536
+    },
+    {
+      "id": "gemälde.noun",
+      "lemma": "Gemälde",
+      "pos": "noun",
+      "rank": 4537
+    },
+    {
+      "id": "chip.noun",
+      "lemma": "Chip",
+      "pos": "noun",
+      "rank": 4540
+    },
+    {
+      "id": "loyalität.noun",
+      "lemma": "Loyalität",
+      "pos": "noun",
+      "rank": 4543
+    },
+    {
+      "id": "dankeschön.noun",
+      "lemma": "Dankeschön",
+      "pos": "noun",
+      "rank": 4545
+    },
+    {
+      "id": "vertreten.v",
+      "lemma": "vertreten",
+      "pos": "verb",
+      "rank": 4546
+    },
+    {
+      "id": "verhandlung.noun",
+      "lemma": "Verhandlung",
+      "pos": "noun",
+      "rank": 4547
+    },
+    {
+      "id": "füllen.v",
+      "lemma": "füllen",
+      "pos": "verb",
+      "rank": 4550
+    },
+    {
+      "id": "krise.noun",
+      "lemma": "Krise",
+      "pos": "noun",
+      "rank": 4552
+    },
+    {
+      "id": "verlierer.noun",
+      "lemma": "Verlierer",
+      "pos": "noun",
+      "rank": 4553
+    },
+    {
+      "id": "ausschalten.v",
+      "lemma": "ausschalten",
+      "pos": "verb",
+      "rank": 4557
+    },
+    {
+      "id": "profi.noun",
+      "lemma": "Profi",
+      "pos": "noun",
+      "rank": 4559
+    },
+    {
+      "id": "gelächter.noun",
+      "lemma": "Gelächter",
+      "pos": "noun",
+      "rank": 4562
+    },
+    {
+      "id": "einspruch.noun",
+      "lemma": "Einspruch",
+      "pos": "noun",
+      "rank": 4565
+    },
+    {
+      "id": "rausgehen.v",
+      "lemma": "rausgehen",
+      "pos": "verb",
+      "rank": 4567
+    },
+    {
+      "id": "summe.noun",
+      "lemma": "Summe",
+      "pos": "noun",
+      "rank": 4575
+    },
+    {
+      "id": "billig.adj",
+      "lemma": "billig",
+      "pos": "adjective",
+      "rank": 4577
+    },
+    {
+      "id": "juni.noun",
+      "lemma": "Juni",
+      "pos": "noun",
+      "rank": 4580
+    },
+    {
+      "id": "gerissen.adj",
+      "lemma": "gerissen",
+      "pos": "adjective",
+      "rank": 4581
+    },
+    {
+      "id": "herzinfarkt.noun",
+      "lemma": "Herzinfarkt",
+      "pos": "noun",
+      "rank": 4588
+    },
+    {
+      "id": "hinlegen.v",
+      "lemma": "hinlegen",
+      "pos": "verb",
+      "rank": 4589
+    },
+    {
+      "id": "nahrung.noun",
+      "lemma": "Nahrung",
+      "pos": "noun",
+      "rank": 4590
+    },
+    {
+      "id": "knall.noun",
+      "lemma": "Knall",
+      "pos": "noun",
+      "rank": 4593
+    },
+    {
+      "id": "nebenbei.adv",
+      "lemma": "nebenbei",
+      "pos": "adverb",
+      "rank": 4594
+    },
+    {
+      "id": "nebel.noun",
+      "lemma": "Nebel",
+      "pos": "noun",
+      "rank": 4602
+    },
+    {
+      "id": "veränderung.noun",
+      "lemma": "Veränderung",
+      "pos": "noun",
+      "rank": 4604
+    },
+    {
+      "id": "affe.noun",
+      "lemma": "Affe",
+      "pos": "noun",
+      "rank": 4605
+    },
+    {
+      "id": "kontaktieren.v",
+      "lemma": "kontaktieren",
+      "pos": "verb",
+      "rank": 4606
+    },
+    {
+      "id": "zwischenzeit.noun",
+      "lemma": "Zwischenzeit",
+      "pos": "noun",
+      "rank": 4609
+    },
+    {
+      "id": "anlegen.v",
+      "lemma": "anlegen",
+      "pos": "verb",
+      "rank": 4616
+    },
+    {
+      "id": "kreatur.noun",
+      "lemma": "Kreatur",
+      "pos": "noun",
+      "rank": 4620
+    },
+    {
+      "id": "verderben.v",
+      "lemma": "verderben",
+      "pos": "verb",
+      "rank": 4621
+    },
+    {
+      "id": "besetzt.adj",
+      "lemma": "besetzt",
+      "pos": "adjective",
+      "rank": 4623
+    },
+    {
+      "id": "zugriff.noun",
+      "lemma": "Zugriff",
+      "pos": "noun",
+      "rank": 4624
+    },
+    {
+      "id": "kanal.noun",
+      "lemma": "Kanal",
+      "pos": "noun",
+      "rank": 4625
+    },
+    {
+      "id": "ausgeben.v",
+      "lemma": "ausgeben",
+      "pos": "verb",
+      "rank": 4628
+    },
+    {
+      "id": "clown.noun",
+      "lemma": "Clown",
+      "pos": "noun",
+      "rank": 4630
+    },
+    {
+      "id": "schwören.v",
+      "lemma": "schwören",
+      "pos": "verb",
+      "rank": 4633
+    },
+    {
+      "id": "hühnchen.noun",
+      "lemma": "Hühnchen",
+      "pos": "noun",
+      "rank": 4634
+    },
+    {
+      "id": "betrügen.v",
+      "lemma": "betrügen",
+      "pos": "verb",
+      "rank": 4638
+    },
+    {
+      "id": "glatt.adj",
+      "lemma": "glatt",
+      "pos": "adjective",
+      "rank": 4641
+    },
+    {
+      "id": "autor.noun",
+      "lemma": "Autor",
+      "pos": "noun",
+      "rank": 4644
+    },
+    {
+      "id": "blume.noun",
+      "lemma": "Blume",
+      "pos": "noun",
+      "rank": 4646
+    },
+    {
+      "id": "durchgehen.v",
+      "lemma": "durchgehen",
+      "pos": "verb",
+      "rank": 4661
+    },
+    {
+      "id": "gründlich.adj",
+      "lemma": "gründlich",
+      "pos": "adjective",
+      "rank": 4663
+    },
+    {
+      "id": "tragödie.noun",
+      "lemma": "Tragödie",
+      "pos": "noun",
+      "rank": 4666
+    }
+  ],
+  "compressedDictionaryBytes": 1308017,
+  "sourceTableSize": 2287
+}

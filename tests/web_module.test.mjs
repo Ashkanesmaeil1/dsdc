@@ -1,11 +1,12 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.9/',import.meta.url);
+const root=new URL('../assets/0.9.10/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
-const script=search+'\n'+study+'\n'+main;
+const dictionary=fs.readFileSync(new URL('dictionary.mjs',root),'utf8').replace(/^export /gm,'');
+const script=search+'\n'+study+'\n'+dictionary+'\n'+main;
 const requests=[];
 const mockFetch=async url=>{requests.push(url.href);return new Response(fs.readFileSync(url));};
 class Node {
@@ -29,7 +30,7 @@ class AudioStub{constructor(url){this.url=url;lastAudio=this;}play(){if(failNext
 class UtteranceStub{constructor(word){this.text=word}}
 const synth={getVoices:()=>[{lang:'en-US',name:'English'},{lang:'de-DE',name:'Microsoft Katja',voiceURI:'katja',localService:true},{lang:'de-DE',name:'Microsoft Stefan',voiceURI:'stefan',localService:true}],cancel:()=>{canceled++},speak:u=>spoken.push(u)};
 const context={URL,Response,Blob,TextDecoder,DecompressionStream,fetch:mockFetch,document:{getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>nodes.results.querySelectorAll(s)},window:{matchMedia:()=>({matches:false}),scrollTo(){},Audio:AudioStub,SpeechSynthesisUtterance:UtteranceStub,speechSynthesis:synth},console:{error:e=>logs.push(String(e))}};
-vm.runInNewContext(script,context);await context.ready;assert.equal(requests.length,2);
+vm.runInNewContext(script,context);await context.ready;assert.equal(requests.length,3);
 assert.equal(nodes.count.textContent,'20000 Treffer · 50 angezeigt');
 const input=(q,mode='normal')=>{nodes.query.value=q;nodes.mode.value=mode;nodes.query.handlers.input()};
 const title=()=>nodes.entry.querySelector('.headword')?.textContent;
@@ -443,7 +444,7 @@ class NoOggAudio extends AudioStub{
 }
 const mobileContext={...context,fetch:async url=>{mobileRequests.push(url.href);if(offlineMedia)throw Error('offline');return new Response(fs.readFileSync(url))},document:{getElementById:id=>mobileNodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>mobileNodes.results.querySelectorAll(s)},window:{...context.window,matchMedia:()=>({matches:true}),Audio:NoOggAudio}};
 vm.runInNewContext(script,mobileContext);await mobileContext.ready;
-assert.equal(mobileRequests.length,2);
+assert.equal(mobileRequests.length,3);
 mobileNodes.query.value='ich';mobileNodes.query.handlers.input();
 await mobileNodes.entry.querySelector('.speak-button').click();
 assert.equal(mobilePlays.length,1);assert(mobilePlays[0].url.startsWith('data:audio/mpeg;base64,'));assert.equal(mobilePlays[0].rate,1);
@@ -634,3 +635,16 @@ batch2.results.querySelector('.learn-primary').click();
 batch2.entry.querySelector('.learn-primary').click();
 assert(batch2.entry.textContent.includes('Bei einer Prüfung'));assert(batch2.entry.textContent.includes('Sich aus bestimmten Teilen'));
 console.log('PASS v0.9.9 homonym plurals and articles, verb forms, declension and previously saved draft in review');
+
+input('Flur');assert.equal(title(),'Flur');assert.equal(nodes.entry.querySelector('.article-word').textContent,'der');
+assert(nodes.entry.textContent.includes('Die Schuhe stehen im Flur'));
+input('Stift');assert.equal(nodes.entry.querySelector('.article-word').textContent,'der');
+input('Trauer');assert.equal(nodes.entry.querySelector('.article-word').textContent,'die');
+input('Belohnung');assert(nodes.entry.querySelector('.example').textContent.includes('kleine Belohnung'));
+input('beibringen');assert(nodes.entry.querySelector('.usage-note').textContent.includes('Erstbedeutung'));
+records.set('dsdc-study-v1',JSON.stringify({favorites:['belohnung.noun','postkarte.noun'],history:['belohnung.noun'],reviews:{}}));
+const bulk=await setupStudy();
+bulk['study-learn'].click();assert.equal(bulk['study-learn'].textContent,'Lernen (1)');
+bulk.results.querySelector('.learn-primary').click();bulk.entry.querySelector('.learn-primary').click();
+assert(bulk.entry.textContent.includes('Anerkennung für eine Leistung'));
+console.log('PASS v0.9.10 500-word pilot content, corrected articles, original drafts and flashcard');

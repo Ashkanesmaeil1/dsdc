@@ -1,0 +1,27 @@
+// Reconstruct the original dictionary entry format from independent compact packs.
+export function hydrateDictionary(core, content, release) {
+ if(core?.schema!==1||content?.schema!==1||core.release!==release||content.release!==release||
+    !Array.isArray(core.entries)||!Array.isArray(core.sources)||!Array.isArray(content.articles))
+  throw new Error('Unpassende Wörterbuchdaten');
+ const articles=new Map(), ids=new Set();
+ for(const article of content.articles){
+  if(articles.has(article.id)||!Array.isArray(article.senses))throw new Error('Ungültiger Artikel');
+  articles.set(article.id,article);
+ }
+ const entries=core.entries.map(({hasArticle=false,provenance,...row})=>{
+  if(!row.id||ids.has(row.id)||!Array.isArray(provenance))throw new Error('Ungültiges Stichwort');
+  ids.add(row.id);
+  const article=articles.get(row.id);
+  if(hasArticle!==Boolean(article))throw new Error('Unvollständige Artikel: '+row.id);
+  articles.delete(row.id);
+  const sources=provenance.map(i=>{
+   if(!Number.isInteger(i)||i<0||i>=core.sources.length)throw new Error('Ungültige Quelle');
+   return core.sources[i];
+  });
+  const entry={...row,provenance:sources,senses:article?.senses??[]};
+  if(article&&Object.hasOwn(article,'phrases'))entry.phrases=article.phrases;
+  return entry;
+ });
+ if(articles.size)throw new Error('Artikel ohne Stichwort');
+ return entries;
+}

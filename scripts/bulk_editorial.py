@@ -1,0 +1,241 @@
+"""Repeatable DSDC initial-definition workflow. Only curated, supplied text is merged.
+
+Plan from a licensed rank list; process disjoint POS groups independently, validate
+all results before writing; serialize compact independently versioned assets.
+"""
+import argparse
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+import gzip
+import json
+from pathlib import Path
+import re
+import unicodedata
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def read_gzip(path):
+    return json.loads(gzip.decompress(path.read_bytes()))
+
+
+def canonical(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+
+
+def write_gzip(path, value):
+    path.write_bytes(gzip.compress(canonical(value).encode(), compresslevel=9, mtime=0))
+
+
+def decode(core, content):
+    if core['schema'] != 1 or content['schema'] != 1 or core['release'] != content['release']:
+        raise ValueError('incompatible dictionary assets')
+    articles = {}
+    for row in content['articles']:
+        if row['id'] in articles:
+            raise ValueError('duplicate article '+row['id'])
+        articles[row['id']] = row
+    entries = []
+    seen = set()
+    for row in core['entries']:
+        e = dict(row)
+        if e['id'] in seen:
+            raise ValueError('duplicate ID '+e['id'])
+        seen.add(e['id'])
+        e['provenance'] = [core['sources'][i] for i in e['provenance']]
+        article = articles.pop(e['id'], None)
+        if e.pop('hasArticle',False) != (article is not None):
+            raise ValueError('missing or unexpected article '+e['id'])
+        e['senses'] = article['senses'] if article else []
+        if article and 'phrases' in article:
+            e['phrases'] = article['phrases']
+        entries.append(e)
+    if articles:
+        raise ValueError('orphan articles')
+    return entries
+
+
+def load_dictionary(path):
+    legacy = path/'dictionary.json.gz'
+    if legacy.exists():
+        return read_gzip(legacy)
+    return decode(read_gzip(path/'dictionary-core.json.gz'), read_gzip(path/'dictionary-content.json.gz'))
+
+
+def encode(entries, release):
+    sources, source_index, core, articles = [], {}, [], []
+    for entry in entries:
+        row = {k: v for k, v in entry.items() if k not in ('senses', 'phrases', 'provenance')}
+        indices = []
+        for source in entry['provenance']:
+            key = canonical(source)
+            if key not in source_index:
+                source_index[key] = len(sources)
+                sources.append(source)
+            indices.append(source_index[key])
+        row['provenance'] = indices
+        core.append(row)
+        if entry['senses'] or 'phrases' in entry:
+            row['hasArticle'] = True
+            article = {'id': entry['id'], 'senses': entry['senses']}
+            if 'phrases' in entry:
+                article['phrases'] = entry['phrases']
+            articles.append(article)
+    return ({'schema': 1, 'release': release, 'sources': sources, 'entries': core},
+            {'schema': 1, 'release': release, 'articles': articles})
+
+
+def plan(entries, ranks_file, count, exclusions):
+    ranks = {}
+    for i, word in enumerate(ranks_file.read_text(encoding='utf-8').splitlines(), 1):
+        if word.strip():
+            ranks.setdefault(word.strip(), i)
+    defined = {e['lemma'] for e in entries if e['senses']}
+    draft = sorted((e for e in entries if not e['senses'] and e.get('editorialStatus') == 'headword_draft'
+                    and e['lemma'] not in exclusions and e['lemma'] not in defined),
+                   key=lambda e: (ranks.get(e['lemma'].lower(), 10**9), e['lemma'], e['id']))
+    unique = {}
+    for e in draft:
+        unique.setdefault(e['lemma'], e)
+    return [dict(id=e['id'], lemma=e['lemma'], pos=e['pos'], grammar=e['grammar'],
+                 rank=ranks.get(e['lemma'].lower())) for e in list(unique.values())[:count]]
+
+
+def write_queue(dest, queue):
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest/'queue.json').write_text(json.dumps(queue, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    for pos in sorted({q['pos'] for q in queue}):
+        (dest/(pos+'-queue.json')).write_text(json.dumps([q for q in queue if q['pos']==pos],
+                                                         ensure_ascii=False, indent=2)+'\n',encoding='utf-8')
+
+
+def grammar_patch(entry, patch):
+    grammar = entry['grammar']
+    if 'article' in patch:
+        grammar['article'] = patch['article']
+        if entry['lemma'] != 'Ferien':
+            grammar['gender'] = {'der':'masculine','die':'feminine','das':'neuter'}[patch['article']]
+    if 'plural' in patch:
+        grammar['plural'] = patch['plural']
+        entry['forms'] = [form for form in entry['forms'] if form['tag'] != 'plural']
+        for form in (patch['plural'] or '').split(' / '):
+            if form and form != entry['lemma']:
+                entry['forms'].append({'text':form,'tag':'plural'})
+    if 'genitive' in patch:
+        grammar['genitive'] = patch['genitive']
+
+
+def check_group(rows, by_id, patches, texts, release):
+    result = []
+    for row in rows:
+        entry = by_id[row['id']]
+        if any(entry[k] != row[k] for k in ('lemma','pos','grammar')) or entry['senses'] or entry.get('editorialStatus')!='headword_draft':
+            raise ValueError('queue is stale for '+row['id'])
+        definition, example = texts[row['lemma']]
+        # Reject blanks, control characters and suspicious placeholder/identical text.
+        if any(len(t)<12 or not re.search(r'[A-Za-zÄÖÜäöüß]',t) or not t.endswith(('.', '!', '?'))
+               or unicodedata.normalize('NFC',t)!=t or any(ord(c)<32 for c in t) for t in (definition,example)):
+            raise ValueError('invalid content for '+row['lemma'])
+        if definition==example:
+            raise ValueError('definition and example are identical')
+        result.append((row['id'], definition, example, patches.get(row['lemma'], {})))
+    return result
+
+
+def apply(entries, queue, inputs, patches, release):
+    by_id = {e['id']:e for e in entries}
+    if len(by_id)!=len(entries):
+        raise ValueError('duplicate record ID')
+    words = [row['lemma'] for row in queue]
+    if len(set(words))!=len(words) or len({row['id'] for row in queue})!=len(queue):
+        raise ValueError('duplicate queue entry')
+    texts = {}
+    for path in inputs:
+        for line in path.read_text(encoding='utf-8').splitlines():
+            if not line.strip():
+                continue
+            word, definition, example = map(str.strip,line.split('|'))
+            if word in texts:
+                raise ValueError('duplicate editorial row '+word)
+            texts[word] = (definition, example)
+    if set(words).intersection(e['lemma'] for e in entries if e['senses']):
+        raise ValueError('queue contains an already defined spelling')
+    if set(texts)!=set(words) or not set(patches)<=set(words):
+        raise ValueError('missing/unexpected material: '+str(set(words)^set(texts)))
+    for word,patch in patches.items():
+        if not isinstance(patch,dict) or not set(patch)<={'article','plural','genitive','note'}:
+            raise ValueError('unknown grammar patch: '+word)
+        if 'article' in patch and patch['article'] not in ('die','der','das'):
+            raise ValueError('invalid article: '+word)
+        for key,value in patch.items():
+            if key!='plural' or value is not None:
+                if not isinstance(value,str) or not value.strip():
+                    raise ValueError('empty grammar patch: '+word)
+    old_examples = {s for e in entries for a in e['senses']+e.get('phrases',[]) for s in a['examples']}
+    new_examples = [e[1] for e in texts.values()]
+    if len(set(new_examples))!=len(new_examples) or old_examples.intersection(new_examples):
+        raise ValueError('repeated example: '+str(old_examples.intersection(new_examples)))
+    groups = defaultdict(list)
+    for row in queue:
+        groups[row['pos']].append(row)
+    with ThreadPoolExecutor(max_workers=min(4,len(groups))) as pool:
+        futures = [pool.submit(check_group,g,by_id,patches,texts,release) for g in groups.values()]
+        checked = {item[0]:item for future in futures for item in future.result()}
+    # Nothing is changed before every group validates successfully.
+    for row in queue:
+        entry = by_id[row['id']]
+        _, definition, example, patch = checked[row['id']]
+        grammar_patch(entry,patch)
+        sense = {'id':entry['id']+'.1','definition':definition,'examples':[example],'labels':[],
+                 'usageNote':('Erstbedeutung im Aufbau. Weitere Bedeutungen und Beispiele folgen.' + (' '+patch['note'] if 'note' in patch else ''))}
+        entry['senses'].append(sense)
+        entry['editorialStatus']='original_draft'
+        entry['provenance'].append({'sourceId':'dsdc-original','scope':'Erste Lernbedeutung, Beispiel und ggf. Grammatik; weitere Bedeutungen ausstehend',
+                                    'attribution':'DSDC redaktioneller Entwurf','reviewStatus':'draft','revision':'v'+release})
+    return {'version':release,'headwords':len({e['lemma'] for e in entries}),'records':len(entries),
+            'definedHeadwords':len({e['lemma'] for e in entries if e['senses']}),
+            'headwordDrafts':sum(not e['senses'] for e in entries),
+            'senses':sum(len(e['senses']) for e in entries),
+            'emptySenses':sum(not s['examples'] for e in entries for s in e['senses']),
+            'examples':sum(len(s['examples']) for e in entries for s in e['senses']+e.get('phrases',[])),
+            'newHeadwords':len(queue),'newSenses':len(queue),'newExamples':len(queue),
+            'newByPos':dict(Counter(row['pos'] for row in queue)),
+            'grammarPatched':len(patches),'entries':[{k:r[k] for k in ('id','lemma','pos','rank')} for r in queue]}
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    sub=parser.add_subparsers(dest='cmd',required=True)
+    p=sub.add_parser('plan')
+    p.add_argument('--prior',type=Path,required=True);p.add_argument('--ranks',type=Path,required=True)
+    p.add_argument('--count',type=int,required=True);p.add_argument('--exclude',nargs='*',default=[])
+    p.add_argument('--dest',type=Path,required=True)
+    b=sub.add_parser('build')
+    b.add_argument('--prior',type=Path,required=True);b.add_argument('--queue',type=Path,required=True)
+    b.add_argument('--input',type=Path,nargs='+',required=True);b.add_argument('--grammar',type=Path,required=True)
+    b.add_argument('--release',required=True);b.add_argument('--out',type=Path,required=True);b.add_argument('--report',type=Path,required=True)
+    args=parser.parse_args()
+    entries=load_dictionary(args.prior)
+    if args.cmd=='plan':
+        if args.count<=0: raise ValueError('count must be positive')
+        write_queue(args.dest,plan(entries,args.ranks,args.count,set(args.exclude)))
+        return
+    report=apply(entries,read_json(args.queue),args.input,read_json(args.grammar),args.release)
+    core,content=encode(entries,args.release)
+    if decode(core, content)!=entries:
+        raise ValueError('encoding round trip changed records')
+    if (args.out/'dictionary.json.gz').exists():
+        raise ValueError('choose a versioned output without legacy dictionary')
+    args.out.mkdir(parents=True,exist_ok=True)
+    write_gzip(args.out/'dictionary-core.json.gz',core)
+    write_gzip(args.out/'dictionary-content.json.gz',content)
+    report['compressedDictionaryBytes']=sum((args.out/n).stat().st_size for n in ('dictionary-core.json.gz','dictionary-content.json.gz'))
+    report['sourceTableSize']=len(core['sources'])
+    args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print({k:v for k,v in report.items() if k!='entries'})
+
+
+if __name__=='__main__':
+    main()

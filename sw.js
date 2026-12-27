@@ -1,8 +1,8 @@
-const VERSION='0.9.9';
+const VERSION='0.9.10';
 const PREFIX='dsdc:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const isAudioPack=path=>/\/assets\/\d+\.\d+\.\d+\/audio-(?!index)[^/]+\.json\.gz$/.test(path);
-const CORE=['./','./index.html','./manifest.webmanifest','./register-sw.js','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./assets/'+VERSION+'/main.mjs','./assets/'+VERSION+'/search.mjs','./assets/'+VERSION+'/study.mjs','./assets/'+VERSION+'/dictionary.json.gz','./assets/'+VERSION+'/audio-index.json.gz'];
+const CORE=['./','./index.html','./manifest.webmanifest','./register-sw.js','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./assets/'+VERSION+'/main.mjs','./assets/'+VERSION+'/search.mjs','./assets/'+VERSION+'/study.mjs','./assets/'+VERSION+'/dictionary.mjs','./assets/'+VERSION+'/dictionary-core.json.gz','./assets/'+VERSION+'/dictionary-content.json.gz','./assets/'+VERSION+'/audio-index.json.gz'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  const latest=await caches.open(CACHE);

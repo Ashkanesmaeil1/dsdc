@@ -2,6 +2,8 @@
 
 **Acquisition-phase exception (v0.9.4 onward):** Before the 20,000-headword acquisition milestone, new source-derived headword drafts may be published without meanings or examples, explicitly marked as incomplete and excluded from spaced reviews until definitions exist. The editorial standard below continues to apply to completed articles, not headword-only drafts. Existing data must not be removed to improve metrics.
 
+**Initial-definition phase (v0.9.10 onward):** The accelerated coverage initiative may publish one independently written meaning and one example per previously empty headword. Mark these with an explicit first-meaning note and original_draft provenance. This is incomplete editorial content. Full sense distinction, additional examples, patterns, collocations, grammar, IPA and independent review remain outstanding. Retain sound earlier material and avoid increasing coverage by duplicating lemmas or meanings.
+
 ## Scope
 The owner requested a vocabulary-first product: stop new UI features after v0.8.1, continue essential bug fixes, dictionary accuracy, speed and offline reliability. Aim for the pedagogical depth of a strong German learner's dictionary through independent writing. Do not reproduce wording, example sentences, editorial ordering, or proprietary content from Langenscheidt or another commercial dictionary.
 

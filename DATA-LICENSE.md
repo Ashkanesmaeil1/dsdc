@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.10 accelerated first-definition pilot
+
+The 500 learner meanings and 500 examples in editorial/v0910/initial.psv and selected updates in editorial/v0910/grammar.json were independently authored for DSDC and are unreviewed initial drafts. The existing FrequencyWords list informed the queue selection. Earlier source data, attribution, licenses and review status are preserved in the packed source table, referenced losslessly by each entry. All content is reconstructed locally. The queue and report retain the frequency-derived prioritization and applicable CC BY-SA 4.0 attribution under the earlier source terms. No imported third-party definitions, examples or audio were added.
+
 ## v0.9.9 German definitions
 
 The definitions, examples, collocations, notes and selected grammatical updates in editorial/v099/meanings.psv and scripts/build_meanings_v099.py were written for DSDC. They are marked as original drafts awaiting independent review. The existing FrequencyWords list informed prioritization. The underlying data and license metadata are preserved, including for the two additional homonym records. No third-party definitions, examples or recordings were imported. See data-reports/v099_meanings.json for the affected records.

@@ -1,10 +1,11 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.9.9/search.mjs';
-const base=new URL('../assets/0.9.9/',import.meta.url);
-const bytes=fs.readFileSync(new URL('dictionary.json.gz',base));
-let start=performance.now();const entries=JSON.parse(zlib.gunzipSync(bytes));const parseMs=performance.now()-start;
+import {createSearch} from '../assets/0.9.10/search.mjs';
+const base=new URL('../assets/0.9.10/',import.meta.url);
+import {hydrateDictionary} from '../assets/0.9.10/dictionary.mjs';
+const read=name=>JSON.parse(zlib.gunzipSync(fs.readFileSync(new URL(name,base))));
+let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.9.10');const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;
 const report=JSON.parse(fs.readFileSync(new URL('../data-reports/v097_headwords.json',import.meta.url),'utf8'));
 const ids=new Set(report.entries.map(x=>x.id)), times=[];
@@ -36,3 +37,16 @@ for(const entry of entries.filter(e=>editedIds.has(e.id))){
  }
 }
 console.log('PASS indexed forms in meaning batch',checkedForms);
+
+const pilot=JSON.parse(fs.readFileSync(new URL('../data-reports/v0910_meanings.json',import.meta.url),'utf8'));
+for(const e of pilot.entries) {
+ const result=lookup(e.lemma,{grouped:false}).find(x=>x.entry.id===e.id);
+ assert(result&&result.entry.senses.length===1&&result.entry.senses[0].examples.length===1,e.id);
+ for(const form of result.entry.forms)assert(lookup(form.text,{grouped:false}).some(x=>x.entry.id===e.id),e.id+' '+form.text);
+}
+console.log('PASS all 500 pilot entries and indexed forms');
+const core=read('dictionary-core.json.gz'),content=read('dictionary-content.json.gz');
+assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.9.10'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.9.10'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.9.10'));
+console.log('PASS packed data mismatched, missing and duplicate article rejection');
