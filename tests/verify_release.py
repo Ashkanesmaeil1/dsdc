@@ -1,7 +1,7 @@
-"""Verify the v0.9.1 pilot, data boundaries, example coverage and audio regression."""
+"""Verify the v0.9.2 pilot, data boundaries, example coverage and audio regression."""
 from pathlib import Path
 import gzip,json,unicodedata,collections
-root=Path(__file__).resolve().parents[1];prior=root/'assets/0.9.0';current=root/'assets/0.9.1'
+root=Path(__file__).resolve().parents[1];prior=root/'assets/0.9.1';current=root/'assets/0.9.2'
 def read(p):return json.loads(gzip.decompress(p.read_bytes()))
 before=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
 oldIndex=read(prior/'audio-index.json.gz');index=read(current/'audio-index.json.gz')
@@ -11,16 +11,16 @@ for section in ('clips','compatibility','legacySynthetic'):
         assert (current/v).resolve()==(prior/v).resolve() and (current/v).is_file()
 assert len(index['compatibility'])==144
 old={e['id']:e for e in before};new={e['id']:e for e in data}
-r=json.loads((root/'data-reports/v091_editorial.json').read_text())
+r=json.loads((root/'data-reports/v092_editorial.json').read_text())
 batch={e['id']:e for e in r['entries']}
-assert len(data)==2353 and len({unicodedata.normalize('NFC',e['lemma']) for e in data})==2077
+assert len(data)==2393 and len({unicodedata.normalize('NFC',e['lemma']) for e in data})==2117
 assert set(old)<=set(new);assert set(new)-set(old)=={x['id'] for x in batch.values() if x['new']}
 assert all(new[k]==v for k,v in old.items() if k not in batch)
-assert sum(len(e['senses']) for e in data)==7270
-assert sum(not s['examples'] for e in data for s in e['senses'])==5881
+assert sum(len(e['senses']) for e in data)==7318
+assert sum(not s['examples'] for e in data for s in e['senses'])==5826
 examples=lambda entries:sum(len(s['examples']) for e in entries for s in e['senses']+e.get('phrases',[]))
-assert examples(data)-examples(before)==282
-assert r['newHeadwords']==30 and r['repairedSenses']==55 and r['newSenses']==39 and r['newExamples']==282
+assert examples(data)-examples(before)==309
+assert r['newHeadwords']==40 and r['repairedSenses']==55 and r['newSenses']==48 and r['newExamples']==309
 new_sentences=[]
 for eid,row in batch.items():
     e=new[eid]
@@ -41,9 +41,9 @@ for eid,row in batch.items():
                 assert not x['examples'] and len(y['examples'])==3 and len(y['collocations'])>=3
                 new_sentences.extend(y['examples'])
             else:assert x==y
-assert len(new_sentences)==282 and len(set(new_sentences))==282
+assert len(new_sentences)==309 and len(set(new_sentences))==309
 existing_examples={s for e in before for sense in e['senses']+e.get('phrases',[]) for s in sense['examples']}
 assert not existing_examples.intersection(new_sentences)
 size=sum((current/n).stat().st_size for n in ['dictionary.json.gz','audio-index.json.gz','search.mjs','main.mjs','study.mjs'])+(root/'index.html').stat().st_size
 assert size<1000000
-print('PASS original batch and stable IDs, 30 new lemmas, 55 gap repairs, 282 unique new examples, immutable audio, initial bytes',size)
+print('PASS original batch and stable IDs, 40 new lemmas, 55 gap repairs, 309 unique new examples, immutable audio, initial bytes',size)

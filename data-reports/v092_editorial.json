@@ -1,0 +1,574 @@
+{
+  "release": "0.9.2",
+  "pilotBatch": 2,
+  "newHeadwords": 40,
+  "repairedSenses": 55,
+  "newSenses": 48,
+  "newExamples": 309,
+  "entries": [
+    {
+      "id": "fahrkarte.noun",
+      "lemma": "Fahrkarte",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "haltestelle.noun",
+      "lemma": "Haltestelle",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "bahnsteig.noun",
+      "lemma": "Bahnsteig",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "fahrplan.noun",
+      "lemma": "Fahrplan",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "anschluss.noun",
+      "lemma": "Anschluss",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 3,
+      "examplesAdded": 9
+    },
+    {
+      "id": "verspaetung.noun",
+      "lemma": "Verspätung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "umstieg.noun",
+      "lemma": "Umstieg",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "unterkunft.noun",
+      "lemma": "Unterkunft",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "reisepass.noun",
+      "lemma": "Reisepass",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "ausweis.noun",
+      "lemma": "Ausweis",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "abfahrt.noun",
+      "lemma": "Abfahrt",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "abreise.noun",
+      "lemma": "Abreise",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "rueckfahrt.noun",
+      "lemma": "Rückfahrt",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "rueckkehr.noun",
+      "lemma": "Rückkehr",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "abflug.noun",
+      "lemma": "Abflug",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "anreise.noun",
+      "lemma": "Anreise",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "rueckflug.noun",
+      "lemma": "Rückflug",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "gleis.noun",
+      "lemma": "Gleis",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "bahn.noun",
+      "lemma": "Bahn",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 3,
+      "examplesAdded": 9
+    },
+    {
+      "id": "strassenbahn.noun",
+      "lemma": "Straßenbahn",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "u-bahn.noun",
+      "lemma": "U-Bahn",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "s-bahn.noun",
+      "lemma": "S-Bahn",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "einzelfahrkarte.noun",
+      "lemma": "Einzelfahrkarte",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "monatskarte.noun",
+      "lemma": "Monatskarte",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "fahrgast.noun",
+      "lemma": "Fahrgast",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "fahrerin.noun",
+      "lemma": "Fahrerin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "schaffner.noun",
+      "lemma": "Schaffner",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "tourist.noun",
+      "lemma": "Tourist",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "touristin.noun",
+      "lemma": "Touristin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "reisebuero.noun",
+      "lemma": "Reisebüro",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "rezeption.noun",
+      "lemma": "Rezeption",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "rucksack.noun",
+      "lemma": "Rucksack",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "handgepaeck.noun",
+      "lemma": "Handgepäck",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "sitzplatz.noun",
+      "lemma": "Sitzplatz",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "reservierung.noun",
+      "lemma": "Reservierung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "verkehrsmittel.noun",
+      "lemma": "Verkehrsmittel",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "kreuzung.noun",
+      "lemma": "Kreuzung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "ampel.noun",
+      "lemma": "Ampel",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "stau.noun",
+      "lemma": "Stau",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "parkplatz.noun",
+      "lemma": "Parkplatz",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "zugang.noun",
+      "lemma": "Zugang",
+      "new": false,
+      "repairedSenses": [
+        "zugang.noun.1",
+        "zugang.noun.2",
+        "zugang.noun.3"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "bahnhof.noun",
+      "lemma": "Bahnhof",
+      "new": false,
+      "repairedSenses": [
+        "bahnhof.noun.1",
+        "bahnhof.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "zug.noun",
+      "lemma": "Zug",
+      "new": false,
+      "repairedSenses": [
+        "zug.noun.1",
+        "zug.noun.2",
+        "zug.noun.3",
+        "zug.noun.4",
+        "zug.noun.5",
+        "zug.noun.11",
+        "zug.noun.12",
+        "zug.noun.13",
+        "zug.noun.14",
+        "zug.noun.15",
+        "zug.noun.16",
+        "zug.noun.17",
+        "zug.noun.18"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 39
+    },
+    {
+      "id": "bus.noun",
+      "lemma": "Bus",
+      "new": false,
+      "repairedSenses": [
+        "bus.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "bus.noun_2",
+      "lemma": "Bus",
+      "new": false,
+      "repairedSenses": [
+        "bus.noun_2.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "ticket.noun",
+      "lemma": "Ticket",
+      "new": false,
+      "repairedSenses": [
+        "ticket.noun.1",
+        "ticket.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "fahrer.noun",
+      "lemma": "Fahrer",
+      "new": false,
+      "repairedSenses": [
+        "fahrer.noun.1",
+        "fahrer.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "verkehr.noun",
+      "lemma": "Verkehr",
+      "new": false,
+      "repairedSenses": [
+        "verkehr.noun.1",
+        "verkehr.noun.2",
+        "verkehr.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "pass.noun",
+      "lemma": "Pass",
+      "new": false,
+      "repairedSenses": [
+        "pass.noun.1",
+        "pass.noun.2",
+        "pass.noun.3",
+        "pass.noun.5"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 12
+    },
+    {
+      "id": "strasse.noun",
+      "lemma": "Straße",
+      "new": false,
+      "repairedSenses": [
+        "strasse.noun.1",
+        "strasse.noun.2",
+        "strasse.noun.3"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "weg.noun",
+      "lemma": "Weg",
+      "new": false,
+      "repairedSenses": [
+        "weg.noun.1",
+        "weg.noun.2",
+        "weg.noun.3",
+        "weg.noun.4",
+        "weg.noun.5",
+        "weg.noun.6",
+        "weg.noun.7"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 21
+    },
+    {
+      "id": "richtung.noun",
+      "lemma": "Richtung",
+      "new": false,
+      "repairedSenses": [
+        "richtung.noun.1",
+        "richtung.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "fahrzeug.noun",
+      "lemma": "Fahrzeug",
+      "new": false,
+      "repairedSenses": [
+        "fahrzeug.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "fahrt.noun",
+      "lemma": "Fahrt",
+      "new": false,
+      "repairedSenses": [
+        "fahrt.noun.1",
+        "fahrt.noun.2",
+        "fahrt.noun.3",
+        "fahrt.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 12
+    },
+    {
+      "id": "dorf.noun",
+      "lemma": "Dorf",
+      "new": false,
+      "repairedSenses": [
+        "dorf.noun.1",
+        "dorf.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "ort.noun",
+      "lemma": "Ort",
+      "new": false,
+      "repairedSenses": [
+        "ort.noun.1",
+        "ort.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "schiff.noun",
+      "lemma": "Schiff",
+      "new": false,
+      "repairedSenses": [
+        "schiff.noun.1",
+        "schiff.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "flugzeug.noun",
+      "lemma": "Flugzeug",
+      "new": false,
+      "repairedSenses": [
+        "flugzeug.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    }
+  ],
+  "totals": {
+    "headwords": 2117,
+    "records": 2393,
+    "senses": 7318,
+    "examplesIncludingPhrases": 3574,
+    "senseExamples": 3072,
+    "emptySenses": 5826,
+    "sensesWithExamples": 1492,
+    "sensesWithThreeOrMoreExamples": 227
+  },
+  "pilotTarget": {
+    "headwords": 200,
+    "repairs": 250,
+    "cumulativeHeadwords": 70,
+    "cumulativeRepairs": 110,
+    "remainingHeadwords": 130,
+    "remainingRepairs": 140
+  },
+  "performance": {
+    "initialPayloadBytes": 995403,
+    "method": "local Node 400 searches; no DOM/device timing",
+    "searchP50Ms": 0.01,
+    "searchP95Ms": 0.3
+  },
+  "humanReview": "pending",
+  "mobileTest": "pending",
+  "audio": "existing audio unchanged; new headwords device TTS only"
+}

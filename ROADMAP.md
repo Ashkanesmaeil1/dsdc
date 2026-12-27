@@ -25,7 +25,7 @@ Gap = 17,953 additional headwords. Three examples for the 5,936 currently empty 
 
 ## 3. Milestones
 
-**Latest verified partial pilot — v0.9.1 batch 1:** 2,077 unique headwords (10.385% of 20,000); 7,270 senses; 3,265 examples including fixed phrases; empty senses 5,881 (baseline -55). Pilot: +30/200 headwords, 55/250 old gap repairs. Remaining: 170 new lemmas and 195 old empty-sense repairs. No new features. Independent linguistic review and mobile benchmarking are pending.
+**Latest verified partial pilot — v0.9.2 batch 2:** 2,117 unique headwords (10.585% of 20,000); 7,318 senses; 3,574 examples including fixed phrases; empty senses 5,826 (baseline -110). Pilot: +70/200 headwords, 110/250 old gap repairs. Remaining: 130 new lemmas and 140 repairs. No new features. Initial payload 995,403 bytes, near the 1 MB threshold; evaluate scaling and real-device performance as data expands. Independent linguistic review and mobile benchmarking pending.
 These targets are cumulative; version numbers within v0.9.x can be incremental content releases. Each release includes both expansion and repair. New published everyday senses must have examples from their first appearance; additions must not increase the count of empty senses.
 
 | Stage | Unique headwords | Remaining baseline empty senses | Deliverable |
@@ -69,3 +69,5 @@ The current app was optimized for ~2,000 headwords and its initial payload is ~0
 - v0.9.0 — vocabulary-first phase: 14 new nouns, 3 existing improved, 87 new original examples.
 
 - v0.9.1 — pilot batch 1: +30 headwords, 55 empty senses repaired, 282 examples; pilot partially complete.
+
+- v0.9.2 — pilot batch 2: +40 headwords, 55 empty senses repaired, 309 examples; pilot cumulative 70/200 and 110/250.

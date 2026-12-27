@@ -1,7 +1,16 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.1**. Independent German-language learner's dictionary.
+Current release: **v0.9.2**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.2 – roadmap pilot, batch 2
+
+- +40 unique headwords (2,117 total, 2,393 records); +48 senses and +309 independently authored examples (3,574 total including fixed phrases).
+- 55 prior empty senses repaired; empty-sense backlog 5,881 → 5,826. 1,492 of 7,318 senses have examples; 227 have at least three.
+- Focus: everyday travel, transport, hotel and identification vocabulary. Existing polysemous words include Zug, Weg, Pass and Fahrt. Preserve old senses not selected for repair.
+- No new features or bundled audio; existing audio and learning data remain unchanged. New words use available device TTS.
+- Schema/SQLite, DOM/search, study, offline worker and immutable-data checks pass. Initial payload 995,403 bytes (near the 1 MB threshold). Local host-only Node benchmark, 400 searches: p50 0.01 ms / p95 0.30 ms. Real mobile timings and independent language review remain pending. Reassess size and scale before claiming performance at larger milestones.
+- Cumulative pilot: 70/200 headwords and 110/250 repaired empty senses; remaining 130 headwords and 140 repairs.
 
 ## v0.9.1 – roadmap pilot, batch 1
 
