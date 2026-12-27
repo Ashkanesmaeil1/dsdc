@@ -296,3 +296,15 @@ https://commons.wikimedia.org/wiki/File:De-abholen.ogg
 https://commons.wikimedia.org/wiki/File:LL-Q188%20%28deu%29-Jeuwre-umziehen%20%28%CB%88%CA%8Am%CB%8Ct%CD%A1si%CB%90%C9%99n%29.wav
 https://commons.wikimedia.org/wiki/File:LL-Q188%20%28deu%29-Jeuwre-umziehen%20%28%CB%8C%CA%8Am%CB%88t%CD%A1si%CB%90%C9%99n%29.wav
 Original hashes and attribution: data-reports/v067_sources.json.
+
+## v0.6.8: appointments, registration and administration
+Seven added headwords and one expanded headword. Original definitions and examples; linguistic review pending. Eight unmodified Ogg recordings by Jeuwre under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/):
+https://commons.wikimedia.org/wiki/File:De-vereinbaren2.ogg
+https://commons.wikimedia.org/wiki/File:De-absagen.ogg
+https://commons.wikimedia.org/wiki/File:De-verschieben.ogg
+https://commons.wikimedia.org/wiki/File:De-teilnehmen.ogg
+https://commons.wikimedia.org/wiki/File:De-anmelden2.ogg
+https://commons.wikimedia.org/wiki/File:De-ausf%C3%BCllen.ogg
+https://commons.wikimedia.org/wiki/File:De-unterschreiben2.ogg
+https://commons.wikimedia.org/wiki/File:De-beantragen.ogg
+Original hashes and attribution: data-reports/v068_sources.json.

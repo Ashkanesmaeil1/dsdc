@@ -1,0 +1,81 @@
+{
+  "edited": [
+    {
+      "id": "vereinbaren.verb",
+      "lemma": "vereinbaren",
+      "previousSenses": 0,
+      "senses": 5,
+      "phrases": 2,
+      "examples": 12
+    },
+    {
+      "id": "absagen.verb",
+      "lemma": "absagen",
+      "previousSenses": 0,
+      "senses": 4,
+      "phrases": 2,
+      "examples": 10
+    },
+    {
+      "id": "verschieben.verb",
+      "lemma": "verschieben",
+      "previousSenses": 0,
+      "senses": 6,
+      "phrases": 2,
+      "examples": 14
+    },
+    {
+      "id": "teilnehmen.verb",
+      "lemma": "teilnehmen",
+      "previousSenses": 0,
+      "senses": 4,
+      "phrases": 2,
+      "examples": 10
+    },
+    {
+      "id": "anmelden.verb",
+      "lemma": "anmelden",
+      "previousSenses": 0,
+      "senses": 6,
+      "phrases": 2,
+      "examples": 14
+    },
+    {
+      "id": "ausfullen.verb",
+      "lemma": "ausfüllen",
+      "previousSenses": 0,
+      "senses": 5,
+      "phrases": 2,
+      "examples": 12
+    },
+    {
+      "id": "unterschreiben.verb",
+      "lemma": "unterschreiben",
+      "previousSenses": 3,
+      "senses": 4,
+      "phrases": 2,
+      "examples": 10
+    },
+    {
+      "id": "beantragen.verb",
+      "lemma": "beantragen",
+      "previousSenses": 0,
+      "senses": 4,
+      "phrases": 2,
+      "examples": 10
+    }
+  ],
+  "new_headwords": [
+    "vereinbaren",
+    "absagen",
+    "verschieben",
+    "teilnehmen",
+    "anmelden",
+    "ausfüllen",
+    "beantragen"
+  ],
+  "senses_added": 35,
+  "total_senses": 7188,
+  "total_examples": 2804,
+  "total_headwords": 2029
+}
