@@ -1,7 +1,13 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.6**. Independent German-language learner's dictionary.
+Current release: **v0.9.7**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.7 – 20,000 searchable headwords
+
+The dictionary has 20,276 records covering 20,000 spellings. Of these, 2,167 headwords have definitions and 17,833 await editorial work. All prior data and audio mappings are unchanged. The last 5,000 drafts include 3,188 nouns, 875 verbs, 924 adjectives and 13 adverbs. Of the nouns, 2,469 have an article and 2,321 have a plural. See [selection report](data-reports/v097_headwords.json).
+
+All 20,000 spellings ranked first in exact lookup tests. Study, audio, DOM and offline worker simulation passed. Initial transfer totals 1,563,908 bytes. In two local Node runs, new exact lookup p95 was below 0.014 ms and fuzzy p95 ranged from 111 to 242 ms on ten sample queries. Phone performance and linguistic review remain pending.
 
 ## v0.9.6 – 15,000 searchable headwords
 

@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.7 final acquisition batch
+
+The same three lexical datasets, revisions, attributions and licenses as v0.9.6 apply below. Frequency prioritization now uses the first 500,000 lines of [Hermit Dave’s German OpenSubtitles2018 FrequencyWords list](https://github.com/hermitdave/FrequencyWords/blob/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/de/de_full.txt), CC BY-SA 4.0. The importer retains original line ranks for lowercase alphabetic German tokens and checks lemma and POS evidence across datasets. Drafts include only available grammar. The selection report and adapted multi-source data are shared under CC BY-SA 4.0 with per-record source details. Automated checks do not certify linguistic accuracy.
+
 ## v0.9.6 multi-source headword drafts
 
 New licensed datasets:
