@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.6.8/',import.meta.url);
+const root=new URL('../assets/0.6.9/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const script=search+'\n'+main;
@@ -29,10 +29,10 @@ class UtteranceStub{constructor(word){this.text=word}}
 const synth={getVoices:()=>[{lang:'en-US',name:'English'},{lang:'de-DE',name:'Microsoft Katja',voiceURI:'katja',localService:true},{lang:'de-DE',name:'Microsoft Stefan',voiceURI:'stefan',localService:true}],cancel:()=>{canceled++},speak:u=>spoken.push(u)};
 const context={URL,Response,Blob,TextDecoder,DecompressionStream,fetch:mockFetch,document:{getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>nodes.results.querySelectorAll(s)},window:{matchMedia:()=>({matches:false}),scrollTo(){},Audio:AudioStub,SpeechSynthesisUtterance:UtteranceStub,speechSynthesis:synth},console:{error:e=>logs.push(String(e))}};
 vm.runInNewContext(script,context);await context.ready;assert.equal(requests.length,2);
-assert.equal(nodes.count.textContent,'2029 Treffer · 50 angezeigt');
+assert.equal(nodes.count.textContent,'2033 Treffer · 50 angezeigt');
 const input=(q,mode='normal')=>{nodes.query.value=q;nodes.mode.value=mode;nodes.query.handlers.input()};
 const title=()=>nodes.entry.querySelector('.headword')?.textContent;
-assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'2029 Treffer · 100 angezeigt');
+assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'2033 Treffer · 100 angezeigt');
 input('haus');assert.equal(title(),'Haus');assert(nodes.count.textContent.includes('Treffer'));assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert.equal(nodes.entry.querySelectorAll('.sense').length,10);assert.equal(nodes.entry.querySelectorAll('.phrase-item').length,7);assert(nodes.entry.querySelector('.declension'));assert(nodes.entry.querySelector('.collocations'));
 const compound=nodes.entry.querySelector('.compound-list').querySelector('.ref');compound.click();assert.equal(title(),'Haus·dach');
 input('zu Hause');assert.equal(title(),'Haus');
@@ -44,7 +44,7 @@ nodes.entry.querySelector('.ref').click();assert.equal(title(),'lau·fen');
 input('gescheft','similar');assert.equal(nodes.results.querySelector('.result').querySelector('.result-name').textContent,'Geschäft');
 input('*schaft','wildcard');assert(nodes.results.querySelectorAll('.result-name').some(x=>x.textContent==='Freundschaft'));
 input('unknownzz');assert.equal(nodes.count.textContent,'0 Treffer');assert(nodes.entry.textContent.includes('Keine Treffer'));
-nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'2029 Treffer · 50 angezeigt');
+nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'2033 Treffer · 50 angezeigt');
 input('Haus');nodes.results.querySelector('.result').click();assert.equal(nodes.layout.dataset.detailOpen,'true');nodes.entry.querySelector('.back').click();assert.equal(nodes.layout.dataset.detailOpen,'false');
 
 input('Bank');assert.equal(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='Bank').length,1);assert.equal(nodes.entry.querySelectorAll('.entry-block').length,3);
@@ -371,6 +371,46 @@ input('teilnehmen');assert(nodes.entry.textContent.includes('an etwas (Dat.) tei
 input('anmelden');assert(nodes.entry.textContent.includes('Ich melde mich für den Deutschkurs an.'));
 input('verschieben');assert(nodes.entry.textContent.includes('auf Freitag'));
 assert(requests.some(u=>u.includes('assets/0.6.8/audio-new-068.json.gz')));
+
+for(const [word,id,expected,perfect,imperative] of [
+ ['einsteigen','einsteigen.verb',8,'ist eingestiegen','steig(e) ein!'],
+ ['aussteigen','aussteigen.verb',10,'ist ausgestiegen','steig(e) aus!'],
+ ['umsteigen','umsteigen.verb',3,'ist umgestiegen','steig(e) um!'],
+ ['abfahren','abfahren.verb',5,'hat abgefahren / ist abgefahren','fahr(e) ab!'],
+ ['ankommen','ankommen.verb',6,'ist angekommen','komm(e) an!'],
+ ['abreisen','abreisen.verb',2,'ist abgereist','reise ab!'],
+ ['losfahren','losfahren.verb',2,'ist losgefahren','fahr(e) los!'],
+ ['zurückkommen','zuruckkommen.verb',4,'ist zurückgekommen','komm(e) zurück!']
+]){
+ input(word);const block=nodes.entry.querySelectorAll('.entry-block').find(b=>b.dataset.entryId===id);
+ assert(block,id);assert.equal(block.querySelectorAll('.sense').length,expected,id);
+ assert(block.querySelector('.conjugation').textContent.includes(perfect),id);
+ assert(block.textContent.includes('Imperativ: '+imperative),id);assert(block.textContent.includes('Jeuwre'),id);
+ const start=recorded.length;await block.querySelector('.speak-button').click();await block.querySelector('.speak-button').click();
+ assert.deepEqual(recorded.slice(start).map(x=>x.rate),[1,.7],id);
+ assert(recorded.slice(start).every(x=>x.url.startsWith('data:audio/ogg;base64,')&&x.pitch),id);
+}
+for(const [q,id] of [
+ ['steigt ein','einsteigen.verb'],['einsteigt','einsteigen.verb'],['einzusteigen','einsteigen.verb'],['ist eingestiegen','einsteigen.verb'],
+ ['stieg aus','aussteigen.verb'],['aussteigt','aussteigen.verb'],['auszusteigen','aussteigen.verb'],['ist ausgestiegen','aussteigen.verb'],
+ ['steigt um','umsteigen.verb'],['umsteigt','umsteigen.verb'],['umzusteigen','umsteigen.verb'],['ist umgestiegen','umsteigen.verb'],
+ ['fährt ab','abfahren.verb'],['abfährt','abfahren.verb'],['abzufahren','abfahren.verb'],['hat abgefahren','abfahren.verb'],['ist abgefahren','abfahren.verb'],
+ ['kommt an','ankommen.verb'],['ankommt','ankommen.verb'],['anzukommen','ankommen.verb'],['ist angekommen','ankommen.verb'],
+ ['reist ab','abreisen.verb'],['abreist','abreisen.verb'],['abzureisen','abreisen.verb'],['ist abgereist','abreisen.verb'],
+ ['fährt los','losfahren.verb'],['losfährt','losfahren.verb'],['loszufahren','losfahren.verb'],['ist losgefahren','losfahren.verb'],
+ ['kommt zurück','zuruckkommen.verb'],['zurückkommt','zuruckkommen.verb'],['zurückzukommen','zuruckkommen.verb'],['ist zurückgekommen','zuruckkommen.verb']
+]){
+ input(q);
+ if(!nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id)){
+  const hit=nodes.results.querySelectorAll('.result').find(b=>b.dataset.id===id);assert(hit,q);hit.click();
+ }
+ assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),q);
+}
+input('einsteigen');assert(nodes.entry.textContent.includes('in etwas (Akk.) einsteigen'));
+input('aussteigen');assert(nodes.entry.textContent.includes('aus etwas (Dat.) aussteigen'));
+input('ankommen');assert(nodes.entry.textContent.includes('es kommt auf etwas (Akk.) an'));
+input('abfahren');assert(nodes.entry.textContent.includes('Transitive Bedeutung mit haben.'));
+assert(requests.some(u=>u.includes('assets/0.6.9/audio-new-069.json.gz')));
 assert.deepEqual(logs,[]);
-console.log('PASS web module (compressed assets), 2305 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
+console.log('PASS web module (compressed assets), 2309 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');

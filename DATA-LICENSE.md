@@ -308,3 +308,15 @@ https://commons.wikimedia.org/wiki/File:De-ausf%C3%BCllen.ogg
 https://commons.wikimedia.org/wiki/File:De-unterschreiben2.ogg
 https://commons.wikimedia.org/wiki/File:De-beantragen.ogg
 Original hashes and attribution: data-reports/v068_sources.json.
+
+## v0.6.9: travel and transportation
+Four added headwords and four expanded headwords. Original learner-oriented definitions and examples; linguistic review pending. Eight unmodified Ogg recordings by Jeuwre under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/):
+https://commons.wikimedia.org/wiki/File:De-einsteigen.ogg
+https://commons.wikimedia.org/wiki/File:De-aussteigen.ogg
+https://commons.wikimedia.org/wiki/File:De-umsteigen2.ogg
+https://commons.wikimedia.org/wiki/File:De-abfahren2.ogg
+https://commons.wikimedia.org/wiki/File:De-ankommen2.ogg
+https://commons.wikimedia.org/wiki/File:De-abreisen2.ogg
+https://commons.wikimedia.org/wiki/File:De-losfahren.ogg
+https://commons.wikimedia.org/wiki/File:De-zur%C3%BCckkommen.ogg
+Original hashes and attribution: data-reports/v069_sources.json.

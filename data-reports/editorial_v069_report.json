@@ -1,0 +1,78 @@
+{
+  "edited": [
+    {
+      "id": "einsteigen.verb",
+      "lemma": "einsteigen",
+      "previousSenses": 5,
+      "senses": 8,
+      "phrases": 2,
+      "examples": 18
+    },
+    {
+      "id": "aussteigen.verb",
+      "lemma": "aussteigen",
+      "previousSenses": 11,
+      "senses": 10,
+      "phrases": 2,
+      "examples": 22
+    },
+    {
+      "id": "umsteigen.verb",
+      "lemma": "umsteigen",
+      "previousSenses": 0,
+      "senses": 3,
+      "phrases": 2,
+      "examples": 8
+    },
+    {
+      "id": "abfahren.verb",
+      "lemma": "abfahren",
+      "previousSenses": 0,
+      "senses": 5,
+      "phrases": 2,
+      "examples": 12
+    },
+    {
+      "id": "ankommen.verb",
+      "lemma": "ankommen",
+      "previousSenses": 3,
+      "senses": 6,
+      "phrases": 2,
+      "examples": 14
+    },
+    {
+      "id": "abreisen.verb",
+      "lemma": "abreisen",
+      "previousSenses": 0,
+      "senses": 2,
+      "phrases": 2,
+      "examples": 6
+    },
+    {
+      "id": "losfahren.verb",
+      "lemma": "losfahren",
+      "previousSenses": 0,
+      "senses": 2,
+      "phrases": 2,
+      "examples": 6
+    },
+    {
+      "id": "zuruckkommen.verb",
+      "lemma": "zurückkommen",
+      "previousSenses": 2,
+      "senses": 4,
+      "phrases": 2,
+      "examples": 10
+    }
+  ],
+  "new_headwords": [
+    "umsteigen",
+    "abfahren",
+    "abreisen",
+    "losfahren"
+  ],
+  "senses_added": 19,
+  "total_senses": 7207,
+  "total_examples": 2896,
+  "total_headwords": 2033
+}
