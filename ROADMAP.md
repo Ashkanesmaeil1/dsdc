@@ -24,6 +24,8 @@ Gap = 17,953 additional headwords. Three examples for the 5,936 currently empty 
 - Reacquire authorized open corpus snapshots as needed. Existing local staging is only a small candidate file, not a 20,000-word corpus. Confirm access and license before ingestion; keep source metadata, not unnecessary raw corpus files, in the public repo.
 
 ## 3. Milestones
+
+**Latest verified partial pilot — v0.9.1 batch 1:** 2,077 unique headwords (10.385% of 20,000); 7,270 senses; 3,265 examples including fixed phrases; empty senses 5,881 (baseline -55). Pilot: +30/200 headwords, 55/250 old gap repairs. Remaining: 170 new lemmas and 195 old empty-sense repairs. No new features. Independent linguistic review and mobile benchmarking are pending.
 These targets are cumulative; version numbers within v0.9.x can be incremental content releases. Each release includes both expansion and repair. New published everyday senses must have examples from their first appearance; additions must not increase the count of empty senses.
 
 | Stage | Unique headwords | Remaining baseline empty senses | Deliverable |
@@ -65,3 +67,5 @@ The current app was optimized for ~2,000 headwords and its initial payload is ~0
 - Feature expansion paused at v0.8.1 by owner request. Learning statistics and export/import are deferred.
 - v0.9.0 – vocabulary-first editorial phase: 14 new everyday/administrative nouns and 3 enriched existing nouns, 87 original examples.
 - v0.9.0 — vocabulary-first phase: 14 new nouns, 3 existing improved, 87 new original examples.
+
+- v0.9.1 — pilot batch 1: +30 headwords, 55 empty senses repaired, 282 examples; pilot partially complete.

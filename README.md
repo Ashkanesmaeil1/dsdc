@@ -1,7 +1,16 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.0**. Independent German-language learner's dictionary.
+Current release: **v0.9.1**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.1 – roadmap pilot, batch 1
+
+- +30 unique headwords (2,077 total, 2,353 records); +39 senses, +282 independently authored examples (3,265 total including fixed phrases).
+- 55 previously empty senses repaired, empty-sense backlog 5,936 → 5,881. 1,389 of 7,270 senses contain examples. 124 senses have at least three examples.
+- Focus: living, housing, household, shopping, money, and family. Noun morphology includes plural-only Nebenkosten, weak masculine Kunde, and compounds.
+- No new features; preserve all existing pronunciation data and learning features. New headwords use available device speech synthesis; no added bundled audio.
+- Automated schema, SQLite, DOM/search, study, offline service worker, duplicate-example and unchanged-data checks pass. Initial payload 978,280 bytes. Host-only local Node benchmark (400 calls): p50 0.01 ms and p95 0.26 ms. These measurements do not establish mobile performance. Real-device and independent linguistic reviews remain pending.
+- Pilot milestone progress: 30/200 new headwords, 55/250 empty-sense repairs. Remaining pilot work: 170 new headwords and 195 prior empty senses. See ROADMAP.md and data-reports/v091_editorial.json.
 
 ## v0.9.0 – vocabulary-first editorial release
 

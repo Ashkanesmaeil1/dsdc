@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.0/',import.meta.url);
+const root=new URL('../assets/0.9.1/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -30,10 +30,10 @@ class UtteranceStub{constructor(word){this.text=word}}
 const synth={getVoices:()=>[{lang:'en-US',name:'English'},{lang:'de-DE',name:'Microsoft Katja',voiceURI:'katja',localService:true},{lang:'de-DE',name:'Microsoft Stefan',voiceURI:'stefan',localService:true}],cancel:()=>{canceled++},speak:u=>spoken.push(u)};
 const context={URL,Response,Blob,TextDecoder,DecompressionStream,fetch:mockFetch,document:{getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>nodes.results.querySelectorAll(s)},window:{matchMedia:()=>({matches:false}),scrollTo(){},Audio:AudioStub,SpeechSynthesisUtterance:UtteranceStub,speechSynthesis:synth},console:{error:e=>logs.push(String(e))}};
 vm.runInNewContext(script,context);await context.ready;assert.equal(requests.length,2);
-assert.equal(nodes.count.textContent,'2047 Treffer · 50 angezeigt');
+assert.equal(nodes.count.textContent,'2077 Treffer · 50 angezeigt');
 const input=(q,mode='normal')=>{nodes.query.value=q;nodes.mode.value=mode;nodes.query.handlers.input()};
 const title=()=>nodes.entry.querySelector('.headword')?.textContent;
-assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'2047 Treffer · 100 angezeigt');
+assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'2077 Treffer · 100 angezeigt');
 input('haus');assert.equal(title(),'Haus');assert(nodes.count.textContent.includes('Treffer'));assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert.equal(nodes.entry.querySelectorAll('.sense').length,10);assert.equal(nodes.entry.querySelectorAll('.phrase-item').length,7);assert(nodes.entry.querySelector('.declension'));assert(nodes.entry.querySelector('.collocations'));
 const compound=nodes.entry.querySelector('.compound-list').querySelector('.ref');compound.click();assert.equal(title(),'Haus·dach');
 input('zu Hause');assert.equal(title(),'Haus');
@@ -45,7 +45,7 @@ nodes.entry.querySelector('.ref').click();assert.equal(title(),'lau·fen');
 input('gescheft','similar');assert.equal(nodes.results.querySelector('.result').querySelector('.result-name').textContent,'Geschäft');
 input('*schaft','wildcard');assert(nodes.results.querySelectorAll('.result-name').some(x=>x.textContent==='Freundschaft'));
 input('unknownzz');assert.equal(nodes.count.textContent,'0 Treffer');assert(nodes.entry.textContent.includes('Keine Treffer'));
-nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'2047 Treffer · 50 angezeigt');
+nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'2077 Treffer · 50 angezeigt');
 input('Haus');nodes.results.querySelector('.result').click();assert.equal(nodes.layout.dataset.detailOpen,'true');nodes.entry.querySelector('.back').click();assert.equal(nodes.layout.dataset.detailOpen,'false');
 
 input('Bank');assert.equal(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='Bank').length,1);assert.equal(nodes.entry.querySelectorAll('.entry-block').length,3);
@@ -430,7 +430,7 @@ const afterAlt=recorded.length;await original.onerror();assert.equal(recorded.le
 assert(requests.some(u=>u.includes('assets/0.7.0/audio-new-070.json.gz')));
 assert(requests.some(u=>u.includes('assets/0.7.0/audio-compat-')));
 assert.deepEqual(logs,[]);
-console.log('PASS web module (compressed assets), 2323 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
+console.log('PASS web module (compressed assets), 2353 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');
 
 // Second isolated runtime: simulate a browser that cannot play Ogg.
@@ -543,3 +543,13 @@ for(const [word,article,plural] of [['Antrag','der','Anträge'],['Anmeldung','di
 input('Vertrag');assert(nodes.entry.textContent.includes('Mein Vertrag läuft Ende nächsten Monats aus.'));
 input('Antrag');assert(nodes.entry.querySelector('.voice-settings'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'Antrag');
 console.log('PASS new lexical records, noun forms, collocations, examples and device TTS fallback');
+
+for(const [word,article,form] of [['Kunde','der','Kunden'],['Kundin','die','Kundinnen'],['Wohnzimmer','das','Wohnzimmern'],['Bäckerei','die','Bäckereien'],['Konto','das','Konten'],['Lebensmittel','das','Lebensmitteln'],['Überweisung','die','Überweisungen']]){
+ input(word);const entry=nodes.entry.querySelector('.entry-block');assert.equal(entry.querySelector('.article-word').textContent,article);assert(entry.querySelector('.declension'));
+ assert(entry.querySelectorAll('.example').length>=3);assert(entry.querySelector('.collocations'));input(form);const matching=nodes.results.querySelectorAll('.result').find(x=>x.dataset.id===entry.dataset.entryId);assert(matching,'missing indexed form '+form);matching.click();assert.equal(nodes.entry.querySelector('.entry-block').dataset.entryId,entry.dataset.entryId);
+}
+input('Kunde');assert(nodes.entry.textContent.includes('den Kunden'));assert(nodes.entry.textContent.includes('dem Kunden'));
+input('Nebenkosten');assert(nodes.entry.querySelector('.declension').textContent.includes('—'));
+input('Nachricht');assert(nodes.entry.querySelectorAll('.example').length>=12);
+input('Vermieterin');await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'Vermieterin');
+console.log('PASS pilot batch: new and repaired senses, plural-only noun and weak declension, related words and device voice fallback');

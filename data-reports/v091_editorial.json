@@ -1,0 +1,636 @@
+{
+  "release": "0.9.1",
+  "pilotBatch": 1,
+  "newHeadwords": 30,
+  "repairedSenses": 55,
+  "newSenses": 39,
+  "newExamples": 282,
+  "entries": [
+    {
+      "id": "nachbarin.noun",
+      "lemma": "Nachbarin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "ehefrau.noun",
+      "lemma": "Ehefrau",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "telefonnummer.noun",
+      "lemma": "Telefonnummer",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "badezimmer.noun",
+      "lemma": "Badezimmer",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "wohnzimmer.noun",
+      "lemma": "Wohnzimmer",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "balkon.noun",
+      "lemma": "Balkon",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "sofa.noun",
+      "lemma": "Sofa",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "herd.noun",
+      "lemma": "Herd",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "waschmaschine.noun",
+      "lemma": "Waschmaschine",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "dusche.noun",
+      "lemma": "Dusche",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "heizung.noun",
+      "lemma": "Heizung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "miete.noun",
+      "lemma": "Miete",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "vermieter.noun",
+      "lemma": "Vermieter",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "vermieterin.noun",
+      "lemma": "Vermieterin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "nebenkosten.noun",
+      "lemma": "Nebenkosten",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "kaution.noun",
+      "lemma": "Kaution",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "haushalt.noun",
+      "lemma": "Haushalt",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "muell.noun",
+      "lemma": "Müll",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "lebensmittel.noun",
+      "lemma": "Lebensmittel",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "baeckerei.noun",
+      "lemma": "Bäckerei",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "metzgerei.noun",
+      "lemma": "Metzgerei",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "einkauf.noun",
+      "lemma": "Einkauf",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 3,
+      "examplesAdded": 9
+    },
+    {
+      "id": "quittung.noun",
+      "lemma": "Quittung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "rabatt.noun",
+      "lemma": "Rabatt",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "kunde.noun",
+      "lemma": "Kunde",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "kundin.noun",
+      "lemma": "Kundin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "verkaeuferin.noun",
+      "lemma": "Verkäuferin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "bargeld.noun",
+      "lemma": "Bargeld",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "konto.noun",
+      "lemma": "Konto",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "ueberweisung.noun",
+      "lemma": "Überweisung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "sohn.noun",
+      "lemma": "Sohn",
+      "new": false,
+      "repairedSenses": [
+        "sohn.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "tochter.noun",
+      "lemma": "Tochter",
+      "new": false,
+      "repairedSenses": [
+        "tochter.noun.1",
+        "tochter.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "freundin.noun",
+      "lemma": "Freundin",
+      "new": false,
+      "repairedSenses": [
+        "freundin.noun.1",
+        "freundin.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "nachbar.noun",
+      "lemma": "Nachbar",
+      "new": false,
+      "repairedSenses": [
+        "nachbar.noun.1",
+        "nachbar.noun.2",
+        "nachbar.noun.3"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "ehe.noun",
+      "lemma": "Ehe",
+      "new": false,
+      "repairedSenses": [
+        "ehe.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "ehemann.noun",
+      "lemma": "Ehemann",
+      "new": false,
+      "repairedSenses": [
+        "ehemann.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "geburtstag.noun",
+      "lemma": "Geburtstag",
+      "new": false,
+      "repairedSenses": [
+        "geburtstag.noun.1",
+        "geburtstag.noun.2",
+        "geburtstag.noun.3"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "geschenk.noun",
+      "lemma": "Geschenk",
+      "new": false,
+      "repairedSenses": [
+        "geschenk.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "besuch.noun",
+      "lemma": "Besuch",
+      "new": false,
+      "repairedSenses": [
+        "besuch.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "nachricht.noun",
+      "lemma": "Nachricht",
+      "new": false,
+      "repairedSenses": [
+        "nachricht.noun.1",
+        "nachricht.noun.2",
+        "nachricht.noun.3",
+        "nachricht.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 12
+    },
+    {
+      "id": "brief.noun",
+      "lemma": "Brief",
+      "new": false,
+      "repairedSenses": [
+        "brief.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "handy.noun",
+      "lemma": "Handy",
+      "new": false,
+      "repairedSenses": [
+        "handy.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "zimmer.noun",
+      "lemma": "Zimmer",
+      "new": false,
+      "repairedSenses": [
+        "zimmer.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "schlafzimmer.noun",
+      "lemma": "Schlafzimmer",
+      "new": false,
+      "repairedSenses": [
+        "schlafzimmer.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "tur.noun",
+      "lemma": "Tür",
+      "new": false,
+      "repairedSenses": [
+        "tur.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "fenster.noun",
+      "lemma": "Fenster",
+      "new": false,
+      "repairedSenses": [
+        "fenster.noun.1",
+        "fenster.noun.2",
+        "fenster.noun.3",
+        "fenster.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 12
+    },
+    {
+      "id": "bett.noun",
+      "lemma": "Bett",
+      "new": false,
+      "repairedSenses": [
+        "bett.noun.1",
+        "bett.noun.2",
+        "bett.noun.3"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "kuhlschrank.noun",
+      "lemma": "Kühlschrank",
+      "new": false,
+      "repairedSenses": [
+        "kuhlschrank.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "fruhstuck.noun",
+      "lemma": "Frühstück",
+      "new": false,
+      "repairedSenses": [
+        "fruhstuck.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "mittagessen.noun",
+      "lemma": "Mittagessen",
+      "new": false,
+      "repairedSenses": [
+        "mittagessen.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "abendessen.noun",
+      "lemma": "Abendessen",
+      "new": false,
+      "repairedSenses": [
+        "abendessen.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "supermarkt.noun",
+      "lemma": "Supermarkt",
+      "new": false,
+      "repairedSenses": [
+        "supermarkt.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "kleidung.noun",
+      "lemma": "Kleidung",
+      "new": false,
+      "repairedSenses": [
+        "kleidung.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "jacke.noun",
+      "lemma": "Jacke",
+      "new": false,
+      "repairedSenses": [
+        "jacke.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "mantel.noun",
+      "lemma": "Mantel",
+      "new": false,
+      "repairedSenses": [
+        "mantel.noun.1",
+        "mantel.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "tasche.noun",
+      "lemma": "Tasche",
+      "new": false,
+      "repairedSenses": [
+        "tasche.noun.1",
+        "tasche.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "rechnung.noun",
+      "lemma": "Rechnung",
+      "new": false,
+      "repairedSenses": [
+        "rechnung.noun.1",
+        "rechnung.noun.2",
+        "rechnung.noun.3",
+        "rechnung.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 12
+    },
+    {
+      "id": "hotel.noun",
+      "lemma": "Hotel",
+      "new": false,
+      "repairedSenses": [
+        "hotel.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "flughafen.noun",
+      "lemma": "Flughafen",
+      "new": false,
+      "repairedSenses": [
+        "flughafen.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "gepack.noun",
+      "lemma": "Gepäck",
+      "new": false,
+      "repairedSenses": [
+        "gepack.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "krankheit.noun",
+      "lemma": "Krankheit",
+      "new": false,
+      "repairedSenses": [
+        "krankheit.noun.1",
+        "krankheit.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "untersuchung.noun",
+      "lemma": "Untersuchung",
+      "new": false,
+      "repairedSenses": [
+        "untersuchung.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "schmerz.noun",
+      "lemma": "Schmerz",
+      "new": false,
+      "repairedSenses": [
+        "schmerz.noun.1",
+        "schmerz.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "notfall.noun",
+      "lemma": "Notfall",
+      "new": false,
+      "repairedSenses": [
+        "notfall.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    }
+  ],
+  "totals": {
+    "headwords": 2077,
+    "records": 2353,
+    "senses": 7270,
+    "examplesIncludingPhrases": 3265,
+    "senseExamples": 2763,
+    "emptySenses": 5881,
+    "sensesWithExamples": 1389,
+    "sensesWithThreeOrMoreExamples": 124
+  },
+  "pilotTarget": {
+    "headwords": 200,
+    "repairs": 250,
+    "remainingHeadwords": 170,
+    "remainingRepairs": 195
+  },
+  "performance": {
+    "initialPayloadBytes": 978280,
+    "method": "local Node 400 searches; no DOM/device timing",
+    "searchP50Ms": 0.01,
+    "searchP95Ms": 0.26
+  },
+  "humanReview": "pending",
+  "mobileTest": "pending",
+  "audio": "existing audio unchanged; new headwords device TTS only"
+}
