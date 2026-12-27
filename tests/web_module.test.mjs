@@ -1,10 +1,11 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.7.1/',import.meta.url);
+const root=new URL('../assets/0.8.0/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
-const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
-const script=search+'\n'+main;
+const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
+const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
+const script=search+'\n'+study+'\n'+main;
 const requests=[];
 const mockFetch=async url=>{requests.push(url.href);return new Response(fs.readFileSync(url));};
 class Node {
@@ -20,7 +21,7 @@ class Node {
  querySelector(sel){return this.querySelectorAll(sel)[0]??null}
  querySelectorAll(sel){const cls=sel.slice(1);let result=[];for(const c of this.children){if(typeof c==='string')continue;if(c.className.split(' ').includes(cls))result.push(c);result.push(...c.querySelectorAll(sel));}return result;}
 }
-const nodes=Object.fromEntries(['layout','query','mode','clear','count','results','entry','dictionary-data','pronunciation-data'].map(k=>[k,new Node()]));
+const nodes=Object.fromEntries(['layout','query','mode','clear','count','results','entry','dictionary-data','pronunciation-data','study-dictionary','study-favorites','study-history','study-status','study-clear'].map(k=>[k,new Node()]));
 nodes.mode.value='normal';
 const logs=[];
 const spoken=[],recorded=[];let paused=0,canceled=0,lastAudio,failNext;
@@ -477,3 +478,35 @@ assert(legacyPlays.every(x=>x.url.startsWith('data:audio/mpeg;base64,')));
 assert(legacyNodes.entry.querySelector('.voice-status').textContent.includes('Synthetische Ersatzaussprache'));
 assert(legacyRequests.some(x=>/audio-\d{3}\.json\.gz/.test(x)));
 console.log('PASS verified new recordings and cached legacy TTS fallback after human media loss');
+
+// Local learning lists: visited words, independent homonyms, persistence and clearing.
+const records=new Map();
+const localStorage={getItem:k=>records.get(k)??null,setItem:(k,v)=>records.set(k,v)};
+const setupStudy=async()=>{
+ const view=Object.fromEntries(Object.keys(nodes).map(k=>[k,new Node()]));view.mode.value='normal';
+ const ctx={...context,document:{getElementById:id=>view[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>view.results.querySelectorAll(s)},window:{...context.window,localStorage,confirm:()=>true}};
+ vm.runInNewContext(script,ctx);await ctx.ready;return view;
+};
+const view=await setupStudy();
+view.query.value='Bank';view.query.handlers.input();
+assert.equal(view['study-history'].textContent,'Verlauf (0)');
+view.results.querySelector('.result').click();
+const stars=view.entry.querySelectorAll('.favorite-button');
+assert.equal(stars.length,3);stars[0].click();stars[1].click();
+assert.equal(view['study-favorites'].textContent,'Favoriten (2)');
+assert.equal(view['study-history'].textContent,'Verlauf (1)');
+view['study-favorites'].click();
+assert.equal(view.results.querySelectorAll('.result').length,2);
+view.results.querySelector('.result').click();
+const selected=view.entry.querySelector('.entry-block').dataset.entryId;
+assert.equal(selected,'bank.noun_2');
+assert.equal(view['study-history'].textContent,'Verlauf (2)');
+const next=await setupStudy();
+next['study-favorites'].click();assert.equal(next.results.querySelectorAll('.result').length,2);
+next.results.querySelector('.result').click();next.entry.querySelector('.favorite-button').click();
+assert.equal(next.results.querySelectorAll('.result').length,1);
+next['study-history'].click();assert.equal(next.results.querySelectorAll('.result').length,2);
+next['study-clear'].click();assert.equal(next.results.querySelectorAll('.result').length,0);
+assert.equal(next['study-favorites'].textContent,'Favoriten (1)');
+next.query.value='Haus';next.query.handlers.input();assert.equal(next['study-dictionary'].attrs['aria-pressed'],'true');assert.equal(next.entry.querySelector('.headword').textContent,'Haus');
+console.log('PASS favorites and visit history: independent homonyms, persisted reload, deletion, search return');

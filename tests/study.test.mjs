@@ -1,0 +1,17 @@
+import {createStudyStore} from '../assets/0.8.0/study.mjs';
+import assert from 'node:assert/strict';
+const ids=new Set(Array.from({length:120},(_,i)=>'id'+i));
+let raw='{"favorites":["id0","id0","bad",12],"history":["id1","bad","id1"]}';
+const storage={getItem:()=>raw,setItem:(k,v)=>{assert.equal(k,'dsdc-study-v1');raw=v}};
+const store=createStudyStore(storage,ids);
+assert.deepEqual(store.favorites(),['id0']);assert.deepEqual(store.history(),['id1']);
+store.toggle('id2');store.toggle('id0');store.toggle('bad');
+for(const id of ids)store.visit(id);
+store.visit('id119');assert.equal(store.history().length,100);assert.equal(store.history()[0],'id119');
+const next=createStudyStore(storage,ids);
+assert.deepEqual(next.favorites(),['id2']);assert.deepEqual(next.history(),store.history());next.clearHistory();
+assert.deepEqual(createStudyStore(storage,ids).history(),[]);assert.deepEqual(next.favorites(),['id2']);
+const blocked=createStudyStore({getItem(){throw Error('blocked')},setItem(){throw Error('quota')}},ids);
+assert.equal(blocked.toggle('id0'),false);assert(blocked.has('id0'));assert.equal(blocked.visit('id1'),false);
+assert.deepEqual(blocked.history(),['id1']);assert.equal(createStudyStore(undefined,ids).visit('id0'),false);
+console.log('PASS study storage validation, deduplication, capacity, persistence, quota fallback');

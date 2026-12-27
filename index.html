@@ -18,6 +18,16 @@
 .headword-wrap{display:inline-flex;align-items:flex-start;gap:3px;min-width:0}.homonym-number{font-size:18px;color:var(--blue);font-weight:700;line-height:1.4}.homonym-nav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 23px;padding:0 0 14px;border-bottom:1px solid var(--line)}.homonym-tab{background:#171717;color:#b8c5d5;border:1px solid #303944;border-radius:7px;padding:7px 11px;cursor:pointer;font-size:12px}.homonym-tab[aria-pressed=true]{background:#192c3e;color:#c7e1ff;border-color:#5483b5}.entry-block+.entry-block{border-top:2px solid #303030;padding-top:26px;margin-top:25px}.speak-button{margin-left:auto;padding:7px 10px;border-radius:7px;border:1px solid #34485d;background:#152231;color:#b7d5fb;font-size:13px;cursor:pointer;white-space:nowrap}.speak-button:hover,.speak-button:focus-visible{background:#1e354d}.voice-status{font-size:12px;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}.voice-status:empty{display:none}.audio-credits{margin-bottom:4px}
 @media(max-width:700px){.speak-button{margin-left:0}.homonym-nav{margin-bottom:16px}.homonym-tab{padding:7px 8px}.entry-block+.entry-block{padding-top:20px;margin-top:20px}}
 .voice-settings{margin:6px 0 3px;font-size:12px;color:var(--muted)}.voice-settings summary{cursor:pointer;display:list-item;color:var(--muted)}.voice-select{max-width:100%;min-width:0;margin-top:6px;padding:6px;background:#191919;color:var(--text);border:1px solid #343434;border-radius:6px;font-size:12px}
+.study-tabs{display:flex;gap:4px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.study-tab{flex:1;min-width:0;padding:7px 3px;color:var(--muted);border:1px solid transparent;border-radius:7px;background:transparent;font-size:13px;white-space:nowrap}
+.study-tab[aria-pressed="true"]{color:#c4ddff;border-color:#2b4566;background:#17202c}
+.study-clear{margin:3px 16px 8px;color:var(--muted);border:1px solid var(--line);background:transparent;border-radius:7px;padding:6px 10px;font-size:13px}
+.study-empty{padding:10px 16px;color:var(--muted);font-size:14px}
+.study-status{font-size:12px;color:var(--red);padding:0 16px}.study-status:empty{display:none}
+.favorite-button{font-size:25px;line-height:1.2;flex-shrink:0;min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:#171717;color:var(--muted)}
+.favorite-button[aria-pressed="true"]{color:#eabf69;border-color:#705d38}
+.search-side .results{max-height:calc(100vh - 282px)}
+@media(max-width:700px){.search-side .results{max-height:none}.study-tab{min-height:42px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -28,13 +38,20 @@
    <div class="field"><span class="magnifier" aria-hidden="true"></span><input id="query" type="text" disabled placeholder="Wort suchen" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" class="clear" id="clear" aria-label="Suchfeld leeren" disabled>×</button></div>
    <div class="mode"><label for="mode">Suchmodus</label><select id="mode" disabled><option value="normal">Wörter &amp; Wortformen</option><option value="similar">Ähnliche Wörter</option><option value="wildcard">Mustersuche (* und ?)</option></select></div>
   </div>
+  <nav class="study-tabs" aria-label="Wörterbuch und Lernlisten">
+   <button type="button" class="study-tab" id="study-dictionary" aria-pressed="true">Wörterbuch</button>
+   <button type="button" class="study-tab" id="study-favorites" aria-pressed="false">Favoriten (0)</button>
+   <button type="button" class="study-tab" id="study-history" aria-pressed="false">Verlauf (0)</button>
+  </nav>
+  <div class="study-status" id="study-status" role="status"></div>
+  <button type="button" class="study-clear" id="study-clear" hidden>Verlauf löschen</button>
   <div class="count" id="count" role="status">Wörter werden geladen …</div>
   <div class="results" id="results"></div>
  </section>
  <article class="entry" id="entry" aria-live="polite"><p class="empty">Wort auswählen</p></article>
 </main>
 <noscript><p>Bitte JavaScript aktivieren, um das Wörterbuch zu benutzen.</p></noscript>
-<script type="module" src="./assets/0.7.1/main.mjs"></script>
+<script type="module" src="./assets/0.8.0/main.mjs"></script>
 <script src="./register-sw.js" defer></script>
 </body>
 </html>

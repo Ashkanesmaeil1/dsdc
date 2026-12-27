@@ -1,0 +1,8 @@
+{
+  "release": "0.8.0",
+  "scope": "local favorites and opened-word history",
+  "data": "dictionary and original audio mappings unchanged from 0.7.1",
+  "audio": {"newRecordings": 0, "deferredCandidates": 17, "sourceResponse": 429, "retryAfterSeconds": 600},
+  "tests": ["study storage", "DOM regression", "service worker", "immutable data verification"],
+  "realDeviceTest": "pending"
+}
