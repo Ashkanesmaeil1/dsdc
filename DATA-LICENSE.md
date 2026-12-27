@@ -334,3 +334,19 @@ https://commons.wikimedia.org/wiki/File:De-er2.ogg
 https://commons.wikimedia.org/wiki/File:De-ein2.ogg
 https://commons.wikimedia.org/wiki/File:De-wie3.ogg
 Original hashes and attribution: data-reports/v070_sources.json. Compatibility MP3 copies of original licensed recordings are format conversions by DSDC (mono, 44.1 kHz, 64 kbit/s), with no content edits; each retains its original attribution and license. Full original and derived hashes, source and license are in data-reports/v070_compatibility.json. Original packets are unchanged.
+
+## v0.7.1: continued pronunciation expansion
+12 unmodified Ogg recordings by Jeuwre under CC BY-SA 4.0:
+https://commons.wikimedia.org/wiki/File:De-mir2.ogg
+https://commons.wikimedia.org/wiki/File:De-mich2.ogg
+https://commons.wikimedia.org/wiki/File:De-dass.ogg
+https://commons.wikimedia.org/wiki/File:De-aber.ogg
+https://commons.wikimedia.org/wiki/File:De-so2.ogg
+https://commons.wikimedia.org/wiki/File:De-hier2.ogg
+https://commons.wikimedia.org/wiki/File:De-wenn2.ogg
+https://commons.wikimedia.org/wiki/File:De-dich2.ogg
+https://commons.wikimedia.org/wiki/File:De-ihr2.ogg
+https://commons.wikimedia.org/wiki/File:De-nein2.ogg
+https://commons.wikimedia.org/wiki/File:De-noch2.ogg
+https://commons.wikimedia.org/wiki/File:De-nur2.ogg
+Original hashes and attribution: data-reports/v071_sources.json. MP3 compatibility copies retain original licensing and attribution; prior original and MP3 packets are reused byte-for-byte. Legacy synthetic fallback reuses existing Thorsten-model clips and their established licensing.

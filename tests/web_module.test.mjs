@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.7.0/',import.meta.url);
+const root=new URL('../assets/0.7.1/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const script=search+'\n'+main;
@@ -451,3 +451,29 @@ const beforeOfflineRequests=mobileRequests.length;offlineMedia=true;
 await mobileNodes.entry.querySelector('.speak-button').click();
 assert.equal(mobileRequests.length,beforeOfflineRequests);assert.equal(mobilePlays[1].rate,.7);assert(mobilePlays[1].pitch);
 console.log('PASS simulated unsupported Ogg browser, direct MP3 on-demand fallback, offline in-memory repeat at 70%');
+
+// v0.7.1: every newly verified original, with the same alternating rate.
+const added=JSON.parse(fs.readFileSync(new URL('../data-reports/v071_sources.json',import.meta.url),'utf8'));
+for(const {word} of added){
+ input(word);const block=nodes.entry.querySelectorAll('.entry-block').find(b=>b.querySelector('.headword')?.textContent.replaceAll('·','')===word&&b.textContent.includes('Jeuwre'));
+ assert(block,word);const start=recorded.length;
+ await block.querySelector('.speak-button').click();await block.querySelector('.speak-button').click();
+ assert.deepEqual(recorded.slice(start).map(x=>x.rate),[1,.7],word);
+ assert(recorded.slice(start).every(x=>x.url.startsWith('data:audio/ogg;base64,')),word);
+}
+if(added.length)assert(requests.some(u=>u.includes('assets/0.7.1/audio-new-071-')));
+// An upgraded word whose human packet and MP3 are unavailable can use
+// the old synthetic packet, which may already be held by the service worker.
+const legacyNodes=Object.fromEntries(Object.keys(nodes).map(k=>[k,new Node()]));
+legacyNodes.mode.value='normal';const legacyRequests=[],legacyPlays=[];
+class LegacyAudio extends AudioStub{play(){legacyPlays.push({url:this.url,rate:this.playbackRate});return Promise.resolve()}}
+const legacyContext={...context,fetch:async url=>{legacyRequests.push(url.href);if(url.href.includes('audio-new-')||url.href.includes('audio-compat-'))throw Error('not cached');return new Response(fs.readFileSync(url))},document:{getElementById:id=>legacyNodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>legacyNodes.results.querySelectorAll(s)},window:{...context.window,Audio:LegacyAudio}};
+vm.runInNewContext(script,legacyContext);await legacyContext.ready;
+legacyNodes.query.value=added[0]?.word??'ich';legacyNodes.query.handlers.input();
+const legacyButton=legacyNodes.entry.querySelector('.speak-button');
+await legacyButton.click();await legacyButton.click();
+assert.deepEqual(legacyPlays.map(x=>x.rate),[1,.7]);
+assert(legacyPlays.every(x=>x.url.startsWith('data:audio/mpeg;base64,')));
+assert(legacyNodes.entry.querySelector('.voice-status').textContent.includes('Synthetische Ersatzaussprache'));
+assert(legacyRequests.some(x=>/audio-\d{3}\.json\.gz/.test(x)));
+console.log('PASS verified new recordings and cached legacy TTS fallback after human media loss');

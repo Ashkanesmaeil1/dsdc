@@ -1,4 +1,4 @@
-const VERSION='0.7.0';
+const VERSION='0.7.1';
 const PREFIX='dsdc:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const isAudioPack=path=>/\/assets\/\d+\.\d+\.\d+\/audio-(?!index)[^/]+\.json\.gz$/.test(path);
