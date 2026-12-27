@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.8.0/',import.meta.url);
+const root=new URL('../assets/0.8.1/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -21,7 +21,7 @@ class Node {
  querySelector(sel){return this.querySelectorAll(sel)[0]??null}
  querySelectorAll(sel){const cls=sel.slice(1);let result=[];for(const c of this.children){if(typeof c==='string')continue;if(c.className.split(' ').includes(cls))result.push(c);result.push(...c.querySelectorAll(sel));}return result;}
 }
-const nodes=Object.fromEntries(['layout','query','mode','clear','count','results','entry','dictionary-data','pronunciation-data','study-dictionary','study-favorites','study-history','study-status','study-clear'].map(k=>[k,new Node()]));
+const nodes=Object.fromEntries(['layout','query','mode','clear','count','results','entry','dictionary-data','pronunciation-data','study-dictionary','study-favorites','study-history','study-status','study-clear','study-learn'].map(k=>[k,new Node()]));
 nodes.mode.value='normal';
 const logs=[];
 const spoken=[],recorded=[];let paused=0,canceled=0,lastAudio,failNext;
@@ -510,3 +510,25 @@ next['study-clear'].click();assert.equal(next.results.querySelectorAll('.result'
 assert.equal(next['study-favorites'].textContent,'Favoriten (1)');
 next.query.value='Haus';next.query.handlers.input();assert.equal(next['study-dictionary'].attrs['aria-pressed'],'true');assert.equal(next.entry.querySelector('.headword').textContent,'Haus');
 console.log('PASS favorites and visit history: independent homonyms, persisted reload, deletion, search return');
+
+// Flashcard workflow: only favourites, hidden answer, explicit grades, reload.
+const learning=await setupStudy();
+learning['study-learn'].click();
+assert.equal(learning['study-learn'].textContent,'Lernen (1)');
+learning.results.querySelector('.learn-primary').click();
+assert.equal(learning.layout.dataset.detailOpen,'true');
+assert(learning.entry.querySelector('.flashcard-word').textContent.includes('Bank'));
+assert.equal(learning.entry.querySelector('.flashcard-answer'),null);
+assert.equal(learning.entry.querySelectorAll('.learn-rating').length,0);
+learning.entry.querySelector('.learn-primary').click();
+assert(learning.entry.querySelector('.flashcard-answer').textContent.length>0);
+assert.equal(learning.entry.querySelectorAll('.learn-rating').length,4);
+const grade=learning.entry.querySelector('.good');grade.click();grade.click();
+assert(learning.entry.textContent.includes('Lernrunde abgeschlossen'));
+assert.equal(learning['study-learn'].textContent,'Lernen (0)');
+const reloaded=await setupStudy();reloaded['study-learn'].click();
+assert.equal(reloaded['study-learn'].textContent,'Lernen (0)');
+assert(reloaded.results.textContent.includes('Nächste Wiederholung'));
+assert.equal(reloaded.results.querySelector('.learn-primary'),null);
+assert.equal(reloaded['study-favorites'].textContent,'Favoriten (1)');
+console.log('PASS flashcard view, reveal, four grades, completion, due count and reload');

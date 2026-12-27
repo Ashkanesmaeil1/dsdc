@@ -1,4 +1,4 @@
-import {createStudyStore} from '../assets/0.8.0/study.mjs';
+import {createStudyStore} from '../assets/0.8.1/study.mjs';
 import assert from 'node:assert/strict';
 const ids=new Set(Array.from({length:120},(_,i)=>'id'+i));
 let raw='{"favorites":["id0","id0","bad",12],"history":["id1","bad","id1"]}';
@@ -15,3 +15,32 @@ const blocked=createStudyStore({getItem(){throw Error('blocked')},setItem(){thro
 assert.equal(blocked.toggle('id0'),false);assert(blocked.has('id0'));assert.equal(blocked.visit('id1'),false);
 assert.deepEqual(blocked.history(),['id1']);assert.equal(createStudyStore(undefined,ids).visit('id0'),false);
 console.log('PASS study storage validation, deduplication, capacity, persistence, quota fallback');
+
+// Existing v0.8.0 storage migrates without loss. Time is deterministic.
+const DAY=86400000;let now=1000000000000;
+raw=JSON.stringify({favorites:['id0','id1','id2','id3'],history:['id3']});
+let practice=createStudyStore(storage,ids,()=>now);
+assert.equal(practice.summary().new,4);assert.equal(practice.summary().due,4);
+assert.deepEqual(practice.intervals('id0'),{again:'10 Min.',hard:'12 Std.',good:'1 T.',easy:'3 T.'});
+assert.equal(practice.schedule('id0','again').due,now+600000);
+assert.equal(practice.schedule('id1','hard').due,now+DAY/2);
+assert.equal(practice.schedule('id2','good').due,now+DAY);
+assert.equal(practice.schedule('id3','easy').due,now+3*DAY);
+assert.equal(practice.summary().due,0);assert.equal(practice.summary().learning,4);
+assert.equal(practice.schedule('id0','good'),null); // prevent early duplicate rating
+assert.equal(practice.schedule('id5','good'),null);
+now+=600000;
+assert.deepEqual(practice.due(),['id0']);
+practice=createStudyStore(storage,ids,()=>now);
+assert.deepEqual(practice.history(),['id3']);assert.deepEqual(practice.due(),['id0']);
+assert.equal(practice.schedule('id0','easy').stage,2);
+now+=3*DAY;
+assert.equal(practice.schedule('id0','easy').stage,4);
+assert.equal(practice.summary().known,1);
+const saved=practice.reviewInfo('id0');
+practice.toggle('id0');assert(!practice.due().includes('id0'));practice.toggle('id0');assert.deepEqual(practice.reviewInfo('id0'),saved);
+practice.clearHistory();assert.deepEqual(createStudyStore(storage,ids,()=>now).reviewInfo('id0'),saved);
+const broken=createStudyStore({getItem:()=>JSON.stringify({favorites:['id0'],reviews:{id0:{stage:999,due:0},id1:{stage:1,due:'bad'}}}),setItem(){throw Error('quota')}},ids,()=>now);
+assert.deepEqual(broken.due(),['id0']);assert.equal(broken.schedule('id0','good').persisted,false);
+assert.equal(broken.summary().due,0);
+console.log('PASS flashcard scheduling, migration, exact due boundaries, repeat protection, persistence, retained progress and quota handling');

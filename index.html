@@ -28,6 +28,24 @@
 .favorite-button[aria-pressed="true"]{color:#eabf69;border-color:#705d38}
 .search-side .results{max-height:calc(100vh - 282px)}
 @media(max-width:700px){.search-side .results{max-height:none}.study-tab{min-height:42px;font-size:14px}}
+.study-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.study-tab{min-height:34px}.search-side .results{max-height:calc(100vh - 320px)}
+.learn-overview{padding:12px 14px 16px;display:grid;gap:12px}
+.learn-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.learn-stat{background:#171717;border:1px solid var(--line);border-radius:8px;padding:10px 2px;text-align:center;display:grid;gap:3px}
+.learn-stat strong{color:var(--blue);font-size:20px}.learn-stat span{font-size:11px;color:var(--muted)}
+.learn-primary,.learn-secondary,.learn-rating{border:1px solid #344966;border-radius:9px;background:#17202c;color:#c4ddff;padding:10px 12px;min-height:44px;font-weight:600}
+.learn-secondary{background:transparent;border-color:var(--line);color:var(--muted);font-size:13px}
+.learn-overview .study-empty{padding:0;margin:0}.learn-next,.learn-progress,.learn-prompt,.learn-grammar{color:var(--muted);font-size:14px}
+.learn-heading{font-size:26px;color:var(--blue)}.learn-description{color:var(--muted)}
+.flashcard{border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:12px;min-width:0}
+.flashcard-word{font-size:clamp(30px,5vw,44px);color:var(--blue);margin:0;overflow-wrap:anywhere}.flashcard p{margin:0}
+.flashcard .speak-button{justify-self:start}.flashcard .voice-status:empty,.learn-warning:empty{display:none}
+.flashcard-answer{border-top:1px solid var(--line);padding-top:14px}
+.flashcard-definitions{padding-left:21px;margin:0;display:grid;gap:12px}.flashcard-definitions .example{margin-top:4px}
+.learn-ratings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.learn-rating.again{color:var(--red);border-color:#613e3e}.learn-rating.hard{color:#eabf69;border-color:#705d38}.learn-rating.good{color:var(--green);border-color:#325f47}.learn-rating.easy{color:var(--teal);border-color:#315e5b}
+.learn-warning{font-size:12px;color:var(--red);margin:5px 0}
+@media(max-width:700px){.search-side .results{max-height:none}.flashcard{padding:17px}.study-tab{min-height:42px}}
 </style>
 </head>
 <body>
@@ -42,6 +60,7 @@
    <button type="button" class="study-tab" id="study-dictionary" aria-pressed="true">Wörterbuch</button>
    <button type="button" class="study-tab" id="study-favorites" aria-pressed="false">Favoriten (0)</button>
    <button type="button" class="study-tab" id="study-history" aria-pressed="false">Verlauf (0)</button>
+   <button type="button" class="study-tab" id="study-learn" aria-pressed="false">Lernen (0)</button>
   </nav>
   <div class="study-status" id="study-status" role="status"></div>
   <button type="button" class="study-clear" id="study-clear" hidden>Verlauf löschen</button>
@@ -51,7 +70,7 @@
  <article class="entry" id="entry" aria-live="polite"><p class="empty">Wort auswählen</p></article>
 </main>
 <noscript><p>Bitte JavaScript aktivieren, um das Wörterbuch zu benutzen.</p></noscript>
-<script type="module" src="./assets/0.8.0/main.mjs"></script>
+<script type="module" src="./assets/0.8.1/main.mjs"></script>
 <script src="./register-sw.js" defer></script>
 </body>
 </html>

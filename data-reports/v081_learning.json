@@ -1,0 +1,10 @@
+{
+  "release": "0.8.1",
+  "scope": "local flashcards and spaced practice",
+  "baseline": "0.8.0",
+  "dictionaryRecords": 2309,
+  "newRecordings": 0,
+  "deferredRecordingCandidates": 17,
+  "tests": ["storage migration", "review scheduling and boundaries", "duplicate rating guard", "DOM flashcard workflow", "service worker offline regression", "immutable data verification"],
+  "realDeviceTest": "pending"
+}

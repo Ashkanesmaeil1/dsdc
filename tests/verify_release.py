@@ -1,7 +1,7 @@
 """Verify the immutable lexical and audio baseline of the learning release."""
 import gzip,json
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];prior=root/'assets/0.7.1';current=root/'assets/0.8.0'
+root=Path(__file__).resolve().parents[1];prior=root/'assets/0.8.0';current=root/'assets/0.8.1'
 def read(path):return json.loads(gzip.decompress(path.read_bytes()))
 assert (current/'dictionary.json.gz').read_bytes()==(prior/'dictionary.json.gz').read_bytes()
 old=read(prior/'audio-index.json.gz');new=read(current/'audio-index.json.gz')
