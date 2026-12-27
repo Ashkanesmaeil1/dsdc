@@ -1,0 +1,640 @@
+{
+  "release": "0.9.3",
+  "pilotBatch": 3,
+  "newHeadwords": 50,
+  "repairedSenses": 57,
+  "newSenses": 65,
+  "newExamples": 366,
+  "entries": [
+    {
+      "id": "gesundheit.noun",
+      "lemma": "Gesundheit",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "behandlung.noun",
+      "lemma": "Behandlung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 3,
+      "examplesAdded": 9
+    },
+    {
+      "id": "rezept.noun",
+      "lemma": "Rezept",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 3,
+      "examplesAdded": 9
+    },
+    {
+      "id": "medikament.noun",
+      "lemma": "Medikament",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "fieber.noun",
+      "lemma": "Fieber",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "husten.noun",
+      "lemma": "Husten",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "schnupfen.noun",
+      "lemma": "Schnupfen",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "allergie.noun",
+      "lemma": "Allergie",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "praxis.noun",
+      "lemma": "Praxis",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "krankenversicherung.noun",
+      "lemma": "Krankenversicherung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "versicherung.noun",
+      "lemma": "Versicherung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 3,
+      "examplesAdded": 9
+    },
+    {
+      "id": "patientin.noun",
+      "lemma": "Patientin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "zahnaerztin.noun",
+      "lemma": "Zahnärztin",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "pflegekraft.noun",
+      "lemma": "Pflegekraft",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "wartezimmer.noun",
+      "lemma": "Wartezimmer",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "befund.noun",
+      "lemma": "Befund",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "diagnose.noun",
+      "lemma": "Diagnose",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "therapie.noun",
+      "lemma": "Therapie",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "impfung.noun",
+      "lemma": "Impfung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "verletzung.noun",
+      "lemma": "Verletzung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "wunde.noun",
+      "lemma": "Wunde",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "verband.noun",
+      "lemma": "Verband",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "pflaster.noun",
+      "lemma": "Pflaster",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "tablette.noun",
+      "lemma": "Tablette",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "tropfen.noun",
+      "lemma": "Tropfen",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "salbe.noun",
+      "lemma": "Salbe",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "arzneimittel.noun",
+      "lemma": "Arzneimittel",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "nebenwirkung.noun",
+      "lemma": "Nebenwirkung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "dosierung.noun",
+      "lemma": "Dosierung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "packungsbeilage.noun",
+      "lemma": "Packungsbeilage",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "ambulanz.noun",
+      "lemma": "Ambulanz",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "rettungsdienst.noun",
+      "lemma": "Rettungsdienst",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "rettungswagen.noun",
+      "lemma": "Rettungswagen",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "notaufnahme.noun",
+      "lemma": "Notaufnahme",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "beschwerde.noun",
+      "lemma": "Beschwerde",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "symptom.noun",
+      "lemma": "Symptom",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "blutdruck.noun",
+      "lemma": "Blutdruck",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "temperatur.noun",
+      "lemma": "Temperatur",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "infektion.noun",
+      "lemma": "Infektion",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "erkaeltung.noun",
+      "lemma": "Erkältung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "grippe.noun",
+      "lemma": "Grippe",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "schwindel.noun",
+      "lemma": "Schwindel",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "uebelkeit.noun",
+      "lemma": "Übelkeit",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "durchfall.noun",
+      "lemma": "Durchfall",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "krankmeldung.noun",
+      "lemma": "Krankmeldung",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "zahn.noun",
+      "lemma": "Zahn",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 2,
+      "examplesAdded": 6
+    },
+    {
+      "id": "lunge.noun",
+      "lemma": "Lunge",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "magen.noun",
+      "lemma": "Magen",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "darm.noun",
+      "lemma": "Darm",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "puls.noun",
+      "lemma": "Puls",
+      "new": true,
+      "repairedSenses": [],
+      "newSenses": 1,
+      "examplesAdded": 3
+    },
+    {
+      "id": "klinik.noun",
+      "lemma": "Klinik",
+      "new": false,
+      "repairedSenses": [
+        "klinik.noun.1",
+        "klinik.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "station.noun",
+      "lemma": "Station",
+      "new": false,
+      "repairedSenses": [
+        "station.noun.1",
+        "station.noun.2",
+        "station.noun.3",
+        "station.noun.4",
+        "station.noun.5"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 15
+    },
+    {
+      "id": "operation.noun",
+      "lemma": "Operation",
+      "new": false,
+      "repairedSenses": [
+        "operation.noun.1",
+        "operation.noun.4",
+        "operation.noun.5"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "apotheke.noun",
+      "lemma": "Apotheke",
+      "new": false,
+      "repairedSenses": [
+        "apotheke.noun.1",
+        "apotheke.noun.2",
+        "apotheke.noun.3"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "krankenwagen.noun",
+      "lemma": "Krankenwagen",
+      "new": false,
+      "repairedSenses": [
+        "krankenwagen.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "korper.noun",
+      "lemma": "Körper",
+      "new": false,
+      "repairedSenses": [
+        "korper.noun.1",
+        "korper.noun.2",
+        "korper.noun.3",
+        "korper.noun.4",
+        "korper.noun.5"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 15
+    },
+    {
+      "id": "kopf.noun",
+      "lemma": "Kopf",
+      "new": false,
+      "repairedSenses": [
+        "kopf.noun.1",
+        "kopf.noun.2",
+        "kopf.noun.3",
+        "kopf.noun.4",
+        "kopf.noun.5",
+        "kopf.noun.6",
+        "kopf.noun.7",
+        "kopf.noun.8",
+        "kopf.noun.9"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 27
+    },
+    {
+      "id": "hals.noun",
+      "lemma": "Hals",
+      "new": false,
+      "repairedSenses": [
+        "hals.noun.1",
+        "hals.noun.2"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 6
+    },
+    {
+      "id": "arm.noun",
+      "lemma": "Arm",
+      "new": false,
+      "repairedSenses": [
+        "arm.noun.1",
+        "arm.noun.2",
+        "arm.noun.3",
+        "arm.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 12
+    },
+    {
+      "id": "bein.noun",
+      "lemma": "Bein",
+      "new": false,
+      "repairedSenses": [
+        "bein.noun.1",
+        "bein.noun.2",
+        "bein.noun.3",
+        "bein.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 12
+    },
+    {
+      "id": "hand.noun",
+      "lemma": "Hand",
+      "new": false,
+      "repairedSenses": [
+        "hand.noun.2",
+        "hand.noun.3",
+        "hand.noun.4"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "fuss.noun",
+      "lemma": "Fuß",
+      "new": false,
+      "repairedSenses": [
+        "fuss.noun.1",
+        "fuss.noun.2",
+        "fuss.noun.3",
+        "fuss.noun.4",
+        "fuss.noun.5"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 15
+    },
+    {
+      "id": "auge.noun",
+      "lemma": "Auge",
+      "new": false,
+      "repairedSenses": [
+        "auge.noun.1",
+        "auge.noun.2",
+        "auge.noun.3",
+        "auge.noun.4",
+        "auge.noun.5",
+        "auge.noun.6"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 18
+    },
+    {
+      "id": "ohr.noun",
+      "lemma": "Ohr",
+      "new": false,
+      "repairedSenses": [
+        "ohr.noun.1",
+        "ohr.noun.2",
+        "ohr.noun.3"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 9
+    },
+    {
+      "id": "nase.noun",
+      "lemma": "Nase",
+      "new": false,
+      "repairedSenses": [
+        "nase.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    },
+    {
+      "id": "mund.noun",
+      "lemma": "Mund",
+      "new": false,
+      "repairedSenses": [
+        "mund.noun.1"
+      ],
+      "newSenses": 0,
+      "examplesAdded": 3
+    }
+  ],
+  "totals": {
+    "headwords": 2167,
+    "records": 2443,
+    "senses": 7383,
+    "examplesIncludingPhrases": 3940,
+    "senseExamples": 3438,
+    "emptySenses": 5769,
+    "sensesWithExamples": 1614,
+    "sensesWithThreeOrMoreExamples": 349
+  },
+  "pilotTarget": {
+    "headwords": 200,
+    "repairs": 250,
+    "cumulativeHeadwords": 120,
+    "cumulativeRepairs": 167,
+    "remainingHeadwords": 80,
+    "remainingRepairs": 83
+  },
+  "performance": {
+    "initialPayloadBytes": 1017762,
+    "temporaryBudgetBytes": 1050000,
+    "previousInitialPayloadBytes": 995403,
+    "method": "local Node 400 searches; no DOM/device timing",
+    "searchP50Ms": 0.01,
+    "searchP95Ms": 0.38
+  },
+  "humanReview": "pending",
+  "mobileTest": "pending",
+  "audio": "existing audio unchanged; new headwords device TTS only"
+}

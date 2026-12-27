@@ -1,7 +1,16 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.2**. Independent German-language learner's dictionary.
+Current release: **v0.9.3**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.3 – roadmap pilot, batch 3
+
+- +50 unique headwords (2,167 total, 2,443 records); +65 senses and +366 independently authored examples (3,940 total including fixed phrases).
+- 57 previously empty senses repaired; backlog 5,826 → 5,769. 1,614 of 7,383 senses have examples; 349 have at least three.
+- Focus: health, clinical visits, pharmacy, insurance, anatomy and common polysemous words. This is language-learning content, not medical advice.
+- No new product features or bundled audio. New headwords use available device TTS. Prior audio mappings and learning data remain unchanged.
+- Schema/SQLite, DOM/search, study, offline worker and immutable-data checks passed. Initial payload 1,017,762 bytes, 22,359 bytes above v0.9.2 and above the previous 1 MB baseline. A temporary 1.05 MB pilot budget is enforced in tests; payload growth and real-device timing merit a scaling review. Local host-only Node benchmark (400 searches): p50 0.01 ms / p95 0.38 ms. This is not actual mobile performance. Independent linguistic review and mobile tests remain pending.
+- Cumulative pilot: 120/200 headwords, 167/250 repaired empty senses; remaining 80 headwords and 83 repairs.
 
 ## v0.9.2 – roadmap pilot, batch 2
 
