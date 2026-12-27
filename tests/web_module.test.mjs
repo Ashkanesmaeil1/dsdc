@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.6.6/',import.meta.url);
+const root=new URL('../assets/0.6.7/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const script=search+'\n'+main;
@@ -29,10 +29,10 @@ class UtteranceStub{constructor(word){this.text=word}}
 const synth={getVoices:()=>[{lang:'en-US',name:'English'},{lang:'de-DE',name:'Microsoft Katja',voiceURI:'katja',localService:true},{lang:'de-DE',name:'Microsoft Stefan',voiceURI:'stefan',localService:true}],cancel:()=>{canceled++},speak:u=>spoken.push(u)};
 const context={URL,Response,Blob,TextDecoder,DecompressionStream,fetch:mockFetch,document:{getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>nodes.results.querySelectorAll(s)},window:{matchMedia:()=>({matches:false}),scrollTo(){},Audio:AudioStub,SpeechSynthesisUtterance:UtteranceStub,speechSynthesis:synth},console:{error:e=>logs.push(String(e))}};
 vm.runInNewContext(script,context);await context.ready;assert.equal(requests.length,2);
-assert.equal(nodes.count.textContent,'2017 Treffer · 50 angezeigt');
+assert.equal(nodes.count.textContent,'2022 Treffer · 50 angezeigt');
 const input=(q,mode='normal')=>{nodes.query.value=q;nodes.mode.value=mode;nodes.query.handlers.input()};
 const title=()=>nodes.entry.querySelector('.headword')?.textContent;
-assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'2017 Treffer · 100 angezeigt');
+assert.equal(nodes.results.querySelectorAll('.result').length,50);nodes.results.querySelector('.more-results').click();assert.equal(nodes.results.querySelectorAll('.result').length,100);assert.equal(nodes.count.textContent,'2022 Treffer · 100 angezeigt');
 input('haus');assert.equal(title(),'Haus');assert(nodes.count.textContent.includes('Treffer'));assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert.equal(nodes.entry.querySelectorAll('.sense').length,10);assert.equal(nodes.entry.querySelectorAll('.phrase-item').length,7);assert(nodes.entry.querySelector('.declension'));assert(nodes.entry.querySelector('.collocations'));
 const compound=nodes.entry.querySelector('.compound-list').querySelector('.ref');compound.click();assert.equal(title(),'Haus·dach');
 input('zu Hause');assert.equal(title(),'Haus');
@@ -44,7 +44,7 @@ nodes.entry.querySelector('.ref').click();assert.equal(title(),'lau·fen');
 input('gescheft','similar');assert.equal(nodes.results.querySelector('.result').querySelector('.result-name').textContent,'Geschäft');
 input('*schaft','wildcard');assert(nodes.results.querySelectorAll('.result-name').some(x=>x.textContent==='Freundschaft'));
 input('unknownzz');assert.equal(nodes.count.textContent,'0 Treffer');assert(nodes.entry.textContent.includes('Keine Treffer'));
-nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'2017 Treffer · 50 angezeigt');
+nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'2022 Treffer · 50 angezeigt');
 input('Haus');nodes.results.querySelector('.result').click();assert.equal(nodes.layout.dataset.detailOpen,'true');nodes.entry.querySelector('.back').click();assert.equal(nodes.layout.dataset.detailOpen,'false');
 
 input('Bank');assert.equal(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='Bank').length,1);assert.equal(nodes.entry.querySelectorAll('.entry-block').length,3);
@@ -149,7 +149,7 @@ for(const [q,id] of [['hat gezogen','ziehen.verb'],['ist gezogen','ziehen.verb']
 for(const [q,id] of [['ist gegangen','gehen.v'],['hat genommen','nehmen.verb'],['ist gekommen','kommen.verb'],['hat gegeben','geben.verb'],['ist geworden','werden.verb'],['hat gelassen','lassen.verb'],['nimm','nehmen.verb'],['gib','geben.verb'],['sieh','sehen.verb']]){
  input(q);assert.equal(nodes.entry.querySelector('.entry-block').dataset.entryId,id,q);
 }
-await playFour('müssen');await playFour('einkaufen');
+await playFour('müssen');
 input('Ärzte');assert.equal(title(),'Arzt');assert(nodes.entry.textContent.includes('Ärztin'));assert(nodes.entry.textContent.includes('Arztpraxis'));
 await playCurrent();await playCurrent();assert.deepEqual(recorded.slice(-2).map(x=>x.rate),[1,.70]);assert(recorded.at(-1).url.startsWith('data:audio/ogg;base64,'));assert(nodes.entry.textContent.includes('Kampy'));assert.equal(nodes.entry.querySelector('.voice-status').textContent,'');
 assert(!nodes.entry.textContent.includes('Normal (100 %)'));
@@ -305,6 +305,39 @@ assert.equal(nodes.results.querySelectorAll('.result-name').filter(x=>x.textCont
 input('waschen');assert(nodes.entry.textContent.includes('Ich wasche mir die Hände'));assert(nodes.entry.textContent.includes('Ich wasche mich'));
 input('anziehen');assert(nodes.entry.textContent.includes('Ich ziehe mir einen Pullover an'));assert(nodes.entry.textContent.includes('Ich ziehe mich'));
 assert(requests.some(u=>u.includes('assets/0.6.6/audio-new-066.json.gz')));
+
+const newVerbs=[
+ ['ausziehen','ausziehen.verb',8,'hat ausgezogen / ist ausgezogen','zieh(e) aus!','ogg'],
+ ['umziehen','umziehen.verb',6,'hat umgezogen / ist umgezogen','zieh(e) um!','wav'],
+ ['umziehen','umziehen.verb_2',2,'hat umzogen','umzieh(e)!','wav'],
+ ['einkaufen','einkaufen.verb',6,'hat eingekauft','kauf(e) ein!','ogg'],
+ ['aufräumen','aufraumen.verb',4,'hat aufgeräumt','räum(e) auf!','ogg'],
+ ['frühstücken','fruhstucken.verb',3,'hat gefrühstückt','frühstücke!','ogg'],
+ ['vorbereiten','vorbereiten.verb',6,'hat vorbereitet','bereite vor!','ogg'],
+ ['mitbringen','mitbringen.verb',5,'hat mitgebracht','bring(e) mit!','ogg'],
+ ['abholen','abholen.verb',6,'hat abgeholt','hol(e) ab!','ogg']
+];
+const newAudio={};
+for(const [word,id,expected,perfect,imperative,mime] of newVerbs){
+ input(word);const block=nodes.entry.querySelectorAll('.entry-block').find(b=>b.dataset.entryId===id);
+ assert(block,id);assert.equal(block.querySelectorAll('.sense').length,expected,id);
+ assert(block.querySelector('.conjugation').textContent.includes(perfect),id);
+ assert(block.textContent.includes('Imperativ: '+imperative),id);assert(block.textContent.includes('Jeuwre'),id);
+ const start=recorded.length;await block.querySelector('.speak-button').click();await block.querySelector('.speak-button').click();
+ assert.deepEqual(recorded.slice(start).map(x=>x.rate),[1,.7],id);
+ assert(recorded.slice(start).every(x=>x.url.startsWith('data:audio/'+mime+';base64,')&&x.pitch),id);
+ newAudio[id]=recorded[start].url;
+}
+assert.notEqual(newAudio['umziehen.verb'],newAudio['umziehen.verb_2']);
+input('umziehen');assert.equal(nodes.entry.querySelectorAll('.homonym-tab').length,2);
+for(const [q,id] of [['hat ausgezogen','ausziehen.verb'],['ist ausgezogen','ausziehen.verb'],['hat umgezogen','umziehen.verb'],['ist umgezogen','umziehen.verb'],['zieht aus','ausziehen.verb'],['auszieht','ausziehen.verb'],['auszuziehen','ausziehen.verb'],['zieht um','umziehen.verb'],['umzieht','umziehen.verb'],['umzuziehen','umziehen.verb'],['hat umzogen','umziehen.verb_2'],['einzukaufen','einkaufen.verb'],['aufräumt','aufraumen.verb'],['aufzuräumen','aufraumen.verb'],['gefrühstückt','fruhstucken.verb'],['bereitet vor','vorbereiten.verb'],['vorzubereiten','vorbereiten.verb'],['mitzubringen','mitbringen.verb'],['brachte mit','mitbringen.verb'],['abzuholen','abholen.verb']]){
+ input(q);
+ if(!nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id)){
+  const hit=nodes.results.querySelectorAll('.result').find(b=>b.dataset.id===id);assert(hit,q);hit.click();
+ }
+ assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),q);
+}
+assert(requests.some(u=>u.includes('assets/0.6.7/audio-new-067.json.gz')));
 assert.deepEqual(logs,[]);
-console.log('PASS web module (compressed assets), 2292 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
+console.log('PASS web module (compressed assets), 2298 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');

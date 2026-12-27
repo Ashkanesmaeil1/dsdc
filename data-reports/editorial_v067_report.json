@@ -1,0 +1,87 @@
+{
+  "edited": [
+    {
+      "id": "ausziehen.verb",
+      "lemma": "ausziehen",
+      "previousSenses": 0,
+      "senses": 8,
+      "phrases": 3,
+      "examples": 19
+    },
+    {
+      "id": "umziehen.verb",
+      "lemma": "umziehen",
+      "previousSenses": 0,
+      "senses": 6,
+      "phrases": 3,
+      "examples": 15
+    },
+    {
+      "id": "umziehen.verb_2",
+      "lemma": "umziehen",
+      "previousSenses": 0,
+      "senses": 2,
+      "phrases": 1,
+      "examples": 5
+    },
+    {
+      "id": "einkaufen.verb",
+      "lemma": "einkaufen",
+      "previousSenses": 2,
+      "senses": 6,
+      "phrases": 2,
+      "examples": 14
+    },
+    {
+      "id": "aufraumen.verb",
+      "lemma": "aufräumen",
+      "previousSenses": 0,
+      "senses": 4,
+      "phrases": 2,
+      "examples": 10
+    },
+    {
+      "id": "fruhstucken.verb",
+      "lemma": "frühstücken",
+      "previousSenses": 0,
+      "senses": 3,
+      "phrases": 2,
+      "examples": 8
+    },
+    {
+      "id": "vorbereiten.verb",
+      "lemma": "vorbereiten",
+      "previousSenses": 0,
+      "senses": 6,
+      "phrases": 2,
+      "examples": 14
+    },
+    {
+      "id": "mitbringen.verb",
+      "lemma": "mitbringen",
+      "previousSenses": 2,
+      "senses": 5,
+      "phrases": 2,
+      "examples": 12
+    },
+    {
+      "id": "abholen.verb",
+      "lemma": "abholen",
+      "previousSenses": 4,
+      "senses": 6,
+      "phrases": 2,
+      "examples": 14
+    }
+  ],
+  "new_headwords": [
+    "ausziehen",
+    "umziehen",
+    "aufräumen",
+    "frühstücken",
+    "vorbereiten"
+  ],
+  "senses_added": 38,
+  "total_senses": 7153,
+  "total_examples": 2712,
+  "total_headwords": 2022
+}

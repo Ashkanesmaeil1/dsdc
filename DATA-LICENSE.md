@@ -283,3 +283,16 @@ https://commons.wikimedia.org/wiki/File:De-putzen2.ogg
 https://commons.wikimedia.org/wiki/File:De-duschen2.ogg
 https://commons.wikimedia.org/wiki/File:De-anziehen2.ogg
 Original bytes, hashes and per-file attribution: data-reports/v066_sources.json.
+
+## v0.6.7: daily routines and separable verbs
+Five added headwords and three expanded headwords. Original definitions and examples; linguistic review pending. Nine unmodified recordings (seven Ogg and two WAV) by Jeuwre under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), including distinct stress in separable and inseparable umziehen:
+https://commons.wikimedia.org/wiki/File:De-ausziehen2.ogg
+https://commons.wikimedia.org/wiki/File:De-einkaufen.ogg
+https://commons.wikimedia.org/wiki/File:De-aufr%C3%A4umen.ogg
+https://commons.wikimedia.org/wiki/File:De-fr%C3%BChst%C3%BCcken2.ogg
+https://commons.wikimedia.org/wiki/File:De-vorbereiten2.ogg
+https://commons.wikimedia.org/wiki/File:De-mitbringen2.ogg
+https://commons.wikimedia.org/wiki/File:De-abholen.ogg
+https://commons.wikimedia.org/wiki/File:LL-Q188%20%28deu%29-Jeuwre-umziehen%20%28%CB%88%CA%8Am%CB%8Ct%CD%A1si%CB%90%C9%99n%29.wav
+https://commons.wikimedia.org/wiki/File:LL-Q188%20%28deu%29-Jeuwre-umziehen%20%28%CB%8C%CA%8Am%CB%88t%CD%A1si%CB%90%C9%99n%29.wav
+Original hashes and attribution: data-reports/v067_sources.json.
