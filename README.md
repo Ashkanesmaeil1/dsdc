@@ -1,7 +1,16 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.3**. Independent German-language learner's dictionary.
+Current release: **v0.9.4**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.4 – headword acquisition acceleration
+
+- 5,000 searchable unique headwords (5,276 records): +2,833 previously absent headwords, 1,909 nouns and 924 verbs. The owner has prioritized reaching 20,000 headwords before completing meanings and examples.
+- **2,833 headword-only drafts** have explicitly pending meanings/examples; 2,167 headwords retain their prior definitions. No invented sense or IPA. New drafts include available sourced basic grammar, plural where applicable, and device TTS. Drafts can be favorited but do not enter spaced reviews until meanings exist.
+- 7,383 existing senses, 5,769 with no examples, 3,940 examples including fixed phrases; all prior records and audio index unchanged.
+- Source: open UniMorph German paradigms; FrequencyWords German subtitle frequency for approximate priority. Source revisions, licenses, selection report and reproducible importer in DATA-LICENSE.md, data-reports/v094_headwords.json and scripts/build_headword_batch.py. Automated filtering is not individual linguistic validation.
+- Data invariants, all 2,833 new exact searches, DOM, existing audio regressions, study and offline worker passed. Initial payload 1,098,743 bytes (temporary 1.15 MB ceiling). Host Node exact draft search p50 ~0.0045 ms / p95 ~0.0097 ms; phone performance and linguistic review pending.
+- Next target: 10,000 then 15,000 then 20,000. See ROADMAP.md.
 
 ## v0.9.3 – roadmap pilot, batch 3
 

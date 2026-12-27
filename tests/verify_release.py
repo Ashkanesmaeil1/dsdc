@@ -1,49 +1,32 @@
-"""Verify the v0.9.3 pilot, data boundaries, example coverage and audio regression."""
+"""Verify 5,000 unique headwords without altering the earlier dictionary."""
 from pathlib import Path
-import gzip,json,unicodedata,collections
-root=Path(__file__).resolve().parents[1];prior=root/'assets/0.9.2';current=root/'assets/0.9.3'
+import collections,gzip,json,unicodedata
+root=Path(__file__).resolve().parents[1]
+prior=root/'assets/0.9.3';current=root/'assets/0.9.4'
 def read(p):return json.loads(gzip.decompress(p.read_bytes()))
 before=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
-oldIndex=read(prior/'audio-index.json.gz');index=read(current/'audio-index.json.gz')
-assert index==oldIndex
-for section in ('clips','compatibility','legacySynthetic'):
-    for k,v in index[section].items():
-        assert (current/v).resolve()==(prior/v).resolve() and (current/v).is_file()
-assert len(index['compatibility'])==144
-old={e['id']:e for e in before};new={e['id']:e for e in data}
-r=json.loads((root/'data-reports/v093_editorial.json').read_text())
-batch={e['id']:e for e in r['entries']}
-assert len(data)==2443 and len({unicodedata.normalize('NFC',e['lemma']) for e in data})==2167
-assert set(old)<=set(new);assert set(new)-set(old)=={x['id'] for x in batch.values() if x['new']}
-assert all(new[k]==v for k,v in old.items() if k not in batch)
+assert data[:len(before)]==before
+new=data[len(before):]
+nfc=lambda s:unicodedata.normalize('NFC',s)
+assert len(data)==5276 and len(new)==2833
+assert len({nfc(e['lemma']) for e in data})==5000
+assert len({e['id'] for e in data})==len(data)
+oldforms={f['text'].casefold() for e in before for f in e['forms']}|{v.casefold() for e in before for v in e['variants']}|{e['lemma'].casefold() for e in before}
+assert not any(e['lemma'].casefold() in oldforms for e in new)
+assert len({e['lemma'].casefold() for e in new})==len(new)
+assert all(e['editorialStatus']=='headword_draft' and not e['senses'] and not e['pronunciation']['audio'] and e['provenance'][0]['license']=='CC BY-SA 3.0' for e in new)
+assert all(e['pos'] in ('noun','verb') for e in new)
+assert all(e['grammar']['article'] in ('der','die','das') and e['grammar']['plural'] for e in new if e['pos']=='noun')
 assert sum(len(e['senses']) for e in data)==7383
 assert sum(not s['examples'] for e in data for s in e['senses'])==5769
-examples=lambda entries:sum(len(s['examples']) for e in entries for s in e['senses']+e.get('phrases',[]))
-assert examples(data)-examples(before)==366
-assert r['newHeadwords']==50 and r['repairedSenses']==57 and r['newSenses']==65 and r['newExamples']==366
-new_sentences=[]
-for eid,row in batch.items():
-    e=new[eid]
-    if row['new']:
-        assert e['lemma'] not in index['clips'] and not e['pronunciation']['audio']
-        assert e['editorialStatus']=='original_draft'
-        assert len(e['senses'])==row['newSenses']
-        for s in e['senses']:
-            assert s['examples'] and len(s['examples'])==3 and len(s['collocations'])>=3
-            new_sentences.extend(s['examples'])
-    else:
-        original=old[eid]
-        assert {k:v for k,v in e.items() if k not in ('senses','provenance')}=={k:v for k,v in original.items() if k not in ('senses','provenance')}
-        assert len(original['senses'])==len(e['senses'])
-        for x,y in zip(original['senses'],e['senses']):
-            assert x['id']==y['id']
-            if x['id'] in row['repairedSenses']:
-                assert not x['examples'] and len(y['examples'])==3 and len(y['collocations'])>=3
-                new_sentences.extend(y['examples'])
-            else:assert x==y
-assert len(new_sentences)==366 and len(set(new_sentences))==366
-existing_examples={s for e in before for sense in e['senses']+e.get('phrases',[]) for s in sense['examples']}
-assert not existing_examples.intersection(new_sentences)
+assert sum(len(s['examples']) for e in data for s in e['senses']+e.get('phrases',[]))==3940
+assert (current/'audio-index.json.gz').read_bytes()==(prior/'audio-index.json.gz').read_bytes()
+index=read(current/'audio-index.json.gz')
+for section in ('clips','compatibility','legacySynthetic'):
+    for v in index[section].values():assert (current/v).is_file() and (current/v).resolve()==(prior/v).resolve()
+report=json.loads((root/'data-reports/v094_headwords.json').read_text())
+assert {e['id'] for e in new}=={e['id'] for e in report['entries']}
+assert report['headwords']==5000 and report['headwordDrafts']==2833 and report['newByPos']==dict(collections.Counter(e['pos'] for e in new))
 size=sum((current/n).stat().st_size for n in ['dictionary.json.gz','audio-index.json.gz','search.mjs','main.mjs','study.mjs'])+(root/'index.html').stat().st_size
-assert size<1050000  # Explicit temporary size budget for the content pilot; actual device benchmarking pending.
-print('PASS original batch and stable IDs, 50 new lemmas, 57 gap repairs, 366 unique new examples, immutable audio, initial bytes',size)
+assert size<1150000
+print('PASS 5000 headwords, 2833 explicitly unfinished, 2167 prior headwords unchanged, audio and IDs intact, initial bytes',size)

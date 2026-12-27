@@ -1,5 +1,12 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.4 headword-only drafts
+
+UniMorph German paradigms, snapshot d226d2112d3490d8f04ece10d4538123d4297a39: https://github.com/unimorph/deu/tree/d226d2112d3490d8f04ece10d4538123d4297a39 .
+Attribution: UniMorph and English Wiktionary contributors (original paradigm source). Source license **CC BY-SA 3.0 Unported**, https://creativecommons.org/licenses/by-sa/3.0/ . The source-derived headword/grammar fields are distributed under CC BY-SA 3.0. Transformations: extracted nouns with an attested nominative singular and plural and single gender, attested verb infinitives; normalized and filtered duplicate/colliding headwords, assigned DSDC IDs, converted noun gender to articles, attached plural search forms and labeled all new data unreviewed. No imported definitions, examples or audio. No claim of linguistic certification.
+
+Prioritization: FrequencyWords, Hermit Dave / OpenSubtitles2018, German 2018 de_50k snapshot 525f9b560de45753a5ea01069454e72e9aa541c6, https://github.com/hermitdave/FrequencyWords/blob/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/de/de_50k.txt . Content license CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Frequency ranks are derived from surface forms, not verified lemma frequencies or CEFR levels; ranking/report offered under that license. Source records and attribution per record retained; original DSDC and previous source-derived records keep their respective licenses.
+
 ## Source-derived drafts
 
 The new imported definitions and selected grammatical fields are based on the

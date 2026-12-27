@@ -1,4 +1,4 @@
-import {createStudyStore} from '../assets/0.9.3/study.mjs';
+import {createStudyStore} from '../assets/0.9.4/study.mjs';
 import assert from 'node:assert/strict';
 const ids=new Set(Array.from({length:120},(_,i)=>'id'+i));
 let raw='{"favorites":["id0","id0","bad",12],"history":["id1","bad","id1"]}';
@@ -44,3 +44,9 @@ const broken=createStudyStore({getItem:()=>JSON.stringify({favorites:['id0'],rev
 assert.deepEqual(broken.due(),['id0']);assert.equal(broken.schedule('id0','good').persisted,false);
 assert.equal(broken.summary().due,0);
 console.log('PASS flashcard scheduling, migration, exact due boundaries, repeat protection, persistence, retained progress and quota handling');
+
+const partialStore=createStudyStore(storage,ids,()=>now,new Set(['id0']));
+partialStore.toggle('id5');partialStore.visit('id5');
+assert(partialStore.favorites().includes('id5'));assert(partialStore.history().includes('id5'));
+assert(!partialStore.due().includes('id5'));assert.equal(partialStore.schedule('id5','easy'),null);
+console.log('PASS unfinished headwords remain favoritable but do not enter learning reviews');
