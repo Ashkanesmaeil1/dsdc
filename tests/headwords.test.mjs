@@ -1,8 +1,8 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.9.7/search.mjs';
-const base=new URL('../assets/0.9.7/',import.meta.url);
+import {createSearch} from '../assets/0.9.8/search.mjs';
+const base=new URL('../assets/0.9.8/',import.meta.url);
 const bytes=fs.readFileSync(new URL('dictionary.json.gz',base));
 let start=performance.now();const entries=JSON.parse(zlib.gunzipSync(bytes));const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;

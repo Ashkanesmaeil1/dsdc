@@ -1,7 +1,17 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.7**. Independent German-language learner's dictionary.
+Current release: **v0.9.8**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.8 – First German meaning batch
+
+100 previously empty headwords now have 160 original German sense definitions, 480 example sentences and 480 collocation slots. The batch covers 72 nouns, 14 adjectives, 12 verbs and 2 adverbs. There are now 2,267 headwords with definitions and 17,733 awaiting their first definition. The 5,769 older senses without examples are unchanged.
+
+The batch includes selected grammar and indexed inflections, including the article correction for **die Geduld**. Original source metadata is preserved. Remaining senses, full morphology, IPA, specialist review and device timing are pending. No new audio or product features.
+
+Run `python scripts/build_meanings_v098.py` with the v0.9.7 assets and [editorial input](editorial/v098/meanings.psv). Each row holds the lemma, usage pattern, definition, three examples, semicolon-separated collocations and an optional usage note. [Report](data-reports/v098_meanings.json)
+
+Data integrity, 20,000 exact queries, DOM, previously saved favorites entering review, audio regression and simulated offline migration passed. Initial transfer is 1,588,786 bytes. Local Node sample p95 measured ~0.020 ms for 5,000 queries from the last acquisition batch and ~109 ms for ten fuzzy queries.
 
 ## v0.9.7 – 20,000 searchable headwords
 

@@ -1,0 +1,519 @@
+{
+  "version": "0.9.8",
+  "headwords": 20000,
+  "records": 20276,
+  "definedHeadwords": 2267,
+  "headwordDrafts": 17733,
+  "senses": 7543,
+  "emptySenses": 5769,
+  "examples": 4420,
+  "newByPos": {
+    "noun": 72,
+    "adjective": 14,
+    "verb": 12,
+    "adverb": 2
+  },
+  "newSenses": 160,
+  "entries": [
+    {
+      "id": "leute.noun",
+      "lemma": "Leute",
+      "newSenses": 2
+    },
+    {
+      "id": "glück.noun",
+      "lemma": "Glück",
+      "newSenses": 2
+    },
+    {
+      "id": "ruhe.noun",
+      "lemma": "Ruhe",
+      "newSenses": 3
+    },
+    {
+      "id": "eltern.noun",
+      "lemma": "Eltern",
+      "newSenses": 1
+    },
+    {
+      "id": "sex.noun",
+      "lemma": "Sex",
+      "newSenses": 1
+    },
+    {
+      "id": "verzeihung.noun",
+      "lemma": "Verzeihung",
+      "newSenses": 2
+    },
+    {
+      "id": "nähe.noun",
+      "lemma": "Nähe",
+      "newSenses": 2
+    },
+    {
+      "id": "ärger.noun",
+      "lemma": "Ärger",
+      "newSenses": 2
+    },
+    {
+      "id": "monat.noun",
+      "lemma": "Monat",
+      "newSenses": 2
+    },
+    {
+      "id": "weile.noun",
+      "lemma": "Weile",
+      "newSenses": 1
+    },
+    {
+      "id": "vorsicht.noun",
+      "lemma": "Vorsicht",
+      "newSenses": 2
+    },
+    {
+      "id": "hunger.noun",
+      "lemma": "Hunger",
+      "newSenses": 2
+    },
+    {
+      "id": "güte.noun",
+      "lemma": "Güte",
+      "newSenses": 2
+    },
+    {
+      "id": "achtung.noun",
+      "lemma": "Achtung",
+      "newSenses": 2
+    },
+    {
+      "id": "unsinn.noun",
+      "lemma": "Unsinn",
+      "newSenses": 2
+    },
+    {
+      "id": "respekt.noun",
+      "lemma": "Respekt",
+      "newSenses": 2
+    },
+    {
+      "id": "fleisch.noun",
+      "lemma": "Fleisch",
+      "newSenses": 2
+    },
+    {
+      "id": "taxi.noun",
+      "lemma": "Taxi",
+      "newSenses": 1
+    },
+    {
+      "id": "quatsch.noun",
+      "lemma": "Quatsch",
+      "newSenses": 2
+    },
+    {
+      "id": "meter.noun",
+      "lemma": "Meter",
+      "newSenses": 1
+    },
+    {
+      "id": "mut.noun",
+      "lemma": "Mut",
+      "newSenses": 1
+    },
+    {
+      "id": "erwähnt.adj",
+      "lemma": "erwähnt",
+      "newSenses": 1
+    },
+    {
+      "id": "angegriffen.adj",
+      "lemma": "angegriffen",
+      "newSenses": 1
+    },
+    {
+      "id": "radio.noun",
+      "lemma": "Radio",
+      "newSenses": 2
+    },
+    {
+      "id": "schande.noun",
+      "lemma": "Schande",
+      "newSenses": 1
+    },
+    {
+      "id": "blödsinn.noun",
+      "lemma": "Blödsinn",
+      "newSenses": 1
+    },
+    {
+      "id": "dreck.noun",
+      "lemma": "Dreck",
+      "newSenses": 1
+    },
+    {
+      "id": "magie.noun",
+      "lemma": "Magie",
+      "newSenses": 2
+    },
+    {
+      "id": "reinkommen.v",
+      "lemma": "reinkommen",
+      "newSenses": 1
+    },
+    {
+      "id": "geduld.noun",
+      "lemma": "Geduld",
+      "newSenses": 1
+    },
+    {
+      "id": "chaos.noun",
+      "lemma": "Chaos",
+      "newSenses": 1
+    },
+    {
+      "id": "herrgott.noun",
+      "lemma": "Herrgott",
+      "newSenses": 1
+    },
+    {
+      "id": "süden.noun",
+      "lemma": "Süden",
+      "newSenses": 1
+    },
+    {
+      "id": "wut.noun",
+      "lemma": "Wut",
+      "newSenses": 1
+    },
+    {
+      "id": "kilometer.noun",
+      "lemma": "Kilometer",
+      "newSenses": 1
+    },
+    {
+      "id": "beeilung.noun",
+      "lemma": "Beeilung",
+      "newSenses": 1
+    },
+    {
+      "id": "virus.noun",
+      "lemma": "Virus",
+      "newSenses": 2
+    },
+    {
+      "id": "schnee.noun",
+      "lemma": "Schnee",
+      "newSenses": 1
+    },
+    {
+      "id": "fett.noun",
+      "lemma": "Fett",
+      "newSenses": 2
+    },
+    {
+      "id": "feigling.noun",
+      "lemma": "Feigling",
+      "newSenses": 1
+    },
+    {
+      "id": "käse.noun",
+      "lemma": "Käse",
+      "newSenses": 2
+    },
+    {
+      "id": "verfügung.noun",
+      "lemma": "Verfügung",
+      "newSenses": 2
+    },
+    {
+      "id": "uniform.noun",
+      "lemma": "Uniform",
+      "newSenses": 1
+    },
+    {
+      "id": "zusehen.v",
+      "lemma": "zusehen",
+      "newSenses": 2
+    },
+    {
+      "id": "abenteuer.noun",
+      "lemma": "Abenteuer",
+      "newSenses": 1
+    },
+    {
+      "id": "scheck.noun",
+      "lemma": "Scheck",
+      "newSenses": 1
+    },
+    {
+      "id": "täglich.adj",
+      "lemma": "täglich",
+      "newSenses": 1
+    },
+    {
+      "id": "wiederholen.v",
+      "lemma": "wiederholen",
+      "newSenses": 3
+    },
+    {
+      "id": "freiwillig.adj",
+      "lemma": "freiwillig",
+      "newSenses": 1
+    },
+    {
+      "id": "universum.noun",
+      "lemma": "Universum",
+      "newSenses": 1
+    },
+    {
+      "id": "fähig.adj",
+      "lemma": "fähig",
+      "newSenses": 2
+    },
+    {
+      "id": "reifen.v",
+      "lemma": "reifen",
+      "newSenses": 2
+    },
+    {
+      "id": "schenken.v",
+      "lemma": "schenken",
+      "newSenses": 2
+    },
+    {
+      "id": "schädel.noun",
+      "lemma": "Schädel",
+      "newSenses": 2
+    },
+    {
+      "id": "realität.noun",
+      "lemma": "Realität",
+      "newSenses": 1
+    },
+    {
+      "id": "april.noun",
+      "lemma": "April",
+      "newSenses": 1
+    },
+    {
+      "id": "albern.adj",
+      "lemma": "albern",
+      "newSenses": 1
+    },
+    {
+      "id": "brav.adj",
+      "lemma": "brav",
+      "newSenses": 1
+    },
+    {
+      "id": "jagd.noun",
+      "lemma": "Jagd",
+      "newSenses": 2
+    },
+    {
+      "id": "sicherlich.adv",
+      "lemma": "sicherlich",
+      "newSenses": 1
+    },
+    {
+      "id": "öffentlichkeit.noun",
+      "lemma": "Öffentlichkeit",
+      "newSenses": 2
+    },
+    {
+      "id": "verbrecher.noun",
+      "lemma": "Verbrecher",
+      "newSenses": 1
+    },
+    {
+      "id": "maske.noun",
+      "lemma": "Maske",
+      "newSenses": 2
+    },
+    {
+      "id": "verstärkung.noun",
+      "lemma": "Verstärkung",
+      "newSenses": 2
+    },
+    {
+      "id": "liefern.v",
+      "lemma": "liefern",
+      "newSenses": 2
+    },
+    {
+      "id": "führer.noun",
+      "lemma": "Führer",
+      "newSenses": 3
+    },
+    {
+      "id": "verabschieden.v",
+      "lemma": "verabschieden",
+      "newSenses": 3
+    },
+    {
+      "id": "benehmen.v",
+      "lemma": "benehmen",
+      "newSenses": 1
+    },
+    {
+      "id": "verdacht.noun",
+      "lemma": "Verdacht",
+      "newSenses": 2
+    },
+    {
+      "id": "schreibtisch.noun",
+      "lemma": "Schreibtisch",
+      "newSenses": 1
+    },
+    {
+      "id": "vampir.noun",
+      "lemma": "Vampir",
+      "newSenses": 1
+    },
+    {
+      "id": "probe.noun",
+      "lemma": "Probe",
+      "newSenses": 3
+    },
+    {
+      "id": "zucker.noun",
+      "lemma": "Zucker",
+      "newSenses": 1
+    },
+    {
+      "id": "heil.adj",
+      "lemma": "heil",
+      "newSenses": 2
+    },
+    {
+      "id": "besitzer.noun",
+      "lemma": "Besitzer",
+      "newSenses": 1
+    },
+    {
+      "id": "tasse.noun",
+      "lemma": "Tasse",
+      "newSenses": 2
+    },
+    {
+      "id": "hinweis.noun",
+      "lemma": "Hinweis",
+      "newSenses": 2
+    },
+    {
+      "id": "verteidigung.noun",
+      "lemma": "Verteidigung",
+      "newSenses": 3
+    },
+    {
+      "id": "tunnel.noun",
+      "lemma": "Tunnel",
+      "newSenses": 1
+    },
+    {
+      "id": "serie.noun",
+      "lemma": "Serie",
+      "newSenses": 2
+    },
+    {
+      "id": "korrekt.adj",
+      "lemma": "korrekt",
+      "newSenses": 2
+    },
+    {
+      "id": "besessen.adj",
+      "lemma": "besessen",
+      "newSenses": 1
+    },
+    {
+      "id": "bewahren.v",
+      "lemma": "bewahren",
+      "newSenses": 2
+    },
+    {
+      "id": "angreifen.v",
+      "lemma": "angreifen",
+      "newSenses": 3
+    },
+    {
+      "id": "kommandant.noun",
+      "lemma": "Kommandant",
+      "newSenses": 1
+    },
+    {
+      "id": "osten.noun",
+      "lemma": "Osten",
+      "newSenses": 1
+    },
+    {
+      "id": "elf.noun",
+      "lemma": "Elf",
+      "newSenses": 1
+    },
+    {
+      "id": "beeindruckend.adj",
+      "lemma": "beeindruckend",
+      "newSenses": 1
+    },
+    {
+      "id": "clever.adj",
+      "lemma": "clever",
+      "newSenses": 1
+    },
+    {
+      "id": "hass.noun",
+      "lemma": "Hass",
+      "newSenses": 1
+    },
+    {
+      "id": "schneiden.v",
+      "lemma": "schneiden",
+      "newSenses": 3
+    },
+    {
+      "id": "sammeln.v",
+      "lemma": "sammeln",
+      "newSenses": 3
+    },
+    {
+      "id": "ursache.noun",
+      "lemma": "Ursache",
+      "newSenses": 1
+    },
+    {
+      "id": "gewiss.adj",
+      "lemma": "gewiss",
+      "newSenses": 2
+    },
+    {
+      "id": "bereich.noun",
+      "lemma": "Bereich",
+      "newSenses": 2
+    },
+    {
+      "id": "verzweifelt.adj",
+      "lemma": "verzweifelt",
+      "newSenses": 1
+    },
+    {
+      "id": "anteil.noun",
+      "lemma": "Anteil",
+      "newSenses": 2
+    },
+    {
+      "id": "stets.adv",
+      "lemma": "stets",
+      "newSenses": 1
+    },
+    {
+      "id": "ritter.noun",
+      "lemma": "Ritter",
+      "newSenses": 1
+    },
+    {
+      "id": "viertel.noun",
+      "lemma": "Viertel",
+      "newSenses": 3
+    }
+  ]
+}

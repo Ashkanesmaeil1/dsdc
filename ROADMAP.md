@@ -1,21 +1,21 @@
 # DSDC — Master Roadmap to 20,000 Headwords
 
-**Revised 27 December 2026: headword-first acceleration (owner decision).** Supersedes the paired expansion/repair pilot targets. Feature expansion remains frozen. Definitions, examples, and full grammar are a separate editorial phase **after** the 20,000 searchable headword milestone.
+**Editorial phase active.** Acquisition reached 20,000 searchable spellings in v0.9.7. Feature expansion remains paused. The current priority is useful German definitions for the existing vocabulary.
 
-## 1. Verified status (v0.9.7)
+## 1. Verified status (v0.9.8)
 
-| Metric | v0.9.6 | v0.9.7 | Target for acquisition |
-|---|---:|---:|---:|
-| Unique NFC headwords | 15,000 | 20,000 | 20,000 |
-| Lexical records | 15,276 | 20,276 | report separately |
-| Unique headwords with definitions | 2,167 | 2,167 | report separately |
-| Headword-only drafts | 12,833 | 17,833 | report separately |
-| Existing senses | 7,383 | 7,383 | no existing senses removed |
-| Existing senses lacking examples | 5,769 | 5,769 | deferred for editorial phase |
-| Examples (including fixed phrases) | 3,940 | 3,940 | deferred for editorial phase |
-| Prior human / active bundled synthetic audio | 144 / 1,890 | unchanged | device TTS for new drafts |
+| Metric | v0.9.7 | v0.9.8 |
+|---|---:|---:|
+| Unique NFC headwords | 20,000 | 20,000 |
+| Lexical records | 20,276 | 20,276 |
+| Headwords with at least one definition | 2,167 | 2,267 |
+| Headword-only drafts | 17,833 | 17,733 |
+| Senses | 7,383 | 7,543 |
+| Senses lacking examples | 5,769 | 5,769 |
+| Examples including phrases | 3,940 | 4,420 |
+| Human / active bundled synthetic recordings | 144 / 1,890 | unchanged |
 
-The 20,000 target counts distinct NFC lemma spellings, never inflections or duplicate records. **A searchable headword is not a complete dictionary article.** Draft entries have no fabricated senses and do not participate in spaced reviews until they have definitions; they may be searched, favorited and opened. The app visibly marks them “Im Aufbau”. Original editorial pilot progress (+120/200 and 167/250 repairs) is historical, not a gate for the new strategy.
+The first 100 ranked drafts now have 160 original German meanings. Each new sense has three examples and three collocations. Definitions are editorial drafts awaiting independent language review. Continue in order of frequency and practical usefulness, keeping the example backlog separate. Drafts become eligible for spaced reviews when their first meaning is added.
 
 ## 2. Acquisition milestones
 
@@ -32,11 +32,11 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 
 - Use attributable, reusable sources for lemma, word class, and available grammatical metadata. First bulk batch: German UniMorph candidate paradigms (English Wiktionary origin), ranked by the separate German FrequencyWords 2018 surface-form list, both with documented Creative Commons licenses. No Langenscheidt proprietary database extraction or redistribution. See DATA-LICENSE.md.
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
-- Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The next priority is German definitions for 17,833 drafts, starting with frequent everyday vocabulary. Review questionable lemmas and grammar during editing.
+- Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The meaning phase began with 17,833 drafts. Review questionable lemmas and grammar during editing.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- Initial payload is 1,563,908 bytes. The temporary test ceiling increased from 1.50 to 1.65 MB. Check device startup and fuzzy latency before substantial content growth.
+- Initial payload is 1,588,786 bytes. The temporary test ceiling increased from 1.50 to 1.65 MB. Check device startup and fuzzy latency before substantial content growth.
 
-## 4. Editorial phase (after acquisition)
+## 4. Editorial phase (in progress)
 
 1. Prioritize definitions for the headword-only drafts and preserve all existing senses. Validate POS, gender, plural, conjugation, IPA, register and actual meaning with permitted sources. Independently author learner-oriented German meanings with natural original examples.  
 2. Address the older empty-example backlog (5,769 as of v0.9.4), then complete examples for new definitions. Aim for three original examples per common sense, useful collocations and explicit usage patterns, including grammar/case government. Rare meanings may have documented exceptions. 
@@ -71,3 +71,5 @@ Report headword count, fully defined headword count, headword-only draft count, 
 - v0.9.6 — +5,000 multi-source headword drafts (3,314 nouns, 931 adjectives, 613 verbs, 142 adverbs); milestone 15,000 searchable headwords, prior records unchanged.
 
 - v0.9.7 — acquisition milestone reached with 3,188 new nouns, 875 verbs, 924 adjectives and 13 adverbs. All 20,000 exact spellings tested.
+
+- v0.9.8 — 100 newly defined headwords, 160 senses, 480 new examples. All 20,000 spellings and existing review IDs retained.

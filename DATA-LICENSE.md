@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.8 German definitions
+
+The 100 selected headword drafts retain all previous source and license metadata. The new German definitions, patterns, examples, selected grammar corrections and usage notes were independently written for DSDC. They are recorded as original drafts pending human review. The existing FrequencyWords list guided editorial priority. See editorial/v098/meanings.psv and data-reports/v098_meanings.json. No third-party definition, example or recording was imported in this batch.
+
 ## v0.9.7 final acquisition batch
 
 The same three lexical datasets, revisions, attributions and licenses as v0.9.6 apply below. Frequency prioritization now uses the first 500,000 lines of [Hermit Dave’s German OpenSubtitles2018 FrequencyWords list](https://github.com/hermitdave/FrequencyWords/blob/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/de/de_full.txt), CC BY-SA 4.0. The importer retains original line ranks for lowercase alphabetic German tokens and checks lemma and POS evidence across datasets. Drafts include only available grammar. The selection report and adapted multi-source data are shared under CC BY-SA 4.0 with per-record source details. Automated checks do not certify linguistic accuracy.

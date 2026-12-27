@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.7/',import.meta.url);
+const root=new URL('../assets/0.9.8/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -575,25 +575,41 @@ input('Diagnose');await nodes.entry.querySelector('.speak-button').click();asser
 console.log('PASS pilot batch 3 health vocabulary, noun forms, polysemy and TTS fallback');
 
 input('Monat');assert.equal(title(),'Monat');assert.equal(nodes.entry.querySelector('.article-word').textContent,'der');
-assert(nodes.entry.textContent.includes('Monate'));assert(nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
-assert.equal(nodes.entry.querySelectorAll('.sense').length,0);assert(nodes.entry.textContent.includes('UniMorph'));
+assert(nodes.entry.textContent.includes('Monate'));assert(!nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
+assert.equal(nodes.entry.querySelectorAll('.sense').length,2);assert(nodes.entry.textContent.includes('UniMorph'));
 await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'Monat');
 input('Monate');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='monat.noun'));
-input('wiederholen');assert.equal(title(),'wiederholen');assert(nodes.entry.textContent.includes('Stichwort im Aufbau'));
+input('wiederholen');assert.equal(title(),'wiederholen');assert.equal(nodes.entry.querySelectorAll('.sense').length,3);
 nodes.entry.querySelector('.favorite-button').click();assert.equal(nodes.entry.querySelector('.favorite-button').textContent,'★');
 nodes['study-favorites'].click();assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='wiederholen.v'));
-console.log('PASS headword drafts, plural search, device speech, visible incompleteness and favorites');
+console.log('PASS activated drafts, plural search, device speech and favorites');
 
-input('freiwillig');assert.equal(title(),'freiwillig');assert(nodes.entry.textContent.includes('Adjektiv'));assert(nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));assert.equal(nodes.entry.querySelectorAll('.sense').length,0);
+input('freiwillig');assert.equal(title(),'freiwillig');assert(nodes.entry.textContent.includes('Adjektiv'));assert(!nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));assert.equal(nodes.entry.querySelectorAll('.sense').length,1);
 input('Postkarte');assert.equal(title(),'Postkarte');assert.equal(nodes.entry.querySelector('.article-word').textContent,'die');assert(nodes.entry.textContent.includes('Postkarten'));
 input('Postkarten');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='postkarte.noun'));
 input('behindern');assert.equal(title(),'behindern');assert(nodes.entry.textContent.includes('Verb'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'behindern');
 console.log('PASS v0.9.5 adjective, noun and verb display, plural search, draft labels, device TTS');
 
-input('Glück');assert.equal(title(),'Glück');assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert(nodes.entry.textContent.includes('OdeNet'));assert(nodes.entry.textContent.includes('German-GSD'));assert(nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
+input('Glück');assert.equal(title(),'Glück');assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert(nodes.entry.textContent.includes('OdeNet'));assert(nodes.entry.textContent.includes('German-GSD'));assert(!nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
 input('Leute');assert.equal(title(),'Leute');assert(nodes.entry.textContent.includes('die Leute'));
 input('Verfügung');assert.equal(title(),'Verfügung');assert(nodes.entry.textContent.includes('Verfügungen'));
 input('Verfügungen');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='verfügung.noun'));
-input('stets');assert.equal(title(),'stets');assert(nodes.entry.textContent.includes('Adverb'));assert(nodes.entry.textContent.includes('Quellenimport'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'stets');
+input('stets');assert.equal(title(),'stets');assert(nodes.entry.textContent.includes('Adverb'));assert(nodes.entry.textContent.includes('Schriftsprache'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'stets');
 input('begrüßen');assert.equal(title(),'begrüßen');assert(nodes.entry.textContent.includes('Verb'));
 console.log('PASS v0.9.6 multisource nouns, plural-only entries, adverbs, verbs, provenance and device TTS');
+
+input('Geduld');assert.equal(nodes.entry.querySelector('.article-word').textContent,'die');
+input('Monaten');assert.equal(title(),'Monat');assert(nodes.entry.textContent.includes('seit einem Monat'));
+input('Viertel');assert.equal(nodes.entry.querySelectorAll('.sense').length,3);assert.equal(nodes.entry.querySelectorAll('.example').length,9);
+input('zugesehen');assert.equal(title(),'zusehen');
+input('Postkarte');assert(nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
+records.set('dsdc-study-v1',JSON.stringify({favorites:['glück.noun','postkarte.noun'],history:['glück.noun'],reviews:{}}));
+const upgraded=await setupStudy();
+assert.equal(upgraded['study-favorites'].textContent,'Favoriten (2)');
+assert.equal(upgraded['study-history'].textContent,'Verlauf (1)');
+upgraded['study-learn'].click();assert.equal(upgraded['study-learn'].textContent,'Lernen (1)');
+upgraded.results.querySelector('.learn-primary').click();
+assert.equal(upgraded.entry.querySelector('.flashcard-word').textContent,'das Glück');
+upgraded.entry.querySelector('.learn-primary').click();
+assert(upgraded.entry.textContent.includes('Ein günstiger Zufall'));assert(upgraded.entry.textContent.includes('Ein tiefes Gefühl'));
+console.log('PASS v0.9.8 original definitions, grammar, inflections and previously saved draft becoming reviewable');
