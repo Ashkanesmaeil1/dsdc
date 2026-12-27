@@ -320,3 +320,17 @@ https://commons.wikimedia.org/wiki/File:De-abreisen2.ogg
 https://commons.wikimedia.org/wiki/File:De-losfahren.ogg
 https://commons.wikimedia.org/wiki/File:De-zur%C3%BCckkommen.ogg
 Original hashes and attribution: data-reports/v069_sources.json.
+
+## v0.7.0: pronunciation compatibility
+Ten unmodified Ogg recordings by Jeuwre under CC BY-SA 4.0:
+https://commons.wikimedia.org/wiki/File:De-ich2.ogg
+https://commons.wikimedia.org/wiki/File:De-du2.ogg
+https://commons.wikimedia.org/wiki/File:De-nicht2.ogg
+https://commons.wikimedia.org/wiki/File:De-es2.ogg
+https://commons.wikimedia.org/wiki/File:De-und2.ogg
+https://commons.wikimedia.org/wiki/File:De-wir2.ogg
+https://commons.wikimedia.org/wiki/File:De-was2.ogg
+https://commons.wikimedia.org/wiki/File:De-er2.ogg
+https://commons.wikimedia.org/wiki/File:De-ein2.ogg
+https://commons.wikimedia.org/wiki/File:De-wie3.ogg
+Original hashes and attribution: data-reports/v070_sources.json. Compatibility MP3 copies of original licensed recordings are format conversions by DSDC (mono, 44.1 kHz, 64 kbit/s), with no content edits; each retains its original attribution and license. Full original and derived hashes, source and license are in data-reports/v070_compatibility.json. Original packets are unchanged.

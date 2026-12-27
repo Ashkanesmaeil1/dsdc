@@ -1,6 +1,7 @@
-const VERSION='0.6.9';
+const VERSION='0.7.0';
 const PREFIX='dsdc:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
+const isAudioPack=path=>/\/assets\/\d+\.\d+\.\d+\/audio-(?!index)[^/]+\.json\.gz$/.test(path);
 const CORE=['./','./index.html','./manifest.webmanifest','./register-sw.js','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./assets/'+VERSION+'/main.mjs','./assets/'+VERSION+'/search.mjs','./assets/'+VERSION+'/dictionary.json.gz','./assets/'+VERSION+'/audio-index.json.gz'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
@@ -8,13 +9,14 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE){
   const previous=await caches.open(key);
   // Retain previously heard immutable audio packs through upgrades.
+  let migrated=true;
   for(const request of await previous.keys()){
    const path=new URL(request.url).pathname;
-   if(/\/assets\/\d+\.\d+\.\d+\/audio-(?!index)[^/]+\.json\.gz$/.test(path)){
-    const response=await previous.match(request);if(response)await latest.put(request,response);
+   if(isAudioPack(path)){
+    const response=await previous.match(request);if(response)try{await latest.put(request,response)}catch(error){migrated=false}
    }
   }
-  await caches.delete(key);
+  if(migrated)await caches.delete(key);
  }
  await self.clients.claim();
 })()));
@@ -27,6 +29,6 @@ self.addEventListener('fetch',event=>{
  }
  // Immutable, versioned assets are cache-first. Audio packets are cached only after listening.
  if(url.pathname.startsWith(scope.pathname+'assets/')||CORE.some(path=>new URL(path,scope).pathname===url.pathname)){
-  event.respondWith((async()=>{const cache=await caches.open(CACHE);const cached=await cache.match(req);if(cached)return cached;const response=await fetch(req);if(response.ok)await cache.put(req,response.clone());return response})());
+  event.respondWith((async()=>{const cache=await caches.open(CACHE);const cached=await cache.match(req);if(cached)return cached;if(isAudioPack(url.pathname)){for(const old of await caches.keys()){if(old===CACHE||!old.startsWith(PREFIX))continue;const stored=await (await caches.open(old)).match(req);if(stored){try{await cache.put(req,stored.clone())}catch(error){}return stored}}}const response=await fetch(req);if(response.ok)try{await cache.put(req,response.clone())}catch(error){}return response})());
  }
 });

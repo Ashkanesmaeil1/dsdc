@@ -1,44 +1,50 @@
-"""Verify deployed v0.6.9 archive, audio integrity and v0.6.8 regression."""
-import gzip,json,base64,hashlib
+"""Verify pronunciation release, complete lexical regression and alternate media provenance."""
+import gzip,json,base64,hashlib,subprocess
 from pathlib import Path
-A=Path(__file__).resolve().parents[1]/'assets'
+from concurrent.futures import ThreadPoolExecutor
+R=Path(__file__).resolve().parents[1];A=R/'assets'
 def read(p):return json.loads(gzip.decompress(p.read_bytes()))
-prior=A/'0.6.8';current=A/'0.6.9'; old=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
-oldIndex=read(prior/'audio-index.json.gz')['clips'];newIndex=read(current/'audio-index.json.gz')['clips']
-words=set('einsteigen aussteigen umsteigen abfahren ankommen abreisen losfahren zurückkommen'.split())
-assert len(data)==2309 and len(old)==2305 and len({e['lemma'] for e in data})==2033
+prior=A/'0.6.9';current=A/'0.7.0';old=read(prior/'dictionary.json.gz');data=read(current/'dictionary.json.gz')
+oldIndex=read(prior/'audio-index.json.gz')['clips'];index=read(current/'audio-index.json.gz');newIndex=index['clips'];compat=index['compatibility']
+sources=json.loads((R/'data-reports/v070_sources.json').read_text());words={x['word'] for x in sources}
+assert words==set('ich du nicht es und wir was er ein wie'.split())
+assert len(data)==len(old)==2309 and len({e['lemma'] for e in data})==2033
+assert len(oldIndex)==len(newIndex)==2034 and len(compat)==132
 assert sum(len(e['senses']) for e in data)==7207
 assert sum(len(p['examples']) for e in data for p in e['senses']+e.get('phrases',[]))==2896
-assert len(oldIndex)==2030 and len(newIndex)==2034
-oldMap={e['id']:e for e in old}
-assert set(oldMap) <= {e['id'] for e in data}
-assert {e['id'] for e in data}-set(oldMap)=={'umsteigen.verb','abfahren.verb','abreisen.verb','losfahren.verb'}
+assert set(oldIndex)-set(newIndex)==words
+assert len(set(newIndex)-set(oldIndex))==10
+oldMap={e['id']:e for e in old};assert set(oldMap)=={e['id'] for e in data}
+recs={}
 for e in data:
- before=oldMap.get(e['id'])
- if before is None: assert e['lemma'] in {'umsteigen','abfahren','abreisen','losfahren'} and e['pos']=='verb'
+ before=oldMap[e['id']]
  if e['lemma'] not in words:assert e==before,e['id']
- elif e['pos']!='verb':assert {k:v for k,v in e.items() if k!='pronunciation'}=={k:v for k,v in before.items() if k!='pronunciation'},e['id']
- # All eight new entries have playable original recordings.
- if e['lemma'] in words and e['pos']=='verb':
-  assert len(e['grammar']['conjugation'])==6 and all('perfect' in v for v in e['grammar']['conjugation'].values())
-  assert e['pronunciation']['audio']
-  assert all(a['creator']=='Jeuwre' and a['license']=='CC BY-SA 4.0' for a in e['pronunciation']['audio'])
-byId={e['id']:e for e in data}
-for w in ['einsteigen','aussteigen','umsteigen','abfahren','ankommen','abreisen','losfahren','zuruckkommen']:assert byId[w+'.verb']['grammar']['separable']
-assert byId['abfahren.verb']['grammar']['auxiliary']=='both'
-assert byId['abfahren.verb']['grammar']['conjugation']['3sg']['perfect']=='hat abgefahren / ist abgefahren'
-assert all(byId[w+'.verb']['grammar']['auxiliary']=='sein' for w in ['einsteigen','aussteigen','umsteigen','ankommen','abreisen','losfahren','zuruckkommen'])
+ else:
+  assert {k:v for k,v in e.items() if k!='pronunciation'}=={k:v for k,v in before.items() if k!='pronunciation'}
+  assert e['pronunciation']['audio'] and e['pronunciation']['ipa']==before['pronunciation']['ipa']
+  assert all(x['creator']=='Jeuwre' and x['license']=='CC BY-SA 4.0' for x in e['pronunciation']['audio'])
+ for x in e['pronunciation']['audio']:recs[x['clipKey']]=x
+ assert all(k in newIndex for k in ([a['clipKey'] for a in e['pronunciation']['audio']] or [e['lemma']]))
+assert set(recs)==set(compat)
 oldPackets={name:read(prior/name) for name in set(oldIndex.values())}
 newPackets={name:read(current/name) for name in set(newIndex.values())}
+compatPackets={name:read(current/name) for name in set(compat.values())}
 for key,name in newIndex.items():
  clip=newPackets[name][key]
  if key in oldIndex:assert clip==oldPackets[oldIndex[key]][key],key
  else:
-  raw=base64.b64decode(clip.split(',')[1]);assert (clip.startswith('data:audio/ogg;base64,') and raw[:4]==b'OggS') or (clip.startswith('data:audio/wav;base64,') and raw[:4]==b'RIFF' and raw[8:12]==b'WAVE')
+  assert clip.startswith('data:audio/ogg;base64,') and base64.b64decode(clip.split(',')[1])[:4]==b'OggS'
   assert key=='recording:'+hashlib.sha256(clip.encode()).hexdigest()
-assert set(oldIndex)-set(newIndex)=={"einsteigen","aussteigen","ankommen","zurückkommen"}
-assert len(set(newIndex)-set(oldIndex) )==8
-for e in data:
- keys=[a['clipKey'] for a in e['pronunciation']['audio']] or [e['lemma']]
- for key in keys: assert key in newIndex,(e['id'],key)
-print('PASS unchanged lexical records and audio bytes outside the eight verbs; all 8 new licensed recordings and 2034 active audio payloads.')
+meta={m['clipKey']:m for m in json.loads((R/'data-reports/v070_compatibility.json').read_text())}
+assert set(meta)==set(compat)
+def verify(key):
+ original=newPackets[newIndex[key]][key]
+ alternate=compatPackets[compat[key]][key];assert alternate.startswith('data:audio/mpeg;base64,')
+ raw=base64.b64decode(original.split(',')[1],validate=True);mp3=base64.b64decode(alternate.split(',')[1],validate=True)
+ m=meta[key];assert m['originalSha256']==hashlib.sha256(raw).hexdigest() and m['compatibilitySha256']==hashlib.sha256(mp3).hexdigest()
+ assert m['sourceUrl']==recs[key]['sourceUrl'] and m['license']==recs[key]['license'] and m['creator']==recs[key]['creator']
+ assert m['packet']==compat[key] and m['bytes']==len(mp3)
+ # Decode the actual MP3 alternate to verify media integrity.
+ subprocess.run(['ffmpeg','-v','error','-i','pipe:0','-f','null','-'],input=mp3,capture_output=True,check=True)
+with ThreadPoolExecutor(max_workers=4) as pool:list(pool.map(verify,compat))
+print('PASS lexical data unchanged, 10 new originals, byte-identical previous recordings, 132 attributed and decoded MP3 compatibility copies')

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.6.9/',import.meta.url);
+const root=new URL('../assets/0.7.0/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/m,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const script=search+'\n'+main;
@@ -23,8 +23,8 @@ class Node {
 const nodes=Object.fromEntries(['layout','query','mode','clear','count','results','entry','dictionary-data','pronunciation-data'].map(k=>[k,new Node()]));
 nodes.mode.value='normal';
 const logs=[];
-const spoken=[],recorded=[];let paused=0,canceled=0,lastAudio;
-class AudioStub{constructor(url){this.url=url;lastAudio=this;}play(){recorded.push({url:this.url,rate:this.playbackRate,defaultRate:this.defaultPlaybackRate,pitch:this.preservesPitch});return Promise.resolve();}pause(){paused++}}
+const spoken=[],recorded=[];let paused=0,canceled=0,lastAudio,failNext;
+class AudioStub{constructor(url){this.url=url;lastAudio=this;}play(){if(failNext){const e=failNext;failNext=null;return Promise.reject(e)}recorded.push({url:this.url,rate:this.playbackRate,defaultRate:this.defaultPlaybackRate,pitch:this.preservesPitch});return Promise.resolve();}pause(){paused++}}
 class UtteranceStub{constructor(word){this.text=word}}
 const synth={getVoices:()=>[{lang:'en-US',name:'English'},{lang:'de-DE',name:'Microsoft Katja',voiceURI:'katja',localService:true},{lang:'de-DE',name:'Microsoft Stefan',voiceURI:'stefan',localService:true}],cancel:()=>{canceled++},speak:u=>spoken.push(u)};
 const context={URL,Response,Blob,TextDecoder,DecompressionStream,fetch:mockFetch,document:{getElementById:id=>nodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>nodes.results.querySelectorAll(s)},window:{matchMedia:()=>({matches:false}),scrollTo(){},Audio:AudioStub,SpeechSynthesisUtterance:UtteranceStub,speechSynthesis:synth},console:{error:e=>logs.push(String(e))}};
@@ -155,7 +155,7 @@ await playCurrent();await playCurrent();assert.deepEqual(recorded.slice(-2).map(
 assert(!nodes.entry.textContent.includes('Normal (100 %)'));
 assert(!nodes.entry.textContent.includes('Langsam (70 %)'));
 // If playback fails, browser TTS is a last-resort fallback at the same requested rate.
-lastAudio.onerror();assert.equal(spoken.at(-1).rate,.70);assert.equal(spoken.at(-1).lang,'de-DE');assert.equal(spoken.at(-1).voice.name,'Microsoft Stefan');assert.equal(nodes.entry.querySelector('.voice-status').textContent,'');
+const beforeFallback=spoken.length;await lastAudio.onerror();assert(recorded.at(-1).url.startsWith('data:audio/mpeg;base64,'));assert.equal(recorded.at(-1).rate,.70);assert.equal(spoken.length,beforeFallback);await lastAudio.onerror();assert.equal(spoken.at(-1).rate,.70);assert.equal(spoken.at(-1).lang,'de-DE');assert.equal(spoken.at(-1).voice.name,'Microsoft Stefan');assert.equal(nodes.entry.querySelector('.voice-status').textContent,'');
 // An outdated error cannot start speech after navigating away.
 const old=lastAudio;input('Haus');const n=spoken.length;old.onerror();assert.equal(spoken.length,n);
 assert(paused>0&&canceled>0);
@@ -411,6 +411,43 @@ input('aussteigen');assert(nodes.entry.textContent.includes('aus etwas (Dat.) au
 input('ankommen');assert(nodes.entry.textContent.includes('es kommt auf etwas (Akk.) an'));
 input('abfahren');assert(nodes.entry.textContent.includes('Transitive Bedeutung mit haben.'));
 assert(requests.some(u=>u.includes('assets/0.6.9/audio-new-069.json.gz')));
+
+for(const word of ['ich','du','nicht','es','und','wir','was','er','ein','wie']){
+ input(word);
+ const block=nodes.entry.querySelectorAll('.entry-block').find(b=>b.querySelector('.headword')?.textContent.replaceAll('·','')===word&&b.textContent.includes('Jeuwre'));
+ assert(block,word);
+ const start=recorded.length;await block.querySelector('.speak-button').click();await block.querySelector('.speak-button').click();
+ assert.deepEqual(recorded.slice(start).map(x=>x.rate),[1,.7],word);
+ assert(recorded.slice(start).every(x=>x.url.startsWith('data:audio/ogg;base64,')),word);
+}
+input('du');failNext={name:'NotAllowedError'};let before=recorded.length;await playCurrent();
+assert.equal(recorded.length,before);assert(nodes.entry.querySelector('.voice-status').textContent.includes('erneut'));
+await playCurrent();assert.equal(recorded.at(-1).rate,1);assert.equal(nodes.entry.querySelector('.voice-status').textContent,'');
+input('Bank');const fallStart=recorded.length;await playCurrent();const original=lastAudio;const rate=recorded.at(-1).rate;
+await original.onerror();assert.equal(recorded.length,fallStart+2);assert(recorded.at(-1).url.startsWith('data:audio/mpeg;base64,'));assert.equal(recorded.at(-1).rate,rate);
+const afterAlt=recorded.length;await original.onerror();assert.equal(recorded.length,afterAlt);
+assert(requests.some(u=>u.includes('assets/0.7.0/audio-new-070.json.gz')));
+assert(requests.some(u=>u.includes('assets/0.7.0/audio-compat-')));
 assert.deepEqual(logs,[]);
 console.log('PASS web module (compressed assets), 2309 records, input, results, forms, fuzzy, wildcard, relation links, clear, no hits, mobile navigation state, unique headword results, homonym tabs, selected group highlighting, correct plural prioritization, compound links, alternating playback rates, pitch preservation, all tested recorded and generated pronunciations, silent UI, original media preserved, German TTS fallback, on-demand audio');
 console.log('Note: DOM harness, not visual browser rendering.');
+
+// Second isolated runtime: simulate a browser that cannot play Ogg.
+const mobileNodes=Object.fromEntries(Object.keys(nodes).map(k=>[k,new Node()]));
+mobileNodes.mode.value='normal';
+const mobileRequests=[],mobilePlays=[];let offlineMedia=false;
+class NoOggAudio extends AudioStub{
+ canPlayType(mime){return mime.includes('ogg')?'':'probably'}
+ play(){mobilePlays.push({url:this.url,rate:this.playbackRate,pitch:this.preservesPitch});return Promise.resolve()}
+}
+const mobileContext={...context,fetch:async url=>{mobileRequests.push(url.href);if(offlineMedia)throw Error('offline');return new Response(fs.readFileSync(url))},document:{getElementById:id=>mobileNodes[id],createElement:tag=>new Node(tag),createTextNode:v=>String(v),querySelectorAll:s=>mobileNodes.results.querySelectorAll(s)},window:{...context.window,matchMedia:()=>({matches:true}),Audio:NoOggAudio}};
+vm.runInNewContext(script,mobileContext);await mobileContext.ready;
+assert.equal(mobileRequests.length,2);
+mobileNodes.query.value='ich';mobileNodes.query.handlers.input();
+await mobileNodes.entry.querySelector('.speak-button').click();
+assert.equal(mobilePlays.length,1);assert(mobilePlays[0].url.startsWith('data:audio/mpeg;base64,'));assert.equal(mobilePlays[0].rate,1);
+assert(mobileRequests.some(x=>x.includes('audio-compat-')));assert(!mobileRequests.some(x=>x.includes('audio-new-')));
+const beforeOfflineRequests=mobileRequests.length;offlineMedia=true;
+await mobileNodes.entry.querySelector('.speak-button').click();
+assert.equal(mobileRequests.length,beforeOfflineRequests);assert.equal(mobilePlays[1].rate,.7);assert(mobilePlays[1].pitch);
+console.log('PASS simulated unsupported Ogg browser, direct MP3 on-demand fallback, offline in-memory repeat at 70%');
