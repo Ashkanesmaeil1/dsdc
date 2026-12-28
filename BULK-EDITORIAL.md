@@ -69,3 +69,16 @@ python scripts/bulk_editorial.py build --prior assets/0.9.12 \
 ```
 
 Run all five checks. The Python verification also compares with v0.9.11, verifying the combined 2,000 previously undefined spellings, unchanged earlier senses, disjoint IDs and distinct new example sentences. DOM checks cover das Pony and das Plastik in their intended readings.
+
+## Reproduce v0.9.14
+
+The queue uses ranks from the existing acquisition reports. Source files 01–06 cover nouns, 07/09/11 adjectives and 08/10/12 verbs. The queue retains the original grammar before corrections. The separate grammar file covers selected articles, plurals and usage notes, including plural-only Großeltern, der Kiefer, das Maß and das Jugendamt.
+
+```sh
+python scripts/bulk_editorial.py build --prior assets/0.9.13 \
+  --queue editorial/v0914/queue.json --input editorial/v0914/batch*.psv \
+  --grammar editorial/v0914/grammar.json --release 0.9.14 \
+  --out assets/0.9.14 --report data-reports/v0914_meanings.json
+```
+
+Run all five checks above. The current verifier compares all records against v0.9.13, checks the 2,000-word coverage gain, validates distinct definitions and examples, and tests spelling in examples for nouns and adjectives. Verbs also appear in inflected or separated forms. The DOM test verifies that a saved headword with a new definition becomes available for review.

@@ -1,0 +1,553 @@
+{
+  "Millimeter": {
+    "article": "der"
+  },
+  "Souvenir": {
+    "article": "das",
+    "plural": "Souvenirs"
+  },
+  "Sequenz": {
+    "article": "die",
+    "plural": "Sequenzen"
+  },
+  "Arroganz": {
+    "article": "die"
+  },
+  "Simulation": {
+    "article": "die",
+    "plural": "Simulationen"
+  },
+  "Spitz": {
+    "article": "der",
+    "note": "Hier ist die Hunderasse gemeint."
+  },
+  "Küken": {
+    "article": "das",
+    "plural": "Küken"
+  },
+  "Jugendamt": {
+    "article": "das",
+    "note": "Im Plural heißt es „die Jugendämter“."
+  },
+  "Vorliebe": {
+    "article": "die",
+    "plural": "Vorlieben"
+  },
+  "Erleuchtung": {
+    "article": "die",
+    "plural": "Erleuchtungen"
+  },
+  "Juwel": {
+    "article": "das"
+  },
+  "Musical": {
+    "article": "das",
+    "plural": "Musicals"
+  },
+  "Weizen": {
+    "article": "der",
+    "plural": null
+  },
+  "Elternteil": {
+    "article": "der",
+    "plural": "Elternteile"
+  },
+  "Abmarsch": {
+    "article": "der",
+    "plural": "Abmärsche"
+  },
+  "Floß": {
+    "article": "das"
+  },
+  "Szenario": {
+    "article": "das",
+    "plural": "Szenarien"
+  },
+  "Wiedergutmachung": {
+    "article": "die"
+  },
+  "Pasta": {
+    "article": "die"
+  },
+  "Lungenentzündung": {
+    "article": "die"
+  },
+  "Widerspruch": {
+    "article": "der",
+    "plural": "Widersprüche"
+  },
+  "Lebensgefahr": {
+    "article": "die"
+  },
+  "Wahrnehmung": {
+    "article": "die",
+    "plural": "Wahrnehmungen"
+  },
+  "Recherche": {
+    "article": "die",
+    "plural": "Recherchen"
+  },
+  "Anleitung": {
+    "article": "die"
+  },
+  "Cover": {
+    "article": "das",
+    "plural": "Covers"
+  },
+  "Strömung": {
+    "article": "die"
+  },
+  "Herzstillstand": {
+    "article": "der",
+    "plural": "Herzstillstände"
+  },
+  "Reinheit": {
+    "article": "die"
+  },
+  "Jahrmarkt": {
+    "article": "der",
+    "plural": "Jahrmärkte"
+  },
+  "Blog": {
+    "article": "das",
+    "note": "Auch der Blog ist üblich."
+  },
+  "Ära": {
+    "article": "die",
+    "plural": "Ären"
+  },
+  "Großzügigkeit": {
+    "article": "die"
+  },
+  "Konsul": {
+    "article": "der",
+    "plural": "Konsuln"
+  },
+  "Prostitution": {
+    "article": "die"
+  },
+  "Poster": {
+    "article": "das"
+  },
+  "Waise": {
+    "article": "die",
+    "plural": "Waisen"
+  },
+  "Bücherei": {
+    "article": "die"
+  },
+  "Frachter": {
+    "article": "der",
+    "plural": "Frachter"
+  },
+  "Schweinerei": {
+    "article": "die"
+  },
+  "Überprüfung": {
+    "article": "die"
+  },
+  "Prototyp": {
+    "article": "der",
+    "plural": "Prototypen"
+  },
+  "Sauce": {
+    "article": "die",
+    "plural": "Saucen"
+  },
+  "Pyjama": {
+    "article": "der"
+  },
+  "Offenbarung": {
+    "article": "die"
+  },
+  "Gummi": {
+    "article": "der"
+  },
+  "Double": {
+    "article": "das",
+    "plural": "Doubles"
+  },
+  "Vorführung": {
+    "article": "die"
+  },
+  "Kundschaft": {
+    "article": "die"
+  },
+  "Grausamkeit": {
+    "article": "die",
+    "plural": "Grausamkeiten"
+  },
+  "Krönung": {
+    "article": "die"
+  },
+  "Lot": {
+    "article": "das"
+  },
+  "Breite": {
+    "article": "die"
+  },
+  "Herzanfall": {
+    "article": "der",
+    "plural": "Herzanfälle"
+  },
+  "Flyer": {
+    "article": "der",
+    "plural": "Flyer"
+  },
+  "Korn": {
+    "article": "das",
+    "plural": "Körner",
+    "note": "Hier ist der einzelne Samen gemeint."
+  },
+  "Fürsorge": {
+    "article": "die"
+  },
+  "Untertitelung": {
+    "article": "die"
+  },
+  "Begrüßung": {
+    "article": "die"
+  },
+  "Logo": {
+    "article": "das",
+    "plural": "Logos"
+  },
+  "Behinderung": {
+    "article": "die"
+  },
+  "Verwandlung": {
+    "article": "die"
+  },
+  "Freigabe": {
+    "article": "die",
+    "plural": "Freigaben"
+  },
+  "Buchhaltung": {
+    "article": "die"
+  },
+  "Umweg": {
+    "article": "der",
+    "plural": "Umwege"
+  },
+  "Angewohnheit": {
+    "article": "die"
+  },
+  "Gewissheit": {
+    "article": "die"
+  },
+  "Straftat": {
+    "article": "die"
+  },
+  "Mikro": {
+    "article": "das"
+  },
+  "Abtreibung": {
+    "article": "die",
+    "plural": "Abtreibungen"
+  },
+  "Newton": {
+    "article": "das"
+  },
+  "Verkleidung": {
+    "article": "die"
+  },
+  "Intensivstation": {
+    "article": "die"
+  },
+  "Freilassung": {
+    "article": "die",
+    "plural": "Freilassungen"
+  },
+  "Anfrage": {
+    "article": "die",
+    "plural": "Anfragen"
+  },
+  "Aufsehen": {
+    "article": "das"
+  },
+  "Mitteilung": {
+    "article": "die"
+  },
+  "Erwägung": {
+    "article": "die"
+  },
+  "Saga": {
+    "article": "die",
+    "plural": "Sagas / Sagen"
+  },
+  "Bissen": {
+    "article": "der"
+  },
+  "Brenner": {
+    "article": "der"
+  },
+  "Kompromiss": {
+    "article": "der"
+  },
+  "Handwerker": {
+    "article": "der",
+    "plural": "Handwerker"
+  },
+  "Bösewicht": {
+    "article": "der",
+    "plural": "Bösewichte / Bösewichter"
+  },
+  "Täuschung": {
+    "article": "die"
+  },
+  "Mithilfe": {
+    "article": "die"
+  },
+  "Ohnmacht": {
+    "article": "die"
+  },
+  "Silvester": {
+    "article": "das"
+  },
+  "Begeisterung": {
+    "article": "die"
+  },
+  "Depression": {
+    "article": "die",
+    "plural": "Depressionen"
+  },
+  "Cognac": {
+    "article": "der"
+  },
+  "Gratulation": {
+    "article": "die"
+  },
+  "Quark": {
+    "article": "der",
+    "plural": null
+  },
+  "Chili": {
+    "article": "die",
+    "note": "Gemeint ist die Frucht, auch Chilischote genannt."
+  },
+  "Cocktail": {
+    "article": "der"
+  },
+  "Serum": {
+    "article": "das",
+    "plural": "Seren"
+  },
+  "Spurensicherung": {
+    "article": "die"
+  },
+  "Portion": {
+    "article": "die"
+  },
+  "Bemerkung": {
+    "article": "die"
+  },
+  "Aufzeichnung": {
+    "article": "die"
+  },
+  "Mail": {
+    "article": "die",
+    "note": "In Österreich und der Schweiz auch das Mail."
+  },
+  "Ketchup": {
+    "article": "der",
+    "note": "Auch das Ketchup ist möglich."
+  },
+  "Aufruhr": {
+    "article": "der"
+  },
+  "Großeltern": {
+    "article": "die",
+    "plural": "Großeltern",
+    "pluralOnly": true
+  },
+  "Substanz": {
+    "article": "die"
+  },
+  "Patrouille": {
+    "article": "die",
+    "plural": "Patrouillen"
+  },
+  "Verpflichtung": {
+    "article": "die"
+  },
+  "Verwirrung": {
+    "article": "die"
+  },
+  "Tugend": {
+    "article": "die"
+  },
+  "Maß": {
+    "article": "das",
+    "note": "Hier geht es um das Maß. Die Maß bezeichnet in Süddeutschland auch einen Liter Bier."
+  },
+  "Kiefer": {
+    "article": "der",
+    "plural": "Kiefer",
+    "note": "Der Kiefer gehört zum Gesicht. Die Kiefer ist ein Baum."
+  },
+  "Grube": {
+    "article": "die"
+  },
+  "Hypothek": {
+    "article": "die",
+    "plural": "Hypotheken"
+  },
+  "Anpassung": {
+    "plural": "Anpassungen"
+  },
+  "Bund": {
+    "plural": "Bünde",
+    "note": "Hier ist ein Zusammenschluss gemeint."
+  },
+  "Monitor": {
+    "plural": "Monitore"
+  },
+  "Unterschlupf": {
+    "plural": "Unterschlüpfe"
+  },
+  "Hengst": {
+    "plural": "Hengste"
+  },
+  "Rebellion": {
+    "plural": "Rebellionen"
+  },
+  "Karton": {
+    "plural": "Kartons"
+  },
+  "Aufführung": {
+    "plural": "Aufführungen"
+  },
+  "Attacke": {
+    "plural": "Attacken"
+  },
+  "Smoking": {
+    "plural": "Smokings"
+  },
+  "Hirsch": {
+    "plural": "Hirsche"
+  },
+  "Adoption": {
+    "plural": "Adoptionen"
+  },
+  "Verurteilung": {
+    "plural": "Verurteilungen"
+  },
+  "Sicherung": {
+    "plural": "Sicherungen"
+  },
+  "Demonstration": {
+    "plural": "Demonstrationen"
+  },
+  "Schlucht": {
+    "plural": "Schluchten"
+  },
+  "Manuskript": {
+    "plural": "Manuskripte"
+  },
+  "Nazi": {
+    "plural": "Nazis"
+  },
+  "Zulassung": {
+    "plural": "Zulassungen"
+  },
+  "Gutachten": {
+    "plural": "Gutachten"
+  },
+  "Unentschieden": {
+    "plural": "Unentschieden"
+  },
+  "Klick": {
+    "plural": "Klicks"
+  },
+  "Kommandeur": {
+    "plural": "Kommandeure"
+  },
+  "Schnur": {
+    "plural": "Schnüre"
+  },
+  "Mikrowelle": {
+    "plural": "Mikrowellen"
+  },
+  "Ehepaar": {
+    "plural": "Ehepaare"
+  },
+  "Vormund": {
+    "plural": "Vormünder"
+  },
+  "Weltmeister": {
+    "plural": "Weltmeister"
+  },
+  "Gruft": {
+    "plural": "Grüfte"
+  },
+  "Part": {
+    "plural": "Parts"
+  },
+  "Tournee": {
+    "plural": "Tourneen"
+  },
+  "Kleinstadt": {
+    "plural": "Kleinstädte"
+  },
+  "Acker": {
+    "plural": "Äcker"
+  },
+  "Tau": {
+    "plural": "Taue",
+    "note": "Das Tau ist ein Seil. Der Tau besteht aus kleinen Wassertropfen."
+  },
+  "Wehr": {
+    "plural": "Wehre"
+  },
+  "Einfall": {
+    "plural": "Einfälle"
+  },
+  "Schwan": {
+    "plural": "Schwäne"
+  },
+  "Spatz": {
+    "plural": "Spatzen"
+  },
+  "Sponsor": {
+    "plural": "Sponsoren"
+  },
+  "Schweiß": {
+    "plural": null
+  },
+  "Schwerkraft": {
+    "plural": null
+  },
+  "Korruption": {
+    "plural": null
+  },
+  "Integrität": {
+    "plural": null
+  },
+  "Unabhängigkeit": {
+    "plural": null
+  },
+  "Steuerbord": {
+    "plural": null
+  },
+  "Gebrauch": {
+    "plural": null
+  },
+  "Klatsch": {
+    "plural": null
+  },
+  "Tapferkeit": {
+    "plural": null
+  },
+  "Backbord": {
+    "plural": null
+  },
+  "Nachschub": {
+    "plural": null
+  },
+  "Proviant": {
+    "plural": null
+  },
+  "Portemonnaie": {
+    "note": "Auch Portmonee geschrieben."
+  }
+}

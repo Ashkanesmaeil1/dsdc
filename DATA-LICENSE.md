@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.14 initial definitions
+
+The 12 input files in editorial/v0914 contain 2,000 independently written first meanings and 2,000 examples. The grammar file records 165 selected patches. Each newly defined record retains the original source credits and gains a DSDC draft attribution pending human linguistic review. Queue ranks are preserved from acquisition reports v0.9.4–v0.9.7 using FrequencyWords (CC BY-SA 4.0). No third-party dictionary definitions, examples or recordings were added.
+
 ## v0.9.13 initial definitions
 
 The 1,000 learner definitions, 1,000 examples and 34 selected grammar or usage patches in editorial/v0913 were independently written for DSDC. They are original drafts pending human review. As in v0.9.12 the selection uses existing acquisition report ranks (FrequencyWords, CC BY-SA 4.0). The underlying lexical sources and record credits are preserved. No external definitions, examples or audio were imported.
