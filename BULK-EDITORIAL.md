@@ -102,7 +102,7 @@ node tests/web_module.test.mjs
 node tests/compact.test.mjs
 ```
 
-Use `--compact` for the schema 2 loader. Without this flag the builder still produces schema 1 for earlier releases. Python reads both formats. The new loader checks both schema and release before joining the two packs. A default ID is inferred only for known word classes, and exceptions remain explicit. Each entry receives independent default arrays and objects. An omitted editorial status in the original data is distinguished from a headword draft. The last test re-encodes the entire preceding release and compares both loaders, then checks every current record against the Python decoder.
+Use `--compact` for the schema 2 loader. With neither packing flag the builder still produces schema 1 for earlier releases. Python reads all three formats. The new loader checks both schema and release before joining the two packs. A default ID is inferred only for known word classes, and exceptions remain explicit. Each entry receives independent default arrays and objects. An omitted editorial status in the original data is distinguished from a headword draft. The last test re-encodes the entire preceding release and compares both loaders, then checks every current record against the Python decoder.
 
 ## Reproduce v0.9.16
 
@@ -116,3 +116,16 @@ python scripts/bulk_editorial.py build --compact --prior assets/0.9.15 \
 ```
 
 Run the six release checks above. The Python verifier checks the full rebuild against v0.9.15 and the published v0.9.16 data, including all previous senses and source metadata. The headword and display tests check all indexed forms in the new batch and selected plural searches, separable verbs, spelling notes and noun articles.
+
+## Reproduce v0.9.17
+
+Use the published v0.9.16 assets as input. The 11 authored files cover 1,363 nouns (batchn), 389 verbs (batchv) and 248 adjectives (batcha). The queue contains the original grammar and acquisition ranks. The separate grammar file records article, plural and usage changes.
+
+```sh
+python scripts/bulk_editorial.py build --short-articles --prior assets/0.9.16 \
+  --queue editorial/v0917/queue.json --input editorial/v0917/batch*.psv \
+  --grammar editorial/v0917/grammar.json --release 0.9.17 \
+  --out assets/0.9.17 --report data-reports/v0917_meanings.json
+```
+
+Run all six release checks above. The schema 3 builder uses the compact core and encodes eligible articles as `[id, definition, example]` with an optional fourth string containing the rest of the usage note. It uses the short form only when expanding it recreates the entire original article. An extra example, second sense, nonstandard sense ID, label, phrase or additional field keeps the full article. Both decoders join the packs by explicit ID. The tests cover malformed rows, reordered articles, reconstruction of the previous release, all 11,500 short articles and equality of the Python and JavaScript outputs.

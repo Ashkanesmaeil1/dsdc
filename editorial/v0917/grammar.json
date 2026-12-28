@@ -1,0 +1,1055 @@
+{
+  "Cartoon": {
+    "article": "der",
+    "plural": "Cartoons"
+  },
+  "Gelee": {
+    "article": "das",
+    "note": "Auch „der Gelee“ ist gebräuchlich."
+  },
+  "Monstrum": {
+    "plural": "Monstren / Monstra"
+  },
+  "Interaktion": {
+    "plural": "Interaktionen"
+  },
+  "Verteiler": {
+    "article": "der",
+    "plural": "Verteiler"
+  },
+  "Plural": {
+    "article": "der",
+    "plural": "Plurale"
+  },
+  "Dessous": {
+    "note": "Man verwendet meist den Plural „die Dessous“."
+  },
+  "Delikatesse": {
+    "article": "die",
+    "plural": "Delikatessen"
+  },
+  "Expansion": {
+    "article": "die"
+  },
+  "Angeklagter": {
+    "article": "der",
+    "plural": "Angeklagte",
+    "note": "Mit bestimmtem Artikel sagt man „der Angeklagte“, im Plural „die Angeklagten“."
+  },
+  "Respektlosigkeit": {
+    "article": "die"
+  },
+  "Photo": {
+    "note": "Häufiger schreibt man „Foto“."
+  },
+  "Beunruhigung": {
+    "article": "die"
+  },
+  "Spielzeit": {
+    "plural": "Spielzeiten"
+  },
+  "Gegenseite": {
+    "article": "die",
+    "plural": "Gegenseiten"
+  },
+  "Improvisation": {
+    "article": "die"
+  },
+  "Familienunternehmen": {
+    "plural": "Familienunternehmen"
+  },
+  "Wirtschaftskrise": {
+    "article": "die",
+    "plural": "Wirtschaftskrisen"
+  },
+  "Versteigerung": {
+    "article": "die",
+    "plural": "Versteigerungen"
+  },
+  "Physiotherapie": {
+    "article": "die"
+  },
+  "Abholung": {
+    "article": "die"
+  },
+  "Schutzraum": {
+    "article": "der",
+    "plural": "Schutzräume"
+  },
+  "Aufenthaltsraum": {
+    "plural": "Aufenthaltsräume"
+  },
+  "Blutkreislauf": {
+    "plural": "Blutkreisläufe"
+  },
+  "Boxkampf": {
+    "article": "der",
+    "plural": "Boxkämpfe"
+  },
+  "Reinkarnation": {
+    "article": "die"
+  },
+  "Hummel": {
+    "article": "die",
+    "note": "„Hummeln im Hintern haben“ bedeutet umgangssprachlich, dass jemand kaum stillsitzen kann."
+  },
+  "Rivale": {
+    "plural": "Rivalen"
+  },
+  "Schnellstraße": {
+    "article": "die",
+    "plural": "Schnellstraßen"
+  },
+  "Eiszeit": {
+    "article": "die"
+  },
+  "Ergreifung": {
+    "article": "die"
+  },
+  "Installation": {
+    "article": "die"
+  },
+  "Fahrlässigkeit": {
+    "article": "die"
+  },
+  "Erhalt": {
+    "plural": null
+  },
+  "Kontostand": {
+    "article": "der",
+    "plural": "Kontostände"
+  },
+  "Überlastung": {
+    "article": "die"
+  },
+  "Weiblichkeit": {
+    "article": "die"
+  },
+  "Schwangerschaftstest": {
+    "plural": "Schwangerschaftstests"
+  },
+  "Rekonstruktion": {
+    "plural": "Rekonstruktionen"
+  },
+  "Prohibition": {
+    "article": "die"
+  },
+  "Fraktion": {
+    "plural": "Fraktionen"
+  },
+  "Brandzeichen": {
+    "article": "das"
+  },
+  "Rückreise": {
+    "article": "die",
+    "plural": "Rückreisen"
+  },
+  "Buchs": {
+    "article": "der",
+    "plural": null
+  },
+  "Empfängnis": {
+    "plural": "Empfängnisse"
+  },
+  "Transformation": {
+    "article": "die"
+  },
+  "Misere": {
+    "article": "die",
+    "plural": "Miseren"
+  },
+  "Eingangshalle": {
+    "article": "die",
+    "plural": "Eingangshallen"
+  },
+  "Ingwer": {
+    "plural": null
+  },
+  "Differenz": {
+    "article": "die"
+  },
+  "Deko": {
+    "article": "die"
+  },
+  "Antiquität": {
+    "article": "die",
+    "plural": "Antiquitäten"
+  },
+  "Zeitungsartikel": {
+    "article": "der",
+    "plural": "Zeitungsartikel"
+  },
+  "Revision": {
+    "article": "die",
+    "plural": "Revisionen"
+  },
+  "Prestige": {
+    "article": "das"
+  },
+  "Kreation": {
+    "article": "die"
+  },
+  "Pacht": {
+    "article": "die"
+  },
+  "Vokabular": {
+    "article": "das",
+    "plural": "Vokabulare"
+  },
+  "Verschmelzung": {
+    "article": "die"
+  },
+  "Suizid": {
+    "article": "der"
+  },
+  "Däumchen": {
+    "note": "„Däumchen drehen“ bedeutet, dass man untätig wartet."
+  },
+  "Fossil": {
+    "article": "das",
+    "plural": "Fossilien"
+  },
+  "Schnürchen": {
+    "note": "„Wie am Schnürchen“ bedeutet ohne Probleme."
+  },
+  "Schatzmeister": {
+    "plural": "Schatzmeister"
+  },
+  "Weigerung": {
+    "plural": "Weigerungen"
+  },
+  "Sparte": {
+    "plural": "Sparten"
+  },
+  "Zumutung": {
+    "article": "die",
+    "plural": "Zumutungen"
+  },
+  "Fond": {
+    "article": "der",
+    "plural": "Fonds",
+    "note": "Als Grundlage einer Soße heißt es „der Fond“. Bei einer Geldanlage schreibt man schon im Singular „der Fonds“."
+  },
+  "Fischerboot": {
+    "plural": "Fischerboote"
+  },
+  "Feindschaft": {
+    "article": "die"
+  },
+  "Sakko": {
+    "article": "das",
+    "note": "Auch „der Sakko“ ist gebräuchlich."
+  },
+  "Grundbesitz": {
+    "plural": null
+  },
+  "Kaiserreich": {
+    "article": "das"
+  },
+  "Handicap": {
+    "article": "das",
+    "plural": "Handicaps"
+  },
+  "Untat": {
+    "article": "die"
+  },
+  "Konkurrent": {
+    "article": "der"
+  },
+  "Kundgebung": {
+    "plural": "Kundgebungen"
+  },
+  "Button": {
+    "article": "der",
+    "plural": "Buttons"
+  },
+  "Fragment": {
+    "article": "das"
+  },
+  "Schreiner": {
+    "note": "Vor allem in Süddeutschland und der Schweiz. Anderswo sagt man oft „Tischler“."
+  },
+  "Exkursion": {
+    "article": "die"
+  },
+  "Prüfer": {
+    "article": "der",
+    "plural": "Prüfer"
+  },
+  "Dressing": {
+    "article": "das",
+    "plural": "Dressings"
+  },
+  "Koordination": {
+    "article": "die"
+  },
+  "Bruchlandung": {
+    "article": "die"
+  },
+  "Abscheulichkeit": {
+    "article": "die"
+  },
+  "Kühnheit": {
+    "article": "die"
+  },
+  "Seitenstraße": {
+    "article": "die",
+    "plural": "Seitenstraßen"
+  },
+  "Glasur": {
+    "article": "die"
+  },
+  "Abspann": {
+    "plural": "Abspänne"
+  },
+  "Klausur": {
+    "article": "die"
+  },
+  "Personalien": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Personalien",
+    "note": "Immer im Plural."
+  },
+  "Tenor": {
+    "plural": "Tenöre"
+  },
+  "Schadenersatz": {
+    "note": "Auch „Schadensersatz“ ist üblich."
+  },
+  "Geschäftsleitung": {
+    "plural": "Geschäftsleitungen"
+  },
+  "Ausrottung": {
+    "article": "die"
+  },
+  "Traumwelt": {
+    "article": "die",
+    "plural": "Traumwelten"
+  },
+  "Dill": {
+    "plural": null
+  },
+  "Kontrast": {
+    "article": "der"
+  },
+  "Gesandter": {
+    "plural": "Gesandte",
+    "note": "Mit Artikel heißt es „der Gesandte“ und „die Gesandten“."
+  },
+  "Nachdruck": {
+    "plural": null
+  },
+  "Berechtigung": {
+    "article": "die",
+    "plural": "Berechtigungen"
+  },
+  "Umleitung": {
+    "article": "die"
+  },
+  "Prospekt": {
+    "article": "der"
+  },
+  "Würdenträger": {
+    "article": "der",
+    "plural": "Würdenträger"
+  },
+  "Hauptgang": {
+    "article": "der",
+    "plural": "Hauptgänge"
+  },
+  "Ergänzung": {
+    "article": "die"
+  },
+  "Atomkraftwerk": {
+    "plural": "Atomkraftwerke"
+  },
+  "Meningitis": {
+    "article": "die"
+  },
+  "Kirmes": {
+    "article": "die"
+  },
+  "Kebab": {
+    "article": "der",
+    "note": "Auch „das Kebab“ ist gebräuchlich."
+  },
+  "Betriebssystem": {
+    "article": "das",
+    "plural": "Betriebssysteme"
+  },
+  "Bluthochdruck": {
+    "article": "der"
+  },
+  "Anmerkung": {
+    "article": "die",
+    "plural": "Anmerkungen"
+  },
+  "Kosmetik": {
+    "article": "die"
+  },
+  "Bekanntgabe": {
+    "article": "die",
+    "plural": "Bekanntgaben"
+  },
+  "Verkörperung": {
+    "article": "die",
+    "plural": "Verkörperungen"
+  },
+  "Amputation": {
+    "article": "die"
+  },
+  "Arbeitsstelle": {
+    "article": "die",
+    "plural": "Arbeitsstellen"
+  },
+  "Empathie": {
+    "plural": null
+  },
+  "Kostenvoranschlag": {
+    "article": "der",
+    "plural": "Kostenvoranschläge"
+  },
+  "Kehlkopf": {
+    "article": "der",
+    "plural": "Kehlköpfe"
+  },
+  "Lebensqualität": {
+    "article": "die"
+  },
+  "Aufhebung": {
+    "article": "die"
+  },
+  "Auswertung": {
+    "article": "die"
+  },
+  "Zurückweisung": {
+    "article": "die",
+    "plural": "Zurückweisungen"
+  },
+  "Dramatik": {
+    "article": "die"
+  },
+  "Logistik": {
+    "article": "die"
+  },
+  "Beschneidung": {
+    "article": "die"
+  },
+  "Unterkühlung": {
+    "article": "die"
+  },
+  "Zeitspanne": {
+    "article": "die",
+    "plural": "Zeitspannen"
+  },
+  "Beseitigung": {
+    "article": "die"
+  },
+  "Bequemlichkeit": {
+    "article": "die"
+  },
+  "Essay": {
+    "plural": "Essays",
+    "note": "Auch „das Essay“ ist gebräuchlich."
+  },
+  "Krake": {
+    "article": "der"
+  },
+  "Thermostat": {
+    "article": "der",
+    "note": "Neben „der Thermostat“ ist „das Thermostat“ gebräuchlich."
+  },
+  "Kleinholz": {
+    "plural": null
+  },
+  "Backup": {
+    "article": "das"
+  },
+  "Entertainer": {
+    "plural": "Entertainer"
+  },
+  "Kurzform": {
+    "article": "die"
+  },
+  "Grafik": {
+    "plural": "Grafiken"
+  },
+  "Resonanz": {
+    "article": "die"
+  },
+  "Repertoire": {
+    "plural": "Repertoires"
+  },
+  "Öffentlichkeitsarbeit": {
+    "article": "die"
+  },
+  "Grundwasser": {
+    "plural": null
+  },
+  "Beschlag": {
+    "article": "der"
+  },
+  "Geflügel": {
+    "plural": null
+  },
+  "Computersystem": {
+    "article": "das",
+    "plural": "Computersysteme"
+  },
+  "Ausrichtung": {
+    "plural": "Ausrichtungen"
+  },
+  "Spinnweben": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Spinnweben",
+    "note": "Die Einzahl lautet „die Spinnwebe“."
+  },
+  "Mittelweg": {
+    "article": "der",
+    "plural": "Mittelwege"
+  },
+  "Mindestlohn": {
+    "plural": "Mindestlöhne"
+  },
+  "Supervisor": {
+    "article": "der",
+    "plural": "Supervisoren"
+  },
+  "Tentakel": {
+    "article": "der",
+    "note": "Neben „der Tentakel“ ist auch „das Tentakel“ üblich."
+  },
+  "Bogenschießen": {
+    "plural": null
+  },
+  "Input": {
+    "article": "der"
+  },
+  "Sturheit": {
+    "plural": null
+  },
+  "Guacamole": {
+    "plural": null
+  },
+  "Lobotomie": {
+    "article": "die",
+    "plural": "Lobotomien"
+  },
+  "Sportart": {
+    "article": "die"
+  },
+  "Delphin": {
+    "note": "Häufig ist auch die Schreibweise „Delfin“."
+  },
+  "Prozessor": {
+    "article": "der",
+    "plural": "Prozessoren"
+  },
+  "Unterzeichnung": {
+    "article": "die"
+  },
+  "Verabschiedung": {
+    "article": "die"
+  },
+  "Schimpfwort": {
+    "article": "das",
+    "plural": "Schimpfwörter"
+  },
+  "Widerstandskämpfer": {
+    "article": "der",
+    "plural": "Widerstandskämpfer"
+  },
+  "Mammut": {
+    "plural": "Mammuts / Mammute"
+  },
+  "Größenordnung": {
+    "plural": "Größenordnungen"
+  },
+  "Schlepptau": {
+    "note": "„Jemanden im Schlepptau haben“ heißt auch, dass die Person mitkommt."
+  },
+  "Einkünfte": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Einkünfte",
+    "note": "In dieser Bedeutung verwendet man den Plural."
+  },
+  "Unannehmlichkeit": {
+    "article": "die"
+  },
+  "Schotter": {
+    "plural": null
+  },
+  "Wandlung": {
+    "article": "die"
+  },
+  "Kiel": {
+    "article": "der",
+    "note": "Hier ist der Schiffsteil gemeint. Die Stadt Kiel steht meist ohne Artikel."
+  },
+  "Grabstätte": {
+    "article": "die"
+  },
+  "Sixpack": {
+    "article": "das"
+  },
+  "Dreistigkeit": {
+    "article": "die"
+  },
+  "Reliquie": {
+    "article": "die",
+    "plural": "Reliquien"
+  },
+  "Antibiotikum": {
+    "note": "Die Mehrzahl lautet „Antibiotika“."
+  },
+  "Obdach": {
+    "article": "das"
+  },
+  "Neuzugang": {
+    "article": "der",
+    "plural": "Neuzugänge"
+  },
+  "Verständigung": {
+    "article": "die"
+  },
+  "Schmalz": {
+    "article": "das",
+    "plural": null
+  },
+  "Strafanstalt": {
+    "article": "die",
+    "plural": "Strafanstalten"
+  },
+  "Spiegelei": {
+    "article": "das",
+    "plural": "Spiegeleier"
+  },
+  "Astrologie": {
+    "article": "die"
+  },
+  "Autohaus": {
+    "article": "das",
+    "plural": "Autohäuser"
+  },
+  "Skeptiker": {
+    "article": "der",
+    "plural": "Skeptiker"
+  },
+  "Beisetzung": {
+    "article": "die"
+  },
+  "Außenstelle": {
+    "article": "die",
+    "plural": "Außenstellen"
+  },
+  "Auftakt": {
+    "plural": "Auftakte"
+  },
+  "Notbremse": {
+    "article": "die",
+    "plural": "Notbremsen"
+  },
+  "Sportplatz": {
+    "article": "der"
+  },
+  "Silhouette": {
+    "article": "die",
+    "plural": "Silhouetten"
+  },
+  "Versand": {
+    "article": "der"
+  },
+  "Achtel": {
+    "article": "das"
+  },
+  "Kohlendioxid": {
+    "article": "das"
+  },
+  "Ringrichter": {
+    "article": "der",
+    "plural": "Ringrichter"
+  },
+  "Frühstücksflocken": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Frühstücksflocken"
+  },
+  "Unterstellung": {
+    "article": "die"
+  },
+  "Stimulation": {
+    "article": "die"
+  },
+  "Werbekampagne": {
+    "article": "die",
+    "plural": "Werbekampagnen"
+  },
+  "Geschicklichkeit": {
+    "article": "die"
+  },
+  "Führungskraft": {
+    "article": "die",
+    "plural": "Führungskräfte"
+  },
+  "Wortlaut": {
+    "article": "der",
+    "plural": "Wortlaute"
+  },
+  "Dominanz": {
+    "article": "die"
+  },
+  "Reptil": {
+    "article": "das",
+    "plural": "Reptilien"
+  },
+  "Sexualleben": {
+    "article": "das"
+  },
+  "Drehbuchautor": {
+    "plural": "Drehbuchautoren"
+  },
+  "Bootsfahrt": {
+    "article": "die",
+    "plural": "Bootsfahrten"
+  },
+  "Flugfeld": {
+    "article": "das",
+    "plural": "Flugfelder"
+  },
+  "Verarbeitung": {
+    "article": "die"
+  },
+  "Marshmallow": {
+    "article": "der"
+  },
+  "Geographie": {
+    "note": "Auch „Geografie“ ist richtig."
+  },
+  "Brezel": {
+    "article": "die",
+    "plural": "Brezeln"
+  },
+  "Schrot": {
+    "article": "das"
+  },
+  "Schimpf": {
+    "article": "der"
+  },
+  "Verhütung": {
+    "article": "die"
+  },
+  "Keyboard": {
+    "article": "das",
+    "plural": "Keyboards"
+  },
+  "Fahrersitz": {
+    "article": "der",
+    "plural": "Fahrersitze"
+  },
+  "Trägheit": {
+    "article": "die"
+  },
+  "Schmeichelei": {
+    "article": "die"
+  },
+  "Vorsteher": {
+    "plural": "Vorsteher"
+  },
+  "Innovation": {
+    "article": "die",
+    "plural": "Innovationen"
+  },
+  "Erschütterung": {
+    "article": "die"
+  },
+  "Senke": {
+    "article": "die",
+    "plural": "Senken"
+  },
+  "Helix": {
+    "article": "die",
+    "plural": "Helices"
+  },
+  "Übergewicht": {
+    "article": "das"
+  },
+  "Verzehr": {
+    "article": "der"
+  },
+  "Blumenkohl": {
+    "plural": null
+  },
+  "Legat": {
+    "plural": "Legaten",
+    "note": "Hier bezeichnet „der Legat“ eine Person. „Das Legat“ bezeichnet ein Vermächtnis."
+  },
+  "Staatsgrenze": {
+    "article": "die",
+    "plural": "Staatsgrenzen"
+  },
+  "Indigo": {
+    "article": "das"
+  },
+  "Beschädigung": {
+    "article": "die",
+    "plural": "Beschädigungen"
+  },
+  "Prozession": {
+    "article": "die"
+  },
+  "Bandbreite": {
+    "plural": "Bandbreiten"
+  },
+  "Kleidungsstück": {
+    "article": "das"
+  },
+  "Besonderheit": {
+    "plural": "Besonderheiten"
+  },
+  "Arbeitsmoral": {
+    "article": "die"
+  },
+  "Konvent": {
+    "article": "der",
+    "plural": "Konvente"
+  },
+  "Studentenverbindung": {
+    "article": "die",
+    "plural": "Studentenverbindungen"
+  },
+  "Zielgebiet": {
+    "article": "das",
+    "plural": "Zielgebiete"
+  },
+  "Pint": {
+    "plural": "Pints"
+  },
+  "Komik": {
+    "article": "die"
+  },
+  "Regentschaft": {
+    "article": "die",
+    "plural": "Regentschaften"
+  },
+  "Alkoholismus": {
+    "article": "der"
+  },
+  "Befürchtung": {
+    "article": "die"
+  },
+  "Erbauer": {
+    "article": "der",
+    "plural": "Erbauer"
+  },
+  "Rückerstattung": {
+    "article": "die",
+    "plural": "Rückerstattungen"
+  },
+  "Sägemehl": {
+    "plural": null
+  },
+  "Krypta": {
+    "article": "die",
+    "plural": "Krypten"
+  },
+  "Geografie": {
+    "note": "Auch „Geographie“ ist richtig."
+  },
+  "Objektivität": {
+    "article": "die"
+  },
+  "Nervenheilanstalt": {
+    "article": "die"
+  },
+  "Mutterschaft": {
+    "article": "die"
+  },
+  "Platzangst": {
+    "note": "In der Fachsprache meint „Platzangst“ die Agoraphobie. Für die Angst vor engen Räumen ist „Klaustrophobie“ der Fachbegriff."
+  },
+  "Variable": {
+    "article": "die",
+    "plural": "Variablen"
+  },
+  "Sintflut": {
+    "article": "die"
+  },
+  "Export": {
+    "article": "der"
+  },
+  "Vietnamkrieg": {
+    "article": "der"
+  },
+  "Empfindung": {
+    "article": "die"
+  },
+  "Verstümmelung": {
+    "article": "die",
+    "plural": "Verstümmelungen"
+  },
+  "Verzerrung": {
+    "article": "die"
+  },
+  "Abbau": {
+    "plural": null
+  },
+  "Mascara": {
+    "article": "die"
+  },
+  "Pumps": {
+    "note": "Der Singular „der Pumps“ hat dieselbe Form wie der Plural „die Pumps“."
+  },
+  "Transit": {
+    "article": "der"
+  },
+  "Rückmeldung": {
+    "article": "die"
+  },
+  "Chronik": {
+    "plural": "Chroniken"
+  },
+  "Lehrmeister": {
+    "article": "der",
+    "plural": "Lehrmeister"
+  },
+  "Schaltung": {
+    "article": "die"
+  },
+  "Berücksichtigung": {
+    "article": "die"
+  },
+  "Gefolgsleute": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Gefolgsleute",
+    "note": "Hier im Plural. Eine einzelne Person kann man „Gefolgsmann“ oder „Gefolgsfrau“ nennen."
+  },
+  "Zerstreuung": {
+    "article": "die"
+  },
+  "Verfallsdatum": {
+    "plural": "Verfallsdaten"
+  },
+  "Hohepriester": {
+    "article": "der"
+  },
+  "Wehrdienst": {
+    "plural": null
+  },
+  "Abszess": {
+    "article": "der"
+  },
+  "Barbarei": {
+    "article": "die"
+  },
+  "Embryo": {
+    "article": "der",
+    "plural": "Embryonen / Embryos"
+  },
+  "Display": {
+    "article": "das"
+  },
+  "Seetang": {
+    "plural": null
+  },
+  "Äußerung": {
+    "article": "die"
+  },
+  "Sonderpreis": {
+    "article": "der",
+    "plural": "Sonderpreise"
+  },
+  "Regenzeit": {
+    "article": "die"
+  },
+  "Knechtschaft": {
+    "article": "die"
+  },
+  "Forschungsinstitut": {
+    "article": "das",
+    "plural": "Forschungsinstitute"
+  },
+  "Realismus": {
+    "article": "der"
+  },
+  "Freiheitsstrafe": {
+    "article": "die",
+    "plural": "Freiheitsstrafen"
+  },
+  "Entsorgung": {
+    "article": "die"
+  },
+  "Lebenserfahrung": {
+    "article": "die"
+  },
+  "Zink": {
+    "article": "das",
+    "plural": null
+  },
+  "Juckreiz": {
+    "plural": null
+  },
+  "Fuhrpark": {
+    "plural": "Fuhrparks"
+  },
+  "Ramsch": {
+    "plural": null
+  },
+  "Kontaktdaten": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Kontaktdaten",
+    "note": "In dieser Bedeutung im Plural."
+  },
+  "Pazifist": {
+    "article": "der",
+    "plural": "Pazifisten"
+  },
+  "Haftung": {
+    "article": "die"
+  },
+  "Landsitz": {
+    "plural": "Landsitze"
+  },
+  "Büste": {
+    "article": "die"
+  },
+  "Gültigkeit": {
+    "article": "die"
+  },
+  "Fehlalarm": {
+    "article": "der",
+    "plural": "Fehlalarme"
+  },
+  "Konkurrenzkampf": {
+    "article": "der",
+    "plural": "Konkurrenzkämpfe"
+  },
+  "Räumung": {
+    "article": "die",
+    "plural": "Räumungen"
+  },
+  "Bratkartoffeln": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Bratkartoffeln"
+  },
+  "Abdeckung": {
+    "article": "die"
+  },
+  "Schlüsselwort": {
+    "plural": "Schlüsselwörter"
+  },
+  "Getto": {
+    "note": "Auch „Ghetto“ ist gebräuchlich."
+  },
+  "Äquator": {
+    "article": "der"
+  },
+  "Kalk": {
+    "plural": null
+  }
+}

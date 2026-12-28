@@ -63,18 +63,48 @@ def expand_row(row):
     return entry
 
 
+# Schema 3 keeps the explicit ID, so article order never determines ownership.
+FIRST_NOTE = 'Erstbedeutung im Aufbau. Weitere Bedeutungen und Beispiele folgen.'
+
+
+def expand_article(row):
+    if not isinstance(row, list):
+        return row
+    if len(row) not in (3, 4) or not all(isinstance(x, str) and x.strip() for x in row):
+        raise ValueError('invalid short article')
+    key, definition, example = row[:3]
+    return {'id': key, 'senses': [{'id': key+'.1', 'definition': definition,
+            'examples': [example], 'labels': [],
+            'usageNote': FIRST_NOTE + (row[3] if len(row) == 4 else '')}]}
+
+
+def compact_article(article):
+    if len(article['senses']) == 1:
+        sense = article['senses'][0]
+        note = sense.get('usageNote') or ''
+        if note.startswith(FIRST_NOTE) and len(sense['examples']) == 1:
+            row = [article['id'], sense['definition'], sense['examples'][0]]
+            if note != FIRST_NOTE:
+                row.append(note[len(FIRST_NOTE):])
+            if all(isinstance(x, str) and x.strip() for x in row) and expand_article(row) == article:
+                return row
+    return article
+
+
 def decode(core, content):
-    if core['schema'] not in (1, 2) or content['schema'] != core['schema'] or core['release'] != content['release']:
+    if core['schema'] not in (1, 2, 3) or content['schema'] != core['schema'] or core['release'] != content['release']:
         raise ValueError('incompatible dictionary assets')
     articles = {}
     for row in content['articles']:
+        if core['schema'] == 3:
+            row = expand_article(row)
         if row['id'] in articles:
             raise ValueError('duplicate article '+row['id'])
         articles[row['id']] = row
     entries = []
     seen = set()
     for row in core['entries']:
-        e = expand_row(row) if core['schema'] == 2 else dict(row)
+        e = expand_row(row) if core['schema'] >= 2 else dict(row)
         if e['id'] in seen:
             raise ValueError('duplicate ID '+e['id'])
         seen.add(e['id'])
@@ -100,8 +130,8 @@ def load_dictionary(path):
     return decode(read_gzip(path/'dictionary-core.json.gz'), read_gzip(path/'dictionary-content.json.gz'))
 
 
-def encode(entries, release, *, compact=False):
-    schema = 2 if compact else 1
+def encode(entries, release, *, compact=False, short_articles=False):
+    schema = 3 if short_articles else 2 if compact else 1
     sources, source_index, core, articles = [], {}, [], []
     for entry in entries:
         row = {k: v for k, v in entry.items() if k not in ('senses', 'phrases', 'provenance')}
@@ -118,8 +148,8 @@ def encode(entries, release, *, compact=False):
             article = {'id': entry['id'], 'senses': entry['senses']}
             if 'phrases' in entry:
                 article['phrases'] = entry['phrases']
-            articles.append(article)
-        core.append(compact_row(row) if compact else row)
+            articles.append(compact_article(article) if short_articles else article)
+        core.append(compact_row(row) if schema >= 2 else row)
     return ({'schema': schema, 'release': release, 'sources': sources, 'entries': core},
             {'schema': schema, 'release': release, 'articles': articles})
 
@@ -231,7 +261,7 @@ def apply(entries, queue, inputs, patches, release):
         _, definition, example, patch = checked[row['id']]
         grammar_patch(entry,patch)
         sense = {'id':entry['id']+'.1','definition':definition,'examples':[example],'labels':[],
-                 'usageNote':('Erstbedeutung im Aufbau. Weitere Bedeutungen und Beispiele folgen.' + (' '+patch['note'] if 'note' in patch else ''))}
+                 'usageNote':(FIRST_NOTE + (' '+patch['note'] if 'note' in patch else ''))}
         entry['senses'].append(sense)
         entry['editorialStatus']='original_draft'
         entry['provenance'].append({'sourceId':'dsdc-original','scope':'Erste Lernbedeutung, Beispiel und ggf. Grammatik; weitere Bedeutungen ausstehend',
@@ -259,6 +289,7 @@ def main():
     b.add_argument('--input',type=Path,nargs='+',required=True);b.add_argument('--grammar',type=Path,required=True)
     b.add_argument('--release',required=True);b.add_argument('--out',type=Path,required=True);b.add_argument('--report',type=Path,required=True)
     b.add_argument('--compact', action='store_true', help='write schema 2 packs')
+    b.add_argument('--short-articles', action='store_true', help='write schema 3 packs including compact core')
     args=parser.parse_args()
     entries=load_dictionary(args.prior)
     if args.cmd=='plan':
@@ -266,7 +297,7 @@ def main():
         write_queue(args.dest,plan(entries,args.ranks,args.count,set(args.exclude)))
         return
     report=apply(entries,read_json(args.queue),args.input,read_json(args.grammar),args.release)
-    core,content=encode(entries,args.release,compact=args.compact)
+    core,content=encode(entries,args.release,compact=args.compact,short_articles=args.short_articles)
     if decode(core, content)!=entries:
         raise ValueError('encoding round trip changed records')
     if (args.out/'dictionary.json.gz').exists():

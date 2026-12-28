@@ -1,14 +1,14 @@
-"""Verify the accelerated editorial release against v0.9.15 and its packed assets."""
+"""Verify the accelerated editorial release against v0.9.16 and its packed assets."""
 from pathlib import Path
 import copy,json,sys,unicodedata
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/'scripts'))
-from bulk_editorial import load_dictionary,read_json,read_gzip,encode,decode,apply
-prior=root/'assets/0.9.15';current=root/'assets/0.9.16'
+from bulk_editorial import compact_article,expand_article,load_dictionary,read_json,read_gzip,encode,decode,apply
+prior=root/'assets/0.9.16';current=root/'assets/0.9.17'
 before=load_dictionary(prior);data=load_dictionary(current)
-report=read_json(root/'data-reports/v0916_meanings.json')
-queue=read_json(root/'editorial/v0916/queue.json')
-patches=read_json(root/'editorial/v0916/grammar.json')
+report=read_json(root/'data-reports/v0917_meanings.json')
+queue=read_json(root/'editorial/v0917/queue.json')
+patches=read_json(root/'editorial/v0917/grammar.json')
 ids={r['id'] for r in queue}
 assert len(before)==len(data)==20278
 assert [e['id'] for e in before]==[e['id'] for e in data]
@@ -34,20 +34,43 @@ for a,b in zip(before,data):
     new_examples.extend(s['examples'])
 assert len(ids)==report['newHeadwords']==2000 and len(set(new_examples))==len(new_examples)==2000
 assert not old_examples.intersection(new_examples)
-assert len({e['lemma'] for e in data if e['senses']})==report['definedHeadwords']==11887
-assert sum(not e['senses'] for e in data)==report['headwordDrafts']==8113
-assert sum(len(e['senses']) for e in data)==report['senses']==17256
+assert len({e['lemma'] for e in data if e['senses']})==report['definedHeadwords']==13887
+assert sum(not e['senses'] for e in data)==report['headwordDrafts']==6113
+assert sum(len(e['senses']) for e in data)==report['senses']==19256
 assert sum(not s['examples'] for e in data for s in e['senses'])==report['emptySenses']==5769
-assert sum(len(s['examples']) for e in data for s in e['senses']+e.get('phrases',[]))==report['examples']==14559
+assert sum(len(s['examples']) for e in data for s in e['senses']+e.get('phrases',[]))==report['examples']==16559
 # Rebuild in memory and verify complete equality, including original source metadata.
 rebuilt=copy.deepcopy(before)
-check=apply(rebuilt,queue,sorted((root/'editorial/v0916').glob('batch*.psv')),patches,'0.9.16')
+check=apply(rebuilt,queue,sorted((root/'editorial/v0917').glob('batch*.psv')),patches,'0.9.17')
 assert rebuilt==data
 assert check=={k:v for k,v in report.items() if k not in {'sourceTableSize','compressedDictionaryBytes'}}
-assert decode(*encode(data,'0.9.16'))==data
-compact=encode(data,'0.9.16',compact=True)
+assert decode(*encode(data,'0.9.17'))==data
+assert decode(*encode(data,'0.9.17',compact=True))==data
+compact=encode(data,'0.9.17',short_articles=True)
+assert sum(isinstance(a,list) for a in compact[1]['articles'])==11500
 assert decode(*compact)==data
 assert compact==(read_gzip(current/'dictionary-core.json.gz'),read_gzip(current/'dictionary-content.json.gz'))
+# Editing any detail outside the short format must preserve the entire article.
+short=next(a for a in compact[1]['articles'] if isinstance(a,list) and len(a)==4)
+sample=expand_article(short)
+assert compact_article(sample)==short
+for change in ('example','sense','label','phrases','id','extra'):
+    article=copy.deepcopy(sample)
+    first=article['senses'][0]
+    if change=='example': first['examples'].append('Ein weiteres Beispiel.')
+    if change=='sense': article['senses'].append(dict(first, id=article['id']+'.2'))
+    if change=='label': first['labels'].append('regional')
+    if change=='phrases': article['phrases']=[]
+    if change=='id': first['id']=article['id']+'.other'
+    if change=='extra': first['synonyms']=['Probe']
+    assert compact_article(article)==article
+for malformed in (short[:2], short[:2]+[''], short[:3]+[None], short+['unexpected']):
+    try:
+        expand_article(malformed)
+    except ValueError:
+        continue
+    raise AssertionError('invalid short article accepted')
+print('PASS complex and extended articles retain every field, malformed short records rejected')
 index=read_gzip(current/'audio-index.json.gz')
 assert (current/'audio-index.json.gz').read_bytes()==(prior/'audio-index.json.gz').read_bytes()
 for section in ('clips','compatibility','legacySynthetic'):
@@ -57,12 +80,12 @@ assert size<1650000
 print('PASS 2000 words, examples and stable 20,278 records, source metadata, reproducible pack round trip, audio, initial bytes',size)
 
 
-assert len(patches)==report['grammarPatched']==251
+assert len(patches)==report['grammarPatched']==310
 assert len(set(a['lemma'] for a in before if a['id'] in ids))==2000
-assert report['newByPos']=={'noun':1354,'verb':341,'adjective':305}
+assert report['newByPos']=={'noun':1363,'verb':389,'adjective':248}
 assert len({e['lemma'] for e in data if e['senses']})-len({e['lemma'] for e in before if e['senses']})==2000
 added=[e for e in data if e['id'] in ids]
-assert all(e['provenance'][-1]['revision']=='v0.9.16' for e in added)
+assert all(e['provenance'][-1]['revision']=='v0.9.17' for e in added)
 assert all('~' not in t and '|' not in t for e in added for t in (e['senses'][0]['definition'],e['senses'][0]['examples'][0]))
 assert len(set(e['senses'][0]['definition'] for e in added))==2000
 assert all(e['lemma'].casefold() in e['senses'][0]['examples'][0].casefold() for e in added if e['pos']!='verb')
@@ -72,8 +95,11 @@ print('PASS 2,000 newly defined spellings, distinct definitions, prior senses an
 for word,expected in {'Schweinestall':'Schweineställe','Traummann':'Traummänner',
                       'Vergnügungspark':'Vergnügungsparks','Spektrum':'Spektren',
                       'Bauteil':'Bauteile','Stammgast':'Stammgäste','Wegweiser':'Wegweiser',
-                      'Otter':'Otter','Karat':'Karat','Laderaum':'Laderäume'}.items():
-    e=next(r for r in added if r['lemma']==word)
+                      'Otter':'Otter','Karat':'Karat','Laderaum':'Laderäume',
+                      'Mindestlohn':'Mindestlöhne','Verfallsdatum':'Verfallsdaten',
+                      'Blutkreislauf':'Blutkreisläufe','Fuhrpark':'Fuhrparks',
+                      'Führungskraft':'Führungskräfte','Autohaus':'Autohäuser'}.items():
+    e=next(r for r in data if r['lemma']==word)
     assert e['grammar']['plural']==expected
     assert [f['text'] for f in e['forms'] if f['tag']=='plural']==([] if word==expected else [expected])
 for e in added:

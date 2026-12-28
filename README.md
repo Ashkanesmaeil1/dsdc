@@ -1,7 +1,13 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.16**. Independent German-language learner's dictionary.
+Current release: **v0.9.17**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.17 – 2,000 first definitions and more compact articles
+
+**13,887 of 20,000 spellings (69.435%)** now have a definition. The [new batch](editorial/v0917/) includes 1,363 nouns, 389 verbs and 248 adjectives, each with an original German definition and example. Grammar and usage updates cover 310 entries. The dictionary contains 19,256 senses and 16,559 examples including phrases. Another 6,113 spellings await a first definition. The 5,769 older senses without examples are tracked separately.
+
+Try *Verfallsdaten* to find *Verfallsdatum*, *widerspiegeln* to see the separated verb or *Däumchen* to read the usage note. All 20,000 exact spellings and 998 indexed forms from this batch passed automated tests. The initial assets now total 1,607,128 bytes, down 19,417 bytes from v0.9.16. The new format retains each article ID and all prior meanings, examples and credits. See the [report](data-reports/v0917_meanings.json) and [build instructions](BULK-EDITORIAL.md). The content remains a draft pending independent review. Simulated offline checks passed. Physical device testing remains open.
 
 ## v0.9.16 – more than half the vocabulary has a first meaning
 
