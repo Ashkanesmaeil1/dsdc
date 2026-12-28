@@ -29,8 +29,42 @@ def write_gzip(path, value):
     path.write_bytes(gzip.compress(canonical(value).encode(), compresslevel=9, mtime=0))
 
 
+# Schema 2 omits only exact defaults. Nonstandard IDs, syllabification,
+# homonyms and any supplied nonempty fields remain explicit.
+SUFFIXES = {'noun': 'noun', 'verb': 'v', 'adjective': 'adj', 'adverb': 'adv'}
+
+
+def defaults(lemma, pos):
+    fields = dict(language='de', syllables=lemma, variants=[], grammar={},
+                  forms=[], relations=[], pronunciation={'ipa': '', 'audio': []},
+                  editorialStatus='headword_draft')
+    if pos in SUFFIXES:
+        fields['id'] = lemma.lower() + '.' + SUFFIXES[pos]
+    return fields
+
+
+def compact_row(row):
+    base = defaults(row['lemma'], row['pos'])
+    if 'noStatus' in row:
+        raise ValueError('reserved compact key')
+    compact = {k: v for k, v in row.items() if k not in base or v != base[k]}
+    if 'editorialStatus' not in row:
+        compact['noStatus'] = True
+    return compact
+
+
+def expand_row(row):
+    entry = defaults(row['lemma'], row['pos'])
+    entry.update(row)
+    if 'noStatus' in entry:
+        if entry.pop('noStatus') is not True or 'editorialStatus' in row:
+            raise ValueError('invalid status marker')
+        del entry['editorialStatus']
+    return entry
+
+
 def decode(core, content):
-    if core['schema'] != 1 or content['schema'] != 1 or core['release'] != content['release']:
+    if core['schema'] not in (1, 2) or content['schema'] != core['schema'] or core['release'] != content['release']:
         raise ValueError('incompatible dictionary assets')
     articles = {}
     for row in content['articles']:
@@ -40,10 +74,12 @@ def decode(core, content):
     entries = []
     seen = set()
     for row in core['entries']:
-        e = dict(row)
+        e = expand_row(row) if core['schema'] == 2 else dict(row)
         if e['id'] in seen:
             raise ValueError('duplicate ID '+e['id'])
         seen.add(e['id'])
+        if any(type(i) is not int or not 0 <= i < len(core['sources']) for i in e['provenance']):
+            raise ValueError('invalid source index')
         e['provenance'] = [core['sources'][i] for i in e['provenance']]
         article = articles.pop(e['id'], None)
         if e.pop('hasArticle',False) != (article is not None):
@@ -64,7 +100,8 @@ def load_dictionary(path):
     return decode(read_gzip(path/'dictionary-core.json.gz'), read_gzip(path/'dictionary-content.json.gz'))
 
 
-def encode(entries, release):
+def encode(entries, release, *, compact=False):
+    schema = 2 if compact else 1
     sources, source_index, core, articles = [], {}, [], []
     for entry in entries:
         row = {k: v for k, v in entry.items() if k not in ('senses', 'phrases', 'provenance')}
@@ -76,15 +113,15 @@ def encode(entries, release):
                 sources.append(source)
             indices.append(source_index[key])
         row['provenance'] = indices
-        core.append(row)
         if entry['senses'] or 'phrases' in entry:
             row['hasArticle'] = True
             article = {'id': entry['id'], 'senses': entry['senses']}
             if 'phrases' in entry:
                 article['phrases'] = entry['phrases']
             articles.append(article)
-    return ({'schema': 1, 'release': release, 'sources': sources, 'entries': core},
-            {'schema': 1, 'release': release, 'articles': articles})
+        core.append(compact_row(row) if compact else row)
+    return ({'schema': schema, 'release': release, 'sources': sources, 'entries': core},
+            {'schema': schema, 'release': release, 'articles': articles})
 
 
 def plan(entries, ranks_file, count, exclusions):
@@ -221,6 +258,7 @@ def main():
     b.add_argument('--prior',type=Path,required=True);b.add_argument('--queue',type=Path,required=True)
     b.add_argument('--input',type=Path,nargs='+',required=True);b.add_argument('--grammar',type=Path,required=True)
     b.add_argument('--release',required=True);b.add_argument('--out',type=Path,required=True);b.add_argument('--report',type=Path,required=True)
+    b.add_argument('--compact', action='store_true', help='write schema 2 packs')
     args=parser.parse_args()
     entries=load_dictionary(args.prior)
     if args.cmd=='plan':
@@ -228,7 +266,7 @@ def main():
         write_queue(args.dest,plan(entries,args.ranks,args.count,set(args.exclude)))
         return
     report=apply(entries,read_json(args.queue),args.input,read_json(args.grammar),args.release)
-    core,content=encode(entries,args.release)
+    core,content=encode(entries,args.release,compact=args.compact)
     if decode(core, content)!=entries:
         raise ValueError('encoding round trip changed records')
     if (args.out/'dictionary.json.gz').exists():

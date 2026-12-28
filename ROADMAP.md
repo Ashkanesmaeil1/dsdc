@@ -2,20 +2,20 @@
 
 **Editorial phase active.** Acquisition reached 20,000 searchable spellings in v0.9.7. Feature expansion remains paused. The current priority is useful German definitions for the existing vocabulary.
 
-## 1. Verified status (v0.9.14)
+## 1. Verified status (v0.9.15)
 
-| Metric | v0.9.13 | v0.9.14 |
+| Metric | v0.9.14 | v0.9.15 |
 |---|---:|---:|
 | Unique NFC headwords | 20,000 | 20,000 |
 | Lexical records | 20,278 | 20,278 |
-| Headwords with at least one definition | 5,887 | 7,887 |
-| Headword-only drafts | 14,113 | 12,113 |
-| Senses | 11,256 | 13,256 |
+| Headwords with at least one definition | 7,887 | 9,887 |
+| Headword-only drafts | 12,113 | 10,113 |
+| Senses | 13,256 | 15,256 |
 | Senses lacking examples | 5,769 | 5,769 |
-| Examples including phrases | 8,559 | 10,559 |
+| Examples including phrases | 10,559 | 12,559 |
 | Human / active bundled synthetic recordings | 144 / 1,890 | unchanged |
 
-The latest 2,000 first meanings raise coverage from 29.435% to 39.435%. Each has an original example. The remaining 12,113 drafts include 8,626 nouns, 2,023 verbs, 1,461 adjectives and 3 adverbs. At 2,000 per round, six full rounds and 113 spellings remain. The next 2,000 would bring coverage to 49.435%. This batch added 84,092 initial bytes. A similar increase would exceed the current loading budget. Measure compression options before the next release, retaining offline access, previous records and audio mappings.
+The latest 2,000 first meanings raise coverage from 39.435% to 49.435%. Each has an original example. The remaining 10,113 drafts include 7,626 nouns, 1,437 verbs, 1,047 adjectives and 3 adverbs. Another 113 would reach 50%. The next full batch would bring coverage to 59.435%. Five batches of 2,000 and a final 113 would cover the remaining spellings. Plan for the higher proportion of nouns and remeasure payload size after each batch.
 
 ## 2. Acquisition milestones
 
@@ -34,7 +34,7 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
 - Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The meaning phase began with 17,833 drafts. Review questionable lemmas and grammar during editing.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- The packed dictionary now separates searchable record data and article content. Deduplicated provenance retains exact original metadata. Both packs load in parallel, are cached on installation, and are reassembled locally. Initial payload is 1,601,442 bytes (v0.9.13 used 1,517,350), leaving 48,558 bytes under the 1.65 MB test budget. The 1.65 MB budget remains; measure real-device startup before changing loading behavior.
+- The packed dictionary now separates searchable record data and article content. Deduplicated provenance retains exact original metadata. Both packs load in parallel, are cached on installation, and are reassembled locally. Schema 2 omits reconstructible default values. For the v0.9.15 data, this saves 188,230 compressed core bytes compared with schema 1. Initial payload is 1,522,214 bytes (v0.9.14 used 1,601,442), leaving 127,786 bytes under the 1.65 MB test budget. Check real-device startup separately.
 
 ## 4. Editorial phase (accelerated, in progress)
 
@@ -86,3 +86,5 @@ Report headword count, fully defined headword count, headword-only draft count, 
 - v0.9.13 — 1,000 additional first meanings and examples, 34 grammar or usage patches, 128 indexed forms in this batch. The two-release comparison with v0.9.11 confirms 2,000 newly defined spellings with distinct examples and unchanged older senses.
 
 - v0.9.14 — 2,000 first meanings and examples, 165 grammar or usage patches, 745 indexed forms in this batch. Verified all exact spellings, unchanged existing senses, stable IDs, simulated offline operation and study data.
+
+- v0.9.15 — 2,000 first meanings and examples, 166 grammar or usage patches and 752 indexed forms tested. Verified lossless reconstruction of all v0.9.14 records and agreement between JavaScript and Python for the release packs.

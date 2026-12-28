@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.14/',import.meta.url);
+const root=new URL('../assets/0.9.15/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -714,3 +714,19 @@ newReview['study-learn'].click();assert.equal(newReview['study-learn'].textConte
 newReview.results.querySelector('.learn-primary').click();newReview.entry.querySelector('.learn-primary').click();
 assert(newReview.entry.textContent.includes('Unterstützung von Kindern'));
 console.log('PASS v0.9.14 noun grammar, verb, adjective and saved draft in study');
+for(const [q,article,plural,example] of [
+ ['Strauß','der','Sträuße','Tulpen'],
+ ['Waage','die','Waagen','Koffer'],
+ ['Tonband','das','Tonbänder','Stimme'],
+ ['Großstadt','die','Großstädte','ziehen'],
+ ['Sommerferien','die',null,'ans Meer']
+]){
+ input(q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ if(plural) assert(block.textContent.includes(plural),q);
+ assert(block.querySelector('.example').textContent.includes(example),q);
+}
+input('aufdrehen');assert(nodes.entry.querySelector('.example').textContent.includes('Dreh den Wasserhahn auf'));
+input('waagerecht');assert(nodes.entry.querySelector('.definition').textContent.includes('Wasser'));
+console.log('PASS v0.9.15 noun readings, plural forms, verb and adjective');

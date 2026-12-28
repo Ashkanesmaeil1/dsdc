@@ -1,0 +1,574 @@
+{
+  "Erfrischung": {
+    "article": "die"
+  },
+  "Lichtung": {
+    "article": "die"
+  },
+  "Vorstadt": {
+    "article": "die"
+  },
+  "Solidarität": {
+    "article": "die"
+  },
+  "Feueralarm": {
+    "article": "der",
+    "plural": "Feueralarme"
+  },
+  "Vorrichtung": {
+    "article": "die"
+  },
+  "Meditation": {
+    "article": "die"
+  },
+  "Halbzeit": {
+    "article": "die"
+  },
+  "Bernstein": {
+    "article": "der"
+  },
+  "Cornflakes": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Cornflakes"
+  },
+  "Lounge": {
+    "article": "die",
+    "plural": "Lounges"
+  },
+  "Verpackung": {
+    "article": "die"
+  },
+  "Puder": {
+    "article": "der"
+  },
+  "Bosheit": {
+    "article": "die"
+  },
+  "Sommerferien": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Sommerferien"
+  },
+  "Jasmin": {
+    "article": "der"
+  },
+  "Ventilator": {
+    "article": "der",
+    "plural": "Ventilatoren"
+  },
+  "Fachgebiet": {
+    "article": "das",
+    "plural": "Fachgebiete"
+  },
+  "Zufluchtsort": {
+    "article": "der",
+    "plural": "Zufluchtsorte"
+  },
+  "Lagerhalle": {
+    "article": "die",
+    "plural": "Lagerhallen"
+  },
+  "Transaktion": {
+    "article": "die",
+    "plural": "Transaktionen"
+  },
+  "Knicks": {
+    "article": "der",
+    "plural": "Knickse"
+  },
+  "Makkaroni": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Makkaroni"
+  },
+  "Fohlen": {
+    "article": "das"
+  },
+  "Dekoration": {
+    "article": "die"
+  },
+  "Aggression": {
+    "article": "die",
+    "plural": "Aggressionen"
+  },
+  "Großstadt": {
+    "article": "die",
+    "plural": "Großstädte"
+  },
+  "Verwandtschaft": {
+    "article": "die"
+  },
+  "Zuständigkeit": {
+    "article": "die"
+  },
+  "Landebahn": {
+    "article": "die"
+  },
+  "Postbote": {
+    "article": "der",
+    "plural": "Postboten"
+  },
+  "Sims": {
+    "article": "der"
+  },
+  "Reklame": {
+    "article": "die"
+  },
+  "Cabrio": {
+    "article": "das",
+    "plural": "Cabrios"
+  },
+  "Spesen": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Spesen"
+  },
+  "Fehlgeburt": {
+    "article": "die",
+    "plural": "Fehlgeburten"
+  },
+  "Aufrichtigkeit": {
+    "article": "die"
+  },
+  "Schauspielerei": {
+    "article": "die"
+  },
+  "Pfand": {
+    "article": "das"
+  },
+  "Garnison": {
+    "article": "die"
+  },
+  "Absperrung": {
+    "article": "die",
+    "plural": "Absperrungen"
+  },
+  "Schwellung": {
+    "article": "die"
+  },
+  "Vermittler": {
+    "article": "der",
+    "plural": "Vermittler"
+  },
+  "Mysterium": {
+    "article": "das",
+    "plural": "Mysterien"
+  },
+  "Arznei": {
+    "article": "die"
+  },
+  "Toleranz": {
+    "article": "die"
+  },
+  "Vernehmung": {
+    "article": "die"
+  },
+  "Plantage": {
+    "article": "die",
+    "plural": "Plantagen"
+  },
+  "Flugbahn": {
+    "article": "die",
+    "plural": "Flugbahnen"
+  },
+  "Wortwahl": {
+    "article": "die"
+  },
+  "Verleumdung": {
+    "article": "die"
+  },
+  "Verwechslung": {
+    "article": "die"
+  },
+  "Bonbon": {
+    "article": "das",
+    "note": "Auch „der Bonbon“ ist gebräuchlich."
+  },
+  "Exekution": {
+    "article": "die",
+    "plural": "Exekutionen"
+  },
+  "Mutation": {
+    "article": "die"
+  },
+  "Spekulation": {
+    "article": "die"
+  },
+  "Trauung": {
+    "article": "die"
+  },
+  "Geheimhaltung": {
+    "article": "die"
+  },
+  "Tagesordnung": {
+    "article": "die"
+  },
+  "Tonband": {
+    "article": "das",
+    "plural": "Tonbänder"
+  },
+  "Zuversicht": {
+    "article": "die"
+  },
+  "Taverne": {
+    "article": "die",
+    "plural": "Tavernen"
+  },
+  "Nerd": {
+    "article": "der"
+  },
+  "Revanche": {
+    "article": "die"
+  },
+  "Begnadigung": {
+    "article": "die",
+    "plural": "Begnadigungen"
+  },
+  "Milz": {
+    "article": "die"
+  },
+  "Nachtigall": {
+    "article": "die"
+  },
+  "Tätigkeit": {
+    "article": "die"
+  },
+  "Event": {
+    "article": "das"
+  },
+  "Weber": {
+    "article": "der",
+    "plural": "Weber",
+    "note": "Hier ist die Berufsbezeichnung gemeint."
+  },
+  "Festmahl": {
+    "article": "das",
+    "plural": "Festmähler"
+  },
+  "Terminkalender": {
+    "article": "der",
+    "plural": "Terminkalender"
+  },
+  "Saat": {
+    "article": "die"
+  },
+  "Kraut": {
+    "article": "das",
+    "plural": "Kräuter",
+    "note": "Hier ist die einzelne Pflanze gemeint."
+  },
+  "Spektakel": {
+    "article": "das",
+    "plural": "Spektakel",
+    "note": "In dieser Bedeutung ist der Artikel „das“ üblich."
+  },
+  "Casting": {
+    "article": "das",
+    "plural": "Castings"
+  },
+  "Order": {
+    "article": "die"
+  },
+  "Auffahrt": {
+    "article": "die",
+    "plural": "Auffahrten"
+  },
+  "Ausblick": {
+    "article": "der",
+    "plural": "Ausblicke"
+  },
+  "Update": {
+    "article": "das",
+    "plural": "Updates"
+  },
+  "Hektar": {
+    "article": "der",
+    "plural": "Hektar",
+    "note": "Nach Zahlen bleibt die Form unverändert."
+  },
+  "Waage": {
+    "article": "die",
+    "plural": "Waagen"
+  },
+  "Anschuldigung": {
+    "article": "die",
+    "plural": "Anschuldigungen"
+  },
+  "Wichtigkeit": {
+    "article": "die"
+  },
+  "Spa": {
+    "article": "das",
+    "plural": "Spas"
+  },
+  "Schlussfolgerung": {
+    "article": "die"
+  },
+  "Norm": {
+    "article": "die",
+    "plural": "Normen"
+  },
+  "Tracht": {
+    "article": "die"
+  },
+  "Baracke": {
+    "article": "die",
+    "plural": "Baracken"
+  },
+  "Mitbürger": {
+    "article": "der",
+    "plural": "Mitbürger"
+  },
+  "Skorpion": {
+    "article": "der",
+    "plural": "Skorpione"
+  },
+  "Einigung": {
+    "article": "die",
+    "plural": "Einigungen"
+  },
+  "Gleichung": {
+    "article": "die"
+  },
+  "Signatur": {
+    "article": "die"
+  },
+  "Skala": {
+    "article": "die"
+  },
+  "Riff": {
+    "article": "das",
+    "plural": "Riffe"
+  },
+  "Pubertät": {
+    "article": "die"
+  },
+  "Darbietung": {
+    "article": "die"
+  },
+  "Skulptur": {
+    "article": "die"
+  },
+  "Selbstzerstörung": {
+    "article": "die"
+  },
+  "Radius": {
+    "article": "der",
+    "plural": "Radien"
+  },
+  "Pharao": {
+    "article": "der",
+    "plural": "Pharaonen"
+  },
+  "Liebesgeschichte": {
+    "article": "die",
+    "plural": "Liebesgeschichten"
+  },
+  "Tatwaffe": {
+    "article": "die",
+    "plural": "Tatwaffen"
+  },
+  "Wiedergeburt": {
+    "article": "die"
+  },
+  "Artefakt": {
+    "article": "das",
+    "plural": "Artefakte"
+  },
+  "Herrlichkeit": {
+    "article": "die"
+  },
+  "Audienz": {
+    "article": "die"
+  },
+  "Bewunderung": {
+    "article": "die"
+  },
+  "Schrotflinte": {
+    "article": "die"
+  },
+  "Anstrengung": {
+    "article": "die"
+  },
+  "Dämmerung": {
+    "article": "die"
+  },
+  "Heck": {
+    "article": "das",
+    "plural": "Hecks"
+  },
+  "Nachsicht": {
+    "article": "die"
+  },
+  "Entspannung": {
+    "article": "die"
+  },
+  "Sensation": {
+    "article": "die",
+    "plural": "Sensationen"
+  },
+  "Demo": {
+    "article": "die",
+    "plural": "Demos",
+    "note": "In dieser Bedeutung sagt man „die Demo“."
+  },
+  "Manipulation": {
+    "article": "die",
+    "plural": "Manipulationen"
+  },
+  "Jacht": {
+    "article": "die"
+  },
+  "Karussell": {
+    "article": "das",
+    "plural": "Karussells"
+  },
+  "Scharfschütze": {
+    "article": "der"
+  },
+  "Filter": {
+    "article": "der",
+    "note": "Auch „das Filter“ ist gebräuchlich, besonders in der Fachsprache."
+  },
+  "Miliz": {
+    "article": "die",
+    "plural": "Milizen"
+  },
+  "Abrechnung": {
+    "article": "die"
+  },
+  "Terminal": {
+    "article": "das",
+    "plural": "Terminals",
+    "note": "Hier geht es um das Flughafengebäude."
+  },
+  "Endstation": {
+    "article": "die",
+    "plural": "Endstationen"
+  },
+  "Wiederholung": {
+    "article": "die"
+  },
+  "Prozedur": {
+    "article": "die"
+  },
+  "Brunch": {
+    "article": "der"
+  },
+  "Kollektion": {
+    "article": "die"
+  },
+  "Begabung": {
+    "article": "die",
+    "plural": "Begabungen"
+  },
+  "Siedler": {
+    "article": "der",
+    "plural": "Siedler"
+  },
+  "Stellungnahme": {
+    "plural": "Stellungnahmen"
+  },
+  "Webseite": {
+    "plural": "Webseiten"
+  },
+  "Beurteilung": {
+    "plural": "Beurteilungen"
+  },
+  "Stichwort": {
+    "plural": "Stichwörter"
+  },
+  "Kaufmann": {
+    "plural": "Kaufleute / Kaufmänner"
+  },
+  "Formation": {
+    "plural": "Formationen"
+  },
+  "Strauß": {
+    "plural": "Sträuße",
+    "note": "Blumen bindet man zu Sträußen. Der Plural für die Vögel lautet dagegen „Strauße“."
+  },
+  "Berühmtheit": {
+    "plural": "Berühmtheiten"
+  },
+  "Rampe": {
+    "plural": "Rampen"
+  },
+  "Beschäftigung": {
+    "plural": "Beschäftigungen"
+  },
+  "Galaxis": {
+    "plural": "Galaxien"
+  },
+  "Konfrontation": {
+    "plural": "Konfrontationen"
+  },
+  "Ausstattung": {
+    "plural": "Ausstattungen"
+  },
+  "Komplott": {
+    "plural": "Komplotte"
+  },
+  "Ertrag": {
+    "plural": "Erträge"
+  },
+  "Transfer": {
+    "plural": "Transfers"
+  },
+  "Quote": {
+    "plural": "Quoten"
+  },
+  "Laufbahn": {
+    "plural": "Laufbahnen"
+  },
+  "Bankett": {
+    "plural": "Bankette"
+  },
+  "Designer": {
+    "plural": "Designer"
+  },
+  "Haftstrafe": {
+    "plural": "Haftstrafen"
+  },
+  "Atlas": {
+    "plural": "Atlanten",
+    "note": "Für das Kartenwerk ist „Atlanten“ der übliche Plural."
+  },
+  "Anstellung": {
+    "plural": "Anstellungen"
+  },
+  "Kathedrale": {
+    "plural": "Kathedralen"
+  },
+  "Interpretation": {
+    "plural": "Interpretationen"
+  },
+  "Moos": {
+    "plural": "Moose"
+  },
+  "Identifikation": {
+    "plural": "Identifikationen"
+  },
+  "Spezialgebiet": {
+    "plural": "Spezialgebiete"
+  },
+  "Vorrang": {
+    "plural": null
+  },
+  "Rampenlicht": {
+    "plural": null
+  },
+  "Rost": {
+    "plural": null
+  },
+  "Beistand": {
+    "plural": null
+  },
+  "Aas": {
+    "plural": null
+  },
+  "Paprika": {
+    "note": "Für die Frucht ist auch „der Paprika“ gebräuchlich."
+  }
+}

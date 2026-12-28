@@ -82,3 +82,23 @@ python scripts/bulk_editorial.py build --prior assets/0.9.13 \
 ```
 
 Run all five checks above. The current verifier compares all records against v0.9.13, checks the 2,000-word coverage gain, validates distinct definitions and examples, and tests spelling in examples for nouns and adjectives. Verbs also appear in inflected or separated forms. The DOM test verifies that a saved headword with a new definition becomes available for review.
+
+## Reproduce v0.9.15
+
+The six batcha files cover nouns, the three batchb files verbs and the two batchc files adjectives. The queue retains acquisition ranks and original grammar. The separate grammar file includes plural-only Sommerferien and the plural Sträuße for bouquets.
+
+```sh
+python scripts/bulk_editorial.py build --compact --prior assets/0.9.14 \
+  --queue editorial/v0915/queue.json --input editorial/v0915/batch*.psv \
+  --grammar editorial/v0915/grammar.json --release 0.9.15 \
+  --out assets/0.9.15 --report data-reports/v0915_meanings.json
+
+python tests/verify_release.py
+node tests/sw.test.mjs
+node tests/study.test.mjs
+node tests/headwords.test.mjs
+node tests/web_module.test.mjs
+node tests/compact.test.mjs
+```
+
+Use `--compact` for the schema 2 loader. Without this flag the builder still produces schema 1 for earlier releases. Python reads both formats. The new loader checks both schema and release before joining the two packs. A default ID is inferred only for known word classes, and exceptions remain explicit. Each entry receives independent default arrays and objects. An omitted editorial status in the original data is distinguished from a headword draft. The last test re-encodes the entire preceding release and compares both loaders, then checks every current record against the Python decoder.
