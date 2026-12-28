@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.17/',import.meta.url);
+const root=new URL('../assets/0.9.18/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -770,3 +770,21 @@ input('widerspiegeln');assert(nodes.entry.querySelector('.example').textContent.
 input('Däumchen');assert(nodes.entry.querySelector('.usage-note').textContent.includes('untätig wartet'));
 input('sperrig');assert(nodes.entry.querySelector('.definition').textContent.includes('transportieren'));
 console.log('PASS v0.9.17 compact articles, forms, separated verb, adjective and usage note');
+
+for(const [q,lemma,article,example] of [
+ ['Kunstmuseen','Kunstmuseum','das','Malerei'],
+ ['Taucheranzüge','Taucheranzug','der','warm'],
+ ['Schriftzüge','Schriftzug','der','Eingang'],
+ ['Stundengläser','Stundenglas','das','Sand'],
+ ['Netzhäute','Netzhaut','die','Bild'],
+ ['Arbeitslosengeld','Arbeitslosengeld','das','beantragt'],
+ ['Laube','Laube','die','Tee']
+]){
+ input(q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(title().replaceAll('·',''),lemma,q);
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ assert(block.querySelector('.example').textContent.includes(example),q);
+}
+input('Telephon');assert(nodes.entry.querySelector('.usage-note').textContent.includes('Telefon'));
+console.log('PASS v0.9.18 regular and irregular plurals, article corrections and spelling notes');

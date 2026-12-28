@@ -1,7 +1,13 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.17**. Independent German-language learner's dictionary.
+Current release: **v0.9.18**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.18 – 2,000 more nouns with examples
+
+**15,887 of 20,000 spellings (79.435%)** have a first meaning. This [batch](editorial/v0918/) adds a German definition and example to each of 2,000 nouns. There are 21,256 senses and 18,559 examples including phrases. The remaining 4,113 spellings need initial definitions. The 5,769 older senses without examples are a separate queue.
+
+Try *Kunstmuseen* for *das Kunstmuseum*, *Taucheranzüge* for *der Taucheranzug* or *Telephon* for a spelling note. The [report](data-reports/v0918_meanings.json) documents 489 grammar or usage updates. Automated checks cover all spellings, 1,394 indexed forms from this batch, previous entries, study storage and simulated offline updates. Initial assets total 1,612,444 bytes, up 5,316 bytes. [Build instructions](BULK-EDITORIAL.md) include the lossless noun format. The content is a draft pending independent language review and physical device testing.
 
 ## v0.9.17 – 2,000 first definitions and more compact articles
 

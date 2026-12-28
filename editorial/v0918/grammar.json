@@ -1,0 +1,1669 @@
+{
+  "Spaltung": {
+    "article": "die"
+  },
+  "Judentum": {
+    "article": "das"
+  },
+  "Messerstecherei": {
+    "article": "die",
+    "plural": "Messerstechereien"
+  },
+  "Dummy": {
+    "article": "der"
+  },
+  "Konsistenz": {
+    "article": "die"
+  },
+  "Reibung": {
+    "article": "die"
+  },
+  "Session": {
+    "article": "die",
+    "plural": "Sessions"
+  },
+  "Baumeister": {
+    "plural": "Baumeister"
+  },
+  "Gerüchteküche": {
+    "plural": "Gerüchteküchen"
+  },
+  "Klimawandel": {
+    "article": "der"
+  },
+  "Symposium": {
+    "article": "das",
+    "plural": "Symposien"
+  },
+  "Thronfolge": {
+    "article": "die",
+    "plural": "Thronfolgen"
+  },
+  "Bestimmungsort": {
+    "article": "der",
+    "plural": "Bestimmungsorte"
+  },
+  "Titelsong": {
+    "article": "der",
+    "plural": "Titelsongs"
+  },
+  "Fahrbahn": {
+    "article": "die"
+  },
+  "Kanton": {
+    "article": "der"
+  },
+  "Entlastung": {
+    "article": "die",
+    "plural": "Entlastungen"
+  },
+  "Nebenraum": {
+    "article": "der",
+    "plural": "Nebenräume"
+  },
+  "Begrenzung": {
+    "article": "die"
+  },
+  "Frömmigkeit": {
+    "article": "die"
+  },
+  "Verantwortlichkeit": {
+    "article": "die"
+  },
+  "Förderer": {
+    "article": "der",
+    "plural": "Förderer"
+  },
+  "Panzerfaust": {
+    "article": "die",
+    "plural": "Panzerfäuste"
+  },
+  "Süßigkeit": {
+    "article": "die"
+  },
+  "Lineal": {
+    "article": "das",
+    "plural": "Lineale"
+  },
+  "Gegenwehr": {
+    "article": "die"
+  },
+  "Abkühlung": {
+    "article": "die"
+  },
+  "Chanson": {
+    "article": "das",
+    "note": "Auch „der Chanson“ kommt vor."
+  },
+  "Eskalation": {
+    "article": "die"
+  },
+  "Deodorant": {
+    "article": "das"
+  },
+  "Kontaktlinse": {
+    "article": "die",
+    "plural": "Kontaktlinsen"
+  },
+  "Tetanus": {
+    "article": "der"
+  },
+  "Taschenuhr": {
+    "article": "die"
+  },
+  "Extraktion": {
+    "article": "die",
+    "plural": "Extraktionen"
+  },
+  "Malware": {
+    "article": "die"
+  },
+  "Wiederaufnahme": {
+    "plural": "Wiederaufnahmen"
+  },
+  "Privatisierung": {
+    "article": "die",
+    "plural": "Privatisierungen"
+  },
+  "Ressort": {
+    "article": "das",
+    "plural": "Ressorts"
+  },
+  "Sanduhr": {
+    "article": "die"
+  },
+  "Bewacher": {
+    "article": "der",
+    "plural": "Bewacher"
+  },
+  "Verleih": {
+    "article": "der"
+  },
+  "Plünderung": {
+    "plural": "Plünderungen"
+  },
+  "Mannequin": {
+    "article": "das",
+    "plural": "Mannequins"
+  },
+  "Soap": {
+    "article": "die",
+    "plural": "Soaps",
+    "note": "Kurz für „Soapopera“ oder „Seifenoper“."
+  },
+  "Ernsthaftigkeit": {
+    "article": "die"
+  },
+  "Sachbeschädigung": {
+    "article": "die",
+    "plural": "Sachbeschädigungen"
+  },
+  "Eindämmung": {
+    "article": "die"
+  },
+  "Kompressor": {
+    "article": "der",
+    "plural": "Kompressoren"
+  },
+  "Support": {
+    "article": "der"
+  },
+  "Begutachtung": {
+    "article": "die"
+  },
+  "Familienbetrieb": {
+    "plural": "Familienbetriebe"
+  },
+  "Zuverlässigkeit": {
+    "article": "die"
+  },
+  "Schutzpatron": {
+    "article": "der",
+    "plural": "Schutzpatrone"
+  },
+  "Schuldspruch": {
+    "plural": "Schuldsprüche"
+  },
+  "Kinofilm": {
+    "article": "der",
+    "plural": "Kinofilme"
+  },
+  "Elysium": {
+    "note": "In dieser Bedeutung gewöhnlich mit bestimmtem Artikel und ohne Plural."
+  },
+  "Chiffre": {
+    "article": "die",
+    "plural": "Chiffren"
+  },
+  "Frohsinn": {
+    "article": "der"
+  },
+  "Fixierung": {
+    "article": "die"
+  },
+  "Tonart": {
+    "article": "die"
+  },
+  "Festtag": {
+    "article": "der",
+    "plural": "Festtage"
+  },
+  "Telefonkonferenz": {
+    "article": "die"
+  },
+  "Fastfood": {
+    "note": "Auch „Fast Food“."
+  },
+  "Zuwachs": {
+    "article": "der",
+    "plural": "Zuwächse"
+  },
+  "Fastenzeit": {
+    "article": "die"
+  },
+  "Gabelung": {
+    "article": "die"
+  },
+  "Mikrophon": {
+    "article": "das",
+    "plural": "Mikrophone",
+    "note": "Heute meist „Mikrofon“."
+  },
+  "Muskelkraft": {
+    "article": "die"
+  },
+  "Reinigungsmittel": {
+    "article": "das",
+    "plural": "Reinigungsmittel"
+  },
+  "Fussel": {
+    "article": "der",
+    "note": "Regional auch „die Fussel“."
+  },
+  "Lebensgefährtin": {
+    "plural": "Lebensgefährtinnen"
+  },
+  "Karikatur": {
+    "article": "die"
+  },
+  "Unterkiefer": {
+    "article": "der",
+    "plural": "Unterkiefer"
+  },
+  "Botaniker": {
+    "article": "der",
+    "plural": "Botaniker"
+  },
+  "Wellness": {
+    "article": "die"
+  },
+  "Erderwärmung": {
+    "article": "die"
+  },
+  "Schulung": {
+    "article": "die"
+  },
+  "Schuhmacher": {
+    "article": "der"
+  },
+  "Gros": {
+    "article": "das"
+  },
+  "Variation": {
+    "article": "die"
+  },
+  "Netzhaut": {
+    "article": "die",
+    "plural": "Netzhäute"
+  },
+  "Voraussicht": {
+    "article": "die"
+  },
+  "Transformator": {
+    "plural": "Transformatoren"
+  },
+  "Blütezeit": {
+    "plural": "Blütezeiten"
+  },
+  "Verlockung": {
+    "article": "die"
+  },
+  "Spin": {
+    "article": "der"
+  },
+  "Schrittmacher": {
+    "article": "der",
+    "plural": "Schrittmacher"
+  },
+  "Broccoli": {
+    "note": "Auch „Brokkoli“."
+  },
+  "Rechtsprechung": {
+    "article": "die"
+  },
+  "Bestandsaufnahme": {
+    "plural": "Bestandsaufnahmen"
+  },
+  "Fernfahrer": {
+    "article": "der",
+    "plural": "Fernfahrer"
+  },
+  "Arbeitslosengeld": {
+    "article": "das",
+    "plural": null
+  },
+  "Trilogie": {
+    "article": "die",
+    "plural": "Trilogien"
+  },
+  "Location": {
+    "plural": "Locations"
+  },
+  "Luftfahrt": {
+    "article": "die"
+  },
+  "Kraftstoff": {
+    "article": "der",
+    "plural": "Kraftstoffe"
+  },
+  "Brösel": {
+    "article": "der"
+  },
+  "Überbrückung": {
+    "article": "die"
+  },
+  "Sprint": {
+    "plural": "Sprints"
+  },
+  "Nachforschung": {
+    "article": "die"
+  },
+  "Emblem": {
+    "article": "das",
+    "plural": "Embleme"
+  },
+  "Konsens": {
+    "article": "der"
+  },
+  "Übermaß": {
+    "article": "das"
+  },
+  "Übermittlung": {
+    "article": "die"
+  },
+  "Lebensabend": {
+    "article": "der"
+  },
+  "Musikgeschäft": {
+    "article": "das",
+    "plural": "Musikgeschäfte"
+  },
+  "Ordnungshüter": {
+    "article": "der",
+    "plural": "Ordnungshüter"
+  },
+  "Hauptteil": {
+    "article": "der",
+    "plural": "Hauptteile"
+  },
+  "Umkehrung": {
+    "article": "die"
+  },
+  "Deportation": {
+    "article": "die",
+    "plural": "Deportationen"
+  },
+  "Einmarsch": {
+    "article": "der",
+    "plural": "Einmärsche"
+  },
+  "Leckerli": {
+    "article": "das",
+    "plural": "Leckerlis"
+  },
+  "Zusicherung": {
+    "article": "die",
+    "plural": "Zusicherungen"
+  },
+  "Computerprogramm": {
+    "article": "das",
+    "plural": "Computerprogramme"
+  },
+  "Lehrstuhl": {
+    "plural": "Lehrstühle"
+  },
+  "Plackerei": {
+    "article": "die"
+  },
+  "Autovermietung": {
+    "article": "die"
+  },
+  "Internetseite": {
+    "plural": "Internetseiten"
+  },
+  "Falschheit": {
+    "article": "die"
+  },
+  "Staatsdiener": {
+    "article": "der",
+    "plural": "Staatsdiener"
+  },
+  "Konditor": {
+    "plural": "Konditoren"
+  },
+  "Platzanweiser": {
+    "article": "der",
+    "plural": "Platzanweiser"
+  },
+  "Voreingenommenheit": {
+    "article": "die"
+  },
+  "Anmaßung": {
+    "article": "die"
+  },
+  "Skyline": {
+    "article": "die"
+  },
+  "Bühnenbild": {
+    "article": "das",
+    "plural": "Bühnenbilder"
+  },
+  "Werbebranche": {
+    "article": "die"
+  },
+  "Messung": {
+    "article": "die"
+  },
+  "Freisetzung": {
+    "article": "die"
+  },
+  "File": {
+    "article": "das"
+  },
+  "Intubation": {
+    "plural": "Intubationen"
+  },
+  "Spedition": {
+    "article": "die"
+  },
+  "Review": {
+    "article": "das"
+  },
+  "Schwierigkeitsgrad": {
+    "article": "der",
+    "plural": "Schwierigkeitsgrade"
+  },
+  "Eisbahn": {
+    "article": "die"
+  },
+  "Abenddämmerung": {
+    "article": "die"
+  },
+  "Spielsucht": {
+    "article": "die"
+  },
+  "Seilbahn": {
+    "article": "die"
+  },
+  "Zersetzung": {
+    "article": "die"
+  },
+  "Rosette": {
+    "article": "die",
+    "plural": "Rosetten"
+  },
+  "Monteur": {
+    "article": "der",
+    "plural": "Monteure"
+  },
+  "Zeitlimit": {
+    "article": "das",
+    "plural": "Zeitlimits"
+  },
+  "Bestimmtheit": {
+    "article": "die"
+  },
+  "Laube": {
+    "article": "die"
+  },
+  "Tierschutz": {
+    "note": "Meist ohne Plural."
+  },
+  "Unstimmigkeit": {
+    "article": "die",
+    "plural": "Unstimmigkeiten"
+  },
+  "Zinn": {
+    "article": "das",
+    "note": "Das Material wird meist ohne Plural verwendet."
+  },
+  "Koller": {
+    "article": "der",
+    "note": "Umgangssprachlich, oft in „einen Koller bekommen“."
+  },
+  "Zweisamkeit": {
+    "article": "die"
+  },
+  "Schwingung": {
+    "article": "die",
+    "plural": "Schwingungen"
+  },
+  "Körperhaltung": {
+    "article": "die"
+  },
+  "Ressource": {
+    "article": "die",
+    "plural": "Ressourcen"
+  },
+  "Hasenfuß": {
+    "note": "Umgangssprachlich und oft abwertend."
+  },
+  "Mitbewerber": {
+    "article": "der",
+    "plural": "Mitbewerber"
+  },
+  "Operator": {
+    "article": "der",
+    "plural": "Operatoren"
+  },
+  "Geburtshilfe": {
+    "article": "die"
+  },
+  "Endrunde": {
+    "plural": "Endrunden"
+  },
+  "Arbeitskollege": {
+    "article": "der",
+    "plural": "Arbeitskollegen"
+  },
+  "Verriegelung": {
+    "article": "die"
+  },
+  "Tauschhandel": {
+    "article": "der"
+  },
+  "Rückschritt": {
+    "article": "der",
+    "plural": "Rückschritte"
+  },
+  "Leihwagen": {
+    "article": "der",
+    "plural": "Leihwagen"
+  },
+  "Böschung": {
+    "article": "die"
+  },
+  "Zulieferer": {
+    "article": "der",
+    "plural": "Zulieferer"
+  },
+  "Beschlagnahmung": {
+    "article": "die",
+    "plural": "Beschlagnahmungen"
+  },
+  "Kollaborateur": {
+    "article": "der",
+    "plural": "Kollaborateure"
+  },
+  "Umgehungsstraße": {
+    "plural": "Umgehungsstraßen"
+  },
+  "Parcours": {
+    "article": "der",
+    "plural": "Parcours"
+  },
+  "Staatsoberhaupt": {
+    "plural": "Staatsoberhäupter"
+  },
+  "Segment": {
+    "plural": "Segmente"
+  },
+  "Erhebung": {
+    "plural": "Erhebungen"
+  },
+  "Tiefgang": {
+    "article": "der"
+  },
+  "Hauptperson": {
+    "plural": "Hauptpersonen"
+  },
+  "Verstauchung": {
+    "article": "die"
+  },
+  "Skorbut": {
+    "article": "der"
+  },
+  "Abtrennung": {
+    "article": "die"
+  },
+  "Fingerspitzengefühl": {
+    "note": "Häufig in „Fingerspitzengefühl zeigen“."
+  },
+  "Stimmzettel": {
+    "article": "der",
+    "plural": "Stimmzettel"
+  },
+  "Hauslehrer": {
+    "article": "der",
+    "plural": "Hauslehrer"
+  },
+  "Bekleidung": {
+    "article": "die"
+  },
+  "Panorama": {
+    "article": "das",
+    "plural": "Panoramen"
+  },
+  "Eisenbahner": {
+    "article": "der",
+    "plural": "Eisenbahner"
+  },
+  "Radiergummi": {
+    "article": "der",
+    "note": "Auch „das Radiergummi“ ist gebräuchlich."
+  },
+  "Spagat": {
+    "article": "der"
+  },
+  "Denkfabrik": {
+    "article": "die"
+  },
+  "Bigamie": {
+    "article": "die"
+  },
+  "Beurlaubung": {
+    "article": "die"
+  },
+  "Tiara": {
+    "article": "die",
+    "plural": "Tiaren"
+  },
+  "Konfirmation": {
+    "article": "die"
+  },
+  "Psychoanalytiker": {
+    "article": "der",
+    "plural": "Psychoanalytiker"
+  },
+  "Entlohnung": {
+    "article": "die"
+  },
+  "Molkerei": {
+    "article": "die"
+  },
+  "Mosaik": {
+    "article": "das"
+  },
+  "Choreografie": {
+    "article": "die",
+    "plural": "Choreografien"
+  },
+  "Ansatzpunkt": {
+    "article": "der"
+  },
+  "Prominenz": {
+    "article": "die"
+  },
+  "Aufriss": {
+    "article": "der",
+    "plural": "Aufrisse"
+  },
+  "Huldigung": {
+    "article": "die"
+  },
+  "Tanzlehrer": {
+    "plural": "Tanzlehrer"
+  },
+  "Quantität": {
+    "article": "die"
+  },
+  "Absetzung": {
+    "article": "die",
+    "plural": "Absetzungen"
+  },
+  "Kundenservice": {
+    "article": "der"
+  },
+  "Boykott": {
+    "plural": "Boykotte"
+  },
+  "Mobiliar": {
+    "article": "das"
+  },
+  "Nagelstudio": {
+    "plural": "Nagelstudios"
+  },
+  "Abschaltung": {
+    "article": "die"
+  },
+  "Membran": {
+    "article": "die"
+  },
+  "Schlüsselfigur": {
+    "article": "die",
+    "plural": "Schlüsselfiguren"
+  },
+  "Tamtam": {
+    "note": "In dieser Bedeutung oft in „viel Tamtam um etwas machen“."
+  },
+  "Geschwulst": {
+    "article": "die",
+    "plural": "Geschwülste",
+    "note": "Auch „das Geschwulst“ kommt vor."
+  },
+  "Großraum": {
+    "article": "der"
+  },
+  "Laserstrahl": {
+    "article": "der",
+    "plural": "Laserstrahlen"
+  },
+  "Regatta": {
+    "article": "die",
+    "plural": "Regatten"
+  },
+  "Hilfsorganisation": {
+    "article": "die"
+  },
+  "Drogenbaron": {
+    "article": "der",
+    "plural": "Drogenbarone"
+  },
+  "Bemühung": {
+    "article": "die"
+  },
+  "Durchfahrt": {
+    "article": "die",
+    "plural": "Durchfahrten"
+  },
+  "Kunstmuseum": {
+    "article": "das",
+    "plural": "Kunstmuseen",
+    "note": "Der Plural lautet „Kunstmuseen“, wie bei „Museum – Museen“."
+  },
+  "Baiser": {
+    "article": "das"
+  },
+  "Gesetzesvorlage": {
+    "article": "die",
+    "plural": "Gesetzesvorlagen"
+  },
+  "Loblied": {
+    "article": "das",
+    "plural": "Loblieder"
+  },
+  "Sondereinsatzkommando": {
+    "article": "das",
+    "plural": "Sondereinsatzkommandos"
+  },
+  "Unwahrheit": {
+    "article": "die"
+  },
+  "Körpergröße": {
+    "article": "die"
+  },
+  "Schriftzug": {
+    "plural": "Schriftzüge"
+  },
+  "Lakritz": {
+    "article": "das"
+  },
+  "Hefe": {
+    "article": "die",
+    "plural": "Hefen"
+  },
+  "Örtlichkeit": {
+    "article": "die"
+  },
+  "Rechtsmedizin": {
+    "article": "die"
+  },
+  "Unverfrorenheit": {
+    "article": "die"
+  },
+  "Diskothek": {
+    "article": "die"
+  },
+  "Trainee": {
+    "article": "der"
+  },
+  "Körperpflege": {
+    "article": "die"
+  },
+  "Aufgabenbereich": {
+    "article": "der",
+    "plural": "Aufgabenbereiche"
+  },
+  "Selbstsicherheit": {
+    "article": "die"
+  },
+  "Taucheranzug": {
+    "article": "der",
+    "plural": "Taucheranzüge"
+  },
+  "Martyrium": {
+    "article": "das",
+    "plural": "Martyrien"
+  },
+  "Notsituation": {
+    "article": "die",
+    "plural": "Notsituationen"
+  },
+  "Personalchef": {
+    "article": "der",
+    "plural": "Personalchefs"
+  },
+  "Musikvideo": {
+    "article": "das",
+    "plural": "Musikvideos"
+  },
+  "Liebelei": {
+    "article": "die"
+  },
+  "Partitur": {
+    "article": "die"
+  },
+  "Tragfläche": {
+    "article": "die",
+    "plural": "Tragflächen"
+  },
+  "Haferschleim": {
+    "article": "der"
+  },
+  "Beiwagen": {
+    "article": "der",
+    "plural": "Beiwagen"
+  },
+  "Schultasche": {
+    "article": "die"
+  },
+  "Wedel": {
+    "article": "der"
+  },
+  "Selbsterhaltungstrieb": {
+    "article": "der"
+  },
+  "Luftverschmutzung": {
+    "article": "die"
+  },
+  "Vermehrung": {
+    "article": "die"
+  },
+  "Totgeburt": {
+    "article": "die"
+  },
+  "Workaholic": {
+    "article": "der",
+    "plural": "Workaholics"
+  },
+  "Traumpaar": {
+    "article": "das",
+    "plural": "Traumpaare"
+  },
+  "Gangschaltung": {
+    "article": "die"
+  },
+  "Mutterschaftsurlaub": {
+    "article": "der"
+  },
+  "Hexenschuss": {
+    "plural": "Hexenschüsse"
+  },
+  "Lichtmaschine": {
+    "plural": "Lichtmaschinen"
+  },
+  "Flugverkehr": {
+    "article": "der"
+  },
+  "Hilfeschrei": {
+    "article": "der"
+  },
+  "Missbildung": {
+    "article": "die"
+  },
+  "Verwaltungsrat": {
+    "article": "der",
+    "plural": "Verwaltungsräte"
+  },
+  "Enteignung": {
+    "article": "die"
+  },
+  "Funktionsstörung": {
+    "plural": "Funktionsstörungen"
+  },
+  "Privatlehrer": {
+    "article": "der",
+    "plural": "Privatlehrer"
+  },
+  "Musterung": {
+    "article": "die"
+  },
+  "Erdball": {
+    "plural": "Erdbälle"
+  },
+  "Freistellung": {
+    "article": "die",
+    "plural": "Freistellungen"
+  },
+  "Liebesroman": {
+    "article": "der",
+    "plural": "Liebesromane"
+  },
+  "Abrüstung": {
+    "article": "die"
+  },
+  "Substantiv": {
+    "article": "das",
+    "plural": "Substantive"
+  },
+  "Aristokratie": {
+    "article": "die"
+  },
+  "Politur": {
+    "article": "die"
+  },
+  "Landvermesser": {
+    "article": "der",
+    "plural": "Landvermesser"
+  },
+  "Schnipsel": {
+    "article": "der",
+    "note": "Auch „das Schnipsel“ ist gebräuchlich."
+  },
+  "Aufsichtsbehörde": {
+    "article": "die",
+    "plural": "Aufsichtsbehörden"
+  },
+  "Fluktuation": {
+    "article": "die"
+  },
+  "Selektion": {
+    "article": "die"
+  },
+  "Kletterer": {
+    "plural": "Kletterer"
+  },
+  "Rückkopplung": {
+    "article": "die",
+    "plural": "Rückkopplungen"
+  },
+  "Lobbyist": {
+    "article": "der"
+  },
+  "Oberschenkelknochen": {
+    "article": "der",
+    "plural": "Oberschenkelknochen"
+  },
+  "Titelkampf": {
+    "article": "der",
+    "plural": "Titelkämpfe"
+  },
+  "Wanst": {
+    "article": "der",
+    "plural": "Wänste"
+  },
+  "Heimlichkeit": {
+    "article": "die"
+  },
+  "Berufsverkehr": {
+    "article": "der"
+  },
+  "Schocktherapie": {
+    "article": "die"
+  },
+  "Handball": {
+    "note": "Als Spiel meist ohne Artikel. „Ein Handball“ bezeichnet den Ball."
+  },
+  "Erosion": {
+    "article": "die"
+  },
+  "Forschungsteam": {
+    "article": "das",
+    "plural": "Forschungsteams"
+  },
+  "Bestürzung": {
+    "article": "die"
+  },
+  "Niet": {
+    "article": "der"
+  },
+  "Gischt": {
+    "article": "die",
+    "plural": null,
+    "note": "Auch „der Gischt“ kommt vor."
+  },
+  "Folgerung": {
+    "article": "die"
+  },
+  "Wohnanlage": {
+    "article": "die",
+    "plural": "Wohnanlagen"
+  },
+  "Tram": {
+    "article": "die",
+    "plural": "Trams"
+  },
+  "Gastfreundlichkeit": {
+    "article": "die"
+  },
+  "Sondergenehmigung": {
+    "article": "die",
+    "plural": "Sondergenehmigungen"
+  },
+  "Kunstausstellung": {
+    "article": "die"
+  },
+  "Hohlraum": {
+    "article": "der"
+  },
+  "Ziehung": {
+    "article": "die"
+  },
+  "Nervengift": {
+    "article": "das",
+    "plural": "Nervengifte"
+  },
+  "Legitimation": {
+    "article": "die"
+  },
+  "Diskrepanz": {
+    "article": "die"
+  },
+  "Filmset": {
+    "article": "das",
+    "plural": "Filmsets"
+  },
+  "Stabilisator": {
+    "article": "der",
+    "plural": "Stabilisatoren"
+  },
+  "Cabriolet": {
+    "article": "das"
+  },
+  "Schilderung": {
+    "article": "die"
+  },
+  "Reinigungskraft": {
+    "article": "die",
+    "plural": "Reinigungskräfte"
+  },
+  "Gewalttat": {
+    "article": "die",
+    "plural": "Gewalttaten"
+  },
+  "Ahorn": {
+    "article": "der"
+  },
+  "Unkenntnis": {
+    "article": "die"
+  },
+  "Fußgelenk": {
+    "article": "das",
+    "plural": "Fußgelenke"
+  },
+  "Karies": {
+    "article": "die"
+  },
+  "Bauart": {
+    "plural": "Bauarten"
+  },
+  "Überleitung": {
+    "article": "die",
+    "plural": "Überleitungen"
+  },
+  "Endphase": {
+    "article": "die",
+    "plural": "Endphasen"
+  },
+  "Ausweisung": {
+    "article": "die"
+  },
+  "Nachrichtensendung": {
+    "article": "die"
+  },
+  "Übertritt": {
+    "article": "der",
+    "plural": "Übertritte"
+  },
+  "Namensänderung": {
+    "article": "die",
+    "plural": "Namensänderungen"
+  },
+  "Prägung": {
+    "article": "die"
+  },
+  "Doktrin": {
+    "article": "die"
+  },
+  "Kobalt": {
+    "article": "das"
+  },
+  "Fortbildung": {
+    "article": "die"
+  },
+  "Putzkolonne": {
+    "article": "die",
+    "plural": "Putzkolonnen"
+  },
+  "Umsicht": {
+    "article": "die"
+  },
+  "Brigadegeneral": {
+    "article": "der",
+    "plural": "Brigadegenerale"
+  },
+  "Gerberei": {
+    "article": "die"
+  },
+  "Methodik": {
+    "article": "die"
+  },
+  "Kerbholz": {
+    "note": "„Etwas auf dem Kerbholz haben“ bedeutet, etwas Unrechtes getan zu haben."
+  },
+  "Kostbarkeit": {
+    "article": "die"
+  },
+  "Newcomer": {
+    "article": "der",
+    "plural": "Newcomer"
+  },
+  "Dramatiker": {
+    "article": "der",
+    "plural": "Dramatiker"
+  },
+  "Entnahme": {
+    "article": "die",
+    "plural": "Entnahmen"
+  },
+  "Chancengleichheit": {
+    "article": "die"
+  },
+  "Fleischerei": {
+    "article": "die"
+  },
+  "Pachtvertrag": {
+    "article": "der",
+    "plural": "Pachtverträge"
+  },
+  "Proklamation": {
+    "article": "die",
+    "plural": "Proklamationen"
+  },
+  "Notlösung": {
+    "article": "die"
+  },
+  "Zimmertemperatur": {
+    "article": "die"
+  },
+  "Prolog": {
+    "plural": "Prologe"
+  },
+  "Hilfsarbeiter": {
+    "article": "der",
+    "plural": "Hilfsarbeiter"
+  },
+  "Callcenter": {
+    "article": "das",
+    "plural": "Callcenter"
+  },
+  "Furt": {
+    "article": "die"
+  },
+  "Relation": {
+    "article": "die",
+    "plural": "Relationen"
+  },
+  "Verzierung": {
+    "article": "die",
+    "plural": "Verzierungen"
+  },
+  "Empfindlichkeit": {
+    "article": "die"
+  },
+  "Schulhaus": {
+    "article": "das",
+    "plural": "Schulhäuser"
+  },
+  "Beluga": {
+    "article": "der"
+  },
+  "Memorandum": {
+    "article": "das",
+    "plural": "Memoranden"
+  },
+  "Rangordnung": {
+    "article": "die"
+  },
+  "Strafgesetzbuch": {
+    "plural": "Strafgesetzbücher"
+  },
+  "Kontingent": {
+    "article": "das",
+    "plural": "Kontingente"
+  },
+  "Büttel": {
+    "article": "der"
+  },
+  "Vorposten": {
+    "article": "der",
+    "plural": "Vorposten"
+  },
+  "Cembalo": {
+    "article": "das",
+    "plural": "Cembali"
+  },
+  "Vertrauensperson": {
+    "article": "die"
+  },
+  "Steuerrad": {
+    "article": "das"
+  },
+  "Fanatismus": {
+    "article": "der"
+  },
+  "Telekommunikation": {
+    "article": "die"
+  },
+  "Vergeltungsschlag": {
+    "article": "der",
+    "plural": "Vergeltungsschläge"
+  },
+  "Kompensation": {
+    "article": "die"
+  },
+  "Telephon": {
+    "note": "Heute schreibt man „Telefon“."
+  },
+  "Schandtat": {
+    "article": "die",
+    "plural": "Schandtaten"
+  },
+  "Rechteck": {
+    "article": "das",
+    "plural": "Rechtecke"
+  },
+  "Anamnese": {
+    "article": "die",
+    "plural": "Anamnesen"
+  },
+  "Aufdeckung": {
+    "article": "die"
+  },
+  "Steilhang": {
+    "article": "der",
+    "plural": "Steilhänge"
+  },
+  "Anschaffung": {
+    "article": "die",
+    "plural": "Anschaffungen"
+  },
+  "Verfehlung": {
+    "article": "die"
+  },
+  "Trabant": {
+    "plural": "Trabanten"
+  },
+  "Apartheid": {
+    "article": "die"
+  },
+  "Heilanstalt": {
+    "article": "die"
+  },
+  "Papyrus": {
+    "plural": null
+  },
+  "Tischlerei": {
+    "article": "die"
+  },
+  "Fertigkeit": {
+    "article": "die"
+  },
+  "Silizium": {
+    "article": "das"
+  },
+  "Skinhead": {
+    "article": "der",
+    "plural": "Skinheads"
+  },
+  "Gleichstellung": {
+    "article": "die"
+  },
+  "Burggraben": {
+    "article": "der",
+    "plural": "Burggräben"
+  },
+  "Abenteuerlust": {
+    "article": "die"
+  },
+  "Stechuhr": {
+    "article": "die"
+  },
+  "Abschirmung": {
+    "article": "die"
+  },
+  "Verwundbarkeit": {
+    "article": "die"
+  },
+  "Buchprüfer": {
+    "article": "der",
+    "plural": "Buchprüfer"
+  },
+  "Dividende": {
+    "article": "die",
+    "plural": "Dividenden"
+  },
+  "Staatsangehörigkeit": {
+    "plural": "Staatsangehörigkeiten"
+  },
+  "Wochenlohn": {
+    "article": "der",
+    "plural": "Wochenlöhne"
+  },
+  "Sonderfall": {
+    "article": "der",
+    "plural": "Sonderfälle"
+  },
+  "Kalkulation": {
+    "plural": "Kalkulationen"
+  },
+  "Tagesgeschäft": {
+    "article": "das"
+  },
+  "Legitimität": {
+    "article": "die"
+  },
+  "Abordnung": {
+    "article": "die"
+  },
+  "Strafverfahren": {
+    "article": "das",
+    "plural": "Strafverfahren"
+  },
+  "Bandleader": {
+    "article": "der",
+    "plural": "Bandleader"
+  },
+  "Rezension": {
+    "article": "die"
+  },
+  "Dogma": {
+    "article": "das",
+    "plural": "Dogmen"
+  },
+  "Wachtposten": {
+    "article": "der",
+    "plural": "Wachtposten"
+  },
+  "Singular": {
+    "article": "der",
+    "plural": "Singulare"
+  },
+  "Nichtigkeit": {
+    "article": "die"
+  },
+  "Ausarbeitung": {
+    "article": "die",
+    "plural": "Ausarbeitungen"
+  },
+  "Einstufung": {
+    "article": "die"
+  },
+  "Schnitzerei": {
+    "article": "die",
+    "plural": "Schnitzereien"
+  },
+  "Esche": {
+    "article": "die"
+  },
+  "Verneinung": {
+    "article": "die"
+  },
+  "Intention": {
+    "article": "die"
+  },
+  "Volkshochschule": {
+    "article": "die",
+    "plural": "Volkshochschulen"
+  },
+  "Kurort": {
+    "article": "der",
+    "plural": "Kurorte"
+  },
+  "Abfertigung": {
+    "article": "die"
+  },
+  "Verschlechterung": {
+    "article": "die",
+    "plural": "Verschlechterungen"
+  },
+  "Umgehung": {
+    "article": "die",
+    "plural": "Umgehungen"
+  },
+  "Sparsamkeit": {
+    "article": "die"
+  },
+  "Unachtsamkeit": {
+    "article": "die"
+  },
+  "Popsong": {
+    "article": "der",
+    "plural": "Popsongs"
+  },
+  "Avantgarde": {
+    "article": "die"
+  },
+  "Hetzjagd": {
+    "article": "die"
+  },
+  "Enzephalitis": {
+    "article": "die"
+  },
+  "Zusammenstellung": {
+    "article": "die",
+    "plural": "Zusammenstellungen"
+  },
+  "Katana": {
+    "article": "das"
+  },
+  "Eisenbahnlinie": {
+    "article": "die",
+    "plural": "Eisenbahnlinien"
+  },
+  "Komplizenschaft": {
+    "article": "die"
+  },
+  "Marktpreis": {
+    "article": "der",
+    "plural": "Marktpreise"
+  },
+  "Dualität": {
+    "article": "die"
+  },
+  "Kurzwelle": {
+    "article": "die"
+  },
+  "Schulgebäude": {
+    "article": "das",
+    "plural": "Schulgebäude"
+  },
+  "Trockenheit": {
+    "article": "die"
+  },
+  "Grenzgebiet": {
+    "plural": "Grenzgebiete"
+  },
+  "Berghütte": {
+    "article": "die",
+    "plural": "Berghütten"
+  },
+  "Touristenattraktion": {
+    "article": "die",
+    "plural": "Touristenattraktionen"
+  },
+  "Völkerball": {
+    "note": "Als Spielname meist ohne Artikel."
+  },
+  "Mikrokosmos": {
+    "article": "der"
+  },
+  "Auftragnehmer": {
+    "article": "der",
+    "plural": "Auftragnehmer"
+  },
+  "Schiffswerft": {
+    "article": "die",
+    "plural": "Schiffswerften"
+  },
+  "Fontäne": {
+    "article": "die",
+    "plural": "Fontänen"
+  },
+  "Flachland": {
+    "article": "das"
+  },
+  "Treibjagd": {
+    "article": "die",
+    "plural": "Treibjagden"
+  },
+  "Birke": {
+    "article": "die",
+    "plural": "Birken"
+  },
+  "Unterwürfigkeit": {
+    "article": "die"
+  },
+  "Historie": {
+    "article": "die"
+  },
+  "Entlüftung": {
+    "article": "die"
+  },
+  "Walfisch": {
+    "note": "Heute sagt man meist „Wal“. Wale sind Säugetiere."
+  },
+  "Einzelkämpfer": {
+    "article": "der",
+    "plural": "Einzelkämpfer"
+  },
+  "Mull": {
+    "article": "der"
+  },
+  "Klarstellung": {
+    "article": "die"
+  },
+  "Altpapier": {
+    "plural": null
+  },
+  "Tinktur": {
+    "article": "die"
+  },
+  "Außenhaut": {
+    "article": "die",
+    "plural": "Außenhäute"
+  },
+  "Synchronisation": {
+    "article": "die"
+  },
+  "Dienstvorschrift": {
+    "article": "die",
+    "plural": "Dienstvorschriften"
+  },
+  "Volksmund": {
+    "article": "der"
+  },
+  "Normalfall": {
+    "article": "der",
+    "plural": "Normalfälle"
+  },
+  "Polyp": {
+    "article": "der",
+    "plural": "Polypen"
+  },
+  "Kopfschmerz": {
+    "article": "der",
+    "plural": "Kopfschmerzen"
+  },
+  "Quinoa": {
+    "article": "die"
+  },
+  "Narkosemittel": {
+    "article": "das",
+    "plural": "Narkosemittel"
+  },
+  "Einsatzbereitschaft": {
+    "article": "die"
+  },
+  "Erledigung": {
+    "article": "die"
+  },
+  "Trauerfall": {
+    "article": "der",
+    "plural": "Trauerfälle"
+  },
+  "Rechtmäßigkeit": {
+    "article": "die"
+  },
+  "Würdigung": {
+    "article": "die",
+    "plural": "Würdigungen"
+  },
+  "Hitparade": {
+    "article": "die",
+    "plural": "Hitparaden"
+  },
+  "Ausstoß": {
+    "article": "der",
+    "plural": "Ausstöße"
+  },
+  "Aversion": {
+    "article": "die"
+  },
+  "Arbeitsverhältnis": {
+    "article": "das",
+    "plural": "Arbeitsverhältnisse"
+  },
+  "Dekorateur": {
+    "article": "der",
+    "plural": "Dekorateure"
+  },
+  "Lebenslust": {
+    "article": "die"
+  },
+  "Polizeidienststelle": {
+    "article": "die",
+    "plural": "Polizeidienststellen"
+  },
+  "Telefonverbindung": {
+    "article": "die"
+  },
+  "Kunstfertigkeit": {
+    "article": "die"
+  },
+  "Kür": {
+    "article": "die"
+  },
+  "Stundenglas": {
+    "plural": "Stundengläser"
+  },
+  "Geisterstunde": {
+    "plural": "Geisterstunden"
+  },
+  "Zivilverteidigung": {
+    "article": "die"
+  },
+  "Rechtsmediziner": {
+    "article": "der",
+    "plural": "Rechtsmediziner"
+  },
+  "Ansteckungsgefahr": {
+    "article": "die"
+  },
+  "Telegraf": {
+    "article": "der",
+    "plural": "Telegrafen"
+  },
+  "Schlusswort": {
+    "article": "das"
+  },
+  "Tramper": {
+    "plural": "Tramper"
+  },
+  "Töpfer": {
+    "article": "der"
+  },
+  "Geselligkeit": {
+    "article": "die"
+  },
+  "Lieblingsspeise": {
+    "article": "die",
+    "plural": "Lieblingsspeisen"
+  },
+  "Mutmaßung": {
+    "article": "die",
+    "plural": "Mutmaßungen"
+  },
+  "Rückenwirbel": {
+    "article": "der",
+    "plural": "Rückenwirbel"
+  },
+  "Vortäuschung": {
+    "article": "die"
+  },
+  "Protektion": {
+    "article": "die"
+  },
+  "Methanol": {
+    "article": "das"
+  },
+  "Nougat": {
+    "article": "der"
+  },
+  "Metaphysik": {
+    "article": "die"
+  },
+  "Solarenergie": {
+    "article": "die"
+  }
+}

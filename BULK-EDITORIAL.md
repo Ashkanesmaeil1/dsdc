@@ -129,3 +129,18 @@ python scripts/bulk_editorial.py build --short-articles --prior assets/0.9.16 \
 ```
 
 Run all six release checks above. The schema 3 builder uses the compact core and encodes eligible articles as `[id, definition, example]` with an optional fourth string containing the rest of the usage note. It uses the short form only when expanding it recreates the entire original article. An extra example, second sense, nonstandard sense ID, label, phrase or additional field keeps the full article. Both decoders join the packs by explicit ID. The tests cover malformed rows, reordered articles, reconstruction of the previous release, all 11,500 short articles and equality of the Python and JavaScript outputs.
+
+## Reproduce v0.9.18
+
+The queue selects 2,000 nouns from v0.9.17 without a first definition, using recorded acquisition ranks starting at 39,200. The 21 files follow rank order with some entries deferred for individual review. The saved queue fixes the exact selection. The grammar and usage file covers 489 nouns.
+
+```sh
+python scripts/bulk_editorial.py build --short-nouns --prior assets/0.9.17 \
+  --queue editorial/v0918/queue.json --input editorial/v0918/batch*.psv \
+  --grammar editorial/v0918/grammar.json --release 0.9.18 \
+  --out assets/0.9.18 --report data-reports/v0918_meanings.json
+```
+
+Schema 4 retains schema 3 article IDs. A regular noun can use `[lemma, article, plural, sourceIndices, active]`. A plus sign at the beginning of the plural introduces a suffix appended to the lemma. A single plus sign means the plural equals the lemma. A null value means no plural is recorded. The active flag indicates an original draft with an article. Gender, default IDs and indexed forms are restored in both decoders. Only rows that reproduce the input exactly use this shorthand. Other rows, including nonstandard forms, continue to use the full object.
+
+Run the six release checks above. The compact test verifies all previous records in JavaScript and compares the current production data to the Python output. The Python verifier also checks reconstruction from the saved queue and malformed noun records. Older releases still use their original build flags.
