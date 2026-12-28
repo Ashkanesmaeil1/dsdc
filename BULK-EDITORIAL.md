@@ -56,3 +56,16 @@ python scripts/bulk_editorial.py build --prior assets/0.9.11 \
 ```
 
 Run all five release checks above. Selected noun patches align the article and plural with the intended meaning, including das Siegel, die Taube and der Zoll. The human review stage still applies.
+
+## Reproduce v0.9.13
+
+Build v0.9.12 first or use its published packs. The next five files (batch11 through batch15) add 194 adjectives, 195 verbs, 191 nouns, 193 adjectives and 227 verbs respectively. Ranks use the same acquisition reports as v0.9.12.
+
+```sh
+python scripts/bulk_editorial.py build --prior assets/0.9.12 \
+  --queue editorial/v0913/queue.json --input editorial/v0913/batch*.psv \
+  --grammar editorial/v0913/grammar.json --release 0.9.13 \
+  --out assets/0.9.13 --report data-reports/v0913_meanings.json
+```
+
+Run all five checks. The Python verification also compares with v0.9.11, verifying the combined 2,000 previously undefined spellings, unchanged earlier senses, disjoint IDs and distinct new example sentences. DOM checks cover das Pony and das Plastik in their intended readings.

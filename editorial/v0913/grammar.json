@@ -1,0 +1,128 @@
+{
+  "Dimension": {
+    "article": "die"
+  },
+  "Notiz": {
+    "article": "die"
+  },
+  "Bestrafung": {
+    "article": "die"
+  },
+  "Lieferwagen": {
+    "article": "der",
+    "plural": "Lieferwagen"
+  },
+  "Flut": {
+    "article": "die"
+  },
+  "Qual": {
+    "article": "die"
+  },
+  "Schlamassel": {
+    "article": "der",
+    "note": "Auch das Schlamassel ist gebräuchlich."
+  },
+  "Jahreszeit": {
+    "article": "die"
+  },
+  "Rockmusik": {
+    "article": "die"
+  },
+  "Vulkan": {
+    "article": "der"
+  },
+  "Menschlichkeit": {
+    "article": "die",
+    "plural": null
+  },
+  "Nachfrage": {
+    "article": "die",
+    "plural": null,
+    "note": "Bei der Bedeutung „zusätzliche Frage“ ist der Plural „Nachfragen“ üblich."
+  },
+  "Kassette": {
+    "article": "die"
+  },
+  "Erleichterung": {
+    "article": "die"
+  },
+  "Auktion": {
+    "article": "die"
+  },
+  "Fahndung": {
+    "article": "die"
+  },
+  "Fracht": {
+    "article": "die"
+  },
+  "Predigt": {
+    "article": "die"
+  },
+  "Berührung": {
+    "article": "die"
+  },
+  "Bonus": {
+    "article": "der",
+    "plural": "Boni / Bonusse"
+  },
+  "Dekan": {
+    "article": "der",
+    "plural": "Dekane"
+  },
+  "Pony": {
+    "article": "das",
+    "plural": "Ponys",
+    "note": "Das Pony ist ein kleines Pferd. Der Pony bezeichnet die Haare über der Stirn."
+  },
+  "Semester": {
+    "article": "das",
+    "plural": "Semester"
+  },
+  "Plastik": {
+    "article": "das",
+    "plural": null,
+    "note": "Das Plastik bezeichnet das Material. Die Plastik ist ein dreidimensionales Kunstwerk."
+  },
+  "Software": {
+    "article": "die",
+    "plural": null
+  },
+  "Ehrgeiz": {
+    "article": "der",
+    "plural": null
+  },
+  "Sturz": {
+    "article": "der",
+    "plural": "Stürze"
+  },
+  "Spaghetti": {
+    "article": "die",
+    "plural": "Spaghetti",
+    "pluralOnly": true,
+    "note": "Hier im Plural gebraucht."
+  },
+  "Hingabe": {
+    "article": "die",
+    "plural": null
+  },
+  "Armut": {
+    "article": "die",
+    "plural": null
+  },
+  "Aufsicht": {
+    "article": "die",
+    "plural": null
+  },
+  "Vergeltung": {
+    "article": "die",
+    "plural": null
+  },
+  "Verschwendung": {
+    "article": "die",
+    "plural": null
+  },
+  "Rücksicht": {
+    "article": "die",
+    "plural": null
+  }
+}

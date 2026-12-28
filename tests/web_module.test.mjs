@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.12/',import.meta.url);
+const root=new URL('../assets/0.9.13/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -682,3 +682,13 @@ for (const [q,article,plural] of [['Taube','die','Tauben'],['Zoll','der','Zölle
  assert(block.textContent.includes(plural),q);
 }
 console.log('PASS v0.9.12 definitions, examples, notes and noun grammar');
+for(const [q,article,def] of [['Plastik','das','Material'],['Pony','das','Pferd'],['Dekan','der','Fakultät'],['Spaghetti','die','Nudeln']]){
+ input(q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ assert(block.querySelector('.definition').textContent.includes(def),q);
+ assert.equal(block.querySelectorAll('.example').length,1,q);
+}
+input('anprobieren');assert(nodes.entry.querySelector('.example').textContent.includes('Probier die Jacke an'));
+input('knusprig');assert(nodes.entry.querySelector('.definition').textContent.includes('Kauen'));
+console.log('PASS v0.9.13 noun readings, separable verb and adjective');

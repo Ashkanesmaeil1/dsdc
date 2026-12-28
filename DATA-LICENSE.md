@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.13 initial definitions
+
+The 1,000 learner definitions, 1,000 examples and 34 selected grammar or usage patches in editorial/v0913 were independently written for DSDC. They are original drafts pending human review. As in v0.9.12 the selection uses existing acquisition report ranks (FrequencyWords, CC BY-SA 4.0). The underlying lexical sources and record credits are preserved. No external definitions, examples or audio were imported.
+
 ## v0.9.12 initial definitions
 
 The six editorial/v0912/batch*.psv files provide 1,000 independent German first meanings and 1,000 original examples. The 32 grammar or usage patches are in editorial/v0912/grammar.json. All new writing is marked as draft. Queue ranks come from the retained v0.9.4–v0.9.7 acquisition reports using the existing FrequencyWords ranking (CC BY-SA 4.0). All prior source credits and terms remain in force. No third-party definitions, examples or audio were added.

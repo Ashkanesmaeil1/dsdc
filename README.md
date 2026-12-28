@@ -1,7 +1,13 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.12**. Independent German-language learner's dictionary.
+Current release: **v0.9.13**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.13 – 2,000-word target reached across two releases
+
+A further 1,000 previously empty spellings (191 nouns, 422 verbs, 387 adjectives) now have an independent German explanation and an example. There are **5,887 defined spellings out of 20,000 (29.435%)** and 14,113 without a first meaning. Together v0.9.12 and v0.9.13 add 2,000 first meanings, 2,000 distinct examples and 66 grammar or usage patches. These are first drafts pending independent language review. The older 5,769 senses without examples remain a separate task.
+
+See the [editorial inputs](editorial/v0913/), [report](data-reports/v0913_meanings.json) and [build instructions](BULK-EDITORIAL.md). Tests compare both batches with v0.9.11, including all earlier senses and IDs. Exact search covers all spellings and 270 indexed forms in the two batches. The initial payload is 1,517,350 bytes. Simulated offline, article display and study tests passed. Physical device tests remain pending.
 
 ## v0.9.12 – 1,000 more initial definitions
 

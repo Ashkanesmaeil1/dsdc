@@ -1,0 +1,6023 @@
+{
+  "version": "0.9.13",
+  "headwords": 20000,
+  "records": 20278,
+  "definedHeadwords": 5887,
+  "headwordDrafts": 14113,
+  "senses": 11256,
+  "emptySenses": 5769,
+  "examples": 8559,
+  "newHeadwords": 1000,
+  "newSenses": 1000,
+  "newExamples": 1000,
+  "newByPos": {
+    "noun": 191,
+    "verb": 422,
+    "adjective": 387
+  },
+  "grammarPatched": 34,
+  "entries": [
+    {
+      "id": "chirurg.noun",
+      "lemma": "Chirurg",
+      "pos": "noun",
+      "rank": 8116
+    },
+    {
+      "id": "wal.noun",
+      "lemma": "Wal",
+      "pos": "noun",
+      "rank": 8117
+    },
+    {
+      "id": "center.noun",
+      "lemma": "Center",
+      "pos": "noun",
+      "rank": 8119
+    },
+    {
+      "id": "note.noun",
+      "lemma": "Note",
+      "pos": "noun",
+      "rank": 8129
+    },
+    {
+      "id": "datei.noun",
+      "lemma": "Datei",
+      "pos": "noun",
+      "rank": 8130
+    },
+    {
+      "id": "dimension.noun",
+      "lemma": "Dimension",
+      "pos": "noun",
+      "rank": 8135
+    },
+    {
+      "id": "wecker.noun",
+      "lemma": "Wecker",
+      "pos": "noun",
+      "rank": 8137
+    },
+    {
+      "id": "campus.noun",
+      "lemma": "Campus",
+      "pos": "noun",
+      "rank": 8151
+    },
+    {
+      "id": "hospital.noun",
+      "lemma": "Hospital",
+      "pos": "noun",
+      "rank": 8153
+    },
+    {
+      "id": "aufsicht.noun",
+      "lemma": "Aufsicht",
+      "pos": "noun",
+      "rank": 8157
+    },
+    {
+      "id": "hündchen.noun",
+      "lemma": "Hündchen",
+      "pos": "noun",
+      "rank": 8158
+    },
+    {
+      "id": "gegenstand.noun",
+      "lemma": "Gegenstand",
+      "pos": "noun",
+      "rank": 8159
+    },
+    {
+      "id": "sünder.noun",
+      "lemma": "Sünder",
+      "pos": "noun",
+      "rank": 8164
+    },
+    {
+      "id": "köchin.noun",
+      "lemma": "Köchin",
+      "pos": "noun",
+      "rank": 8176
+    },
+    {
+      "id": "beichte.noun",
+      "lemma": "Beichte",
+      "pos": "noun",
+      "rank": 8178
+    },
+    {
+      "id": "wurst.noun",
+      "lemma": "Wurst",
+      "pos": "noun",
+      "rank": 8188
+    },
+    {
+      "id": "notiz.noun",
+      "lemma": "Notiz",
+      "pos": "noun",
+      "rank": 8189
+    },
+    {
+      "id": "antrieb.noun",
+      "lemma": "Antrieb",
+      "pos": "noun",
+      "rank": 8192
+    },
+    {
+      "id": "armut.noun",
+      "lemma": "Armut",
+      "pos": "noun",
+      "rank": 8195
+    },
+    {
+      "id": "parade.noun",
+      "lemma": "Parade",
+      "pos": "noun",
+      "rank": 8197
+    },
+    {
+      "id": "bestrafung.noun",
+      "lemma": "Bestrafung",
+      "pos": "noun",
+      "rank": 8204
+    },
+    {
+      "id": "perücke.noun",
+      "lemma": "Perücke",
+      "pos": "noun",
+      "rank": 8207
+    },
+    {
+      "id": "hummer.noun",
+      "lemma": "Hummer",
+      "pos": "noun",
+      "rank": 8209
+    },
+    {
+      "id": "drittel.noun",
+      "lemma": "Drittel",
+      "pos": "noun",
+      "rank": 8213
+    },
+    {
+      "id": "budget.noun",
+      "lemma": "Budget",
+      "pos": "noun",
+      "rank": 8214
+    },
+    {
+      "id": "lieferwagen.noun",
+      "lemma": "Lieferwagen",
+      "pos": "noun",
+      "rank": 8215
+    },
+    {
+      "id": "drang.noun",
+      "lemma": "Drang",
+      "pos": "noun",
+      "rank": 8219
+    },
+    {
+      "id": "tierarzt.noun",
+      "lemma": "Tierarzt",
+      "pos": "noun",
+      "rank": 8228
+    },
+    {
+      "id": "sturz.noun",
+      "lemma": "Sturz",
+      "pos": "noun",
+      "rank": 8231
+    },
+    {
+      "id": "abkommen.noun",
+      "lemma": "Abkommen",
+      "pos": "noun",
+      "rank": 8237
+    },
+    {
+      "id": "tänzer.noun",
+      "lemma": "Tänzer",
+      "pos": "noun",
+      "rank": 8238
+    },
+    {
+      "id": "autobahn.noun",
+      "lemma": "Autobahn",
+      "pos": "noun",
+      "rank": 8243
+    },
+    {
+      "id": "mandant.noun",
+      "lemma": "Mandant",
+      "pos": "noun",
+      "rank": 8244
+    },
+    {
+      "id": "sprichwort.noun",
+      "lemma": "Sprichwort",
+      "pos": "noun",
+      "rank": 8248
+    },
+    {
+      "id": "vergeltung.noun",
+      "lemma": "Vergeltung",
+      "pos": "noun",
+      "rank": 8250
+    },
+    {
+      "id": "schnurrbart.noun",
+      "lemma": "Schnurrbart",
+      "pos": "noun",
+      "rank": 8258
+    },
+    {
+      "id": "brötchen.noun",
+      "lemma": "Brötchen",
+      "pos": "noun",
+      "rank": 8261
+    },
+    {
+      "id": "flut.noun",
+      "lemma": "Flut",
+      "pos": "noun",
+      "rank": 8262
+    },
+    {
+      "id": "ministerium.noun",
+      "lemma": "Ministerium",
+      "pos": "noun",
+      "rank": 8266
+    },
+    {
+      "id": "anker.noun",
+      "lemma": "Anker",
+      "pos": "noun",
+      "rank": 8269
+    },
+    {
+      "id": "qual.noun",
+      "lemma": "Qual",
+      "pos": "noun",
+      "rank": 8271
+    },
+    {
+      "id": "debatte.noun",
+      "lemma": "Debatte",
+      "pos": "noun",
+      "rank": 8273
+    },
+    {
+      "id": "informant.noun",
+      "lemma": "Informant",
+      "pos": "noun",
+      "rank": 8274
+    },
+    {
+      "id": "rückseite.noun",
+      "lemma": "Rückseite",
+      "pos": "noun",
+      "rank": 8279
+    },
+    {
+      "id": "spezialität.noun",
+      "lemma": "Spezialität",
+      "pos": "noun",
+      "rank": 8280
+    },
+    {
+      "id": "schimmer.noun",
+      "lemma": "Schimmer",
+      "pos": "noun",
+      "rank": 8281
+    },
+    {
+      "id": "terrorist.noun",
+      "lemma": "Terrorist",
+      "pos": "noun",
+      "rank": 8284
+    },
+    {
+      "id": "zeitschrift.noun",
+      "lemma": "Zeitschrift",
+      "pos": "noun",
+      "rank": 8291
+    },
+    {
+      "id": "schlamassel.noun",
+      "lemma": "Schlamassel",
+      "pos": "noun",
+      "rank": 8295
+    },
+    {
+      "id": "abstimmung.noun",
+      "lemma": "Abstimmung",
+      "pos": "noun",
+      "rank": 8301
+    },
+    {
+      "id": "senat.noun",
+      "lemma": "Senat",
+      "pos": "noun",
+      "rank": 8303
+    },
+    {
+      "id": "bridge.noun",
+      "lemma": "Bridge",
+      "pos": "noun",
+      "rank": 8306
+    },
+    {
+      "id": "jahreszeit.noun",
+      "lemma": "Jahreszeit",
+      "pos": "noun",
+      "rank": 8310
+    },
+    {
+      "id": "segel.noun",
+      "lemma": "Segel",
+      "pos": "noun",
+      "rank": 8314
+    },
+    {
+      "id": "taschentuch.noun",
+      "lemma": "Taschentuch",
+      "pos": "noun",
+      "rank": 8318
+    },
+    {
+      "id": "rockmusik.noun",
+      "lemma": "Rockmusik",
+      "pos": "noun",
+      "rank": 8320
+    },
+    {
+      "id": "weiche.noun",
+      "lemma": "Weiche",
+      "pos": "noun",
+      "rank": 8332
+    },
+    {
+      "id": "jeep.noun",
+      "lemma": "Jeep",
+      "pos": "noun",
+      "rank": 8339
+    },
+    {
+      "id": "bildschirm.noun",
+      "lemma": "Bildschirm",
+      "pos": "noun",
+      "rank": 8343
+    },
+    {
+      "id": "attentat.noun",
+      "lemma": "Attentat",
+      "pos": "noun",
+      "rank": 8351
+    },
+    {
+      "id": "verschwendung.noun",
+      "lemma": "Verschwendung",
+      "pos": "noun",
+      "rank": 8353
+    },
+    {
+      "id": "geschirr.noun",
+      "lemma": "Geschirr",
+      "pos": "noun",
+      "rank": 8358
+    },
+    {
+      "id": "ähnlichkeit.noun",
+      "lemma": "Ähnlichkeit",
+      "pos": "noun",
+      "rank": 8359
+    },
+    {
+      "id": "bon.noun",
+      "lemma": "Bon",
+      "pos": "noun",
+      "rank": 8365
+    },
+    {
+      "id": "vorname.noun",
+      "lemma": "Vorname",
+      "pos": "noun",
+      "rank": 8371
+    },
+    {
+      "id": "elefant.noun",
+      "lemma": "Elefant",
+      "pos": "noun",
+      "rank": 8378
+    },
+    {
+      "id": "gewebe.noun",
+      "lemma": "Gewebe",
+      "pos": "noun",
+      "rank": 8380
+    },
+    {
+      "id": "eichhörnchen.noun",
+      "lemma": "Eichhörnchen",
+      "pos": "noun",
+      "rank": 8385
+    },
+    {
+      "id": "wechsel.noun",
+      "lemma": "Wechsel",
+      "pos": "noun",
+      "rank": 8388
+    },
+    {
+      "id": "höschen.noun",
+      "lemma": "Höschen",
+      "pos": "noun",
+      "rank": 8394
+    },
+    {
+      "id": "vulkan.noun",
+      "lemma": "Vulkan",
+      "pos": "noun",
+      "rank": 8399
+    },
+    {
+      "id": "abgrund.noun",
+      "lemma": "Abgrund",
+      "pos": "noun",
+      "rank": 8405
+    },
+    {
+      "id": "mittagspause.noun",
+      "lemma": "Mittagspause",
+      "pos": "noun",
+      "rank": 8418
+    },
+    {
+      "id": "wettkampf.noun",
+      "lemma": "Wettkampf",
+      "pos": "noun",
+      "rank": 8419
+    },
+    {
+      "id": "locke.noun",
+      "lemma": "Locke",
+      "pos": "noun",
+      "rank": 8439
+    },
+    {
+      "id": "feuerzeug.noun",
+      "lemma": "Feuerzeug",
+      "pos": "noun",
+      "rank": 8444
+    },
+    {
+      "id": "serienmörder.noun",
+      "lemma": "Serienmörder",
+      "pos": "noun",
+      "rank": 8446
+    },
+    {
+      "id": "alkoholiker.noun",
+      "lemma": "Alkoholiker",
+      "pos": "noun",
+      "rank": 8451
+    },
+    {
+      "id": "rückweg.noun",
+      "lemma": "Rückweg",
+      "pos": "noun",
+      "rank": 8456
+    },
+    {
+      "id": "heimweg.noun",
+      "lemma": "Heimweg",
+      "pos": "noun",
+      "rank": 8459
+    },
+    {
+      "id": "menschlichkeit.noun",
+      "lemma": "Menschlichkeit",
+      "pos": "noun",
+      "rank": 8460
+    },
+    {
+      "id": "premiere.noun",
+      "lemma": "Premiere",
+      "pos": "noun",
+      "rank": 8466
+    },
+    {
+      "id": "geschäftsführer.noun",
+      "lemma": "Geschäftsführer",
+      "pos": "noun",
+      "rank": 8472
+    },
+    {
+      "id": "strafzettel.noun",
+      "lemma": "Strafzettel",
+      "pos": "noun",
+      "rank": 8475
+    },
+    {
+      "id": "pulver.noun",
+      "lemma": "Pulver",
+      "pos": "noun",
+      "rank": 8479
+    },
+    {
+      "id": "lebewohl.noun",
+      "lemma": "Lebewohl",
+      "pos": "noun",
+      "rank": 8486
+    },
+    {
+      "id": "reporterin.noun",
+      "lemma": "Reporterin",
+      "pos": "noun",
+      "rank": 8487
+    },
+    {
+      "id": "vorwand.noun",
+      "lemma": "Vorwand",
+      "pos": "noun",
+      "rank": 8490
+    },
+    {
+      "id": "beobachtung.noun",
+      "lemma": "Beobachtung",
+      "pos": "noun",
+      "rank": 8498
+    },
+    {
+      "id": "lebenslauf.noun",
+      "lemma": "Lebenslauf",
+      "pos": "noun",
+      "rank": 8503
+    },
+    {
+      "id": "anrufbeantworter.noun",
+      "lemma": "Anrufbeantworter",
+      "pos": "noun",
+      "rank": 8504
+    },
+    {
+      "id": "rücksicht.noun",
+      "lemma": "Rücksicht",
+      "pos": "noun",
+      "rank": 8510
+    },
+    {
+      "id": "lamm.noun",
+      "lemma": "Lamm",
+      "pos": "noun",
+      "rank": 8511
+    },
+    {
+      "id": "dachboden.noun",
+      "lemma": "Dachboden",
+      "pos": "noun",
+      "rank": 8515
+    },
+    {
+      "id": "retter.noun",
+      "lemma": "Retter",
+      "pos": "noun",
+      "rank": 8520
+    },
+    {
+      "id": "pullover.noun",
+      "lemma": "Pullover",
+      "pos": "noun",
+      "rank": 8530
+    },
+    {
+      "id": "spitzel.noun",
+      "lemma": "Spitzel",
+      "pos": "noun",
+      "rank": 8535
+    },
+    {
+      "id": "produzent.noun",
+      "lemma": "Produzent",
+      "pos": "noun",
+      "rank": 8551
+    },
+    {
+      "id": "zwischenfall.noun",
+      "lemma": "Zwischenfall",
+      "pos": "noun",
+      "rank": 8552
+    },
+    {
+      "id": "pflege.noun",
+      "lemma": "Pflege",
+      "pos": "noun",
+      "rank": 8558
+    },
+    {
+      "id": "kanzler.noun",
+      "lemma": "Kanzler",
+      "pos": "noun",
+      "rank": 8564
+    },
+    {
+      "id": "sahne.noun",
+      "lemma": "Sahne",
+      "pos": "noun",
+      "rank": 8568
+    },
+    {
+      "id": "binde.noun",
+      "lemma": "Binde",
+      "pos": "noun",
+      "rank": 8569
+    },
+    {
+      "id": "schlitten.noun",
+      "lemma": "Schlitten",
+      "pos": "noun",
+      "rank": 8571
+    },
+    {
+      "id": "dinosaurier.noun",
+      "lemma": "Dinosaurier",
+      "pos": "noun",
+      "rank": 8591
+    },
+    {
+      "id": "wahrscheinlichkeit.noun",
+      "lemma": "Wahrscheinlichkeit",
+      "pos": "noun",
+      "rank": 8592
+    },
+    {
+      "id": "nachfrage.noun",
+      "lemma": "Nachfrage",
+      "pos": "noun",
+      "rank": 8595
+    },
+    {
+      "id": "pony.noun",
+      "lemma": "Pony",
+      "pos": "noun",
+      "rank": 8597
+    },
+    {
+      "id": "materie.noun",
+      "lemma": "Materie",
+      "pos": "noun",
+      "rank": 8598
+    },
+    {
+      "id": "unterwelt.noun",
+      "lemma": "Unterwelt",
+      "pos": "noun",
+      "rank": 8602
+    },
+    {
+      "id": "neuigkeit.noun",
+      "lemma": "Neuigkeit",
+      "pos": "noun",
+      "rank": 8607
+    },
+    {
+      "id": "semester.noun",
+      "lemma": "Semester",
+      "pos": "noun",
+      "rank": 8610
+    },
+    {
+      "id": "glanz.noun",
+      "lemma": "Glanz",
+      "pos": "noun",
+      "rank": 8615
+    },
+    {
+      "id": "fähre.noun",
+      "lemma": "Fähre",
+      "pos": "noun",
+      "rank": 8616
+    },
+    {
+      "id": "fotograf.noun",
+      "lemma": "Fotograf",
+      "pos": "noun",
+      "rank": 8623
+    },
+    {
+      "id": "eigentümer.noun",
+      "lemma": "Eigentümer",
+      "pos": "noun",
+      "rank": 8624
+    },
+    {
+      "id": "kindergarten.noun",
+      "lemma": "Kindergarten",
+      "pos": "noun",
+      "rank": 8629
+    },
+    {
+      "id": "kassette.noun",
+      "lemma": "Kassette",
+      "pos": "noun",
+      "rank": 8635
+    },
+    {
+      "id": "kandidat.noun",
+      "lemma": "Kandidat",
+      "pos": "noun",
+      "rank": 8641
+    },
+    {
+      "id": "klempner.noun",
+      "lemma": "Klempner",
+      "pos": "noun",
+      "rank": 8642
+    },
+    {
+      "id": "spaghetti.noun",
+      "lemma": "Spaghetti",
+      "pos": "noun",
+      "rank": 8648
+    },
+    {
+      "id": "franzose.noun",
+      "lemma": "Franzose",
+      "pos": "noun",
+      "rank": 8649
+    },
+    {
+      "id": "schlauch.noun",
+      "lemma": "Schlauch",
+      "pos": "noun",
+      "rank": 8655
+    },
+    {
+      "id": "landschaft.noun",
+      "lemma": "Landschaft",
+      "pos": "noun",
+      "rank": 8659
+    },
+    {
+      "id": "funktion.noun",
+      "lemma": "Funktion",
+      "pos": "noun",
+      "rank": 8660
+    },
+    {
+      "id": "veranstaltung.noun",
+      "lemma": "Veranstaltung",
+      "pos": "noun",
+      "rank": 8666
+    },
+    {
+      "id": "schülerin.noun",
+      "lemma": "Schülerin",
+      "pos": "noun",
+      "rank": 8671
+    },
+    {
+      "id": "künstlerin.noun",
+      "lemma": "Künstlerin",
+      "pos": "noun",
+      "rank": 8673
+    },
+    {
+      "id": "schöpfer.noun",
+      "lemma": "Schöpfer",
+      "pos": "noun",
+      "rank": 8675
+    },
+    {
+      "id": "erleichterung.noun",
+      "lemma": "Erleichterung",
+      "pos": "noun",
+      "rank": 8678
+    },
+    {
+      "id": "auktion.noun",
+      "lemma": "Auktion",
+      "pos": "noun",
+      "rank": 8680
+    },
+    {
+      "id": "regal.noun",
+      "lemma": "Regal",
+      "pos": "noun",
+      "rank": 8681
+    },
+    {
+      "id": "niveau.noun",
+      "lemma": "Niveau",
+      "pos": "noun",
+      "rank": 8684
+    },
+    {
+      "id": "fahndung.noun",
+      "lemma": "Fahndung",
+      "pos": "noun",
+      "rank": 8685
+    },
+    {
+      "id": "mathematik.noun",
+      "lemma": "Mathematik",
+      "pos": "noun",
+      "rank": 8688
+    },
+    {
+      "id": "matratze.noun",
+      "lemma": "Matratze",
+      "pos": "noun",
+      "rank": 8692
+    },
+    {
+      "id": "mordwaffe.noun",
+      "lemma": "Mordwaffe",
+      "pos": "noun",
+      "rank": 8694
+    },
+    {
+      "id": "arbeitgeber.noun",
+      "lemma": "Arbeitgeber",
+      "pos": "noun",
+      "rank": 8701
+    },
+    {
+      "id": "beruhigungsmittel.noun",
+      "lemma": "Beruhigungsmittel",
+      "pos": "noun",
+      "rank": 8704
+    },
+    {
+      "id": "weltall.noun",
+      "lemma": "Weltall",
+      "pos": "noun",
+      "rank": 8713
+    },
+    {
+      "id": "ballon.noun",
+      "lemma": "Ballon",
+      "pos": "noun",
+      "rank": 8723
+    },
+    {
+      "id": "rudel.noun",
+      "lemma": "Rudel",
+      "pos": "noun",
+      "rank": 8726
+    },
+    {
+      "id": "horizont.noun",
+      "lemma": "Horizont",
+      "pos": "noun",
+      "rank": 8728
+    },
+    {
+      "id": "dekan.noun",
+      "lemma": "Dekan",
+      "pos": "noun",
+      "rank": 8732
+    },
+    {
+      "id": "umzug.noun",
+      "lemma": "Umzug",
+      "pos": "noun",
+      "rank": 8734
+    },
+    {
+      "id": "sängerin.noun",
+      "lemma": "Sängerin",
+      "pos": "noun",
+      "rank": 8736
+    },
+    {
+      "id": "limousine.noun",
+      "lemma": "Limousine",
+      "pos": "noun",
+      "rank": 8739
+    },
+    {
+      "id": "fracht.noun",
+      "lemma": "Fracht",
+      "pos": "noun",
+      "rank": 8740
+    },
+    {
+      "id": "struktur.noun",
+      "lemma": "Struktur",
+      "pos": "noun",
+      "rank": 8746
+    },
+    {
+      "id": "kerker.noun",
+      "lemma": "Kerker",
+      "pos": "noun",
+      "rank": 8747
+    },
+    {
+      "id": "christ.noun",
+      "lemma": "Christ",
+      "pos": "noun",
+      "rank": 8750
+    },
+    {
+      "id": "nachname.noun",
+      "lemma": "Nachname",
+      "pos": "noun",
+      "rank": 8754
+    },
+    {
+      "id": "händchen.noun",
+      "lemma": "Händchen",
+      "pos": "noun",
+      "rank": 8755
+    },
+    {
+      "id": "birne.noun",
+      "lemma": "Birne",
+      "pos": "noun",
+      "rank": 8757
+    },
+    {
+      "id": "predigt.noun",
+      "lemma": "Predigt",
+      "pos": "noun",
+      "rank": 8761
+    },
+    {
+      "id": "software.noun",
+      "lemma": "Software",
+      "pos": "noun",
+      "rank": 8765
+    },
+    {
+      "id": "eingriff.noun",
+      "lemma": "Eingriff",
+      "pos": "noun",
+      "rank": 8771
+    },
+    {
+      "id": "zuflucht.noun",
+      "lemma": "Zuflucht",
+      "pos": "noun",
+      "rank": 8775
+    },
+    {
+      "id": "generator.noun",
+      "lemma": "Generator",
+      "pos": "noun",
+      "rank": 8776
+    },
+    {
+      "id": "union.noun",
+      "lemma": "Union",
+      "pos": "noun",
+      "rank": 8777
+    },
+    {
+      "id": "arbeitsplatz.noun",
+      "lemma": "Arbeitsplatz",
+      "pos": "noun",
+      "rank": 8782
+    },
+    {
+      "id": "bruch.noun",
+      "lemma": "Bruch",
+      "pos": "noun",
+      "rank": 8786
+    },
+    {
+      "id": "plastik.noun",
+      "lemma": "Plastik",
+      "pos": "noun",
+      "rank": 8792
+    },
+    {
+      "id": "leder.noun",
+      "lemma": "Leder",
+      "pos": "noun",
+      "rank": 8796
+    },
+    {
+      "id": "schmutz.noun",
+      "lemma": "Schmutz",
+      "pos": "noun",
+      "rank": 8800
+    },
+    {
+      "id": "komitee.noun",
+      "lemma": "Komitee",
+      "pos": "noun",
+      "rank": 8804
+    },
+    {
+      "id": "durchsage.noun",
+      "lemma": "Durchsage",
+      "pos": "noun",
+      "rank": 8808
+    },
+    {
+      "id": "stiefvater.noun",
+      "lemma": "Stiefvater",
+      "pos": "noun",
+      "rank": 8810
+    },
+    {
+      "id": "alarmstufe.noun",
+      "lemma": "Alarmstufe",
+      "pos": "noun",
+      "rank": 8822
+    },
+    {
+      "id": "rüstung.noun",
+      "lemma": "Rüstung",
+      "pos": "noun",
+      "rank": 8825
+    },
+    {
+      "id": "attentäter.noun",
+      "lemma": "Attentäter",
+      "pos": "noun",
+      "rank": 8826
+    },
+    {
+      "id": "gewohnheit.noun",
+      "lemma": "Gewohnheit",
+      "pos": "noun",
+      "rank": 8828
+    },
+    {
+      "id": "kindermädchen.noun",
+      "lemma": "Kindermädchen",
+      "pos": "noun",
+      "rank": 8830
+    },
+    {
+      "id": "werwolf.noun",
+      "lemma": "Werwolf",
+      "pos": "noun",
+      "rank": 8845
+    },
+    {
+      "id": "ehrgeiz.noun",
+      "lemma": "Ehrgeiz",
+      "pos": "noun",
+      "rank": 8848
+    },
+    {
+      "id": "aufenthaltsort.noun",
+      "lemma": "Aufenthaltsort",
+      "pos": "noun",
+      "rank": 8849
+    },
+    {
+      "id": "gruß.noun",
+      "lemma": "Gruß",
+      "pos": "noun",
+      "rank": 8851
+    },
+    {
+      "id": "zeichnung.noun",
+      "lemma": "Zeichnung",
+      "pos": "noun",
+      "rank": 8857
+    },
+    {
+      "id": "geige.noun",
+      "lemma": "Geige",
+      "pos": "noun",
+      "rank": 8858
+    },
+    {
+      "id": "fortsetzung.noun",
+      "lemma": "Fortsetzung",
+      "pos": "noun",
+      "rank": 8859
+    },
+    {
+      "id": "glückstag.noun",
+      "lemma": "Glückstag",
+      "pos": "noun",
+      "rank": 8861
+    },
+    {
+      "id": "hacker.noun",
+      "lemma": "Hacker",
+      "pos": "noun",
+      "rank": 8868
+    },
+    {
+      "id": "hingabe.noun",
+      "lemma": "Hingabe",
+      "pos": "noun",
+      "rank": 8869
+    },
+    {
+      "id": "bandit.noun",
+      "lemma": "Bandit",
+      "pos": "noun",
+      "rank": 8873
+    },
+    {
+      "id": "nerv.noun",
+      "lemma": "Nerv",
+      "pos": "noun",
+      "rank": 8879
+    },
+    {
+      "id": "berührung.noun",
+      "lemma": "Berührung",
+      "pos": "noun",
+      "rank": 8880
+    },
+    {
+      "id": "sattel.noun",
+      "lemma": "Sattel",
+      "pos": "noun",
+      "rank": 8882
+    },
+    {
+      "id": "poesie.noun",
+      "lemma": "Poesie",
+      "pos": "noun",
+      "rank": 8886
+    },
+    {
+      "id": "perspektive.noun",
+      "lemma": "Perspektive",
+      "pos": "noun",
+      "rank": 8892
+    },
+    {
+      "id": "schildkröte.noun",
+      "lemma": "Schildkröte",
+      "pos": "noun",
+      "rank": 8901
+    },
+    {
+      "id": "bonus.noun",
+      "lemma": "Bonus",
+      "pos": "noun",
+      "rank": 8904
+    },
+    {
+      "id": "beheben.v",
+      "lemma": "beheben",
+      "pos": "verb",
+      "rank": 10841
+    },
+    {
+      "id": "hereinkommen.v",
+      "lemma": "hereinkommen",
+      "pos": "verb",
+      "rank": 10844
+    },
+    {
+      "id": "reduzieren.v",
+      "lemma": "reduzieren",
+      "pos": "verb",
+      "rank": 10879
+    },
+    {
+      "id": "vermieten.v",
+      "lemma": "vermieten",
+      "pos": "verb",
+      "rank": 10881
+    },
+    {
+      "id": "ausweichen.v",
+      "lemma": "ausweichen",
+      "pos": "verb",
+      "rank": 10884
+    },
+    {
+      "id": "angucken.v",
+      "lemma": "angucken",
+      "pos": "verb",
+      "rank": 10886
+    },
+    {
+      "id": "pumpen.v",
+      "lemma": "pumpen",
+      "pos": "verb",
+      "rank": 10902
+    },
+    {
+      "id": "betrinken.v",
+      "lemma": "betrinken",
+      "pos": "verb",
+      "rank": 10911
+    },
+    {
+      "id": "ernten.v",
+      "lemma": "ernten",
+      "pos": "verb",
+      "rank": 10921
+    },
+    {
+      "id": "erleichtern.v",
+      "lemma": "erleichtern",
+      "pos": "verb",
+      "rank": 10929
+    },
+    {
+      "id": "aufreißen.v",
+      "lemma": "aufreißen",
+      "pos": "verb",
+      "rank": 10943
+    },
+    {
+      "id": "poltern.v",
+      "lemma": "poltern",
+      "pos": "verb",
+      "rank": 10953
+    },
+    {
+      "id": "erfreuen.v",
+      "lemma": "erfreuen",
+      "pos": "verb",
+      "rank": 10954
+    },
+    {
+      "id": "unterdrücken.v",
+      "lemma": "unterdrücken",
+      "pos": "verb",
+      "rank": 10959
+    },
+    {
+      "id": "zusammenleben.v",
+      "lemma": "zusammenleben",
+      "pos": "verb",
+      "rank": 10981
+    },
+    {
+      "id": "joggen.v",
+      "lemma": "joggen",
+      "pos": "verb",
+      "rank": 11058
+    },
+    {
+      "id": "weitergeben.v",
+      "lemma": "weitergeben",
+      "pos": "verb",
+      "rank": 11063
+    },
+    {
+      "id": "entziehen.v",
+      "lemma": "entziehen",
+      "pos": "verb",
+      "rank": 11098
+    },
+    {
+      "id": "schmuggeln.v",
+      "lemma": "schmuggeln",
+      "pos": "verb",
+      "rank": 11104
+    },
+    {
+      "id": "ausfallen.v",
+      "lemma": "ausfallen",
+      "pos": "verb",
+      "rank": 11118
+    },
+    {
+      "id": "improvisieren.v",
+      "lemma": "improvisieren",
+      "pos": "verb",
+      "rank": 11143
+    },
+    {
+      "id": "tanken.v",
+      "lemma": "tanken",
+      "pos": "verb",
+      "rank": 11145
+    },
+    {
+      "id": "einschüchtern.v",
+      "lemma": "einschüchtern",
+      "pos": "verb",
+      "rank": 11146
+    },
+    {
+      "id": "berechnen.v",
+      "lemma": "berechnen",
+      "pos": "verb",
+      "rank": 11149
+    },
+    {
+      "id": "befördern.v",
+      "lemma": "befördern",
+      "pos": "verb",
+      "rank": 11150
+    },
+    {
+      "id": "streicheln.v",
+      "lemma": "streicheln",
+      "pos": "verb",
+      "rank": 11153
+    },
+    {
+      "id": "nachgeben.v",
+      "lemma": "nachgeben",
+      "pos": "verb",
+      "rank": 11187
+    },
+    {
+      "id": "wiehern.v",
+      "lemma": "wiehern",
+      "pos": "verb",
+      "rank": 11195
+    },
+    {
+      "id": "verschließen.v",
+      "lemma": "verschließen",
+      "pos": "verb",
+      "rank": 11205
+    },
+    {
+      "id": "schleifen.v",
+      "lemma": "schleifen",
+      "pos": "verb",
+      "rank": 11259
+    },
+    {
+      "id": "widersetzen.v",
+      "lemma": "widersetzen",
+      "pos": "verb",
+      "rank": 11340
+    },
+    {
+      "id": "abbiegen.v",
+      "lemma": "abbiegen",
+      "pos": "verb",
+      "rank": 11403
+    },
+    {
+      "id": "surfen.v",
+      "lemma": "surfen",
+      "pos": "verb",
+      "rank": 11435
+    },
+    {
+      "id": "hintergehen.v",
+      "lemma": "hintergehen",
+      "pos": "verb",
+      "rank": 11436
+    },
+    {
+      "id": "ausstellen.v",
+      "lemma": "ausstellen",
+      "pos": "verb",
+      "rank": 11493
+    },
+    {
+      "id": "rankommen.v",
+      "lemma": "rankommen",
+      "pos": "verb",
+      "rank": 11525
+    },
+    {
+      "id": "segnen.v",
+      "lemma": "segnen",
+      "pos": "verb",
+      "rank": 11541
+    },
+    {
+      "id": "krallen.v",
+      "lemma": "krallen",
+      "pos": "verb",
+      "rank": 11545
+    },
+    {
+      "id": "schmelzen.v",
+      "lemma": "schmelzen",
+      "pos": "verb",
+      "rank": 11565
+    },
+    {
+      "id": "einreichen.v",
+      "lemma": "einreichen",
+      "pos": "verb",
+      "rank": 11572
+    },
+    {
+      "id": "stillhalten.v",
+      "lemma": "stillhalten",
+      "pos": "verb",
+      "rank": 11593
+    },
+    {
+      "id": "isolieren.v",
+      "lemma": "isolieren",
+      "pos": "verb",
+      "rank": 11611
+    },
+    {
+      "id": "aufbewahren.v",
+      "lemma": "aufbewahren",
+      "pos": "verb",
+      "rank": 11626
+    },
+    {
+      "id": "herauskommen.v",
+      "lemma": "herauskommen",
+      "pos": "verb",
+      "rank": 11628
+    },
+    {
+      "id": "bewältigen.v",
+      "lemma": "bewältigen",
+      "pos": "verb",
+      "rank": 11642
+    },
+    {
+      "id": "davonlaufen.v",
+      "lemma": "davonlaufen",
+      "pos": "verb",
+      "rank": 11649
+    },
+    {
+      "id": "befriedigen.v",
+      "lemma": "befriedigen",
+      "pos": "verb",
+      "rank": 11654
+    },
+    {
+      "id": "würdigen.v",
+      "lemma": "würdigen",
+      "pos": "verb",
+      "rank": 11679
+    },
+    {
+      "id": "trocknen.v",
+      "lemma": "trocknen",
+      "pos": "verb",
+      "rank": 11681
+    },
+    {
+      "id": "hüpfen.v",
+      "lemma": "hüpfen",
+      "pos": "verb",
+      "rank": 11699
+    },
+    {
+      "id": "zurückbleiben.v",
+      "lemma": "zurückbleiben",
+      "pos": "verb",
+      "rank": 11732
+    },
+    {
+      "id": "kühlen.v",
+      "lemma": "kühlen",
+      "pos": "verb",
+      "rank": 11752
+    },
+    {
+      "id": "besetzen.v",
+      "lemma": "besetzen",
+      "pos": "verb",
+      "rank": 11764
+    },
+    {
+      "id": "kreuzen.v",
+      "lemma": "kreuzen",
+      "pos": "verb",
+      "rank": 11767
+    },
+    {
+      "id": "erleiden.v",
+      "lemma": "erleiden",
+      "pos": "verb",
+      "rank": 11790
+    },
+    {
+      "id": "kopieren.v",
+      "lemma": "kopieren",
+      "pos": "verb",
+      "rank": 11799
+    },
+    {
+      "id": "wegkommen.v",
+      "lemma": "wegkommen",
+      "pos": "verb",
+      "rank": 11816
+    },
+    {
+      "id": "übermitteln.v",
+      "lemma": "übermitteln",
+      "pos": "verb",
+      "rank": 11830
+    },
+    {
+      "id": "verkraften.v",
+      "lemma": "verkraften",
+      "pos": "verb",
+      "rank": 11839
+    },
+    {
+      "id": "klarmachen.v",
+      "lemma": "klarmachen",
+      "pos": "verb",
+      "rank": 11846
+    },
+    {
+      "id": "fluchen.v",
+      "lemma": "fluchen",
+      "pos": "verb",
+      "rank": 11868
+    },
+    {
+      "id": "überschreiten.v",
+      "lemma": "überschreiten",
+      "pos": "verb",
+      "rank": 11889
+    },
+    {
+      "id": "versenken.v",
+      "lemma": "versenken",
+      "pos": "verb",
+      "rank": 11894
+    },
+    {
+      "id": "fördern.v",
+      "lemma": "fördern",
+      "pos": "verb",
+      "rank": 11895
+    },
+    {
+      "id": "beerdigen.v",
+      "lemma": "beerdigen",
+      "pos": "verb",
+      "rank": 11901
+    },
+    {
+      "id": "hinnehmen.v",
+      "lemma": "hinnehmen",
+      "pos": "verb",
+      "rank": 11926
+    },
+    {
+      "id": "belegen.v",
+      "lemma": "belegen",
+      "pos": "verb",
+      "rank": 11931
+    },
+    {
+      "id": "murmeln.v",
+      "lemma": "murmeln",
+      "pos": "verb",
+      "rank": 11940
+    },
+    {
+      "id": "entschlüsseln.v",
+      "lemma": "entschlüsseln",
+      "pos": "verb",
+      "rank": 11959
+    },
+    {
+      "id": "entfliehen.v",
+      "lemma": "entfliehen",
+      "pos": "verb",
+      "rank": 12014
+    },
+    {
+      "id": "demütigen.v",
+      "lemma": "demütigen",
+      "pos": "verb",
+      "rank": 12021
+    },
+    {
+      "id": "einleiten.v",
+      "lemma": "einleiten",
+      "pos": "verb",
+      "rank": 12037
+    },
+    {
+      "id": "demonstrieren.v",
+      "lemma": "demonstrieren",
+      "pos": "verb",
+      "rank": 12041
+    },
+    {
+      "id": "sausen.v",
+      "lemma": "sausen",
+      "pos": "verb",
+      "rank": 12057
+    },
+    {
+      "id": "entschärfen.v",
+      "lemma": "entschärfen",
+      "pos": "verb",
+      "rank": 12099
+    },
+    {
+      "id": "einstecken.v",
+      "lemma": "einstecken",
+      "pos": "verb",
+      "rank": 12102
+    },
+    {
+      "id": "rausschmeißen.v",
+      "lemma": "rausschmeißen",
+      "pos": "verb",
+      "rank": 12121
+    },
+    {
+      "id": "notieren.v",
+      "lemma": "notieren",
+      "pos": "verb",
+      "rank": 12136
+    },
+    {
+      "id": "erwidern.v",
+      "lemma": "erwidern",
+      "pos": "verb",
+      "rank": 12137
+    },
+    {
+      "id": "lokalisieren.v",
+      "lemma": "lokalisieren",
+      "pos": "verb",
+      "rank": 12142
+    },
+    {
+      "id": "beschatten.v",
+      "lemma": "beschatten",
+      "pos": "verb",
+      "rank": 12147
+    },
+    {
+      "id": "nachschauen.v",
+      "lemma": "nachschauen",
+      "pos": "verb",
+      "rank": 12159
+    },
+    {
+      "id": "verkleiden.v",
+      "lemma": "verkleiden",
+      "pos": "verb",
+      "rank": 12163
+    },
+    {
+      "id": "wiederfinden.v",
+      "lemma": "wiederfinden",
+      "pos": "verb",
+      "rank": 12167
+    },
+    {
+      "id": "ausreichen.v",
+      "lemma": "ausreichen",
+      "pos": "verb",
+      "rank": 12193
+    },
+    {
+      "id": "platzieren.v",
+      "lemma": "platzieren",
+      "pos": "verb",
+      "rank": 12260
+    },
+    {
+      "id": "lindern.v",
+      "lemma": "lindern",
+      "pos": "verb",
+      "rank": 12267
+    },
+    {
+      "id": "hinstellen.v",
+      "lemma": "hinstellen",
+      "pos": "verb",
+      "rank": 12271
+    },
+    {
+      "id": "entsprechen.v",
+      "lemma": "entsprechen",
+      "pos": "verb",
+      "rank": 12276
+    },
+    {
+      "id": "aufladen.v",
+      "lemma": "aufladen",
+      "pos": "verb",
+      "rank": 12277
+    },
+    {
+      "id": "vorziehen.v",
+      "lemma": "vorziehen",
+      "pos": "verb",
+      "rank": 12339
+    },
+    {
+      "id": "klammern.v",
+      "lemma": "klammern",
+      "pos": "verb",
+      "rank": 12346
+    },
+    {
+      "id": "beitragen.v",
+      "lemma": "beitragen",
+      "pos": "verb",
+      "rank": 12349
+    },
+    {
+      "id": "plündern.v",
+      "lemma": "plündern",
+      "pos": "verb",
+      "rank": 12351
+    },
+    {
+      "id": "betäuben.v",
+      "lemma": "betäuben",
+      "pos": "verb",
+      "rank": 12358
+    },
+    {
+      "id": "definieren.v",
+      "lemma": "definieren",
+      "pos": "verb",
+      "rank": 12369
+    },
+    {
+      "id": "ausüben.v",
+      "lemma": "ausüben",
+      "pos": "verb",
+      "rank": 12374
+    },
+    {
+      "id": "verlängern.v",
+      "lemma": "verlängern",
+      "pos": "verb",
+      "rank": 12376
+    },
+    {
+      "id": "zurücknehmen.v",
+      "lemma": "zurücknehmen",
+      "pos": "verb",
+      "rank": 12393
+    },
+    {
+      "id": "faulen.v",
+      "lemma": "faulen",
+      "pos": "verb",
+      "rank": 12426
+    },
+    {
+      "id": "kritisieren.v",
+      "lemma": "kritisieren",
+      "pos": "verb",
+      "rank": 12436
+    },
+    {
+      "id": "gießen.v",
+      "lemma": "gießen",
+      "pos": "verb",
+      "rank": 12444
+    },
+    {
+      "id": "entwischen.v",
+      "lemma": "entwischen",
+      "pos": "verb",
+      "rank": 12471
+    },
+    {
+      "id": "rudern.v",
+      "lemma": "rudern",
+      "pos": "verb",
+      "rank": 12484
+    },
+    {
+      "id": "neigen.v",
+      "lemma": "neigen",
+      "pos": "verb",
+      "rank": 12488
+    },
+    {
+      "id": "blühen.v",
+      "lemma": "blühen",
+      "pos": "verb",
+      "rank": 12494
+    },
+    {
+      "id": "zitieren.v",
+      "lemma": "zitieren",
+      "pos": "verb",
+      "rank": 12505
+    },
+    {
+      "id": "blamieren.v",
+      "lemma": "blamieren",
+      "pos": "verb",
+      "rank": 12509
+    },
+    {
+      "id": "vorenthalten.v",
+      "lemma": "vorenthalten",
+      "pos": "verb",
+      "rank": 12515
+    },
+    {
+      "id": "draufgehen.v",
+      "lemma": "draufgehen",
+      "pos": "verb",
+      "rank": 12555
+    },
+    {
+      "id": "beteiligen.v",
+      "lemma": "beteiligen",
+      "pos": "verb",
+      "rank": 12557
+    },
+    {
+      "id": "hinkommen.v",
+      "lemma": "hinkommen",
+      "pos": "verb",
+      "rank": 12595
+    },
+    {
+      "id": "sehnen.v",
+      "lemma": "sehnen",
+      "pos": "verb",
+      "rank": 12609
+    },
+    {
+      "id": "vorführen.v",
+      "lemma": "vorführen",
+      "pos": "verb",
+      "rank": 12617
+    },
+    {
+      "id": "vorspielen.v",
+      "lemma": "vorspielen",
+      "pos": "verb",
+      "rank": 12626
+    },
+    {
+      "id": "renovieren.v",
+      "lemma": "renovieren",
+      "pos": "verb",
+      "rank": 12634
+    },
+    {
+      "id": "stützen.v",
+      "lemma": "stützen",
+      "pos": "verb",
+      "rank": 12637
+    },
+    {
+      "id": "nachweisen.v",
+      "lemma": "nachweisen",
+      "pos": "verb",
+      "rank": 12638
+    },
+    {
+      "id": "abfeuern.v",
+      "lemma": "abfeuern",
+      "pos": "verb",
+      "rank": 12664
+    },
+    {
+      "id": "seufzen.v",
+      "lemma": "seufzen",
+      "pos": "verb",
+      "rank": 12666
+    },
+    {
+      "id": "verübeln.v",
+      "lemma": "verübeln",
+      "pos": "verb",
+      "rank": 12667
+    },
+    {
+      "id": "zugreifen.v",
+      "lemma": "zugreifen",
+      "pos": "verb",
+      "rank": 12686
+    },
+    {
+      "id": "steigern.v",
+      "lemma": "steigern",
+      "pos": "verb",
+      "rank": 12720
+    },
+    {
+      "id": "lutschen.v",
+      "lemma": "lutschen",
+      "pos": "verb",
+      "rank": 12726
+    },
+    {
+      "id": "scheppern.v",
+      "lemma": "scheppern",
+      "pos": "verb",
+      "rank": 12731
+    },
+    {
+      "id": "erwürgen.v",
+      "lemma": "erwürgen",
+      "pos": "verb",
+      "rank": 12766
+    },
+    {
+      "id": "veranlassen.v",
+      "lemma": "veranlassen",
+      "pos": "verb",
+      "rank": 12774
+    },
+    {
+      "id": "unterbringen.v",
+      "lemma": "unterbringen",
+      "pos": "verb",
+      "rank": 12782
+    },
+    {
+      "id": "erkunden.v",
+      "lemma": "erkunden",
+      "pos": "verb",
+      "rank": 12791
+    },
+    {
+      "id": "zufügen.v",
+      "lemma": "zufügen",
+      "pos": "verb",
+      "rank": 12793
+    },
+    {
+      "id": "wischen.v",
+      "lemma": "wischen",
+      "pos": "verb",
+      "rank": 12802
+    },
+    {
+      "id": "beladen.v",
+      "lemma": "beladen",
+      "pos": "verb",
+      "rank": 12819
+    },
+    {
+      "id": "abliefern.v",
+      "lemma": "abliefern",
+      "pos": "verb",
+      "rank": 12820
+    },
+    {
+      "id": "sabotieren.v",
+      "lemma": "sabotieren",
+      "pos": "verb",
+      "rank": 12825
+    },
+    {
+      "id": "aufbringen.v",
+      "lemma": "aufbringen",
+      "pos": "verb",
+      "rank": 12863
+    },
+    {
+      "id": "anstarren.v",
+      "lemma": "anstarren",
+      "pos": "verb",
+      "rank": 12864
+    },
+    {
+      "id": "beitreten.v",
+      "lemma": "beitreten",
+      "pos": "verb",
+      "rank": 12882
+    },
+    {
+      "id": "zurückschicken.v",
+      "lemma": "zurückschicken",
+      "pos": "verb",
+      "rank": 12890
+    },
+    {
+      "id": "enthüllen.v",
+      "lemma": "enthüllen",
+      "pos": "verb",
+      "rank": 12891
+    },
+    {
+      "id": "hinhalten.v",
+      "lemma": "hinhalten",
+      "pos": "verb",
+      "rank": 12898
+    },
+    {
+      "id": "bewerben.v",
+      "lemma": "bewerben",
+      "pos": "verb",
+      "rank": 12903
+    },
+    {
+      "id": "überreichen.v",
+      "lemma": "überreichen",
+      "pos": "verb",
+      "rank": 12917
+    },
+    {
+      "id": "verachten.v",
+      "lemma": "verachten",
+      "pos": "verb",
+      "rank": 12938
+    },
+    {
+      "id": "ausatmen.v",
+      "lemma": "ausatmen",
+      "pos": "verb",
+      "rank": 12945
+    },
+    {
+      "id": "bessern.v",
+      "lemma": "bessern",
+      "pos": "verb",
+      "rank": 12949
+    },
+    {
+      "id": "anfühlen.v",
+      "lemma": "anfühlen",
+      "pos": "verb",
+      "rank": 12962
+    },
+    {
+      "id": "durchschauen.v",
+      "lemma": "durchschauen",
+      "pos": "verb",
+      "rank": 12963
+    },
+    {
+      "id": "markieren.v",
+      "lemma": "markieren",
+      "pos": "verb",
+      "rank": 12975
+    },
+    {
+      "id": "surren.v",
+      "lemma": "surren",
+      "pos": "verb",
+      "rank": 12982
+    },
+    {
+      "id": "anschnallen.v",
+      "lemma": "anschnallen",
+      "pos": "verb",
+      "rank": 12997
+    },
+    {
+      "id": "zusammenreißen.v",
+      "lemma": "zusammenreißen",
+      "pos": "verb",
+      "rank": 13020
+    },
+    {
+      "id": "vollbringen.v",
+      "lemma": "vollbringen",
+      "pos": "verb",
+      "rank": 13023
+    },
+    {
+      "id": "frieren.v",
+      "lemma": "frieren",
+      "pos": "verb",
+      "rank": 13031
+    },
+    {
+      "id": "genehmigen.v",
+      "lemma": "genehmigen",
+      "pos": "verb",
+      "rank": 13035
+    },
+    {
+      "id": "vortäuschen.v",
+      "lemma": "vortäuschen",
+      "pos": "verb",
+      "rank": 13055
+    },
+    {
+      "id": "hetzen.v",
+      "lemma": "hetzen",
+      "pos": "verb",
+      "rank": 13056
+    },
+    {
+      "id": "vorgeben.v",
+      "lemma": "vorgeben",
+      "pos": "verb",
+      "rank": 13057
+    },
+    {
+      "id": "nachvollziehen.v",
+      "lemma": "nachvollziehen",
+      "pos": "verb",
+      "rank": 13076
+    },
+    {
+      "id": "zelten.v",
+      "lemma": "zelten",
+      "pos": "verb",
+      "rank": 13092
+    },
+    {
+      "id": "schmoren.v",
+      "lemma": "schmoren",
+      "pos": "verb",
+      "rank": 13099
+    },
+    {
+      "id": "schaufeln.v",
+      "lemma": "schaufeln",
+      "pos": "verb",
+      "rank": 13105
+    },
+    {
+      "id": "auslassen.v",
+      "lemma": "auslassen",
+      "pos": "verb",
+      "rank": 13111
+    },
+    {
+      "id": "aufgehen.v",
+      "lemma": "aufgehen",
+      "pos": "verb",
+      "rank": 13150
+    },
+    {
+      "id": "zusammenkommen.v",
+      "lemma": "zusammenkommen",
+      "pos": "verb",
+      "rank": 13152
+    },
+    {
+      "id": "abschlagen.v",
+      "lemma": "abschlagen",
+      "pos": "verb",
+      "rank": 13164
+    },
+    {
+      "id": "spülen.v",
+      "lemma": "spülen",
+      "pos": "verb",
+      "rank": 13167
+    },
+    {
+      "id": "meckern.v",
+      "lemma": "meckern",
+      "pos": "verb",
+      "rank": 13171
+    },
+    {
+      "id": "nachsitzen.v",
+      "lemma": "nachsitzen",
+      "pos": "verb",
+      "rank": 13244
+    },
+    {
+      "id": "übergehen.v",
+      "lemma": "übergehen",
+      "pos": "verb",
+      "rank": 13246
+    },
+    {
+      "id": "abfangen.v",
+      "lemma": "abfangen",
+      "pos": "verb",
+      "rank": 13268
+    },
+    {
+      "id": "betreffen.v",
+      "lemma": "betreffen",
+      "pos": "verb",
+      "rank": 13270
+    },
+    {
+      "id": "karren.v",
+      "lemma": "karren",
+      "pos": "verb",
+      "rank": 13288
+    },
+    {
+      "id": "begehren.v",
+      "lemma": "begehren",
+      "pos": "verb",
+      "rank": 13301
+    },
+    {
+      "id": "abtreten.v",
+      "lemma": "abtreten",
+      "pos": "verb",
+      "rank": 13302
+    },
+    {
+      "id": "teilhaben.v",
+      "lemma": "teilhaben",
+      "pos": "verb",
+      "rank": 13317
+    },
+    {
+      "id": "gebären.v",
+      "lemma": "gebären",
+      "pos": "verb",
+      "rank": 13321
+    },
+    {
+      "id": "schrauben.v",
+      "lemma": "schrauben",
+      "pos": "verb",
+      "rank": 13341
+    },
+    {
+      "id": "ticken.v",
+      "lemma": "ticken",
+      "pos": "verb",
+      "rank": 13342
+    },
+    {
+      "id": "ertränken.v",
+      "lemma": "ertränken",
+      "pos": "verb",
+      "rank": 13344
+    },
+    {
+      "id": "verfehlen.v",
+      "lemma": "verfehlen",
+      "pos": "verb",
+      "rank": 13348
+    },
+    {
+      "id": "auferstehen.v",
+      "lemma": "auferstehen",
+      "pos": "verb",
+      "rank": 13363
+    },
+    {
+      "id": "krähen.v",
+      "lemma": "krähen",
+      "pos": "verb",
+      "rank": 13365
+    },
+    {
+      "id": "umfallen.v",
+      "lemma": "umfallen",
+      "pos": "verb",
+      "rank": 13374
+    },
+    {
+      "id": "rumstehen.v",
+      "lemma": "rumstehen",
+      "pos": "verb",
+      "rank": 13377
+    },
+    {
+      "id": "polieren.v",
+      "lemma": "polieren",
+      "pos": "verb",
+      "rank": 13393
+    },
+    {
+      "id": "anrühren.v",
+      "lemma": "anrühren",
+      "pos": "verb",
+      "rank": 13397
+    },
+    {
+      "id": "überspringen.v",
+      "lemma": "überspringen",
+      "pos": "verb",
+      "rank": 13402
+    },
+    {
+      "id": "einspringen.v",
+      "lemma": "einspringen",
+      "pos": "verb",
+      "rank": 13412
+    },
+    {
+      "id": "erneuern.v",
+      "lemma": "erneuern",
+      "pos": "verb",
+      "rank": 13428
+    },
+    {
+      "id": "betonen.v",
+      "lemma": "betonen",
+      "pos": "verb",
+      "rank": 13431
+    },
+    {
+      "id": "verwöhnen.v",
+      "lemma": "verwöhnen",
+      "pos": "verb",
+      "rank": 13452
+    },
+    {
+      "id": "anheuern.v",
+      "lemma": "anheuern",
+      "pos": "verb",
+      "rank": 13469
+    },
+    {
+      "id": "bestreiten.v",
+      "lemma": "bestreiten",
+      "pos": "verb",
+      "rank": 13475
+    },
+    {
+      "id": "aushelfen.v",
+      "lemma": "aushelfen",
+      "pos": "verb",
+      "rank": 13489
+    },
+    {
+      "id": "repräsentieren.v",
+      "lemma": "repräsentieren",
+      "pos": "verb",
+      "rank": 13496
+    },
+    {
+      "id": "behindern.v",
+      "lemma": "behindern",
+      "pos": "verb",
+      "rank": 13503
+    },
+    {
+      "id": "babysitten.v",
+      "lemma": "babysitten",
+      "pos": "verb",
+      "rank": 13513
+    },
+    {
+      "id": "benennen.v",
+      "lemma": "benennen",
+      "pos": "verb",
+      "rank": 13524
+    },
+    {
+      "id": "anführen.v",
+      "lemma": "anführen",
+      "pos": "verb",
+      "rank": 13526
+    },
+    {
+      "id": "beben.v",
+      "lemma": "beben",
+      "pos": "verb",
+      "rank": 13548
+    },
+    {
+      "id": "bekennen.v",
+      "lemma": "bekennen",
+      "pos": "verb",
+      "rank": 13580
+    },
+    {
+      "id": "entsorgen.v",
+      "lemma": "entsorgen",
+      "pos": "verb",
+      "rank": 13610
+    },
+    {
+      "id": "verschlingen.v",
+      "lemma": "verschlingen",
+      "pos": "verb",
+      "rank": 13614
+    },
+    {
+      "id": "rutschen.v",
+      "lemma": "rutschen",
+      "pos": "verb",
+      "rank": 13630
+    },
+    {
+      "id": "kuscheln.v",
+      "lemma": "kuscheln",
+      "pos": "verb",
+      "rank": 13640
+    },
+    {
+      "id": "dringen.v",
+      "lemma": "dringen",
+      "pos": "verb",
+      "rank": 13644
+    },
+    {
+      "id": "schnüffeln.v",
+      "lemma": "schnüffeln",
+      "pos": "verb",
+      "rank": 13658
+    },
+    {
+      "id": "aufführen.v",
+      "lemma": "aufführen",
+      "pos": "verb",
+      "rank": 13659
+    },
+    {
+      "id": "winken.v",
+      "lemma": "winken",
+      "pos": "verb",
+      "rank": 13660
+    },
+    {
+      "id": "revanchieren.v",
+      "lemma": "revanchieren",
+      "pos": "verb",
+      "rank": 13662
+    },
+    {
+      "id": "schubsen.v",
+      "lemma": "schubsen",
+      "pos": "verb",
+      "rank": 13672
+    },
+    {
+      "id": "zwitschern.v",
+      "lemma": "zwitschern",
+      "pos": "verb",
+      "rank": 13683
+    },
+    {
+      "id": "anbringen.v",
+      "lemma": "anbringen",
+      "pos": "verb",
+      "rank": 13689
+    },
+    {
+      "id": "wackeln.v",
+      "lemma": "wackeln",
+      "pos": "verb",
+      "rank": 13698
+    },
+    {
+      "id": "interviewen.v",
+      "lemma": "interviewen",
+      "pos": "verb",
+      "rank": 13700
+    },
+    {
+      "id": "wiederherstellen.v",
+      "lemma": "wiederherstellen",
+      "pos": "verb",
+      "rank": 13701
+    },
+    {
+      "id": "donnern.v",
+      "lemma": "donnern",
+      "pos": "verb",
+      "rank": 13710
+    },
+    {
+      "id": "schmieren.v",
+      "lemma": "schmieren",
+      "pos": "verb",
+      "rank": 13716
+    },
+    {
+      "id": "wegschicken.v",
+      "lemma": "wegschicken",
+      "pos": "verb",
+      "rank": 13741
+    },
+    {
+      "id": "festlegen.v",
+      "lemma": "festlegen",
+      "pos": "verb",
+      "rank": 13746
+    },
+    {
+      "id": "stabilisieren.v",
+      "lemma": "stabilisieren",
+      "pos": "verb",
+      "rank": 13757
+    },
+    {
+      "id": "züchten.v",
+      "lemma": "züchten",
+      "pos": "verb",
+      "rank": 13774
+    },
+    {
+      "id": "pflücken.v",
+      "lemma": "pflücken",
+      "pos": "verb",
+      "rank": 13778
+    },
+    {
+      "id": "nachholen.v",
+      "lemma": "nachholen",
+      "pos": "verb",
+      "rank": 13815
+    },
+    {
+      "id": "wiedererkennen.v",
+      "lemma": "wiedererkennen",
+      "pos": "verb",
+      "rank": 13853
+    },
+    {
+      "id": "untertauchen.v",
+      "lemma": "untertauchen",
+      "pos": "verb",
+      "rank": 13862
+    },
+    {
+      "id": "entwerfen.v",
+      "lemma": "entwerfen",
+      "pos": "verb",
+      "rank": 13863
+    },
+    {
+      "id": "erlassen.v",
+      "lemma": "erlassen",
+      "pos": "verb",
+      "rank": 13872
+    },
+    {
+      "id": "verjagen.v",
+      "lemma": "verjagen",
+      "pos": "verb",
+      "rank": 13915
+    },
+    {
+      "id": "eingeben.v",
+      "lemma": "eingeben",
+      "pos": "verb",
+      "rank": 13922
+    },
+    {
+      "id": "überweisen.v",
+      "lemma": "überweisen",
+      "pos": "verb",
+      "rank": 13937
+    },
+    {
+      "id": "vorliegen.v",
+      "lemma": "vorliegen",
+      "pos": "verb",
+      "rank": 13948
+    },
+    {
+      "id": "verwischen.v",
+      "lemma": "verwischen",
+      "pos": "verb",
+      "rank": 13955
+    },
+    {
+      "id": "ansetzen.v",
+      "lemma": "ansetzen",
+      "pos": "verb",
+      "rank": 13956
+    },
+    {
+      "id": "überwältigen.v",
+      "lemma": "überwältigen",
+      "pos": "verb",
+      "rank": 13965
+    },
+    {
+      "id": "erzielen.v",
+      "lemma": "erzielen",
+      "pos": "verb",
+      "rank": 13976
+    },
+    {
+      "id": "umhauen.v",
+      "lemma": "umhauen",
+      "pos": "verb",
+      "rank": 13981
+    },
+    {
+      "id": "ähneln.v",
+      "lemma": "ähneln",
+      "pos": "verb",
+      "rank": 13994
+    },
+    {
+      "id": "großziehen.v",
+      "lemma": "großziehen",
+      "pos": "verb",
+      "rank": 13995
+    },
+    {
+      "id": "installieren.v",
+      "lemma": "installieren",
+      "pos": "verb",
+      "rank": 14033
+    },
+    {
+      "id": "vorsingen.v",
+      "lemma": "vorsingen",
+      "pos": "verb",
+      "rank": 14071
+    },
+    {
+      "id": "protestieren.v",
+      "lemma": "protestieren",
+      "pos": "verb",
+      "rank": 14088
+    },
+    {
+      "id": "auszahlen.v",
+      "lemma": "auszahlen",
+      "pos": "verb",
+      "rank": 14100
+    },
+    {
+      "id": "schnallen.v",
+      "lemma": "schnallen",
+      "pos": "verb",
+      "rank": 14121
+    },
+    {
+      "id": "berücksichtigen.v",
+      "lemma": "berücksichtigen",
+      "pos": "verb",
+      "rank": 14126
+    },
+    {
+      "id": "durchschneiden.v",
+      "lemma": "durchschneiden",
+      "pos": "verb",
+      "rank": 14144
+    },
+    {
+      "id": "verschenken.v",
+      "lemma": "verschenken",
+      "pos": "verb",
+      "rank": 14152
+    },
+    {
+      "id": "ausgraben.v",
+      "lemma": "ausgraben",
+      "pos": "verb",
+      "rank": 14154
+    },
+    {
+      "id": "abschießen.v",
+      "lemma": "abschießen",
+      "pos": "verb",
+      "rank": 14161
+    },
+    {
+      "id": "zulegen.v",
+      "lemma": "zulegen",
+      "pos": "verb",
+      "rank": 14164
+    },
+    {
+      "id": "vollenden.v",
+      "lemma": "vollenden",
+      "pos": "verb",
+      "rank": 14180
+    },
+    {
+      "id": "vermehren.v",
+      "lemma": "vermehren",
+      "pos": "verb",
+      "rank": 14195
+    },
+    {
+      "id": "versöhnen.v",
+      "lemma": "versöhnen",
+      "pos": "verb",
+      "rank": 14199
+    },
+    {
+      "id": "durchdringen.v",
+      "lemma": "durchdringen",
+      "pos": "verb",
+      "rank": 14203
+    },
+    {
+      "id": "bewerten.v",
+      "lemma": "bewerten",
+      "pos": "verb",
+      "rank": 14205
+    },
+    {
+      "id": "buchstabieren.v",
+      "lemma": "buchstabieren",
+      "pos": "verb",
+      "rank": 14221
+    },
+    {
+      "id": "anklopfen.v",
+      "lemma": "anklopfen",
+      "pos": "verb",
+      "rank": 14224
+    },
+    {
+      "id": "belohnen.v",
+      "lemma": "belohnen",
+      "pos": "verb",
+      "rank": 14230
+    },
+    {
+      "id": "herausfordern.v",
+      "lemma": "herausfordern",
+      "pos": "verb",
+      "rank": 14232
+    },
+    {
+      "id": "abstreiten.v",
+      "lemma": "abstreiten",
+      "pos": "verb",
+      "rank": 14245
+    },
+    {
+      "id": "hochziehen.v",
+      "lemma": "hochziehen",
+      "pos": "verb",
+      "rank": 14246
+    },
+    {
+      "id": "abhören.v",
+      "lemma": "abhören",
+      "pos": "verb",
+      "rank": 14276
+    },
+    {
+      "id": "beistehen.v",
+      "lemma": "beistehen",
+      "pos": "verb",
+      "rank": 14291
+    },
+    {
+      "id": "wimmern.v",
+      "lemma": "wimmern",
+      "pos": "verb",
+      "rank": 14301
+    },
+    {
+      "id": "schuften.v",
+      "lemma": "schuften",
+      "pos": "verb",
+      "rank": 14306
+    },
+    {
+      "id": "niesen.v",
+      "lemma": "niesen",
+      "pos": "verb",
+      "rank": 14328
+    },
+    {
+      "id": "lauern.v",
+      "lemma": "lauern",
+      "pos": "verb",
+      "rank": 14352
+    },
+    {
+      "id": "glotzen.v",
+      "lemma": "glotzen",
+      "pos": "verb",
+      "rank": 14353
+    },
+    {
+      "id": "durchsetzen.v",
+      "lemma": "durchsetzen",
+      "pos": "verb",
+      "rank": 14394
+    },
+    {
+      "id": "agieren.v",
+      "lemma": "agieren",
+      "pos": "verb",
+      "rank": 14413
+    },
+    {
+      "id": "besteigen.v",
+      "lemma": "besteigen",
+      "pos": "verb",
+      "rank": 14414
+    },
+    {
+      "id": "aufschneiden.v",
+      "lemma": "aufschneiden",
+      "pos": "verb",
+      "rank": 14429
+    },
+    {
+      "id": "ordnen.v",
+      "lemma": "ordnen",
+      "pos": "verb",
+      "rank": 14432
+    },
+    {
+      "id": "erfordern.v",
+      "lemma": "erfordern",
+      "pos": "verb",
+      "rank": 14434
+    },
+    {
+      "id": "absitzen.v",
+      "lemma": "absitzen",
+      "pos": "verb",
+      "rank": 14450
+    },
+    {
+      "id": "saubermachen.v",
+      "lemma": "saubermachen",
+      "pos": "verb",
+      "rank": 14463
+    },
+    {
+      "id": "zucken.v",
+      "lemma": "zucken",
+      "pos": "verb",
+      "rank": 14486
+    },
+    {
+      "id": "pennen.v",
+      "lemma": "pennen",
+      "pos": "verb",
+      "rank": 14487
+    },
+    {
+      "id": "verwirklichen.v",
+      "lemma": "verwirklichen",
+      "pos": "verb",
+      "rank": 14494
+    },
+    {
+      "id": "verdrängen.v",
+      "lemma": "verdrängen",
+      "pos": "verb",
+      "rank": 14514
+    },
+    {
+      "id": "verringern.v",
+      "lemma": "verringern",
+      "pos": "verb",
+      "rank": 14530
+    },
+    {
+      "id": "nachfragen.v",
+      "lemma": "nachfragen",
+      "pos": "verb",
+      "rank": 14538
+    },
+    {
+      "id": "wärmen.v",
+      "lemma": "wärmen",
+      "pos": "verb",
+      "rank": 14544
+    },
+    {
+      "id": "verehren.v",
+      "lemma": "verehren",
+      "pos": "verb",
+      "rank": 14546
+    },
+    {
+      "id": "abwenden.v",
+      "lemma": "abwenden",
+      "pos": "verb",
+      "rank": 14584
+    },
+    {
+      "id": "heimgehen.v",
+      "lemma": "heimgehen",
+      "pos": "verb",
+      "rank": 14592
+    },
+    {
+      "id": "loben.v",
+      "lemma": "loben",
+      "pos": "verb",
+      "rank": 14594
+    },
+    {
+      "id": "flicken.v",
+      "lemma": "flicken",
+      "pos": "verb",
+      "rank": 14614
+    },
+    {
+      "id": "einreden.v",
+      "lemma": "einreden",
+      "pos": "verb",
+      "rank": 14638
+    },
+    {
+      "id": "hocken.v",
+      "lemma": "hocken",
+      "pos": "verb",
+      "rank": 14671
+    },
+    {
+      "id": "erfrieren.v",
+      "lemma": "erfrieren",
+      "pos": "verb",
+      "rank": 14707
+    },
+    {
+      "id": "ablassen.v",
+      "lemma": "ablassen",
+      "pos": "verb",
+      "rank": 14731
+    },
+    {
+      "id": "bezwingen.v",
+      "lemma": "bezwingen",
+      "pos": "verb",
+      "rank": 14741
+    },
+    {
+      "id": "anerkennen.v",
+      "lemma": "anerkennen",
+      "pos": "verb",
+      "rank": 14751
+    },
+    {
+      "id": "hergeben.v",
+      "lemma": "hergeben",
+      "pos": "verb",
+      "rank": 14757
+    },
+    {
+      "id": "bestehlen.v",
+      "lemma": "bestehlen",
+      "pos": "verb",
+      "rank": 14762
+    },
+    {
+      "id": "fälschen.v",
+      "lemma": "fälschen",
+      "pos": "verb",
+      "rank": 14764
+    },
+    {
+      "id": "unterwerfen.v",
+      "lemma": "unterwerfen",
+      "pos": "verb",
+      "rank": 14812
+    },
+    {
+      "id": "kandidieren.v",
+      "lemma": "kandidieren",
+      "pos": "verb",
+      "rank": 14834
+    },
+    {
+      "id": "einführen.v",
+      "lemma": "einführen",
+      "pos": "verb",
+      "rank": 14835
+    },
+    {
+      "id": "reinstecken.v",
+      "lemma": "reinstecken",
+      "pos": "verb",
+      "rank": 14845
+    },
+    {
+      "id": "aufessen.v",
+      "lemma": "aufessen",
+      "pos": "verb",
+      "rank": 14853
+    },
+    {
+      "id": "spendieren.v",
+      "lemma": "spendieren",
+      "pos": "verb",
+      "rank": 14859
+    },
+    {
+      "id": "kleiden.v",
+      "lemma": "kleiden",
+      "pos": "verb",
+      "rank": 14863
+    },
+    {
+      "id": "auffressen.v",
+      "lemma": "auffressen",
+      "pos": "verb",
+      "rank": 14880
+    },
+    {
+      "id": "zusammenbrechen.v",
+      "lemma": "zusammenbrechen",
+      "pos": "verb",
+      "rank": 14883
+    },
+    {
+      "id": "kneifen.v",
+      "lemma": "kneifen",
+      "pos": "verb",
+      "rank": 14892
+    },
+    {
+      "id": "schaukeln.v",
+      "lemma": "schaukeln",
+      "pos": "verb",
+      "rank": 14913
+    },
+    {
+      "id": "absuchen.v",
+      "lemma": "absuchen",
+      "pos": "verb",
+      "rank": 14916
+    },
+    {
+      "id": "entlasten.v",
+      "lemma": "entlasten",
+      "pos": "verb",
+      "rank": 14921
+    },
+    {
+      "id": "einfrieren.v",
+      "lemma": "einfrieren",
+      "pos": "verb",
+      "rank": 14925
+    },
+    {
+      "id": "tätigen.v",
+      "lemma": "tätigen",
+      "pos": "verb",
+      "rank": 14980
+    },
+    {
+      "id": "hallen.v",
+      "lemma": "hallen",
+      "pos": "verb",
+      "rank": 14982
+    },
+    {
+      "id": "blinzeln.v",
+      "lemma": "blinzeln",
+      "pos": "verb",
+      "rank": 14985
+    },
+    {
+      "id": "heimkommen.v",
+      "lemma": "heimkommen",
+      "pos": "verb",
+      "rank": 15022
+    },
+    {
+      "id": "zusammenziehen.v",
+      "lemma": "zusammenziehen",
+      "pos": "verb",
+      "rank": 15047
+    },
+    {
+      "id": "hochkommen.v",
+      "lemma": "hochkommen",
+      "pos": "verb",
+      "rank": 15048
+    },
+    {
+      "id": "aufdecken.v",
+      "lemma": "aufdecken",
+      "pos": "verb",
+      "rank": 15050
+    },
+    {
+      "id": "röntgen.v",
+      "lemma": "röntgen",
+      "pos": "verb",
+      "rank": 15066
+    },
+    {
+      "id": "verabreichen.v",
+      "lemma": "verabreichen",
+      "pos": "verb",
+      "rank": 15073
+    },
+    {
+      "id": "flehen.v",
+      "lemma": "flehen",
+      "pos": "verb",
+      "rank": 15091
+    },
+    {
+      "id": "aufmuntern.v",
+      "lemma": "aufmuntern",
+      "pos": "verb",
+      "rank": 15106
+    },
+    {
+      "id": "beibehalten.v",
+      "lemma": "beibehalten",
+      "pos": "verb",
+      "rank": 15108
+    },
+    {
+      "id": "verleugnen.v",
+      "lemma": "verleugnen",
+      "pos": "verb",
+      "rank": 15111
+    },
+    {
+      "id": "vorlegen.v",
+      "lemma": "vorlegen",
+      "pos": "verb",
+      "rank": 15127
+    },
+    {
+      "id": "beruhen.v",
+      "lemma": "beruhen",
+      "pos": "verb",
+      "rank": 15141
+    },
+    {
+      "id": "grunzen.v",
+      "lemma": "grunzen",
+      "pos": "verb",
+      "rank": 15173
+    },
+    {
+      "id": "einbauen.v",
+      "lemma": "einbauen",
+      "pos": "verb",
+      "rank": 15183
+    },
+    {
+      "id": "lauschen.v",
+      "lemma": "lauschen",
+      "pos": "verb",
+      "rank": 15186
+    },
+    {
+      "id": "kürzen.v",
+      "lemma": "kürzen",
+      "pos": "verb",
+      "rank": 15200
+    },
+    {
+      "id": "befallen.v",
+      "lemma": "befallen",
+      "pos": "verb",
+      "rank": 15213
+    },
+    {
+      "id": "schmieden.v",
+      "lemma": "schmieden",
+      "pos": "verb",
+      "rank": 15214
+    },
+    {
+      "id": "wandeln.v",
+      "lemma": "wandeln",
+      "pos": "verb",
+      "rank": 15222
+    },
+    {
+      "id": "massieren.v",
+      "lemma": "massieren",
+      "pos": "verb",
+      "rank": 15229
+    },
+    {
+      "id": "inspirieren.v",
+      "lemma": "inspirieren",
+      "pos": "verb",
+      "rank": 15239
+    },
+    {
+      "id": "erwerben.v",
+      "lemma": "erwerben",
+      "pos": "verb",
+      "rank": 15276
+    },
+    {
+      "id": "ausrasten.v",
+      "lemma": "ausrasten",
+      "pos": "verb",
+      "rank": 15279
+    },
+    {
+      "id": "abwaschen.v",
+      "lemma": "abwaschen",
+      "pos": "verb",
+      "rank": 15281
+    },
+    {
+      "id": "abstürzen.v",
+      "lemma": "abstürzen",
+      "pos": "verb",
+      "rank": 15343
+    },
+    {
+      "id": "anmerken.v",
+      "lemma": "anmerken",
+      "pos": "verb",
+      "rank": 15346
+    },
+    {
+      "id": "missbrauchen.v",
+      "lemma": "missbrauchen",
+      "pos": "verb",
+      "rank": 15355
+    },
+    {
+      "id": "ermutigen.v",
+      "lemma": "ermutigen",
+      "pos": "verb",
+      "rank": 15359
+    },
+    {
+      "id": "panisch.adj",
+      "lemma": "panisch",
+      "pos": "adjective",
+      "rank": 15378
+    },
+    {
+      "id": "glänzen.v",
+      "lemma": "glänzen",
+      "pos": "verb",
+      "rank": 15380
+    },
+    {
+      "id": "aufkommen.v",
+      "lemma": "aufkommen",
+      "pos": "verb",
+      "rank": 15407
+    },
+    {
+      "id": "vorbeigehen.v",
+      "lemma": "vorbeigehen",
+      "pos": "verb",
+      "rank": 15424
+    },
+    {
+      "id": "tierisch.adj",
+      "lemma": "tierisch",
+      "pos": "adjective",
+      "rank": 15447
+    },
+    {
+      "id": "kaputtmachen.v",
+      "lemma": "kaputtmachen",
+      "pos": "verb",
+      "rank": 15471
+    },
+    {
+      "id": "wickeln.v",
+      "lemma": "wickeln",
+      "pos": "verb",
+      "rank": 15482
+    },
+    {
+      "id": "unbequem.adj",
+      "lemma": "unbequem",
+      "pos": "adjective",
+      "rank": 15516
+    },
+    {
+      "id": "krumm.adj",
+      "lemma": "krumm",
+      "pos": "adjective",
+      "rank": 15521
+    },
+    {
+      "id": "manuell.adj",
+      "lemma": "manuell",
+      "pos": "adjective",
+      "rank": 15535
+    },
+    {
+      "id": "verhelfen.v",
+      "lemma": "verhelfen",
+      "pos": "verb",
+      "rank": 15539
+    },
+    {
+      "id": "begeistern.v",
+      "lemma": "begeistern",
+      "pos": "verb",
+      "rank": 15549
+    },
+    {
+      "id": "eintragen.v",
+      "lemma": "eintragen",
+      "pos": "verb",
+      "rank": 15557
+    },
+    {
+      "id": "gleichmäßig.adj",
+      "lemma": "gleichmäßig",
+      "pos": "adjective",
+      "rank": 15564
+    },
+    {
+      "id": "durchlaufen.v",
+      "lemma": "durchlaufen",
+      "pos": "verb",
+      "rank": 15574
+    },
+    {
+      "id": "respektvoll.adj",
+      "lemma": "respektvoll",
+      "pos": "adjective",
+      "rank": 15583
+    },
+    {
+      "id": "entbehren.v",
+      "lemma": "entbehren",
+      "pos": "verb",
+      "rank": 15588
+    },
+    {
+      "id": "schlüpfen.v",
+      "lemma": "schlüpfen",
+      "pos": "verb",
+      "rank": 15602
+    },
+    {
+      "id": "standhalten.v",
+      "lemma": "standhalten",
+      "pos": "verb",
+      "rank": 15609
+    },
+    {
+      "id": "permanent.adj",
+      "lemma": "permanent",
+      "pos": "adjective",
+      "rank": 15623
+    },
+    {
+      "id": "zusammensetzen.v",
+      "lemma": "zusammensetzen",
+      "pos": "verb",
+      "rank": 15629
+    },
+    {
+      "id": "erfolglos.adj",
+      "lemma": "erfolglos",
+      "pos": "adjective",
+      "rank": 15653
+    },
+    {
+      "id": "knutschen.v",
+      "lemma": "knutschen",
+      "pos": "verb",
+      "rank": 15656
+    },
+    {
+      "id": "stiften.v",
+      "lemma": "stiften",
+      "pos": "verb",
+      "rank": 15661
+    },
+    {
+      "id": "predigen.v",
+      "lemma": "predigen",
+      "pos": "verb",
+      "rank": 15672
+    },
+    {
+      "id": "erzwingen.v",
+      "lemma": "erzwingen",
+      "pos": "verb",
+      "rank": 15683
+    },
+    {
+      "id": "herausholen.v",
+      "lemma": "herausholen",
+      "pos": "verb",
+      "rank": 15687
+    },
+    {
+      "id": "schmeicheln.v",
+      "lemma": "schmeicheln",
+      "pos": "verb",
+      "rank": 15696
+    },
+    {
+      "id": "unterstellen.v",
+      "lemma": "unterstellen",
+      "pos": "verb",
+      "rank": 15697
+    },
+    {
+      "id": "wegziehen.v",
+      "lemma": "wegziehen",
+      "pos": "verb",
+      "rank": 15700
+    },
+    {
+      "id": "wahrnehmen.v",
+      "lemma": "wahrnehmen",
+      "pos": "verb",
+      "rank": 15705
+    },
+    {
+      "id": "spannen.v",
+      "lemma": "spannen",
+      "pos": "verb",
+      "rank": 15712
+    },
+    {
+      "id": "blank.adj",
+      "lemma": "blank",
+      "pos": "adjective",
+      "rank": 15722
+    },
+    {
+      "id": "lohnen.v",
+      "lemma": "lohnen",
+      "pos": "verb",
+      "rank": 15724
+    },
+    {
+      "id": "erkundigen.v",
+      "lemma": "erkundigen",
+      "pos": "verb",
+      "rank": 15730
+    },
+    {
+      "id": "programmieren.v",
+      "lemma": "programmieren",
+      "pos": "verb",
+      "rank": 15731
+    },
+    {
+      "id": "anprobieren.v",
+      "lemma": "anprobieren",
+      "pos": "verb",
+      "rank": 15751
+    },
+    {
+      "id": "alarmieren.v",
+      "lemma": "alarmieren",
+      "pos": "verb",
+      "rank": 15754
+    },
+    {
+      "id": "recherchieren.v",
+      "lemma": "recherchieren",
+      "pos": "verb",
+      "rank": 15770
+    },
+    {
+      "id": "eingestehen.v",
+      "lemma": "eingestehen",
+      "pos": "verb",
+      "rank": 15773
+    },
+    {
+      "id": "unterkriegen.v",
+      "lemma": "unterkriegen",
+      "pos": "verb",
+      "rank": 15775
+    },
+    {
+      "id": "entnehmen.v",
+      "lemma": "entnehmen",
+      "pos": "verb",
+      "rank": 15776
+    },
+    {
+      "id": "rascheln.v",
+      "lemma": "rascheln",
+      "pos": "verb",
+      "rank": 15797
+    },
+    {
+      "id": "zugänglich.adj",
+      "lemma": "zugänglich",
+      "pos": "adjective",
+      "rank": 15798
+    },
+    {
+      "id": "versäumen.v",
+      "lemma": "versäumen",
+      "pos": "verb",
+      "rank": 15805
+    },
+    {
+      "id": "gewaltsam.adj",
+      "lemma": "gewaltsam",
+      "pos": "adjective",
+      "rank": 15810
+    },
+    {
+      "id": "pusten.v",
+      "lemma": "pusten",
+      "pos": "verb",
+      "rank": 15823
+    },
+    {
+      "id": "überführen.v",
+      "lemma": "überführen",
+      "pos": "verb",
+      "rank": 15827
+    },
+    {
+      "id": "hineingehen.v",
+      "lemma": "hineingehen",
+      "pos": "verb",
+      "rank": 15828
+    },
+    {
+      "id": "besagen.v",
+      "lemma": "besagen",
+      "pos": "verb",
+      "rank": 15846
+    },
+    {
+      "id": "aussterben.v",
+      "lemma": "aussterben",
+      "pos": "verb",
+      "rank": 15848
+    },
+    {
+      "id": "reizen.v",
+      "lemma": "reizen",
+      "pos": "verb",
+      "rank": 15857
+    },
+    {
+      "id": "erwägen.v",
+      "lemma": "erwägen",
+      "pos": "verb",
+      "rank": 15882
+    },
+    {
+      "id": "zerquetschen.v",
+      "lemma": "zerquetschen",
+      "pos": "verb",
+      "rank": 15883
+    },
+    {
+      "id": "flott.adj",
+      "lemma": "flott",
+      "pos": "adjective",
+      "rank": 15888
+    },
+    {
+      "id": "abblasen.v",
+      "lemma": "abblasen",
+      "pos": "verb",
+      "rank": 15903
+    },
+    {
+      "id": "vergießen.v",
+      "lemma": "vergießen",
+      "pos": "verb",
+      "rank": 15907
+    },
+    {
+      "id": "ungesund.adj",
+      "lemma": "ungesund",
+      "pos": "adjective",
+      "rank": 15922
+    },
+    {
+      "id": "erläutern.v",
+      "lemma": "erläutern",
+      "pos": "verb",
+      "rank": 15928
+    },
+    {
+      "id": "ungehorsam.adj",
+      "lemma": "ungehorsam",
+      "pos": "adjective",
+      "rank": 15936
+    },
+    {
+      "id": "unmoralisch.adj",
+      "lemma": "unmoralisch",
+      "pos": "adjective",
+      "rank": 15943
+    },
+    {
+      "id": "klassisch.adj",
+      "lemma": "klassisch",
+      "pos": "adjective",
+      "rank": 15947
+    },
+    {
+      "id": "umstimmen.v",
+      "lemma": "umstimmen",
+      "pos": "verb",
+      "rank": 15952
+    },
+    {
+      "id": "wegschaffen.v",
+      "lemma": "wegschaffen",
+      "pos": "verb",
+      "rank": 15954
+    },
+    {
+      "id": "unverzeihlich.adj",
+      "lemma": "unverzeihlich",
+      "pos": "adjective",
+      "rank": 15956
+    },
+    {
+      "id": "augenblicklich.adj",
+      "lemma": "augenblicklich",
+      "pos": "adjective",
+      "rank": 15957
+    },
+    {
+      "id": "übertreffen.v",
+      "lemma": "übertreffen",
+      "pos": "verb",
+      "rank": 15970
+    },
+    {
+      "id": "bedecken.v",
+      "lemma": "bedecken",
+      "pos": "verb",
+      "rank": 15973
+    },
+    {
+      "id": "gnadenlos.adj",
+      "lemma": "gnadenlos",
+      "pos": "adjective",
+      "rank": 15974
+    },
+    {
+      "id": "zurückschlagen.v",
+      "lemma": "zurückschlagen",
+      "pos": "verb",
+      "rank": 15979
+    },
+    {
+      "id": "werben.v",
+      "lemma": "werben",
+      "pos": "verb",
+      "rank": 15983
+    },
+    {
+      "id": "basteln.v",
+      "lemma": "basteln",
+      "pos": "verb",
+      "rank": 15987
+    },
+    {
+      "id": "verspäten.v",
+      "lemma": "verspäten",
+      "pos": "verb",
+      "rank": 15991
+    },
+    {
+      "id": "abspielen.v",
+      "lemma": "abspielen",
+      "pos": "verb",
+      "rank": 15995
+    },
+    {
+      "id": "formulieren.v",
+      "lemma": "formulieren",
+      "pos": "verb",
+      "rank": 16003
+    },
+    {
+      "id": "labil.adj",
+      "lemma": "labil",
+      "pos": "adjective",
+      "rank": 16004
+    },
+    {
+      "id": "bluffen.v",
+      "lemma": "bluffen",
+      "pos": "verb",
+      "rank": 16012
+    },
+    {
+      "id": "abbringen.v",
+      "lemma": "abbringen",
+      "pos": "verb",
+      "rank": 16016
+    },
+    {
+      "id": "schmerzlos.adj",
+      "lemma": "schmerzlos",
+      "pos": "adjective",
+      "rank": 16023
+    },
+    {
+      "id": "verständnisvoll.adj",
+      "lemma": "verständnisvoll",
+      "pos": "adjective",
+      "rank": 16026
+    },
+    {
+      "id": "verklemmt.adj",
+      "lemma": "verklemmt",
+      "pos": "adjective",
+      "rank": 16037
+    },
+    {
+      "id": "abkaufen.v",
+      "lemma": "abkaufen",
+      "pos": "verb",
+      "rank": 16050
+    },
+    {
+      "id": "gerechtfertigt.adj",
+      "lemma": "gerechtfertigt",
+      "pos": "adjective",
+      "rank": 16057
+    },
+    {
+      "id": "verlangsamen.v",
+      "lemma": "verlangsamen",
+      "pos": "verb",
+      "rank": 16076
+    },
+    {
+      "id": "ausbreiten.v",
+      "lemma": "ausbreiten",
+      "pos": "verb",
+      "rank": 16092
+    },
+    {
+      "id": "anheben.v",
+      "lemma": "anheben",
+      "pos": "verb",
+      "rank": 16097
+    },
+    {
+      "id": "preisgeben.v",
+      "lemma": "preisgeben",
+      "pos": "verb",
+      "rank": 16100
+    },
+    {
+      "id": "bizarr.adj",
+      "lemma": "bizarr",
+      "pos": "adjective",
+      "rank": 16107
+    },
+    {
+      "id": "schummeln.v",
+      "lemma": "schummeln",
+      "pos": "verb",
+      "rank": 16111
+    },
+    {
+      "id": "rekrutieren.v",
+      "lemma": "rekrutieren",
+      "pos": "verb",
+      "rank": 16123
+    },
+    {
+      "id": "verdauen.v",
+      "lemma": "verdauen",
+      "pos": "verb",
+      "rank": 16136
+    },
+    {
+      "id": "stolpern.v",
+      "lemma": "stolpern",
+      "pos": "verb",
+      "rank": 16147
+    },
+    {
+      "id": "ausschlafen.v",
+      "lemma": "ausschlafen",
+      "pos": "verb",
+      "rank": 16159
+    },
+    {
+      "id": "ungezogen.adj",
+      "lemma": "ungezogen",
+      "pos": "adjective",
+      "rank": 16164
+    },
+    {
+      "id": "weismachen.v",
+      "lemma": "weismachen",
+      "pos": "verb",
+      "rank": 16168
+    },
+    {
+      "id": "spalten.v",
+      "lemma": "spalten",
+      "pos": "verb",
+      "rank": 16183
+    },
+    {
+      "id": "auslachen.v",
+      "lemma": "auslachen",
+      "pos": "verb",
+      "rank": 16194
+    },
+    {
+      "id": "aufkreuzen.v",
+      "lemma": "aufkreuzen",
+      "pos": "verb",
+      "rank": 16206
+    },
+    {
+      "id": "anspruchsvoll.adj",
+      "lemma": "anspruchsvoll",
+      "pos": "adjective",
+      "rank": 16212
+    },
+    {
+      "id": "nageln.v",
+      "lemma": "nageln",
+      "pos": "verb",
+      "rank": 16224
+    },
+    {
+      "id": "denkbar.adj",
+      "lemma": "denkbar",
+      "pos": "adjective",
+      "rank": 16225
+    },
+    {
+      "id": "hastig.adj",
+      "lemma": "hastig",
+      "pos": "adjective",
+      "rank": 16241
+    },
+    {
+      "id": "zubereiten.v",
+      "lemma": "zubereiten",
+      "pos": "verb",
+      "rank": 16248
+    },
+    {
+      "id": "verzögern.v",
+      "lemma": "verzögern",
+      "pos": "verb",
+      "rank": 16254
+    },
+    {
+      "id": "ledig.adj",
+      "lemma": "ledig",
+      "pos": "adjective",
+      "rank": 16281
+    },
+    {
+      "id": "räuspern.v",
+      "lemma": "räuspern",
+      "pos": "verb",
+      "rank": 16291
+    },
+    {
+      "id": "neutral.adj",
+      "lemma": "neutral",
+      "pos": "adjective",
+      "rank": 16298
+    },
+    {
+      "id": "widerrufen.v",
+      "lemma": "widerrufen",
+      "pos": "verb",
+      "rank": 16328
+    },
+    {
+      "id": "vergewissern.v",
+      "lemma": "vergewissern",
+      "pos": "verb",
+      "rank": 16338
+    },
+    {
+      "id": "furchtlos.adj",
+      "lemma": "furchtlos",
+      "pos": "adjective",
+      "rank": 16343
+    },
+    {
+      "id": "austragen.v",
+      "lemma": "austragen",
+      "pos": "verb",
+      "rank": 16352
+    },
+    {
+      "id": "anstecken.v",
+      "lemma": "anstecken",
+      "pos": "verb",
+      "rank": 16359
+    },
+    {
+      "id": "sortieren.v",
+      "lemma": "sortieren",
+      "pos": "verb",
+      "rank": 16409
+    },
+    {
+      "id": "stressig.adj",
+      "lemma": "stressig",
+      "pos": "adjective",
+      "rank": 16424
+    },
+    {
+      "id": "minderjährig.adj",
+      "lemma": "minderjährig",
+      "pos": "adjective",
+      "rank": 16454
+    },
+    {
+      "id": "makellos.adj",
+      "lemma": "makellos",
+      "pos": "adjective",
+      "rank": 16527
+    },
+    {
+      "id": "lau.adj",
+      "lemma": "lau",
+      "pos": "adjective",
+      "rank": 16541
+    },
+    {
+      "id": "wund.adj",
+      "lemma": "wund",
+      "pos": "adjective",
+      "rank": 16552
+    },
+    {
+      "id": "verschollen.adj",
+      "lemma": "verschollen",
+      "pos": "adjective",
+      "rank": 16571
+    },
+    {
+      "id": "verbündet.adj",
+      "lemma": "verbündet",
+      "pos": "adjective",
+      "rank": 16574
+    },
+    {
+      "id": "heiter.adj",
+      "lemma": "heiter",
+      "pos": "adjective",
+      "rank": 16582
+    },
+    {
+      "id": "zurückhaltend.adj",
+      "lemma": "zurückhaltend",
+      "pos": "adjective",
+      "rank": 16602
+    },
+    {
+      "id": "lebenslang.adj",
+      "lemma": "lebenslang",
+      "pos": "adjective",
+      "rank": 16620
+    },
+    {
+      "id": "grandios.adj",
+      "lemma": "grandios",
+      "pos": "adjective",
+      "rank": 16626
+    },
+    {
+      "id": "erfreulich.adj",
+      "lemma": "erfreulich",
+      "pos": "adjective",
+      "rank": 16646
+    },
+    {
+      "id": "diesbezüglich.adj",
+      "lemma": "diesbezüglich",
+      "pos": "adjective",
+      "rank": 16687
+    },
+    {
+      "id": "gültig.adj",
+      "lemma": "gültig",
+      "pos": "adjective",
+      "rank": 16717
+    },
+    {
+      "id": "authentisch.adj",
+      "lemma": "authentisch",
+      "pos": "adjective",
+      "rank": 16738
+    },
+    {
+      "id": "sarkastisch.adj",
+      "lemma": "sarkastisch",
+      "pos": "adjective",
+      "rank": 16745
+    },
+    {
+      "id": "lebhaft.adj",
+      "lemma": "lebhaft",
+      "pos": "adjective",
+      "rank": 16752
+    },
+    {
+      "id": "telefonisch.adj",
+      "lemma": "telefonisch",
+      "pos": "adjective",
+      "rank": 16813
+    },
+    {
+      "id": "gesäubert.adj",
+      "lemma": "gesäubert",
+      "pos": "adjective",
+      "rank": 16816
+    },
+    {
+      "id": "zwangsläufig.adj",
+      "lemma": "zwangsläufig",
+      "pos": "adjective",
+      "rank": 16833
+    },
+    {
+      "id": "empört.adj",
+      "lemma": "empört",
+      "pos": "adjective",
+      "rank": 16837
+    },
+    {
+      "id": "unberührt.adj",
+      "lemma": "unberührt",
+      "pos": "adjective",
+      "rank": 16838
+    },
+    {
+      "id": "verblüfft.adj",
+      "lemma": "verblüfft",
+      "pos": "adjective",
+      "rank": 16844
+    },
+    {
+      "id": "eitel.adj",
+      "lemma": "eitel",
+      "pos": "adjective",
+      "rank": 16851
+    },
+    {
+      "id": "flüssig.adj",
+      "lemma": "flüssig",
+      "pos": "adjective",
+      "rank": 16949
+    },
+    {
+      "id": "vorzeitig.adj",
+      "lemma": "vorzeitig",
+      "pos": "adjective",
+      "rank": 16975
+    },
+    {
+      "id": "eindrucksvoll.adj",
+      "lemma": "eindrucksvoll",
+      "pos": "adjective",
+      "rank": 16989
+    },
+    {
+      "id": "distanziert.adj",
+      "lemma": "distanziert",
+      "pos": "adjective",
+      "rank": 17004
+    },
+    {
+      "id": "erforscht.adj",
+      "lemma": "erforscht",
+      "pos": "adjective",
+      "rank": 17032
+    },
+    {
+      "id": "traditionell.adj",
+      "lemma": "traditionell",
+      "pos": "adjective",
+      "rank": 17049
+    },
+    {
+      "id": "ratlos.adj",
+      "lemma": "ratlos",
+      "pos": "adjective",
+      "rank": 17056
+    },
+    {
+      "id": "rasend.adj",
+      "lemma": "rasend",
+      "pos": "adjective",
+      "rank": 17059
+    },
+    {
+      "id": "gläubig.adj",
+      "lemma": "gläubig",
+      "pos": "adjective",
+      "rank": 17067
+    },
+    {
+      "id": "konstruiert.adj",
+      "lemma": "konstruiert",
+      "pos": "adjective",
+      "rank": 17104
+    },
+    {
+      "id": "spektakulär.adj",
+      "lemma": "spektakulär",
+      "pos": "adjective",
+      "rank": 17141
+    },
+    {
+      "id": "lebensmüde.adj",
+      "lemma": "lebensmüde",
+      "pos": "adjective",
+      "rank": 17160
+    },
+    {
+      "id": "feindselig.adj",
+      "lemma": "feindselig",
+      "pos": "adjective",
+      "rank": 17179
+    },
+    {
+      "id": "schamlos.adj",
+      "lemma": "schamlos",
+      "pos": "adjective",
+      "rank": 17190
+    },
+    {
+      "id": "gesprächig.adj",
+      "lemma": "gesprächig",
+      "pos": "adjective",
+      "rank": 17248
+    },
+    {
+      "id": "kooperativ.adj",
+      "lemma": "kooperativ",
+      "pos": "adjective",
+      "rank": 17300
+    },
+    {
+      "id": "sensationell.adj",
+      "lemma": "sensationell",
+      "pos": "adjective",
+      "rank": 17327
+    },
+    {
+      "id": "unzertrennlich.adj",
+      "lemma": "unzertrennlich",
+      "pos": "adjective",
+      "rank": 17341
+    },
+    {
+      "id": "unanständig.adj",
+      "lemma": "unanständig",
+      "pos": "adjective",
+      "rank": 17344
+    },
+    {
+      "id": "generell.adj",
+      "lemma": "generell",
+      "pos": "adjective",
+      "rank": 17346
+    },
+    {
+      "id": "kahl.adj",
+      "lemma": "kahl",
+      "pos": "adjective",
+      "rank": 17360
+    },
+    {
+      "id": "stürmisch.adj",
+      "lemma": "stürmisch",
+      "pos": "adjective",
+      "rank": 17393
+    },
+    {
+      "id": "kühn.adj",
+      "lemma": "kühn",
+      "pos": "adjective",
+      "rank": 17405
+    },
+    {
+      "id": "ausgeglichen.adj",
+      "lemma": "ausgeglichen",
+      "pos": "adjective",
+      "rank": 17423
+    },
+    {
+      "id": "untröstlich.adj",
+      "lemma": "untröstlich",
+      "pos": "adjective",
+      "rank": 17429
+    },
+    {
+      "id": "sportlich.adj",
+      "lemma": "sportlich",
+      "pos": "adjective",
+      "rank": 17482
+    },
+    {
+      "id": "mürrisch.adj",
+      "lemma": "mürrisch",
+      "pos": "adjective",
+      "rank": 17509
+    },
+    {
+      "id": "gewandt.adj",
+      "lemma": "gewandt",
+      "pos": "adjective",
+      "rank": 17541
+    },
+    {
+      "id": "fließend.adj",
+      "lemma": "fließend",
+      "pos": "adjective",
+      "rank": 17572
+    },
+    {
+      "id": "abergläubisch.adj",
+      "lemma": "abergläubisch",
+      "pos": "adjective",
+      "rank": 17641
+    },
+    {
+      "id": "hinterhältig.adj",
+      "lemma": "hinterhältig",
+      "pos": "adjective",
+      "rank": 17652
+    },
+    {
+      "id": "ungültig.adj",
+      "lemma": "ungültig",
+      "pos": "adjective",
+      "rank": 17654
+    },
+    {
+      "id": "erheblich.adj",
+      "lemma": "erheblich",
+      "pos": "adjective",
+      "rank": 17660
+    },
+    {
+      "id": "schäbig.adj",
+      "lemma": "schäbig",
+      "pos": "adjective",
+      "rank": 17705
+    },
+    {
+      "id": "aussichtslos.adj",
+      "lemma": "aussichtslos",
+      "pos": "adjective",
+      "rank": 17718
+    },
+    {
+      "id": "zickig.adj",
+      "lemma": "zickig",
+      "pos": "adjective",
+      "rank": 17730
+    },
+    {
+      "id": "flexibel.adj",
+      "lemma": "flexibel",
+      "pos": "adjective",
+      "rank": 17738
+    },
+    {
+      "id": "steil.adj",
+      "lemma": "steil",
+      "pos": "adjective",
+      "rank": 17762
+    },
+    {
+      "id": "landesweit.adj",
+      "lemma": "landesweit",
+      "pos": "adjective",
+      "rank": 17766
+    },
+    {
+      "id": "gehetzt.adj",
+      "lemma": "gehetzt",
+      "pos": "adjective",
+      "rank": 17814
+    },
+    {
+      "id": "untätig.adj",
+      "lemma": "untätig",
+      "pos": "adjective",
+      "rank": 17884
+    },
+    {
+      "id": "betreffend.adj",
+      "lemma": "betreffend",
+      "pos": "adjective",
+      "rank": 17903
+    },
+    {
+      "id": "problematisch.adj",
+      "lemma": "problematisch",
+      "pos": "adjective",
+      "rank": 17907
+    },
+    {
+      "id": "biologisch.adj",
+      "lemma": "biologisch",
+      "pos": "adjective",
+      "rank": 17952
+    },
+    {
+      "id": "verwanzt.adj",
+      "lemma": "verwanzt",
+      "pos": "adjective",
+      "rank": 17968
+    },
+    {
+      "id": "erstklassig.adj",
+      "lemma": "erstklassig",
+      "pos": "adjective",
+      "rank": 18006
+    },
+    {
+      "id": "gesetzlich.adj",
+      "lemma": "gesetzlich",
+      "pos": "adjective",
+      "rank": 18031
+    },
+    {
+      "id": "anziehend.adj",
+      "lemma": "anziehend",
+      "pos": "adjective",
+      "rank": 18034
+    },
+    {
+      "id": "unwürdig.adj",
+      "lemma": "unwürdig",
+      "pos": "adjective",
+      "rank": 18037
+    },
+    {
+      "id": "unzuverlässig.adj",
+      "lemma": "unzuverlässig",
+      "pos": "adjective",
+      "rank": 18039
+    },
+    {
+      "id": "abgetrennt.adj",
+      "lemma": "abgetrennt",
+      "pos": "adjective",
+      "rank": 18046
+    },
+    {
+      "id": "mager.adj",
+      "lemma": "mager",
+      "pos": "adjective",
+      "rank": 18069
+    },
+    {
+      "id": "skrupellos.adj",
+      "lemma": "skrupellos",
+      "pos": "adjective",
+      "rank": 18079
+    },
+    {
+      "id": "unerreichbar.adj",
+      "lemma": "unerreichbar",
+      "pos": "adjective",
+      "rank": 18084
+    },
+    {
+      "id": "abgesichert.adj",
+      "lemma": "abgesichert",
+      "pos": "adjective",
+      "rank": 18127
+    },
+    {
+      "id": "portugiesisch.adj",
+      "lemma": "portugiesisch",
+      "pos": "adjective",
+      "rank": 18139
+    },
+    {
+      "id": "anfällig.adj",
+      "lemma": "anfällig",
+      "pos": "adjective",
+      "rank": 18147
+    },
+    {
+      "id": "subtil.adj",
+      "lemma": "subtil",
+      "pos": "adjective",
+      "rank": 18148
+    },
+    {
+      "id": "mysteriös.adj",
+      "lemma": "mysteriös",
+      "pos": "adjective",
+      "rank": 18197
+    },
+    {
+      "id": "tätowiert.adj",
+      "lemma": "tätowiert",
+      "pos": "adjective",
+      "rank": 18209
+    },
+    {
+      "id": "betont.adj",
+      "lemma": "betont",
+      "pos": "adjective",
+      "rank": 18240
+    },
+    {
+      "id": "geneigt.adj",
+      "lemma": "geneigt",
+      "pos": "adjective",
+      "rank": 18259
+    },
+    {
+      "id": "überfüllt.adj",
+      "lemma": "überfüllt",
+      "pos": "adjective",
+      "rank": 18266
+    },
+    {
+      "id": "unnatürlich.adj",
+      "lemma": "unnatürlich",
+      "pos": "adjective",
+      "rank": 18270
+    },
+    {
+      "id": "sagenhaft.adj",
+      "lemma": "sagenhaft",
+      "pos": "adjective",
+      "rank": 18285
+    },
+    {
+      "id": "pensioniert.adj",
+      "lemma": "pensioniert",
+      "pos": "adjective",
+      "rank": 18291
+    },
+    {
+      "id": "revolutionär.adj",
+      "lemma": "revolutionär",
+      "pos": "adjective",
+      "rank": 18306
+    },
+    {
+      "id": "einfallsreich.adj",
+      "lemma": "einfallsreich",
+      "pos": "adjective",
+      "rank": 18328
+    },
+    {
+      "id": "zerstreut.adj",
+      "lemma": "zerstreut",
+      "pos": "adjective",
+      "rank": 18346
+    },
+    {
+      "id": "poetisch.adj",
+      "lemma": "poetisch",
+      "pos": "adjective",
+      "rank": 18354
+    },
+    {
+      "id": "rau.adj",
+      "lemma": "rau",
+      "pos": "adjective",
+      "rank": 18403
+    },
+    {
+      "id": "selbstlos.adj",
+      "lemma": "selbstlos",
+      "pos": "adjective",
+      "rank": 18433
+    },
+    {
+      "id": "erwünscht.adj",
+      "lemma": "erwünscht",
+      "pos": "adjective",
+      "rank": 18451
+    },
+    {
+      "id": "unmenschlich.adj",
+      "lemma": "unmenschlich",
+      "pos": "adjective",
+      "rank": 18490
+    },
+    {
+      "id": "durchschnittlich.adj",
+      "lemma": "durchschnittlich",
+      "pos": "adjective",
+      "rank": 18508
+    },
+    {
+      "id": "erleuchtet.adj",
+      "lemma": "erleuchtet",
+      "pos": "adjective",
+      "rank": 18562
+    },
+    {
+      "id": "verrottet.adj",
+      "lemma": "verrottet",
+      "pos": "adjective",
+      "rank": 18573
+    },
+    {
+      "id": "uralt.adj",
+      "lemma": "uralt",
+      "pos": "adjective",
+      "rank": 18597
+    },
+    {
+      "id": "geschmolzen.adj",
+      "lemma": "geschmolzen",
+      "pos": "adjective",
+      "rank": 18598
+    },
+    {
+      "id": "kleinlich.adj",
+      "lemma": "kleinlich",
+      "pos": "adjective",
+      "rank": 18631
+    },
+    {
+      "id": "wohlhabend.adj",
+      "lemma": "wohlhabend",
+      "pos": "adjective",
+      "rank": 18642
+    },
+    {
+      "id": "kollektiv.adj",
+      "lemma": "kollektiv",
+      "pos": "adjective",
+      "rank": 18657
+    },
+    {
+      "id": "bunt.adj",
+      "lemma": "bunt",
+      "pos": "adjective",
+      "rank": 18663
+    },
+    {
+      "id": "nachtragend.adj",
+      "lemma": "nachtragend",
+      "pos": "adjective",
+      "rank": 18667
+    },
+    {
+      "id": "herablassend.adj",
+      "lemma": "herablassend",
+      "pos": "adjective",
+      "rank": 18703
+    },
+    {
+      "id": "uninteressant.adj",
+      "lemma": "uninteressant",
+      "pos": "adjective",
+      "rank": 18708
+    },
+    {
+      "id": "standhaft.adj",
+      "lemma": "standhaft",
+      "pos": "adjective",
+      "rank": 18780
+    },
+    {
+      "id": "käuflich.adj",
+      "lemma": "käuflich",
+      "pos": "adjective",
+      "rank": 18798
+    },
+    {
+      "id": "rational.adj",
+      "lemma": "rational",
+      "pos": "adjective",
+      "rank": 18855
+    },
+    {
+      "id": "fortgeschritten.adj",
+      "lemma": "fortgeschritten",
+      "pos": "adjective",
+      "rank": 18879
+    },
+    {
+      "id": "ausführlich.adj",
+      "lemma": "ausführlich",
+      "pos": "adjective",
+      "rank": 18893
+    },
+    {
+      "id": "strikt.adj",
+      "lemma": "strikt",
+      "pos": "adjective",
+      "rank": 18895
+    },
+    {
+      "id": "sparsam.adj",
+      "lemma": "sparsam",
+      "pos": "adjective",
+      "rank": 18899
+    },
+    {
+      "id": "hohl.adj",
+      "lemma": "hohl",
+      "pos": "adjective",
+      "rank": 18926
+    },
+    {
+      "id": "veraltet.adj",
+      "lemma": "veraltet",
+      "pos": "adjective",
+      "rank": 18973
+    },
+    {
+      "id": "furchterregend.adj",
+      "lemma": "furchterregend",
+      "pos": "adjective",
+      "rank": 18978
+    },
+    {
+      "id": "undenkbar.adj",
+      "lemma": "undenkbar",
+      "pos": "adjective",
+      "rank": 19003
+    },
+    {
+      "id": "fruchtbar.adj",
+      "lemma": "fruchtbar",
+      "pos": "adjective",
+      "rank": 19009
+    },
+    {
+      "id": "leichtfertig.adj",
+      "lemma": "leichtfertig",
+      "pos": "adjective",
+      "rank": 19030
+    },
+    {
+      "id": "polnisch.adj",
+      "lemma": "polnisch",
+      "pos": "adjective",
+      "rank": 19032
+    },
+    {
+      "id": "strahlend.adj",
+      "lemma": "strahlend",
+      "pos": "adjective",
+      "rank": 19036
+    },
+    {
+      "id": "eifrig.adj",
+      "lemma": "eifrig",
+      "pos": "adjective",
+      "rank": 19039
+    },
+    {
+      "id": "inhaftiert.adj",
+      "lemma": "inhaftiert",
+      "pos": "adjective",
+      "rank": 19040
+    },
+    {
+      "id": "unecht.adj",
+      "lemma": "unecht",
+      "pos": "adjective",
+      "rank": 19067
+    },
+    {
+      "id": "willkürlich.adj",
+      "lemma": "willkürlich",
+      "pos": "adjective",
+      "rank": 19084
+    },
+    {
+      "id": "gegenwärtig.adj",
+      "lemma": "gegenwärtig",
+      "pos": "adjective",
+      "rank": 19107
+    },
+    {
+      "id": "unklug.adj",
+      "lemma": "unklug",
+      "pos": "adjective",
+      "rank": 19156
+    },
+    {
+      "id": "eingeschränkt.adj",
+      "lemma": "eingeschränkt",
+      "pos": "adjective",
+      "rank": 19184
+    },
+    {
+      "id": "erkrankt.adj",
+      "lemma": "erkrankt",
+      "pos": "adjective",
+      "rank": 19217
+    },
+    {
+      "id": "scharfsinnig.adj",
+      "lemma": "scharfsinnig",
+      "pos": "adjective",
+      "rank": 19220
+    },
+    {
+      "id": "ungeheuerlich.adj",
+      "lemma": "ungeheuerlich",
+      "pos": "adjective",
+      "rank": 19221
+    },
+    {
+      "id": "hilfsbereit.adj",
+      "lemma": "hilfsbereit",
+      "pos": "adjective",
+      "rank": 19224
+    },
+    {
+      "id": "lässig.adj",
+      "lemma": "lässig",
+      "pos": "adjective",
+      "rank": 19234
+    },
+    {
+      "id": "teuflisch.adj",
+      "lemma": "teuflisch",
+      "pos": "adjective",
+      "rank": 19241
+    },
+    {
+      "id": "instinktiv.adj",
+      "lemma": "instinktiv",
+      "pos": "adjective",
+      "rank": 19248
+    },
+    {
+      "id": "verlässlich.adj",
+      "lemma": "verlässlich",
+      "pos": "adjective",
+      "rank": 19258
+    },
+    {
+      "id": "gefärbt.adj",
+      "lemma": "gefärbt",
+      "pos": "adjective",
+      "rank": 19261
+    },
+    {
+      "id": "sozial.adj",
+      "lemma": "sozial",
+      "pos": "adjective",
+      "rank": 19263
+    },
+    {
+      "id": "verächtlich.adj",
+      "lemma": "verächtlich",
+      "pos": "adjective",
+      "rank": 19267
+    },
+    {
+      "id": "hektisch.adj",
+      "lemma": "hektisch",
+      "pos": "adjective",
+      "rank": 19275
+    },
+    {
+      "id": "unbeschreiblich.adj",
+      "lemma": "unbeschreiblich",
+      "pos": "adjective",
+      "rank": 19281
+    },
+    {
+      "id": "widerwärtig.adj",
+      "lemma": "widerwärtig",
+      "pos": "adjective",
+      "rank": 19300
+    },
+    {
+      "id": "unreif.adj",
+      "lemma": "unreif",
+      "pos": "adjective",
+      "rank": 19301
+    },
+    {
+      "id": "glaubhaft.adj",
+      "lemma": "glaubhaft",
+      "pos": "adjective",
+      "rank": 19317
+    },
+    {
+      "id": "ungeeignet.adj",
+      "lemma": "ungeeignet",
+      "pos": "adjective",
+      "rank": 19352
+    },
+    {
+      "id": "sterblich.adj",
+      "lemma": "sterblich",
+      "pos": "adjective",
+      "rank": 19366
+    },
+    {
+      "id": "stumpf.adj",
+      "lemma": "stumpf",
+      "pos": "adjective",
+      "rank": 19396
+    },
+    {
+      "id": "unordentlich.adj",
+      "lemma": "unordentlich",
+      "pos": "adjective",
+      "rank": 19404
+    },
+    {
+      "id": "dokumentiert.adj",
+      "lemma": "dokumentiert",
+      "pos": "adjective",
+      "rank": 19406
+    },
+    {
+      "id": "zunehmend.adj",
+      "lemma": "zunehmend",
+      "pos": "adjective",
+      "rank": 19556
+    },
+    {
+      "id": "konstant.adj",
+      "lemma": "konstant",
+      "pos": "adjective",
+      "rank": 19589
+    },
+    {
+      "id": "konkret.adj",
+      "lemma": "konkret",
+      "pos": "adjective",
+      "rank": 19603
+    },
+    {
+      "id": "mühsam.adj",
+      "lemma": "mühsam",
+      "pos": "adjective",
+      "rank": 19606
+    },
+    {
+      "id": "verführerisch.adj",
+      "lemma": "verführerisch",
+      "pos": "adjective",
+      "rank": 19631
+    },
+    {
+      "id": "knusprig.adj",
+      "lemma": "knusprig",
+      "pos": "adjective",
+      "rank": 19666
+    },
+    {
+      "id": "unvollständig.adj",
+      "lemma": "unvollständig",
+      "pos": "adjective",
+      "rank": 19736
+    },
+    {
+      "id": "vergleichbar.adj",
+      "lemma": "vergleichbar",
+      "pos": "adjective",
+      "rank": 19746
+    },
+    {
+      "id": "seriös.adj",
+      "lemma": "seriös",
+      "pos": "adjective",
+      "rank": 19766
+    },
+    {
+      "id": "stilvoll.adj",
+      "lemma": "stilvoll",
+      "pos": "adjective",
+      "rank": 19768
+    },
+    {
+      "id": "äußerlich.adj",
+      "lemma": "äußerlich",
+      "pos": "adjective",
+      "rank": 19771
+    },
+    {
+      "id": "heldenhaft.adj",
+      "lemma": "heldenhaft",
+      "pos": "adjective",
+      "rank": 19781
+    },
+    {
+      "id": "flink.adj",
+      "lemma": "flink",
+      "pos": "adjective",
+      "rank": 19792
+    },
+    {
+      "id": "vorhersehbar.adj",
+      "lemma": "vorhersehbar",
+      "pos": "adjective",
+      "rank": 19827
+    },
+    {
+      "id": "psychologisch.adj",
+      "lemma": "psychologisch",
+      "pos": "adjective",
+      "rank": 19836
+    },
+    {
+      "id": "unerfahren.adj",
+      "lemma": "unerfahren",
+      "pos": "adjective",
+      "rank": 19893
+    },
+    {
+      "id": "schmerzlich.adj",
+      "lemma": "schmerzlich",
+      "pos": "adjective",
+      "rank": 19923
+    },
+    {
+      "id": "massiv.adj",
+      "lemma": "massiv",
+      "pos": "adjective",
+      "rank": 19957
+    },
+    {
+      "id": "improvisiert.adj",
+      "lemma": "improvisiert",
+      "pos": "adjective",
+      "rank": 20023
+    },
+    {
+      "id": "anmaßend.adj",
+      "lemma": "anmaßend",
+      "pos": "adjective",
+      "rank": 20035
+    },
+    {
+      "id": "nachgefragt.adj",
+      "lemma": "nachgefragt",
+      "pos": "adjective",
+      "rank": 20052
+    },
+    {
+      "id": "unbehaglich.adj",
+      "lemma": "unbehaglich",
+      "pos": "adjective",
+      "rank": 20102
+    },
+    {
+      "id": "seitlich.adj",
+      "lemma": "seitlich",
+      "pos": "adjective",
+      "rank": 20124
+    },
+    {
+      "id": "bedingungslos.adj",
+      "lemma": "bedingungslos",
+      "pos": "adjective",
+      "rank": 20132
+    },
+    {
+      "id": "kompetent.adj",
+      "lemma": "kompetent",
+      "pos": "adjective",
+      "rank": 20138
+    },
+    {
+      "id": "stramm.adj",
+      "lemma": "stramm",
+      "pos": "adjective",
+      "rank": 20139
+    },
+    {
+      "id": "katastrophal.adj",
+      "lemma": "katastrophal",
+      "pos": "adjective",
+      "rank": 20141
+    },
+    {
+      "id": "überheblich.adj",
+      "lemma": "überheblich",
+      "pos": "adjective",
+      "rank": 20235
+    },
+    {
+      "id": "gigantisch.adj",
+      "lemma": "gigantisch",
+      "pos": "adjective",
+      "rank": 20245
+    },
+    {
+      "id": "grotesk.adj",
+      "lemma": "grotesk",
+      "pos": "adjective",
+      "rank": 20262
+    },
+    {
+      "id": "nachdenklich.adj",
+      "lemma": "nachdenklich",
+      "pos": "adjective",
+      "rank": 20386
+    },
+    {
+      "id": "kurzsichtig.adj",
+      "lemma": "kurzsichtig",
+      "pos": "adjective",
+      "rank": 20390
+    },
+    {
+      "id": "fürsorglich.adj",
+      "lemma": "fürsorglich",
+      "pos": "adjective",
+      "rank": 20392
+    },
+    {
+      "id": "schmal.adj",
+      "lemma": "schmal",
+      "pos": "adjective",
+      "rank": 20393
+    },
+    {
+      "id": "vorschnell.adj",
+      "lemma": "vorschnell",
+      "pos": "adjective",
+      "rank": 20439
+    },
+    {
+      "id": "selbständig.adj",
+      "lemma": "selbständig",
+      "pos": "adjective",
+      "rank": 20476
+    },
+    {
+      "id": "gefühllos.adj",
+      "lemma": "gefühllos",
+      "pos": "adjective",
+      "rank": 20481
+    },
+    {
+      "id": "patent.adj",
+      "lemma": "patent",
+      "pos": "adjective",
+      "rank": 20489
+    },
+    {
+      "id": "parallel.adj",
+      "lemma": "parallel",
+      "pos": "adjective",
+      "rank": 20497
+    },
+    {
+      "id": "bleich.adj",
+      "lemma": "bleich",
+      "pos": "adjective",
+      "rank": 20507
+    },
+    {
+      "id": "aufschlussreich.adj",
+      "lemma": "aufschlussreich",
+      "pos": "adjective",
+      "rank": 20511
+    },
+    {
+      "id": "fehlerhaft.adj",
+      "lemma": "fehlerhaft",
+      "pos": "adjective",
+      "rank": 20512
+    },
+    {
+      "id": "tadellos.adj",
+      "lemma": "tadellos",
+      "pos": "adjective",
+      "rank": 20533
+    },
+    {
+      "id": "windig.adj",
+      "lemma": "windig",
+      "pos": "adjective",
+      "rank": 20572
+    },
+    {
+      "id": "beschämend.adj",
+      "lemma": "beschämend",
+      "pos": "adjective",
+      "rank": 20588
+    },
+    {
+      "id": "präsent.adj",
+      "lemma": "präsent",
+      "pos": "adjective",
+      "rank": 20595
+    },
+    {
+      "id": "fromm.adj",
+      "lemma": "fromm",
+      "pos": "adjective",
+      "rank": 20610
+    },
+    {
+      "id": "unehrlich.adj",
+      "lemma": "unehrlich",
+      "pos": "adjective",
+      "rank": 20613
+    },
+    {
+      "id": "rätselhaft.adj",
+      "lemma": "rätselhaft",
+      "pos": "adjective",
+      "rank": 20626
+    },
+    {
+      "id": "brandneu.adj",
+      "lemma": "brandneu",
+      "pos": "adjective",
+      "rank": 20652
+    },
+    {
+      "id": "künftig.adj",
+      "lemma": "künftig",
+      "pos": "adjective",
+      "rank": 20698
+    },
+    {
+      "id": "einfühlsam.adj",
+      "lemma": "einfühlsam",
+      "pos": "adjective",
+      "rank": 20731
+    },
+    {
+      "id": "unschädlich.adj",
+      "lemma": "unschädlich",
+      "pos": "adjective",
+      "rank": 20768
+    },
+    {
+      "id": "undicht.adj",
+      "lemma": "undicht",
+      "pos": "adjective",
+      "rank": 20770
+    },
+    {
+      "id": "zeitlich.adj",
+      "lemma": "zeitlich",
+      "pos": "adjective",
+      "rank": 20771
+    },
+    {
+      "id": "senil.adj",
+      "lemma": "senil",
+      "pos": "adjective",
+      "rank": 20807
+    },
+    {
+      "id": "schläfrig.adj",
+      "lemma": "schläfrig",
+      "pos": "adjective",
+      "rank": 20842
+    },
+    {
+      "id": "freudig.adj",
+      "lemma": "freudig",
+      "pos": "adjective",
+      "rank": 20852
+    },
+    {
+      "id": "radikal.adj",
+      "lemma": "radikal",
+      "pos": "adjective",
+      "rank": 20893
+    },
+    {
+      "id": "gewissenhaft.adj",
+      "lemma": "gewissenhaft",
+      "pos": "adjective",
+      "rank": 20898
+    },
+    {
+      "id": "gedämpft.adj",
+      "lemma": "gedämpft",
+      "pos": "adjective",
+      "rank": 20926
+    },
+    {
+      "id": "populär.adj",
+      "lemma": "populär",
+      "pos": "adjective",
+      "rank": 20928
+    },
+    {
+      "id": "wirksam.adj",
+      "lemma": "wirksam",
+      "pos": "adjective",
+      "rank": 20940
+    },
+    {
+      "id": "historisch.adj",
+      "lemma": "historisch",
+      "pos": "adjective",
+      "rank": 20944
+    },
+    {
+      "id": "demütig.adj",
+      "lemma": "demütig",
+      "pos": "adjective",
+      "rank": 20963
+    },
+    {
+      "id": "unvergesslich.adj",
+      "lemma": "unvergesslich",
+      "pos": "adjective",
+      "rank": 20988
+    },
+    {
+      "id": "laufend.adj",
+      "lemma": "laufend",
+      "pos": "adjective",
+      "rank": 21069
+    },
+    {
+      "id": "monatlich.adj",
+      "lemma": "monatlich",
+      "pos": "adjective",
+      "rank": 21159
+    },
+    {
+      "id": "bekifft.adj",
+      "lemma": "bekifft",
+      "pos": "adjective",
+      "rank": 21168
+    },
+    {
+      "id": "ungeschützt.adj",
+      "lemma": "ungeschützt",
+      "pos": "adjective",
+      "rank": 21182
+    },
+    {
+      "id": "überwiegend.adj",
+      "lemma": "überwiegend",
+      "pos": "adjective",
+      "rank": 21231
+    },
+    {
+      "id": "zimperlich.adj",
+      "lemma": "zimperlich",
+      "pos": "adjective",
+      "rank": 21246
+    },
+    {
+      "id": "befriedigend.adj",
+      "lemma": "befriedigend",
+      "pos": "adjective",
+      "rank": 21266
+    },
+    {
+      "id": "erhaben.adj",
+      "lemma": "erhaben",
+      "pos": "adjective",
+      "rank": 21283
+    },
+    {
+      "id": "unerwünscht.adj",
+      "lemma": "unerwünscht",
+      "pos": "adjective",
+      "rank": 21308
+    },
+    {
+      "id": "willig.adj",
+      "lemma": "willig",
+      "pos": "adjective",
+      "rank": 21326
+    },
+    {
+      "id": "ekelig.adj",
+      "lemma": "ekelig",
+      "pos": "adjective",
+      "rank": 21355
+    },
+    {
+      "id": "abgehackt.adj",
+      "lemma": "abgehackt",
+      "pos": "adjective",
+      "rank": 21359
+    },
+    {
+      "id": "gebenedeit.adj",
+      "lemma": "gebenedeit",
+      "pos": "adjective",
+      "rank": 21362
+    },
+    {
+      "id": "verringert.adj",
+      "lemma": "verringert",
+      "pos": "adjective",
+      "rank": 21411
+    },
+    {
+      "id": "hämisch.adj",
+      "lemma": "hämisch",
+      "pos": "adjective",
+      "rank": 21458
+    },
+    {
+      "id": "wöchentlich.adj",
+      "lemma": "wöchentlich",
+      "pos": "adjective",
+      "rank": 21469
+    },
+    {
+      "id": "abwechselnd.adj",
+      "lemma": "abwechselnd",
+      "pos": "adjective",
+      "rank": 21484
+    },
+    {
+      "id": "rar.adj",
+      "lemma": "rar",
+      "pos": "adjective",
+      "rank": 21535
+    },
+    {
+      "id": "arg.adj",
+      "lemma": "arg",
+      "pos": "adjective",
+      "rank": 21540
+    },
+    {
+      "id": "irrsinnig.adj",
+      "lemma": "irrsinnig",
+      "pos": "adjective",
+      "rank": 21581
+    },
+    {
+      "id": "begründet.adj",
+      "lemma": "begründet",
+      "pos": "adjective",
+      "rank": 21632
+    },
+    {
+      "id": "unschön.adj",
+      "lemma": "unschön",
+      "pos": "adjective",
+      "rank": 21677
+    },
+    {
+      "id": "massenhaft.adj",
+      "lemma": "massenhaft",
+      "pos": "adjective",
+      "rank": 21703
+    },
+    {
+      "id": "gekürzt.adj",
+      "lemma": "gekürzt",
+      "pos": "adjective",
+      "rank": 21712
+    },
+    {
+      "id": "spießig.adj",
+      "lemma": "spießig",
+      "pos": "adjective",
+      "rank": 21734
+    },
+    {
+      "id": "schädlich.adj",
+      "lemma": "schädlich",
+      "pos": "adjective",
+      "rank": 21794
+    },
+    {
+      "id": "zahm.adj",
+      "lemma": "zahm",
+      "pos": "adjective",
+      "rank": 21815
+    },
+    {
+      "id": "klebrig.adj",
+      "lemma": "klebrig",
+      "pos": "adjective",
+      "rank": 21817
+    },
+    {
+      "id": "langfristig.adj",
+      "lemma": "langfristig",
+      "pos": "adjective",
+      "rank": 21828
+    },
+    {
+      "id": "wehrlos.adj",
+      "lemma": "wehrlos",
+      "pos": "adjective",
+      "rank": 21841
+    },
+    {
+      "id": "minimal.adj",
+      "lemma": "minimal",
+      "pos": "adjective",
+      "rank": 21862
+    },
+    {
+      "id": "symbolisch.adj",
+      "lemma": "symbolisch",
+      "pos": "adjective",
+      "rank": 21878
+    },
+    {
+      "id": "ungewiss.adj",
+      "lemma": "ungewiss",
+      "pos": "adjective",
+      "rank": 21900
+    },
+    {
+      "id": "lieblich.adj",
+      "lemma": "lieblich",
+      "pos": "adjective",
+      "rank": 21907
+    },
+    {
+      "id": "schwerhörig.adj",
+      "lemma": "schwerhörig",
+      "pos": "adjective",
+      "rank": 21917
+    },
+    {
+      "id": "zeitig.adj",
+      "lemma": "zeitig",
+      "pos": "adjective",
+      "rank": 21924
+    },
+    {
+      "id": "ermüdend.adj",
+      "lemma": "ermüdend",
+      "pos": "adjective",
+      "rank": 21938
+    },
+    {
+      "id": "schutzlos.adj",
+      "lemma": "schutzlos",
+      "pos": "adjective",
+      "rank": 22032
+    },
+    {
+      "id": "irrational.adj",
+      "lemma": "irrational",
+      "pos": "adjective",
+      "rank": 22051
+    },
+    {
+      "id": "zügig.adj",
+      "lemma": "zügig",
+      "pos": "adjective",
+      "rank": 22059
+    },
+    {
+      "id": "salzig.adj",
+      "lemma": "salzig",
+      "pos": "adjective",
+      "rank": 22066
+    },
+    {
+      "id": "bewegend.adj",
+      "lemma": "bewegend",
+      "pos": "adjective",
+      "rank": 22136
+    },
+    {
+      "id": "inkompetent.adj",
+      "lemma": "inkompetent",
+      "pos": "adjective",
+      "rank": 22151
+    },
+    {
+      "id": "träge.adj",
+      "lemma": "träge",
+      "pos": "adjective",
+      "rank": 22155
+    },
+    {
+      "id": "königlich.adj",
+      "lemma": "königlich",
+      "pos": "adjective",
+      "rank": 22161
+    },
+    {
+      "id": "brenzlig.adj",
+      "lemma": "brenzlig",
+      "pos": "adjective",
+      "rank": 22214
+    },
+    {
+      "id": "energisch.adj",
+      "lemma": "energisch",
+      "pos": "adjective",
+      "rank": 22233
+    },
+    {
+      "id": "abrupt.adj",
+      "lemma": "abrupt",
+      "pos": "adjective",
+      "rank": 22239
+    },
+    {
+      "id": "nichtig.adj",
+      "lemma": "nichtig",
+      "pos": "adjective",
+      "rank": 22277
+    },
+    {
+      "id": "sonnig.adj",
+      "lemma": "sonnig",
+      "pos": "adjective",
+      "rank": 22289
+    },
+    {
+      "id": "unartig.adj",
+      "lemma": "unartig",
+      "pos": "adjective",
+      "rank": 22312
+    },
+    {
+      "id": "phänomenal.adj",
+      "lemma": "phänomenal",
+      "pos": "adjective",
+      "rank": 22320
+    },
+    {
+      "id": "systematisch.adj",
+      "lemma": "systematisch",
+      "pos": "adjective",
+      "rank": 22332
+    },
+    {
+      "id": "funktionsfähig.adj",
+      "lemma": "funktionsfähig",
+      "pos": "adjective",
+      "rank": 22486
+    },
+    {
+      "id": "unfruchtbar.adj",
+      "lemma": "unfruchtbar",
+      "pos": "adjective",
+      "rank": 22506
+    },
+    {
+      "id": "unterirdisch.adj",
+      "lemma": "unterirdisch",
+      "pos": "adjective",
+      "rank": 22673
+    },
+    {
+      "id": "universal.adj",
+      "lemma": "universal",
+      "pos": "adjective",
+      "rank": 22676
+    },
+    {
+      "id": "unerlaubt.adj",
+      "lemma": "unerlaubt",
+      "pos": "adjective",
+      "rank": 22681
+    },
+    {
+      "id": "reibungslos.adj",
+      "lemma": "reibungslos",
+      "pos": "adjective",
+      "rank": 22743
+    },
+    {
+      "id": "dehydriert.adj",
+      "lemma": "dehydriert",
+      "pos": "adjective",
+      "rank": 22757
+    },
+    {
+      "id": "ignorant.adj",
+      "lemma": "ignorant",
+      "pos": "adjective",
+      "rank": 22789
+    },
+    {
+      "id": "detailliert.adj",
+      "lemma": "detailliert",
+      "pos": "adjective",
+      "rank": 22848
+    },
+    {
+      "id": "banal.adj",
+      "lemma": "banal",
+      "pos": "adjective",
+      "rank": 22853
+    },
+    {
+      "id": "angewidert.adj",
+      "lemma": "angewidert",
+      "pos": "adjective",
+      "rank": 22856
+    },
+    {
+      "id": "zivil.adj",
+      "lemma": "zivil",
+      "pos": "adjective",
+      "rank": 22859
+    },
+    {
+      "id": "überdrüssig.adj",
+      "lemma": "überdrüssig",
+      "pos": "adjective",
+      "rank": 22925
+    },
+    {
+      "id": "prüde.adj",
+      "lemma": "prüde",
+      "pos": "adjective",
+      "rank": 22948
+    },
+    {
+      "id": "geistreich.adj",
+      "lemma": "geistreich",
+      "pos": "adjective",
+      "rank": 22988
+    },
+    {
+      "id": "fidel.adj",
+      "lemma": "fidel",
+      "pos": "adjective",
+      "rank": 23021
+    },
+    {
+      "id": "übermäßig.adj",
+      "lemma": "übermäßig",
+      "pos": "adjective",
+      "rank": 23030
+    },
+    {
+      "id": "begierig.adj",
+      "lemma": "begierig",
+      "pos": "adjective",
+      "rank": 23051
+    },
+    {
+      "id": "qualvoll.adj",
+      "lemma": "qualvoll",
+      "pos": "adjective",
+      "rank": 23062
+    },
+    {
+      "id": "exotisch.adj",
+      "lemma": "exotisch",
+      "pos": "adjective",
+      "rank": 23065
+    },
+    {
+      "id": "ergreifend.adj",
+      "lemma": "ergreifend",
+      "pos": "adjective",
+      "rank": 23106
+    },
+    {
+      "id": "grenzenlos.adj",
+      "lemma": "grenzenlos",
+      "pos": "adjective",
+      "rank": 23126
+    },
+    {
+      "id": "legendär.adj",
+      "lemma": "legendär",
+      "pos": "adjective",
+      "rank": 23129
+    },
+    {
+      "id": "konservativ.adj",
+      "lemma": "konservativ",
+      "pos": "adjective",
+      "rank": 23130
+    },
+    {
+      "id": "obszön.adj",
+      "lemma": "obszön",
+      "pos": "adjective",
+      "rank": 23153
+    },
+    {
+      "id": "elektrisch.adj",
+      "lemma": "elektrisch",
+      "pos": "adjective",
+      "rank": 23175
+    },
+    {
+      "id": "ratsam.adj",
+      "lemma": "ratsam",
+      "pos": "adjective",
+      "rank": 23184
+    },
+    {
+      "id": "eigensinnig.adj",
+      "lemma": "eigensinnig",
+      "pos": "adjective",
+      "rank": 23195
+    },
+    {
+      "id": "zugetan.adj",
+      "lemma": "zugetan",
+      "pos": "adjective",
+      "rank": 23205
+    },
+    {
+      "id": "sesshaft.adj",
+      "lemma": "sesshaft",
+      "pos": "adjective",
+      "rank": 23213
+    },
+    {
+      "id": "drastisch.adj",
+      "lemma": "drastisch",
+      "pos": "adjective",
+      "rank": 23228
+    },
+    {
+      "id": "unausstehlich.adj",
+      "lemma": "unausstehlich",
+      "pos": "adjective",
+      "rank": 23338
+    },
+    {
+      "id": "geschmeidig.adj",
+      "lemma": "geschmeidig",
+      "pos": "adjective",
+      "rank": 23378
+    },
+    {
+      "id": "beständig.adj",
+      "lemma": "beständig",
+      "pos": "adjective",
+      "rank": 23381
+    },
+    {
+      "id": "human.adj",
+      "lemma": "human",
+      "pos": "adjective",
+      "rank": 23400
+    },
+    {
+      "id": "ahnungslos.adj",
+      "lemma": "ahnungslos",
+      "pos": "adjective",
+      "rank": 23401
+    },
+    {
+      "id": "ungeschoren.adj",
+      "lemma": "ungeschoren",
+      "pos": "adjective",
+      "rank": 23404
+    },
+    {
+      "id": "unbegreiflich.adj",
+      "lemma": "unbegreiflich",
+      "pos": "adjective",
+      "rank": 23415
+    },
+    {
+      "id": "indirekt.adj",
+      "lemma": "indirekt",
+      "pos": "adjective",
+      "rank": 23423
+    },
+    {
+      "id": "vorlaut.adj",
+      "lemma": "vorlaut",
+      "pos": "adjective",
+      "rank": 23431
+    },
+    {
+      "id": "würdevoll.adj",
+      "lemma": "würdevoll",
+      "pos": "adjective",
+      "rank": 23469
+    },
+    {
+      "id": "saftig.adj",
+      "lemma": "saftig",
+      "pos": "adjective",
+      "rank": 23480
+    },
+    {
+      "id": "erotisch.adj",
+      "lemma": "erotisch",
+      "pos": "adjective",
+      "rank": 23481
+    },
+    {
+      "id": "gebeugt.adj",
+      "lemma": "gebeugt",
+      "pos": "adjective",
+      "rank": 23521
+    },
+    {
+      "id": "tough.adj",
+      "lemma": "tough",
+      "pos": "adjective",
+      "rank": 23522
+    },
+    {
+      "id": "gehoben.adj",
+      "lemma": "gehoben",
+      "pos": "adjective",
+      "rank": 23528
+    },
+    {
+      "id": "wahllos.adj",
+      "lemma": "wahllos",
+      "pos": "adjective",
+      "rank": 23581
+    },
+    {
+      "id": "strategisch.adj",
+      "lemma": "strategisch",
+      "pos": "adjective",
+      "rank": 23598
+    },
+    {
+      "id": "robust.adj",
+      "lemma": "robust",
+      "pos": "adjective",
+      "rank": 23664
+    },
+    {
+      "id": "ehrenvoll.adj",
+      "lemma": "ehrenvoll",
+      "pos": "adjective",
+      "rank": 23665
+    },
+    {
+      "id": "bereitwillig.adj",
+      "lemma": "bereitwillig",
+      "pos": "adjective",
+      "rank": 23701
+    },
+    {
+      "id": "mobil.adj",
+      "lemma": "mobil",
+      "pos": "adjective",
+      "rank": 23714
+    },
+    {
+      "id": "mild.adj",
+      "lemma": "mild",
+      "pos": "adjective",
+      "rank": 23822
+    },
+    {
+      "id": "ausgestoßen.adj",
+      "lemma": "ausgestoßen",
+      "pos": "adjective",
+      "rank": 23861
+    },
+    {
+      "id": "rückfällig.adj",
+      "lemma": "rückfällig",
+      "pos": "adjective",
+      "rank": 23866
+    },
+    {
+      "id": "reizvoll.adj",
+      "lemma": "reizvoll",
+      "pos": "adjective",
+      "rank": 23894
+    },
+    {
+      "id": "unvermeidbar.adj",
+      "lemma": "unvermeidbar",
+      "pos": "adjective",
+      "rank": 23899
+    },
+    {
+      "id": "unglaubwürdig.adj",
+      "lemma": "unglaubwürdig",
+      "pos": "adjective",
+      "rank": 23910
+    },
+    {
+      "id": "entbehrlich.adj",
+      "lemma": "entbehrlich",
+      "pos": "adjective",
+      "rank": 23915
+    },
+    {
+      "id": "anmutig.adj",
+      "lemma": "anmutig",
+      "pos": "adjective",
+      "rank": 23922
+    },
+    {
+      "id": "durchsichtig.adj",
+      "lemma": "durchsichtig",
+      "pos": "adjective",
+      "rank": 23982
+    },
+    {
+      "id": "vollzählig.adj",
+      "lemma": "vollzählig",
+      "pos": "adjective",
+      "rank": 23990
+    },
+    {
+      "id": "inständig.adj",
+      "lemma": "inständig",
+      "pos": "adjective",
+      "rank": 24005
+    },
+    {
+      "id": "unergründlich.adj",
+      "lemma": "unergründlich",
+      "pos": "adjective",
+      "rank": 24058
+    },
+    {
+      "id": "bewährt.adj",
+      "lemma": "bewährt",
+      "pos": "adjective",
+      "rank": 24075
+    },
+    {
+      "id": "gebannt.adj",
+      "lemma": "gebannt",
+      "pos": "adjective",
+      "rank": 24083
+    },
+    {
+      "id": "spöttisch.adj",
+      "lemma": "spöttisch",
+      "pos": "adjective",
+      "rank": 24104
+    },
+    {
+      "id": "kraftvoll.adj",
+      "lemma": "kraftvoll",
+      "pos": "adjective",
+      "rank": 24110
+    },
+    {
+      "id": "unscharf.adj",
+      "lemma": "unscharf",
+      "pos": "adjective",
+      "rank": 24115
+    },
+    {
+      "id": "manifest.adj",
+      "lemma": "manifest",
+      "pos": "adjective",
+      "rank": 24170
+    },
+    {
+      "id": "rutschig.adj",
+      "lemma": "rutschig",
+      "pos": "adjective",
+      "rank": 24192
+    },
+    {
+      "id": "hörbar.adj",
+      "lemma": "hörbar",
+      "pos": "adjective",
+      "rank": 24226
+    },
+    {
+      "id": "siegreich.adj",
+      "lemma": "siegreich",
+      "pos": "adjective",
+      "rank": 24327
+    },
+    {
+      "id": "musikalisch.adj",
+      "lemma": "musikalisch",
+      "pos": "adjective",
+      "rank": 24359
+    },
+    {
+      "id": "sorglos.adj",
+      "lemma": "sorglos",
+      "pos": "adjective",
+      "rank": 24373
+    },
+    {
+      "id": "schlaff.adj",
+      "lemma": "schlaff",
+      "pos": "adjective",
+      "rank": 24397
+    },
+    {
+      "id": "radioaktiv.adj",
+      "lemma": "radioaktiv",
+      "pos": "adjective",
+      "rank": 24435
+    },
+    {
+      "id": "vorbildlich.adj",
+      "lemma": "vorbildlich",
+      "pos": "adjective",
+      "rank": 24457
+    },
+    {
+      "id": "stetig.adj",
+      "lemma": "stetig",
+      "pos": "adjective",
+      "rank": 24466
+    },
+    {
+      "id": "frühzeitig.adj",
+      "lemma": "frühzeitig",
+      "pos": "adjective",
+      "rank": 24505
+    },
+    {
+      "id": "trostlos.adj",
+      "lemma": "trostlos",
+      "pos": "adjective",
+      "rank": 24598
+    },
+    {
+      "id": "unwirklich.adj",
+      "lemma": "unwirklich",
+      "pos": "adjective",
+      "rank": 24599
+    }
+  ],
+  "compressedDictionaryBytes": 1446530,
+  "sourceTableSize": 2290
+}
