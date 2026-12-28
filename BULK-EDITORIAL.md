@@ -43,3 +43,16 @@ python scripts/bulk_editorial.py build --prior assets/0.9.10   --queue editorial
 ```
 
 The ten authored shards contain exactly 100 entries each. The queue retains the original source-ranked IDs, and the build checks all POS groups in parallel before changing data. The selected grammar file adds the plural-only handling for Geschwister, Pommes and Süßigkeiten. It documents cases such as Gefangener, which needs the article and inflection explained in a note because the underlying spelling is the indefinite adjectival form. The 1,000 selected definitions are still first-pass work.
+
+## Reproduce v0.9.12
+
+The queue uses ranks recorded in the four acquisition reports. Selection was made separately by part of speech, skipping ambiguous candidates. The six files contain 115 adverbs, 189 adjectives, 192 verbs, 187 nouns, 197 adjectives and 120 verbs respectively. All 1,000 examples must be unique across the batch and absent from the existing dictionary.
+
+```sh
+python scripts/bulk_editorial.py build --prior assets/0.9.11 \
+  --queue editorial/v0912/queue.json --input editorial/v0912/batch*.psv \
+  --grammar editorial/v0912/grammar.json --release 0.9.12 \
+  --out assets/0.9.12 --report data-reports/v0912_meanings.json
+```
+
+Run all five release checks above. Selected noun patches align the article and plural with the intended meaning, including das Siegel, die Taube and der Zoll. The human review stage still applies.

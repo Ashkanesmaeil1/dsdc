@@ -1,0 +1,7715 @@
+[
+  {
+    "id": "übertragung.noun",
+    "lemma": "Übertragung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Übertragungen"
+    },
+    "rank": 7239
+  },
+  {
+    "id": "nickerchen.noun",
+    "lemma": "Nickerchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Nickerchen"
+    },
+    "rank": 7241
+  },
+  {
+    "id": "abschneiden.v",
+    "lemma": "abschneiden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7246
+  },
+  {
+    "id": "hierbei.adv",
+    "lemma": "hierbei",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 7248
+  },
+  {
+    "id": "anfänger.noun",
+    "lemma": "Anfänger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Anfänger"
+    },
+    "rank": 7253
+  },
+  {
+    "id": "gen.noun",
+    "lemma": "Gen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gene"
+    },
+    "rank": 7254
+  },
+  {
+    "id": "ungerecht.adj",
+    "lemma": "ungerecht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7255
+  },
+  {
+    "id": "reue.noun",
+    "lemma": "Reue",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 7256
+  },
+  {
+    "id": "rhythmus.noun",
+    "lemma": "Rhythmus",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 7258
+  },
+  {
+    "id": "mitgehen.v",
+    "lemma": "mitgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7260
+  },
+  {
+    "id": "siegel.noun",
+    "lemma": "Siegel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Siegel"
+    },
+    "rank": 7261
+  },
+  {
+    "id": "stechen.v",
+    "lemma": "stechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7263
+  },
+  {
+    "id": "heller.noun",
+    "lemma": "Heller",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Heller"
+    },
+    "rank": 7266
+  },
+  {
+    "id": "umgehend.adj",
+    "lemma": "umgehend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7267
+  },
+  {
+    "id": "hoffnungslos.adj",
+    "lemma": "hoffnungslos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7268
+  },
+  {
+    "id": "checken.v",
+    "lemma": "checken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7269
+  },
+  {
+    "id": "nützen.v",
+    "lemma": "nützen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7276
+  },
+  {
+    "id": "schüssel.noun",
+    "lemma": "Schüssel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schüsseln"
+    },
+    "rank": 7285
+  },
+  {
+    "id": "hiervon.adv",
+    "lemma": "hiervon",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 7291
+  },
+  {
+    "id": "beraten.v",
+    "lemma": "beraten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7292
+  },
+  {
+    "id": "schienen.v",
+    "lemma": "schienen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7293
+  },
+  {
+    "id": "ideal.noun",
+    "lemma": "Ideal",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Ideale"
+    },
+    "rank": 7297
+  },
+  {
+    "id": "marschieren.v",
+    "lemma": "marschieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7300
+  },
+  {
+    "id": "verlobung.noun",
+    "lemma": "Verlobung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Verlobungen"
+    },
+    "rank": 7302
+  },
+  {
+    "id": "funken.v",
+    "lemma": "funken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7304
+  },
+  {
+    "id": "gleichfalls.adv",
+    "lemma": "gleichfalls",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 7305
+  },
+  {
+    "id": "läuten.v",
+    "lemma": "läuten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7315
+  },
+  {
+    "id": "flüchten.v",
+    "lemma": "flüchten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7319
+  },
+  {
+    "id": "umkehren.v",
+    "lemma": "umkehren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7320
+  },
+  {
+    "id": "rechtfertigen.v",
+    "lemma": "rechtfertigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7322
+  },
+  {
+    "id": "belügen.v",
+    "lemma": "belügen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7323
+  },
+  {
+    "id": "inspiriert.adj",
+    "lemma": "inspiriert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7329
+  },
+  {
+    "id": "shirt.noun",
+    "lemma": "Shirt",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 7331
+  },
+  {
+    "id": "ertrinken.v",
+    "lemma": "ertrinken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7333
+  },
+  {
+    "id": "sorgfältig.adj",
+    "lemma": "sorgfältig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7334
+  },
+  {
+    "id": "unerträglich.adj",
+    "lemma": "unerträglich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7346
+  },
+  {
+    "id": "vorerst.adv",
+    "lemma": "vorerst",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 7347
+  },
+  {
+    "id": "wertlos.adj",
+    "lemma": "wertlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7353
+  },
+  {
+    "id": "netzwerk.noun",
+    "lemma": "Netzwerk",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Netzwerke"
+    },
+    "rank": 7363
+  },
+  {
+    "id": "entstehen.v",
+    "lemma": "entstehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7365
+  },
+  {
+    "id": "akademie.noun",
+    "lemma": "Akademie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Akademien"
+    },
+    "rank": 7371
+  },
+  {
+    "id": "branche.noun",
+    "lemma": "Branche",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Branchen"
+    },
+    "rank": 7373
+  },
+  {
+    "id": "soße.noun",
+    "lemma": "Soße",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Soßen"
+    },
+    "rank": 7375
+  },
+  {
+    "id": "entführer.noun",
+    "lemma": "Entführer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Entführer"
+    },
+    "rank": 7377
+  },
+  {
+    "id": "basketball.noun",
+    "lemma": "Basketball",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Basketbälle"
+    },
+    "rank": 7383
+  },
+  {
+    "id": "suite.noun",
+    "lemma": "Suite",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Suiten"
+    },
+    "rank": 7388
+  },
+  {
+    "id": "regieren.v",
+    "lemma": "regieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7390
+  },
+  {
+    "id": "barkeeper.noun",
+    "lemma": "Barkeeper",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Barkeeper"
+    },
+    "rank": 7391
+  },
+  {
+    "id": "wolke.noun",
+    "lemma": "Wolke",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wolken"
+    },
+    "rank": 7397
+  },
+  {
+    "id": "wall.noun",
+    "lemma": "Wall",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wälle"
+    },
+    "rank": 7398
+  },
+  {
+    "id": "umgang.noun",
+    "lemma": "Umgang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Umgänge"
+    },
+    "rank": 7399
+  },
+  {
+    "id": "erziehung.noun",
+    "lemma": "Erziehung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 7402
+  },
+  {
+    "id": "agentin.noun",
+    "lemma": "Agentin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Agentinnen"
+    },
+    "rank": 7403
+  },
+  {
+    "id": "institut.noun",
+    "lemma": "Institut",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Institute"
+    },
+    "rank": 7406
+  },
+  {
+    "id": "lenken.v",
+    "lemma": "lenken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7409
+  },
+  {
+    "id": "bass.noun",
+    "lemma": "Bass",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bässe"
+    },
+    "rank": 7412
+  },
+  {
+    "id": "lahm.adj",
+    "lemma": "lahm",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7414
+  },
+  {
+    "id": "rasieren.v",
+    "lemma": "rasieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7416
+  },
+  {
+    "id": "gewalttätig.adj",
+    "lemma": "gewalttätig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7418
+  },
+  {
+    "id": "untergang.noun",
+    "lemma": "Untergang",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Untergänge"
+    },
+    "rank": 7419
+  },
+  {
+    "id": "flach.adj",
+    "lemma": "flach",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7420
+  },
+  {
+    "id": "autogramm.noun",
+    "lemma": "Autogramm",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Autogramme"
+    },
+    "rank": 7421
+  },
+  {
+    "id": "casino.noun",
+    "lemma": "Casino",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Casinos"
+    },
+    "rank": 7424
+  },
+  {
+    "id": "sackgasse.noun",
+    "lemma": "Sackgasse",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sackgassen"
+    },
+    "rank": 7426
+  },
+  {
+    "id": "einbrecher.noun",
+    "lemma": "Einbrecher",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Einbrecher"
+    },
+    "rank": 7427
+  },
+  {
+    "id": "flüssigkeit.noun",
+    "lemma": "Flüssigkeit",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 7430
+  },
+  {
+    "id": "erraten.v",
+    "lemma": "erraten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7431
+  },
+  {
+    "id": "vorsprung.noun",
+    "lemma": "Vorsprung",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vorsprünge"
+    },
+    "rank": 7433
+  },
+  {
+    "id": "zukommen.v",
+    "lemma": "zukommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7436
+  },
+  {
+    "id": "kurve.noun",
+    "lemma": "Kurve",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kurven"
+    },
+    "rank": 7438
+  },
+  {
+    "id": "invasion.noun",
+    "lemma": "Invasion",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 7442
+  },
+  {
+    "id": "herrschen.v",
+    "lemma": "herrschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7445
+  },
+  {
+    "id": "entzückend.adj",
+    "lemma": "entzückend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7453
+  },
+  {
+    "id": "höhepunkt.noun",
+    "lemma": "Höhepunkt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Höhepunkte"
+    },
+    "rank": 7458
+  },
+  {
+    "id": "geduldig.adj",
+    "lemma": "geduldig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7460
+  },
+  {
+    "id": "erzeugen.v",
+    "lemma": "erzeugen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7466
+  },
+  {
+    "id": "fürchterlich.adj",
+    "lemma": "fürchterlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7467
+  },
+  {
+    "id": "veröffentlichen.v",
+    "lemma": "veröffentlichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7468
+  },
+  {
+    "id": "vagina.noun",
+    "lemma": "Vagina",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Vaginen"
+    },
+    "rank": 7475
+  },
+  {
+    "id": "zoll.noun",
+    "lemma": "Zoll",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Zoll / Zölle"
+    },
+    "rank": 7479
+  },
+  {
+    "id": "region.noun",
+    "lemma": "Region",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Regionen"
+    },
+    "rank": 7480
+  },
+  {
+    "id": "wachmann.noun",
+    "lemma": "Wachmann",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wachmänner"
+    },
+    "rank": 7483
+  },
+  {
+    "id": "gipfel.noun",
+    "lemma": "Gipfel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gipfel"
+    },
+    "rank": 7484
+  },
+  {
+    "id": "geübt.adj",
+    "lemma": "geübt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7485
+  },
+  {
+    "id": "galerie.noun",
+    "lemma": "Galerie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Galerien"
+    },
+    "rank": 7489
+  },
+  {
+    "id": "enkelin.noun",
+    "lemma": "Enkelin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Enkelinnen"
+    },
+    "rank": 7490
+  },
+  {
+    "id": "mönch.noun",
+    "lemma": "Mönch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Mönche"
+    },
+    "rank": 7491
+  },
+  {
+    "id": "tinte.noun",
+    "lemma": "Tinte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Tinten"
+    },
+    "rank": 7492
+  },
+  {
+    "id": "journalist.noun",
+    "lemma": "Journalist",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Journalisten"
+    },
+    "rank": 7493
+  },
+  {
+    "id": "glückspilz.noun",
+    "lemma": "Glückspilz",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Glückspilze"
+    },
+    "rank": 7494
+  },
+  {
+    "id": "platzen.v",
+    "lemma": "platzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7495
+  },
+  {
+    "id": "ego.noun",
+    "lemma": "Ego",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Egos"
+    },
+    "rank": 7496
+  },
+  {
+    "id": "gewähren.v",
+    "lemma": "gewähren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7504
+  },
+  {
+    "id": "prophezeiung.noun",
+    "lemma": "Prophezeiung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Prophezeiungen"
+    },
+    "rank": 7505
+  },
+  {
+    "id": "winzig.adj",
+    "lemma": "winzig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7506
+  },
+  {
+    "id": "lizenz.noun",
+    "lemma": "Lizenz",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Lizenzen"
+    },
+    "rank": 7509
+  },
+  {
+    "id": "stufen.v",
+    "lemma": "stufen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7512
+  },
+  {
+    "id": "student.noun",
+    "lemma": "Student",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Studenten"
+    },
+    "rank": 7517
+  },
+  {
+    "id": "absetzen.v",
+    "lemma": "absetzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7518
+  },
+  {
+    "id": "national.adj",
+    "lemma": "national",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7520
+  },
+  {
+    "id": "arbeitslos.adj",
+    "lemma": "arbeitslos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7523
+  },
+  {
+    "id": "ausländer.noun",
+    "lemma": "Ausländer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ausländer"
+    },
+    "rank": 7531
+  },
+  {
+    "id": "kalender.noun",
+    "lemma": "Kalender",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kalender"
+    },
+    "rank": 7534
+  },
+  {
+    "id": "langweilen.v",
+    "lemma": "langweilen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7540
+  },
+  {
+    "id": "friseur.noun",
+    "lemma": "Friseur",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Friseure"
+    },
+    "rank": 7543
+  },
+  {
+    "id": "fertigmachen.v",
+    "lemma": "fertigmachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7545
+  },
+  {
+    "id": "ermordung.noun",
+    "lemma": "Ermordung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ermordungen"
+    },
+    "rank": 7551
+  },
+  {
+    "id": "diskret.adj",
+    "lemma": "diskret",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7555
+  },
+  {
+    "id": "kriechen.v",
+    "lemma": "kriechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7556
+  },
+  {
+    "id": "zauberei.noun",
+    "lemma": "Zauberei",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zaubereien"
+    },
+    "rank": 7560
+  },
+  {
+    "id": "biss.noun",
+    "lemma": "Biss",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bisse"
+    },
+    "rank": 7563
+  },
+  {
+    "id": "delta.noun",
+    "lemma": "Delta",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Delten"
+    },
+    "rank": 7566
+  },
+  {
+    "id": "beängstigend.adj",
+    "lemma": "beängstigend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7568
+  },
+  {
+    "id": "frequenz.noun",
+    "lemma": "Frequenz",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Frequenzen"
+    },
+    "rank": 7571
+  },
+  {
+    "id": "investieren.v",
+    "lemma": "investieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7577
+  },
+  {
+    "id": "website.noun",
+    "lemma": "Website",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Websites"
+    },
+    "rank": 7578
+  },
+  {
+    "id": "diät.noun",
+    "lemma": "Diät",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Diäten"
+    },
+    "rank": 7579
+  },
+  {
+    "id": "benimm.noun",
+    "lemma": "Benimm",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 7580
+  },
+  {
+    "id": "aufklären.v",
+    "lemma": "aufklären",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7588
+  },
+  {
+    "id": "unauffällig.adj",
+    "lemma": "unauffällig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7590
+  },
+  {
+    "id": "gefälscht.adj",
+    "lemma": "gefälscht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7591
+  },
+  {
+    "id": "geier.noun",
+    "lemma": "Geier",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Geier"
+    },
+    "rank": 7592
+  },
+  {
+    "id": "philosophie.noun",
+    "lemma": "Philosophie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Philosophien"
+    },
+    "rank": 7598
+  },
+  {
+    "id": "kneipe.noun",
+    "lemma": "Kneipe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kneipen"
+    },
+    "rank": 7604
+  },
+  {
+    "id": "vornehmen.v",
+    "lemma": "vornehmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7608
+  },
+  {
+    "id": "sumpf.noun",
+    "lemma": "Sumpf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sümpfe"
+    },
+    "rank": 7609
+  },
+  {
+    "id": "nördlich.adj",
+    "lemma": "nördlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7618
+  },
+  {
+    "id": "schal.noun",
+    "lemma": "Schal",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schale / Schals"
+    },
+    "rank": 7621
+  },
+  {
+    "id": "gegenzug.noun",
+    "lemma": "Gegenzug",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gegenzüge"
+    },
+    "rank": 7626
+  },
+  {
+    "id": "enttäuschung.noun",
+    "lemma": "Enttäuschung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Enttäuschungen"
+    },
+    "rank": 7628
+  },
+  {
+    "id": "freilassen.v",
+    "lemma": "freilassen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7630
+  },
+  {
+    "id": "grau.adj",
+    "lemma": "grau",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7631
+  },
+  {
+    "id": "niere.noun",
+    "lemma": "Niere",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nieren"
+    },
+    "rank": 7634
+  },
+  {
+    "id": "kratzen.v",
+    "lemma": "kratzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7635
+  },
+  {
+    "id": "altar.noun",
+    "lemma": "Altar",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Altäre"
+    },
+    "rank": 7636
+  },
+  {
+    "id": "erstaunt.adj",
+    "lemma": "erstaunt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7637
+  },
+  {
+    "id": "ausbruch.noun",
+    "lemma": "Ausbruch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 7639
+  },
+  {
+    "id": "tuch.noun",
+    "lemma": "Tuch",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Tuche / Tücher"
+    },
+    "rank": 7640
+  },
+  {
+    "id": "fahne.noun",
+    "lemma": "Fahne",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Fahnen"
+    },
+    "rank": 7641
+  },
+  {
+    "id": "beleidigung.noun",
+    "lemma": "Beleidigung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Beleidigungen"
+    },
+    "rank": 7642
+  },
+  {
+    "id": "evakuieren.v",
+    "lemma": "evakuieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7648
+  },
+  {
+    "id": "nachfolger.noun",
+    "lemma": "Nachfolger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Nachfolger"
+    },
+    "rank": 7650
+  },
+  {
+    "id": "chauffeur.noun",
+    "lemma": "Chauffeur",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Chauffeure"
+    },
+    "rank": 7653
+  },
+  {
+    "id": "ironie.noun",
+    "lemma": "Ironie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ironien"
+    },
+    "rank": 7655
+  },
+  {
+    "id": "ausreichend.adj",
+    "lemma": "ausreichend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7656
+  },
+  {
+    "id": "hit.noun",
+    "lemma": "Hit",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hits"
+    },
+    "rank": 7657
+  },
+  {
+    "id": "erlösung.noun",
+    "lemma": "Erlösung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Erlösungen"
+    },
+    "rank": 7659
+  },
+  {
+    "id": "käfer.noun",
+    "lemma": "Käfer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Käfer"
+    },
+    "rank": 7660
+  },
+  {
+    "id": "küsschen.noun",
+    "lemma": "Küsschen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Küsschen"
+    },
+    "rank": 7661
+  },
+  {
+    "id": "schlachtfeld.noun",
+    "lemma": "Schlachtfeld",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Schlachtfelder"
+    },
+    "rank": 7669
+  },
+  {
+    "id": "angreifer.noun",
+    "lemma": "Angreifer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Angreifer"
+    },
+    "rank": 7672
+  },
+  {
+    "id": "schale.noun",
+    "lemma": "Schale",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schalen"
+    },
+    "rank": 7677
+  },
+  {
+    "id": "motto.noun",
+    "lemma": "Motto",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter"
+    },
+    "rank": 7685
+  },
+  {
+    "id": "eintritt.noun",
+    "lemma": "Eintritt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Eintritte"
+    },
+    "rank": 7686
+  },
+  {
+    "id": "betroffen.adj",
+    "lemma": "betroffen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7688
+  },
+  {
+    "id": "misstrauisch.adj",
+    "lemma": "misstrauisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7689
+  },
+  {
+    "id": "verwirrend.adj",
+    "lemma": "verwirrend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7690
+  },
+  {
+    "id": "kapelle.noun",
+    "lemma": "Kapelle",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kapellen"
+    },
+    "rank": 7691
+  },
+  {
+    "id": "einrichten.v",
+    "lemma": "einrichten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7695
+  },
+  {
+    "id": "ausnutzen.v",
+    "lemma": "ausnutzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7696
+  },
+  {
+    "id": "kinn.noun",
+    "lemma": "Kinn",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kinne"
+    },
+    "rank": 7697
+  },
+  {
+    "id": "quatschen.v",
+    "lemma": "quatschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7699
+  },
+  {
+    "id": "automatisch.adj",
+    "lemma": "automatisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7700
+  },
+  {
+    "id": "körperverletzung.noun",
+    "lemma": "Körperverletzung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Körperverletzungen"
+    },
+    "rank": 7702
+  },
+  {
+    "id": "spritzen.v",
+    "lemma": "spritzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7703
+  },
+  {
+    "id": "einwohner.noun",
+    "lemma": "Einwohner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Einwohner"
+    },
+    "rank": 7704
+  },
+  {
+    "id": "pink.noun",
+    "lemma": "Pink",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Pinks"
+    },
+    "rank": 7706
+  },
+  {
+    "id": "gezeichnet.adj",
+    "lemma": "gezeichnet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7708
+  },
+  {
+    "id": "steif.adj",
+    "lemma": "steif",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7710
+  },
+  {
+    "id": "rekord.noun",
+    "lemma": "Rekord",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Rekorde"
+    },
+    "rank": 7711
+  },
+  {
+    "id": "durchgeknallt.adj",
+    "lemma": "durchgeknallt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7712
+  },
+  {
+    "id": "foltern.v",
+    "lemma": "foltern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7713
+  },
+  {
+    "id": "armband.noun",
+    "lemma": "Armband",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Armbänder"
+    },
+    "rank": 7718
+  },
+  {
+    "id": "einschalten.v",
+    "lemma": "einschalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7724
+  },
+  {
+    "id": "handschrift.noun",
+    "lemma": "Handschrift",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Handschriften"
+    },
+    "rank": 7725
+  },
+  {
+    "id": "männlich.adj",
+    "lemma": "männlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7729
+  },
+  {
+    "id": "mischung.noun",
+    "lemma": "Mischung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mischungen"
+    },
+    "rank": 7737
+  },
+  {
+    "id": "luxus.noun",
+    "lemma": "Luxus",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 7738
+  },
+  {
+    "id": "schwung.noun",
+    "lemma": "Schwung",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schwünge"
+    },
+    "rank": 7739
+  },
+  {
+    "id": "hochgehen.v",
+    "lemma": "hochgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7741
+  },
+  {
+    "id": "beherrscht.adj",
+    "lemma": "beherrscht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7745
+  },
+  {
+    "id": "hülle.noun",
+    "lemma": "Hülle",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Hüllen"
+    },
+    "rank": 7749
+  },
+  {
+    "id": "schaf.noun",
+    "lemma": "Schaf",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Schafe"
+    },
+    "rank": 7755
+  },
+  {
+    "id": "uhrzeit.noun",
+    "lemma": "Uhrzeit",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Uhrzeiten"
+    },
+    "rank": 7756
+  },
+  {
+    "id": "tänzerin.noun",
+    "lemma": "Tänzerin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Tänzerinnen"
+    },
+    "rank": 7758
+  },
+  {
+    "id": "einkaufszentrum.noun",
+    "lemma": "Einkaufszentrum",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Einkaufszentren"
+    },
+    "rank": 7759
+  },
+  {
+    "id": "rohr.noun",
+    "lemma": "Rohr",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Rohre"
+    },
+    "rank": 7767
+  },
+  {
+    "id": "spende.noun",
+    "lemma": "Spende",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Spenden"
+    },
+    "rank": 7770
+  },
+  {
+    "id": "mumm.noun",
+    "lemma": "Mumm",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 7772
+  },
+  {
+    "id": "gans.noun",
+    "lemma": "Gans",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gänse"
+    },
+    "rank": 7773
+  },
+  {
+    "id": "leuchten.v",
+    "lemma": "leuchten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7774
+  },
+  {
+    "id": "dom.noun",
+    "lemma": "Dom",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Dome"
+    },
+    "rank": 7776
+  },
+  {
+    "id": "schütteln.v",
+    "lemma": "schütteln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7780
+  },
+  {
+    "id": "fies.adj",
+    "lemma": "fies",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7785
+  },
+  {
+    "id": "geschlecht.noun",
+    "lemma": "Geschlecht",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Geschlechte / Geschlechter"
+    },
+    "rank": 7789
+  },
+  {
+    "id": "buchhalter.noun",
+    "lemma": "Buchhalter",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Buchhalter"
+    },
+    "rank": 7790
+  },
+  {
+    "id": "drache.noun",
+    "lemma": "Drache",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Drachen"
+    },
+    "rank": 7791
+  },
+  {
+    "id": "deuten.v",
+    "lemma": "deuten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7793
+  },
+  {
+    "id": "bildung.noun",
+    "lemma": "Bildung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bildungen"
+    },
+    "rank": 7794
+  },
+  {
+    "id": "volltreffer.noun",
+    "lemma": "Volltreffer",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Volltreffer"
+    },
+    "rank": 7808
+  },
+  {
+    "id": "herrschaft.noun",
+    "lemma": "Herrschaft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Herrschaften"
+    },
+    "rank": 7813
+  },
+  {
+    "id": "verhören.v",
+    "lemma": "verhören",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7814
+  },
+  {
+    "id": "unverzüglich.adj",
+    "lemma": "unverzüglich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7815
+  },
+  {
+    "id": "bemüht.adj",
+    "lemma": "bemüht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7817
+  },
+  {
+    "id": "unfähig.adj",
+    "lemma": "unfähig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7819
+  },
+  {
+    "id": "ursprünglich.adj",
+    "lemma": "ursprünglich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7822
+  },
+  {
+    "id": "distanz.noun",
+    "lemma": "Distanz",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Distanzen"
+    },
+    "rank": 7823
+  },
+  {
+    "id": "verheimlichen.v",
+    "lemma": "verheimlichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7825
+  },
+  {
+    "id": "verstorben.adj",
+    "lemma": "verstorben",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7826
+  },
+  {
+    "id": "billigen.v",
+    "lemma": "billigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7833
+  },
+  {
+    "id": "handgelenk.noun",
+    "lemma": "Handgelenk",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Handgelenke"
+    },
+    "rank": 7837
+  },
+  {
+    "id": "unterzeichnen.v",
+    "lemma": "unterzeichnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7839
+  },
+  {
+    "id": "belasten.v",
+    "lemma": "belasten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7840
+  },
+  {
+    "id": "literatur.noun",
+    "lemma": "Literatur",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Literaturen"
+    },
+    "rank": 7842
+  },
+  {
+    "id": "analysieren.v",
+    "lemma": "analysieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7849
+  },
+  {
+    "id": "gestalten.v",
+    "lemma": "gestalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7855
+  },
+  {
+    "id": "vergiften.v",
+    "lemma": "vergiften",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7859
+  },
+  {
+    "id": "bewundern.v",
+    "lemma": "bewundern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7862
+  },
+  {
+    "id": "hüfte.noun",
+    "lemma": "Hüfte",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Hüften"
+    },
+    "rank": 7865
+  },
+  {
+    "id": "wurf.noun",
+    "lemma": "Wurf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Würfe"
+    },
+    "rank": 7867
+  },
+  {
+    "id": "maschinenraum.noun",
+    "lemma": "Maschinenraum",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Maschinenräume"
+    },
+    "rank": 7868
+  },
+  {
+    "id": "inspiration.noun",
+    "lemma": "Inspiration",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Inspirationen"
+    },
+    "rank": 7869
+  },
+  {
+    "id": "samen.noun",
+    "lemma": "Samen",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Samen"
+    },
+    "rank": 7871
+  },
+  {
+    "id": "gewahrsam.noun",
+    "lemma": "Gewahrsam",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gewahrsame"
+    },
+    "rank": 7873
+  },
+  {
+    "id": "einatmen.v",
+    "lemma": "einatmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7875
+  },
+  {
+    "id": "zurückhalten.v",
+    "lemma": "zurückhalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7876
+  },
+  {
+    "id": "parfüm.noun",
+    "lemma": "Parfüm",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Parfüme / Parfüms"
+    },
+    "rank": 7878
+  },
+  {
+    "id": "präsidentin.noun",
+    "lemma": "Präsidentin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Präsidentinnen"
+    },
+    "rank": 7879
+  },
+  {
+    "id": "todesstrafe.noun",
+    "lemma": "Todesstrafe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Todesstrafen"
+    },
+    "rank": 7882
+  },
+  {
+    "id": "wegfahren.v",
+    "lemma": "wegfahren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7884
+  },
+  {
+    "id": "sultan.noun",
+    "lemma": "Sultan",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sultane"
+    },
+    "rank": 7885
+  },
+  {
+    "id": "hauch.noun",
+    "lemma": "Hauch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hauche"
+    },
+    "rank": 7886
+  },
+  {
+    "id": "abstellen.v",
+    "lemma": "abstellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7887
+  },
+  {
+    "id": "produzieren.v",
+    "lemma": "produzieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7890
+  },
+  {
+    "id": "müller.noun",
+    "lemma": "Müller",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Müller"
+    },
+    "rank": 7891
+  },
+  {
+    "id": "routine.noun",
+    "lemma": "Routine",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 7894
+  },
+  {
+    "id": "umkreis.noun",
+    "lemma": "Umkreis",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 7904
+  },
+  {
+    "id": "erschlagen.v",
+    "lemma": "erschlagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7912
+  },
+  {
+    "id": "ärmel.noun",
+    "lemma": "Ärmel",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ärmel"
+    },
+    "rank": 7918
+  },
+  {
+    "id": "fließen.v",
+    "lemma": "fließen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7919
+  },
+  {
+    "id": "arabisch.noun",
+    "lemma": "Arabisch",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Arabische"
+    },
+    "rank": 7920
+  },
+  {
+    "id": "tausch.noun",
+    "lemma": "Tausch",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tausche"
+    },
+    "rank": 7926
+  },
+  {
+    "id": "schlaganfall.noun",
+    "lemma": "Schlaganfall",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schlaganfälle"
+    },
+    "rank": 7927
+  },
+  {
+    "id": "gärtner.noun",
+    "lemma": "Gärtner",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gärtner"
+    },
+    "rank": 7930
+  },
+  {
+    "id": "jet.noun",
+    "lemma": "Jet",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Jets"
+    },
+    "rank": 7932
+  },
+  {
+    "id": "garantie.noun",
+    "lemma": "Garantie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Garantien"
+    },
+    "rank": 7934
+  },
+  {
+    "id": "anstand.noun",
+    "lemma": "Anstand",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Anstände"
+    },
+    "rank": 7937
+  },
+  {
+    "id": "topf.noun",
+    "lemma": "Topf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Töpfe"
+    },
+    "rank": 7941
+  },
+  {
+    "id": "bedürfnis.noun",
+    "lemma": "Bedürfnis",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Bedürfnisse"
+    },
+    "rank": 7946
+  },
+  {
+    "id": "nähen.v",
+    "lemma": "nähen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7947
+  },
+  {
+    "id": "sprecher.noun",
+    "lemma": "Sprecher",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sprecher"
+    },
+    "rank": 7948
+  },
+  {
+    "id": "chemie.noun",
+    "lemma": "Chemie",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Chemien"
+    },
+    "rank": 7949
+  },
+  {
+    "id": "hinweisen.v",
+    "lemma": "hinweisen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7950
+  },
+  {
+    "id": "stumm.adj",
+    "lemma": "stumm",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7951
+  },
+  {
+    "id": "zusammenhalten.v",
+    "lemma": "zusammenhalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7952
+  },
+  {
+    "id": "geradezu.adv",
+    "lemma": "geradezu",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 7953
+  },
+  {
+    "id": "kühl.adj",
+    "lemma": "kühl",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7958
+  },
+  {
+    "id": "techniker.noun",
+    "lemma": "Techniker",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Techniker"
+    },
+    "rank": 7960
+  },
+  {
+    "id": "beachten.v",
+    "lemma": "beachten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7963
+  },
+  {
+    "id": "ausgabe.noun",
+    "lemma": "Ausgabe",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ausgaben"
+    },
+    "rank": 7967
+  },
+  {
+    "id": "vermasseln.v",
+    "lemma": "vermasseln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7969
+  },
+  {
+    "id": "südlich.adj",
+    "lemma": "südlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7971
+  },
+  {
+    "id": "gramm.noun",
+    "lemma": "Gramm",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gramme"
+    },
+    "rank": 7972
+  },
+  {
+    "id": "laken.noun",
+    "lemma": "Laken",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Laken"
+    },
+    "rank": 7973
+  },
+  {
+    "id": "lastwagen.noun",
+    "lemma": "Lastwagen",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Lastwagen"
+    },
+    "rank": 7978
+  },
+  {
+    "id": "kritik.noun",
+    "lemma": "Kritik",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine"
+    },
+    "rank": 7979
+  },
+  {
+    "id": "entsetzlich.adj",
+    "lemma": "entsetzlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7984
+  },
+  {
+    "id": "ermittler.noun",
+    "lemma": "Ermittler",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ermittler"
+    },
+    "rank": 7986
+  },
+  {
+    "id": "fälschung.noun",
+    "lemma": "Fälschung",
+    "pos": "noun",
+    "grammar": {
+      "plural": "Fälschungen"
+    },
+    "rank": 7989
+  },
+  {
+    "id": "abschnitt.noun",
+    "lemma": "Abschnitt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Abschnitte"
+    },
+    "rank": 7991
+  },
+  {
+    "id": "hausarrest.noun",
+    "lemma": "Hausarrest",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hausarreste"
+    },
+    "rank": 7992
+  },
+  {
+    "id": "sensibel.adj",
+    "lemma": "sensibel",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 7993
+  },
+  {
+    "id": "album.noun",
+    "lemma": "Album",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Alben"
+    },
+    "rank": 7994
+  },
+  {
+    "id": "lebewesen.noun",
+    "lemma": "Lebewesen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Lebewesen"
+    },
+    "rank": 7995
+  },
+  {
+    "id": "lösegeld.noun",
+    "lemma": "Lösegeld",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Lösegelder"
+    },
+    "rank": 7996
+  },
+  {
+    "id": "prügeln.v",
+    "lemma": "prügeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7998
+  },
+  {
+    "id": "regnen.v",
+    "lemma": "regnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 7999
+  },
+  {
+    "id": "weichen.v",
+    "lemma": "weichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8000
+  },
+  {
+    "id": "kuppel.noun",
+    "lemma": "Kuppel",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kuppeln"
+    },
+    "rank": 8005
+  },
+  {
+    "id": "gewerkschaft.noun",
+    "lemma": "Gewerkschaft",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Gewerkschaften"
+    },
+    "rank": 8009
+  },
+  {
+    "id": "herhören.v",
+    "lemma": "herhören",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8010
+  },
+  {
+    "id": "wrack.noun",
+    "lemma": "Wrack",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Wracke / Wracks"
+    },
+    "rank": 8014
+  },
+  {
+    "id": "treibstoff.noun",
+    "lemma": "Treibstoff",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Treibstoffe"
+    },
+    "rank": 8016
+  },
+  {
+    "id": "nachkommen.v",
+    "lemma": "nachkommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8018
+  },
+  {
+    "id": "waisenhaus.noun",
+    "lemma": "Waisenhaus",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Waisenhäuser"
+    },
+    "rank": 8023
+  },
+  {
+    "id": "fee.noun",
+    "lemma": "Fee",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Feen"
+    },
+    "rank": 8029
+  },
+  {
+    "id": "quarantäne.noun",
+    "lemma": "Quarantäne",
+    "pos": "noun",
+    "grammar": {},
+    "rank": 8031
+  },
+  {
+    "id": "verreisen.v",
+    "lemma": "verreisen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8036
+  },
+  {
+    "id": "halleluja.noun",
+    "lemma": "Halleluja",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Hallelujas"
+    },
+    "rank": 8037
+  },
+  {
+    "id": "süchtig.adj",
+    "lemma": "süchtig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8038
+  },
+  {
+    "id": "jammern.v",
+    "lemma": "jammern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8039
+  },
+  {
+    "id": "maulwurf.noun",
+    "lemma": "Maulwurf",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Maulwürfe"
+    },
+    "rank": 8042
+  },
+  {
+    "id": "konflikt.noun",
+    "lemma": "Konflikt",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Konflikte"
+    },
+    "rank": 8043
+  },
+  {
+    "id": "turnier.noun",
+    "lemma": "Turnier",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Turniere"
+    },
+    "rank": 8044
+  },
+  {
+    "id": "taube.noun",
+    "lemma": "Taube",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tauben"
+    },
+    "rank": 8047
+  },
+  {
+    "id": "mais.noun",
+    "lemma": "Mais",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine"
+    },
+    "rank": 8048
+  },
+  {
+    "id": "feder.noun",
+    "lemma": "Feder",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Federn"
+    },
+    "rank": 8052
+  },
+  {
+    "id": "sänger.noun",
+    "lemma": "Sänger",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sänger"
+    },
+    "rank": 8053
+  },
+  {
+    "id": "dessert.noun",
+    "lemma": "Dessert",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Desserts"
+    },
+    "rank": 8055
+  },
+  {
+    "id": "bewirken.v",
+    "lemma": "bewirken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8058
+  },
+  {
+    "id": "mörderin.noun",
+    "lemma": "Mörderin",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mörderinnen"
+    },
+    "rank": 8059
+  },
+  {
+    "id": "wanne.noun",
+    "lemma": "Wanne",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wannen"
+    },
+    "rank": 8062
+  },
+  {
+    "id": "durchkommen.v",
+    "lemma": "durchkommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8063
+  },
+  {
+    "id": "dauer.noun",
+    "lemma": "Dauer",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Dauern"
+    },
+    "rank": 8069
+  },
+  {
+    "id": "unerwartet.adj",
+    "lemma": "unerwartet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8072
+  },
+  {
+    "id": "fach.noun",
+    "lemma": "Fach",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Fächer"
+    },
+    "rank": 8075
+  },
+  {
+    "id": "kragen.noun",
+    "lemma": "Kragen",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kragen"
+    },
+    "rank": 8080
+  },
+  {
+    "id": "klirren.v",
+    "lemma": "klirren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8083
+  },
+  {
+    "id": "valentinstag.noun",
+    "lemma": "Valentinstag",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Valentinstage"
+    },
+    "rank": 8084
+  },
+  {
+    "id": "markiert.adj",
+    "lemma": "markiert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8089
+  },
+  {
+    "id": "ehrenwort.noun",
+    "lemma": "Ehrenwort",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Ehrenworte"
+    },
+    "rank": 8090
+  },
+  {
+    "id": "schlamm.noun",
+    "lemma": "Schlamm",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schlämme"
+    },
+    "rank": 8092
+  },
+  {
+    "id": "handlung.noun",
+    "lemma": "Handlung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Handlungen"
+    },
+    "rank": 8095
+  },
+  {
+    "id": "versauen.v",
+    "lemma": "versauen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8097
+  },
+  {
+    "id": "stange.noun",
+    "lemma": "Stange",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Stangen"
+    },
+    "rank": 8099
+  },
+  {
+    "id": "mechaniker.noun",
+    "lemma": "Mechaniker",
+    "pos": "noun",
+    "grammar": {
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Mechaniker"
+    },
+    "rank": 8104
+  },
+  {
+    "id": "beichten.v",
+    "lemma": "beichten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8105
+  },
+  {
+    "id": "abkürzung.noun",
+    "lemma": "Abkürzung",
+    "pos": "noun",
+    "grammar": {
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Abkürzungen"
+    },
+    "rank": 8106
+  },
+  {
+    "id": "professionell.adj",
+    "lemma": "professionell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8107
+  },
+  {
+    "id": "begräbnis.noun",
+    "lemma": "Begräbnis",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Begräbnisse"
+    },
+    "rank": 8108
+  },
+  {
+    "id": "verführen.v",
+    "lemma": "verführen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8109
+  },
+  {
+    "id": "dienstmädchen.noun",
+    "lemma": "Dienstmädchen",
+    "pos": "noun",
+    "grammar": {
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Dienstmädchen"
+    },
+    "rank": 8115
+  },
+  {
+    "id": "amüsant.adj",
+    "lemma": "amüsant",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8123
+  },
+  {
+    "id": "zugleich.adv",
+    "lemma": "zugleich",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 8131
+  },
+  {
+    "id": "kreischen.v",
+    "lemma": "kreischen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8139
+  },
+  {
+    "id": "clean.adj",
+    "lemma": "clean",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8162
+  },
+  {
+    "id": "ausliefern.v",
+    "lemma": "ausliefern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8181
+  },
+  {
+    "id": "wodurch.adv",
+    "lemma": "wodurch",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 8184
+  },
+  {
+    "id": "entsprechend.adj",
+    "lemma": "entsprechend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8185
+  },
+  {
+    "id": "trösten.v",
+    "lemma": "trösten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8194
+  },
+  {
+    "id": "kindisch.adj",
+    "lemma": "kindisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8201
+  },
+  {
+    "id": "kreisen.v",
+    "lemma": "kreisen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8203
+  },
+  {
+    "id": "anhängen.v",
+    "lemma": "anhängen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8223
+  },
+  {
+    "id": "zudem.adv",
+    "lemma": "zudem",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 8230
+  },
+  {
+    "id": "untergehen.v",
+    "lemma": "untergehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8233
+  },
+  {
+    "id": "erstatten.v",
+    "lemma": "erstatten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8240
+  },
+  {
+    "id": "verarbeiten.v",
+    "lemma": "verarbeiten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8241
+  },
+  {
+    "id": "verfügbar.adj",
+    "lemma": "verfügbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8242
+  },
+  {
+    "id": "widmen.v",
+    "lemma": "widmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8247
+  },
+  {
+    "id": "hierfür.adv",
+    "lemma": "hierfür",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 8249
+  },
+  {
+    "id": "knallen.v",
+    "lemma": "knallen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8254
+  },
+  {
+    "id": "genügen.v",
+    "lemma": "genügen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8259
+  },
+  {
+    "id": "rauschen.v",
+    "lemma": "rauschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8272
+  },
+  {
+    "id": "verbieten.v",
+    "lemma": "verbieten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8283
+  },
+  {
+    "id": "kichern.v",
+    "lemma": "kichern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8287
+  },
+  {
+    "id": "gestresst.adj",
+    "lemma": "gestresst",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8289
+  },
+  {
+    "id": "behindert.adj",
+    "lemma": "behindert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8296
+  },
+  {
+    "id": "veranstalten.v",
+    "lemma": "veranstalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8309
+  },
+  {
+    "id": "überflüssig.adj",
+    "lemma": "überflüssig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8317
+  },
+  {
+    "id": "beschleunigen.v",
+    "lemma": "beschleunigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8321
+  },
+  {
+    "id": "seither.adv",
+    "lemma": "seither",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 8327
+  },
+  {
+    "id": "überqueren.v",
+    "lemma": "überqueren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8329
+  },
+  {
+    "id": "reinlegen.v",
+    "lemma": "reinlegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8338
+  },
+  {
+    "id": "saufen.v",
+    "lemma": "saufen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8344
+  },
+  {
+    "id": "zischen.v",
+    "lemma": "zischen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8356
+  },
+  {
+    "id": "schwitzen.v",
+    "lemma": "schwitzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8372
+  },
+  {
+    "id": "annähernd.adj",
+    "lemma": "annähernd",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8379
+  },
+  {
+    "id": "zerbrechen.v",
+    "lemma": "zerbrechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8386
+  },
+  {
+    "id": "schleichen.v",
+    "lemma": "schleichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8392
+  },
+  {
+    "id": "niedrig.adj",
+    "lemma": "niedrig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8396
+  },
+  {
+    "id": "sinken.v",
+    "lemma": "sinken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8407
+  },
+  {
+    "id": "trauern.v",
+    "lemma": "trauern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8409
+  },
+  {
+    "id": "passend.adj",
+    "lemma": "passend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8416
+  },
+  {
+    "id": "erregen.v",
+    "lemma": "erregen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8425
+  },
+  {
+    "id": "trommeln.v",
+    "lemma": "trommeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8431
+  },
+  {
+    "id": "fortsetzen.v",
+    "lemma": "fortsetzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8434
+  },
+  {
+    "id": "anpassen.v",
+    "lemma": "anpassen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8441
+  },
+  {
+    "id": "altmodisch.adj",
+    "lemma": "altmodisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8442
+  },
+  {
+    "id": "schwingen.v",
+    "lemma": "schwingen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8467
+  },
+  {
+    "id": "durstig.adj",
+    "lemma": "durstig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8493
+  },
+  {
+    "id": "eintreffen.v",
+    "lemma": "eintreffen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8494
+  },
+  {
+    "id": "zumachen.v",
+    "lemma": "zumachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8507
+  },
+  {
+    "id": "relativ.adj",
+    "lemma": "relativ",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8508
+  },
+  {
+    "id": "widersprechen.v",
+    "lemma": "widersprechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8513
+  },
+  {
+    "id": "bislang.adv",
+    "lemma": "bislang",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 8519
+  },
+  {
+    "id": "transportieren.v",
+    "lemma": "transportieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8521
+  },
+  {
+    "id": "spontan.adj",
+    "lemma": "spontan",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8525
+  },
+  {
+    "id": "prächtig.adj",
+    "lemma": "prächtig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8526
+  },
+  {
+    "id": "ansprechen.v",
+    "lemma": "ansprechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8531
+  },
+  {
+    "id": "fortfahren.v",
+    "lemma": "fortfahren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8550
+  },
+  {
+    "id": "zurückgezogen.adj",
+    "lemma": "zurückgezogen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8553
+  },
+  {
+    "id": "golden.adj",
+    "lemma": "golden",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8561
+  },
+  {
+    "id": "erbarmen.v",
+    "lemma": "erbarmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8577
+  },
+  {
+    "id": "verkünden.v",
+    "lemma": "verkünden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8578
+  },
+  {
+    "id": "betreiben.v",
+    "lemma": "betreiben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8580
+  },
+  {
+    "id": "bemerkenswert.adj",
+    "lemma": "bemerkenswert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8589
+  },
+  {
+    "id": "unwohl.adj",
+    "lemma": "unwohl",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8596
+  },
+  {
+    "id": "arrogant.adj",
+    "lemma": "arrogant",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8618
+  },
+  {
+    "id": "hinkriegen.v",
+    "lemma": "hinkriegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8625
+  },
+  {
+    "id": "realistisch.adj",
+    "lemma": "realistisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8627
+  },
+  {
+    "id": "gelähmt.adj",
+    "lemma": "gelähmt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8657
+  },
+  {
+    "id": "grillen.v",
+    "lemma": "grillen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8658
+  },
+  {
+    "id": "innerlich.adj",
+    "lemma": "innerlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8672
+  },
+  {
+    "id": "aufschreiben.v",
+    "lemma": "aufschreiben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8677
+  },
+  {
+    "id": "kurzfristig.adj",
+    "lemma": "kurzfristig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8708
+  },
+  {
+    "id": "erlangen.v",
+    "lemma": "erlangen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8712
+  },
+  {
+    "id": "vertuschen.v",
+    "lemma": "vertuschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8715
+  },
+  {
+    "id": "einpacken.v",
+    "lemma": "einpacken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8721
+  },
+  {
+    "id": "zusätzlich.adj",
+    "lemma": "zusätzlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8731
+  },
+  {
+    "id": "darstellen.v",
+    "lemma": "darstellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8738
+  },
+  {
+    "id": "gedenken.v",
+    "lemma": "gedenken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8743
+  },
+  {
+    "id": "unverschämt.adj",
+    "lemma": "unverschämt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8751
+  },
+  {
+    "id": "vorgesehen.adj",
+    "lemma": "vorgesehen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8758
+  },
+  {
+    "id": "gnädig.adj",
+    "lemma": "gnädig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8759
+  },
+  {
+    "id": "versehentlich.adj",
+    "lemma": "versehentlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8762
+  },
+  {
+    "id": "einschlagen.v",
+    "lemma": "einschlagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8766
+  },
+  {
+    "id": "tätig.adj",
+    "lemma": "tätig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8769
+  },
+  {
+    "id": "politisch.adj",
+    "lemma": "politisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8772
+  },
+  {
+    "id": "ungeduldig.adj",
+    "lemma": "ungeduldig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8779
+  },
+  {
+    "id": "unklar.adj",
+    "lemma": "unklar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8780
+  },
+  {
+    "id": "vereinen.v",
+    "lemma": "vereinen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8785
+  },
+  {
+    "id": "unruhig.adj",
+    "lemma": "unruhig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8789
+  },
+  {
+    "id": "abgerissen.adj",
+    "lemma": "abgerissen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8793
+  },
+  {
+    "id": "rausbringen.v",
+    "lemma": "rausbringen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8803
+  },
+  {
+    "id": "klarkommen.v",
+    "lemma": "klarkommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8806
+  },
+  {
+    "id": "auftreiben.v",
+    "lemma": "auftreiben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8814
+  },
+  {
+    "id": "rauskriegen.v",
+    "lemma": "rauskriegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8820
+  },
+  {
+    "id": "übersetzen.v",
+    "lemma": "übersetzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8823
+  },
+  {
+    "id": "davonkommen.v",
+    "lemma": "davonkommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8841
+  },
+  {
+    "id": "hinzufügen.v",
+    "lemma": "hinzufügen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8843
+  },
+  {
+    "id": "hinreißend.adj",
+    "lemma": "hinreißend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8850
+  },
+  {
+    "id": "japanisch.adj",
+    "lemma": "japanisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8862
+  },
+  {
+    "id": "einholen.v",
+    "lemma": "einholen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8864
+  },
+  {
+    "id": "gelangweilt.adj",
+    "lemma": "gelangweilt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8883
+  },
+  {
+    "id": "intakt.adj",
+    "lemma": "intakt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8884
+  },
+  {
+    "id": "pflegen.v",
+    "lemma": "pflegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8887
+  },
+  {
+    "id": "belastet.adj",
+    "lemma": "belastet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8888
+  },
+  {
+    "id": "spucken.v",
+    "lemma": "spucken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8906
+  },
+  {
+    "id": "einlassen.v",
+    "lemma": "einlassen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8907
+  },
+  {
+    "id": "günstig.adj",
+    "lemma": "günstig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8908
+  },
+  {
+    "id": "präzise.adj",
+    "lemma": "präzise",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 8912
+  },
+  {
+    "id": "zurückzahlen.v",
+    "lemma": "zurückzahlen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8918
+  },
+  {
+    "id": "verleihen.v",
+    "lemma": "verleihen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8920
+  },
+  {
+    "id": "enthalten.v",
+    "lemma": "enthalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8929
+  },
+  {
+    "id": "aufsetzen.v",
+    "lemma": "aufsetzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8936
+  },
+  {
+    "id": "erstellen.v",
+    "lemma": "erstellen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8939
+  },
+  {
+    "id": "herbringen.v",
+    "lemma": "herbringen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8943
+  },
+  {
+    "id": "korrigieren.v",
+    "lemma": "korrigieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8945
+  },
+  {
+    "id": "meiden.v",
+    "lemma": "meiden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8958
+  },
+  {
+    "id": "zünden.v",
+    "lemma": "zünden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 8997
+  },
+  {
+    "id": "dramatisch.adj",
+    "lemma": "dramatisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9012
+  },
+  {
+    "id": "gelingen.v",
+    "lemma": "gelingen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9021
+  },
+  {
+    "id": "insbesondere.adv",
+    "lemma": "insbesondere",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9031
+  },
+  {
+    "id": "ausdenken.v",
+    "lemma": "ausdenken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9038
+  },
+  {
+    "id": "auspacken.v",
+    "lemma": "auspacken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9039
+  },
+  {
+    "id": "kleben.v",
+    "lemma": "kleben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9057
+  },
+  {
+    "id": "keuchen.v",
+    "lemma": "keuchen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9067
+  },
+  {
+    "id": "wiedergutmachen.v",
+    "lemma": "wiedergutmachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9072
+  },
+  {
+    "id": "eingreifen.v",
+    "lemma": "eingreifen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9080
+  },
+  {
+    "id": "enorm.adj",
+    "lemma": "enorm",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9082
+  },
+  {
+    "id": "aufsuchen.v",
+    "lemma": "aufsuchen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9083
+  },
+  {
+    "id": "sichtbar.adj",
+    "lemma": "sichtbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9085
+  },
+  {
+    "id": "klappern.v",
+    "lemma": "klappern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9101
+  },
+  {
+    "id": "förmlich.adj",
+    "lemma": "förmlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9105
+  },
+  {
+    "id": "austauschen.v",
+    "lemma": "austauschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9122
+  },
+  {
+    "id": "vielmehr.adv",
+    "lemma": "vielmehr",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9132
+  },
+  {
+    "id": "anzünden.v",
+    "lemma": "anzünden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9134
+  },
+  {
+    "id": "teilweise.adv",
+    "lemma": "teilweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9153
+  },
+  {
+    "id": "bearbeiten.v",
+    "lemma": "bearbeiten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9156
+  },
+  {
+    "id": "wegbringen.v",
+    "lemma": "wegbringen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9181
+  },
+  {
+    "id": "weiterhelfen.v",
+    "lemma": "weiterhelfen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9183
+  },
+  {
+    "id": "verdeckt.adj",
+    "lemma": "verdeckt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9202
+  },
+  {
+    "id": "flirten.v",
+    "lemma": "flirten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9209
+  },
+  {
+    "id": "blockieren.v",
+    "lemma": "blockieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9215
+  },
+  {
+    "id": "ausschließen.v",
+    "lemma": "ausschließen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9217
+  },
+  {
+    "id": "erforschen.v",
+    "lemma": "erforschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9220
+  },
+  {
+    "id": "rumsitzen.v",
+    "lemma": "rumsitzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9223
+  },
+  {
+    "id": "munter.adj",
+    "lemma": "munter",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9224
+  },
+  {
+    "id": "kritisch.adj",
+    "lemma": "kritisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9233
+  },
+  {
+    "id": "bitter.adj",
+    "lemma": "bitter",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9243
+  },
+  {
+    "id": "durchatmen.v",
+    "lemma": "durchatmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9249
+  },
+  {
+    "id": "stopfen.v",
+    "lemma": "stopfen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9250
+  },
+  {
+    "id": "einlegen.v",
+    "lemma": "einlegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9257
+  },
+  {
+    "id": "belassen.v",
+    "lemma": "belassen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9263
+  },
+  {
+    "id": "bedauerlich.adj",
+    "lemma": "bedauerlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9285
+  },
+  {
+    "id": "finanzieren.v",
+    "lemma": "finanzieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9290
+  },
+  {
+    "id": "vorbeischauen.v",
+    "lemma": "vorbeischauen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9292
+  },
+  {
+    "id": "derart.adv",
+    "lemma": "derart",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9299
+  },
+  {
+    "id": "versammeln.v",
+    "lemma": "versammeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9301
+  },
+  {
+    "id": "gedeckt.adj",
+    "lemma": "gedeckt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9305
+  },
+  {
+    "id": "verwechseln.v",
+    "lemma": "verwechseln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9312
+  },
+  {
+    "id": "helle.adj",
+    "lemma": "helle",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9313
+  },
+  {
+    "id": "vergrößern.v",
+    "lemma": "vergrößern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9314
+  },
+  {
+    "id": "anhaben.v",
+    "lemma": "anhaben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9315
+  },
+  {
+    "id": "angepisst.adj",
+    "lemma": "angepisst",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9317
+  },
+  {
+    "id": "vorwerfen.v",
+    "lemma": "vorwerfen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9328
+  },
+  {
+    "id": "verweigern.v",
+    "lemma": "verweigern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9337
+  },
+  {
+    "id": "bang.adj",
+    "lemma": "bang",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9358
+  },
+  {
+    "id": "bevorzugen.v",
+    "lemma": "bevorzugen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9365
+  },
+  {
+    "id": "profitieren.v",
+    "lemma": "profitieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9378
+  },
+  {
+    "id": "vorläufig.adj",
+    "lemma": "vorläufig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9384
+  },
+  {
+    "id": "piepsen.v",
+    "lemma": "piepsen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9390
+  },
+  {
+    "id": "grinsen.v",
+    "lemma": "grinsen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9396
+  },
+  {
+    "id": "provozieren.v",
+    "lemma": "provozieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9401
+  },
+  {
+    "id": "anrichten.v",
+    "lemma": "anrichten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9403
+  },
+  {
+    "id": "letztlich.adv",
+    "lemma": "letztlich",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9404
+  },
+  {
+    "id": "lehnen.v",
+    "lemma": "lehnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9406
+  },
+  {
+    "id": "eingebildet.adj",
+    "lemma": "eingebildet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9427
+  },
+  {
+    "id": "gütig.adj",
+    "lemma": "gütig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9442
+  },
+  {
+    "id": "ansteckend.adj",
+    "lemma": "ansteckend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9445
+  },
+  {
+    "id": "anstoßen.v",
+    "lemma": "anstoßen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9447
+  },
+  {
+    "id": "nervig.adj",
+    "lemma": "nervig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9451
+  },
+  {
+    "id": "geistig.adj",
+    "lemma": "geistig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9454
+  },
+  {
+    "id": "aufwecken.v",
+    "lemma": "aufwecken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9479
+  },
+  {
+    "id": "zaubern.v",
+    "lemma": "zaubern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9482
+  },
+  {
+    "id": "engagieren.v",
+    "lemma": "engagieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9484
+  },
+  {
+    "id": "vermitteln.v",
+    "lemma": "vermitteln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9491
+  },
+  {
+    "id": "identisch.adj",
+    "lemma": "identisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9509
+  },
+  {
+    "id": "schwindelig.adj",
+    "lemma": "schwindelig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9517
+  },
+  {
+    "id": "intensiv.adj",
+    "lemma": "intensiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9521
+  },
+  {
+    "id": "beziehen.v",
+    "lemma": "beziehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9525
+  },
+  {
+    "id": "talentiert.adj",
+    "lemma": "talentiert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9527
+  },
+  {
+    "id": "angezeigt.adj",
+    "lemma": "angezeigt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9530
+  },
+  {
+    "id": "bestechen.v",
+    "lemma": "bestechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9537
+  },
+  {
+    "id": "verärgern.v",
+    "lemma": "verärgern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9540
+  },
+  {
+    "id": "streben.v",
+    "lemma": "streben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9560
+  },
+  {
+    "id": "durchstehen.v",
+    "lemma": "durchstehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9561
+  },
+  {
+    "id": "weiterfahren.v",
+    "lemma": "weiterfahren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9564
+  },
+  {
+    "id": "hinsehen.v",
+    "lemma": "hinsehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9568
+  },
+  {
+    "id": "anschließend.adj",
+    "lemma": "anschließend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9582
+  },
+  {
+    "id": "schriftlich.adj",
+    "lemma": "schriftlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9586
+  },
+  {
+    "id": "irrelevant.adj",
+    "lemma": "irrelevant",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9588
+  },
+  {
+    "id": "ironisch.adj",
+    "lemma": "ironisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9589
+  },
+  {
+    "id": "herab.adv",
+    "lemma": "herab",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9590
+  },
+  {
+    "id": "gescheitert.adj",
+    "lemma": "gescheitert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9594
+  },
+  {
+    "id": "wachsam.adj",
+    "lemma": "wachsam",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9598
+  },
+  {
+    "id": "gutmachen.v",
+    "lemma": "gutmachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9600
+  },
+  {
+    "id": "angeben.v",
+    "lemma": "angeben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9615
+  },
+  {
+    "id": "scannen.v",
+    "lemma": "scannen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9638
+  },
+  {
+    "id": "klatschen.v",
+    "lemma": "klatschen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9640
+  },
+  {
+    "id": "gönnen.v",
+    "lemma": "gönnen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9650
+  },
+  {
+    "id": "erreichbar.adj",
+    "lemma": "erreichbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9653
+  },
+  {
+    "id": "zuverlässig.adj",
+    "lemma": "zuverlässig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9656
+  },
+  {
+    "id": "ausflippen.v",
+    "lemma": "ausflippen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9664
+  },
+  {
+    "id": "schluchzen.v",
+    "lemma": "schluchzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9681
+  },
+  {
+    "id": "bezeugen.v",
+    "lemma": "bezeugen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9685
+  },
+  {
+    "id": "bedrohen.v",
+    "lemma": "bedrohen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9692
+  },
+  {
+    "id": "zwecklos.adj",
+    "lemma": "zwecklos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9697
+  },
+  {
+    "id": "adoptieren.v",
+    "lemma": "adoptieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9710
+  },
+  {
+    "id": "schonen.v",
+    "lemma": "schonen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9718
+  },
+  {
+    "id": "machtlos.adj",
+    "lemma": "machtlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9720
+  },
+  {
+    "id": "einsehen.v",
+    "lemma": "einsehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9721
+  },
+  {
+    "id": "verantworten.v",
+    "lemma": "verantworten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9723
+  },
+  {
+    "id": "zurückbekommen.v",
+    "lemma": "zurückbekommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9728
+  },
+  {
+    "id": "mithalten.v",
+    "lemma": "mithalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9731
+  },
+  {
+    "id": "anmachen.v",
+    "lemma": "anmachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9734
+  },
+  {
+    "id": "verstärkt.adj",
+    "lemma": "verstärkt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9745
+  },
+  {
+    "id": "wiederum.adv",
+    "lemma": "wiederum",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9755
+  },
+  {
+    "id": "gebildet.adj",
+    "lemma": "gebildet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9763
+  },
+  {
+    "id": "kostenlos.adj",
+    "lemma": "kostenlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9766
+  },
+  {
+    "id": "durchdrehen.v",
+    "lemma": "durchdrehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9777
+  },
+  {
+    "id": "ausgelassen.adj",
+    "lemma": "ausgelassen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9778
+  },
+  {
+    "id": "respektlos.adj",
+    "lemma": "respektlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9781
+  },
+  {
+    "id": "daraufhin.adv",
+    "lemma": "daraufhin",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9792
+  },
+  {
+    "id": "verständigen.v",
+    "lemma": "verständigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9799
+  },
+  {
+    "id": "schleppen.v",
+    "lemma": "schleppen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9814
+  },
+  {
+    "id": "erfassen.v",
+    "lemma": "erfassen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9815
+  },
+  {
+    "id": "unbesorgt.adj",
+    "lemma": "unbesorgt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9818
+  },
+  {
+    "id": "beruhigend.adj",
+    "lemma": "beruhigend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9823
+  },
+  {
+    "id": "voreilig.adj",
+    "lemma": "voreilig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9827
+  },
+  {
+    "id": "begleichen.v",
+    "lemma": "begleichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9842
+  },
+  {
+    "id": "benachrichtigen.v",
+    "lemma": "benachrichtigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9848
+  },
+  {
+    "id": "weigern.v",
+    "lemma": "weigern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9853
+  },
+  {
+    "id": "global.adj",
+    "lemma": "global",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9861
+  },
+  {
+    "id": "aufziehen.v",
+    "lemma": "aufziehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9868
+  },
+  {
+    "id": "hysterisch.adj",
+    "lemma": "hysterisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9882
+  },
+  {
+    "id": "aufwachsen.v",
+    "lemma": "aufwachsen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9887
+  },
+  {
+    "id": "ermöglichen.v",
+    "lemma": "ermöglichen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9893
+  },
+  {
+    "id": "auffallen.v",
+    "lemma": "auffallen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9895
+  },
+  {
+    "id": "unterschätzen.v",
+    "lemma": "unterschätzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9911
+  },
+  {
+    "id": "errichten.v",
+    "lemma": "errichten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9915
+  },
+  {
+    "id": "shoppen.v",
+    "lemma": "shoppen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9922
+  },
+  {
+    "id": "anliegen.v",
+    "lemma": "anliegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9923
+  },
+  {
+    "id": "eliminieren.v",
+    "lemma": "eliminieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9926
+  },
+  {
+    "id": "verstärken.v",
+    "lemma": "verstärken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9927
+  },
+  {
+    "id": "aufteilen.v",
+    "lemma": "aufteilen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9935
+  },
+  {
+    "id": "unberechenbar.adj",
+    "lemma": "unberechenbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9936
+  },
+  {
+    "id": "vage.adj",
+    "lemma": "vage",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9940
+  },
+  {
+    "id": "qualifiziert.adj",
+    "lemma": "qualifiziert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9943
+  },
+  {
+    "id": "gierig.adj",
+    "lemma": "gierig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9945
+  },
+  {
+    "id": "verrotten.v",
+    "lemma": "verrotten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9947
+  },
+  {
+    "id": "verwirren.v",
+    "lemma": "verwirren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9953
+  },
+  {
+    "id": "kapieren.v",
+    "lemma": "kapieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9963
+  },
+  {
+    "id": "nachgehen.v",
+    "lemma": "nachgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9967
+  },
+  {
+    "id": "dastehen.v",
+    "lemma": "dastehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9973
+  },
+  {
+    "id": "ausnahmsweise.adv",
+    "lemma": "ausnahmsweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 9978
+  },
+  {
+    "id": "einhalten.v",
+    "lemma": "einhalten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 9987
+  },
+  {
+    "id": "begabt.adj",
+    "lemma": "begabt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 9996
+  },
+  {
+    "id": "entscheidend.adj",
+    "lemma": "entscheidend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10000
+  },
+  {
+    "id": "jeweils.adv",
+    "lemma": "jeweils",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 10009
+  },
+  {
+    "id": "einbrechen.v",
+    "lemma": "einbrechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10013
+  },
+  {
+    "id": "exzellent.adj",
+    "lemma": "exzellent",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10026
+  },
+  {
+    "id": "strahlen.v",
+    "lemma": "strahlen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10027
+  },
+  {
+    "id": "erwecken.v",
+    "lemma": "erwecken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10037
+  },
+  {
+    "id": "senken.v",
+    "lemma": "senken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10040
+  },
+  {
+    "id": "abreißen.v",
+    "lemma": "abreißen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10050
+  },
+  {
+    "id": "runterkommen.v",
+    "lemma": "runterkommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10056
+  },
+  {
+    "id": "strecken.v",
+    "lemma": "strecken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10064
+  },
+  {
+    "id": "ätzend.adj",
+    "lemma": "ätzend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10076
+  },
+  {
+    "id": "kapital.adj",
+    "lemma": "kapital",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10077
+  },
+  {
+    "id": "anwenden.v",
+    "lemma": "anwenden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10082
+  },
+  {
+    "id": "einzeln.adj",
+    "lemma": "einzeln",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10089
+  },
+  {
+    "id": "stinken.v",
+    "lemma": "stinken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10102
+  },
+  {
+    "id": "zustoßen.v",
+    "lemma": "zustoßen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10107
+  },
+  {
+    "id": "zerschlagen.v",
+    "lemma": "zerschlagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10108
+  },
+  {
+    "id": "unterschiedlich.adj",
+    "lemma": "unterschiedlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10114
+  },
+  {
+    "id": "schichten.v",
+    "lemma": "schichten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10116
+  },
+  {
+    "id": "scheußlich.adj",
+    "lemma": "scheußlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10147
+  },
+  {
+    "id": "dulden.v",
+    "lemma": "dulden",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10165
+  },
+  {
+    "id": "herb.adj",
+    "lemma": "herb",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10175
+  },
+  {
+    "id": "rauben.v",
+    "lemma": "rauben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10179
+  },
+  {
+    "id": "allgemein.adj",
+    "lemma": "allgemein",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10181
+  },
+  {
+    "id": "hingegen.adv",
+    "lemma": "hingegen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 10192
+  },
+  {
+    "id": "unversehrt.adj",
+    "lemma": "unversehrt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10195
+  },
+  {
+    "id": "gering.adj",
+    "lemma": "gering",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10196
+  },
+  {
+    "id": "kreativ.adj",
+    "lemma": "kreativ",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10208
+  },
+  {
+    "id": "schnarchen.v",
+    "lemma": "schnarchen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10215
+  },
+  {
+    "id": "ärgerlich.adj",
+    "lemma": "ärgerlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10217
+  },
+  {
+    "id": "erforderlich.adj",
+    "lemma": "erforderlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10224
+  },
+  {
+    "id": "aussetzen.v",
+    "lemma": "aussetzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10228
+  },
+  {
+    "id": "sentimental.adj",
+    "lemma": "sentimental",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10229
+  },
+  {
+    "id": "idiotisch.adj",
+    "lemma": "idiotisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10236
+  },
+  {
+    "id": "säubern.v",
+    "lemma": "säubern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10238
+  },
+  {
+    "id": "einbringen.v",
+    "lemma": "einbringen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10245
+  },
+  {
+    "id": "misstrauen.v",
+    "lemma": "misstrauen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10251
+  },
+  {
+    "id": "hungern.v",
+    "lemma": "hungern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10260
+  },
+  {
+    "id": "beugen.v",
+    "lemma": "beugen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10269
+  },
+  {
+    "id": "falten.v",
+    "lemma": "falten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10275
+  },
+  {
+    "id": "saugen.v",
+    "lemma": "saugen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10276
+  },
+  {
+    "id": "bohren.v",
+    "lemma": "bohren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10283
+  },
+  {
+    "id": "kippen.v",
+    "lemma": "kippen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10293
+  },
+  {
+    "id": "verlockend.adj",
+    "lemma": "verlockend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10299
+  },
+  {
+    "id": "zuschauen.v",
+    "lemma": "zuschauen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10315
+  },
+  {
+    "id": "abstimmen.v",
+    "lemma": "abstimmen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10316
+  },
+  {
+    "id": "deaktivieren.v",
+    "lemma": "deaktivieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10319
+  },
+  {
+    "id": "begehrt.adj",
+    "lemma": "begehrt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10323
+  },
+  {
+    "id": "beunruhigen.v",
+    "lemma": "beunruhigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10341
+  },
+  {
+    "id": "auffliegen.v",
+    "lemma": "auffliegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10365
+  },
+  {
+    "id": "vormachen.v",
+    "lemma": "vormachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10368
+  },
+  {
+    "id": "grauenvoll.adj",
+    "lemma": "grauenvoll",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10371
+  },
+  {
+    "id": "effektiv.adj",
+    "lemma": "effektiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10382
+  },
+  {
+    "id": "auskommen.v",
+    "lemma": "auskommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10386
+  },
+  {
+    "id": "andeuten.v",
+    "lemma": "andeuten",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10398
+  },
+  {
+    "id": "aufsteigen.v",
+    "lemma": "aufsteigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10405
+  },
+  {
+    "id": "gefällig.adj",
+    "lemma": "gefällig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10408
+  },
+  {
+    "id": "schlicht.adj",
+    "lemma": "schlicht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10409
+  },
+  {
+    "id": "anstrengen.v",
+    "lemma": "anstrengen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10414
+  },
+  {
+    "id": "schweben.v",
+    "lemma": "schweben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10424
+  },
+  {
+    "id": "staunen.v",
+    "lemma": "staunen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10434
+  },
+  {
+    "id": "gleichgültig.adj",
+    "lemma": "gleichgültig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10441
+  },
+  {
+    "id": "westlich.adj",
+    "lemma": "westlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10445
+  },
+  {
+    "id": "vorhanden.adj",
+    "lemma": "vorhanden",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10451
+  },
+  {
+    "id": "hinbekommen.v",
+    "lemma": "hinbekommen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10456
+  },
+  {
+    "id": "zart.adj",
+    "lemma": "zart",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10464
+  },
+  {
+    "id": "borgen.v",
+    "lemma": "borgen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10475
+  },
+  {
+    "id": "zerreißen.v",
+    "lemma": "zerreißen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10478
+  },
+  {
+    "id": "weitaus.adv",
+    "lemma": "weitaus",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 10487
+  },
+  {
+    "id": "öfters.adv",
+    "lemma": "öfters",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 10489
+  },
+  {
+    "id": "beklagen.v",
+    "lemma": "beklagen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10493
+  },
+  {
+    "id": "verdoppeln.v",
+    "lemma": "verdoppeln",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10499
+  },
+  {
+    "id": "abscheulich.adj",
+    "lemma": "abscheulich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10503
+  },
+  {
+    "id": "reiben.v",
+    "lemma": "reiben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10511
+  },
+  {
+    "id": "erziehen.v",
+    "lemma": "erziehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10513
+  },
+  {
+    "id": "erweitern.v",
+    "lemma": "erweitern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10544
+  },
+  {
+    "id": "hintereinander.adv",
+    "lemma": "hintereinander",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 10564
+  },
+  {
+    "id": "leidenschaftlich.adj",
+    "lemma": "leidenschaftlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10572
+  },
+  {
+    "id": "auflösen.v",
+    "lemma": "auflösen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10575
+  },
+  {
+    "id": "verschonen.v",
+    "lemma": "verschonen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10578
+  },
+  {
+    "id": "fix.adj",
+    "lemma": "fix",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10588
+  },
+  {
+    "id": "befassen.v",
+    "lemma": "befassen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10627
+  },
+  {
+    "id": "einfangen.v",
+    "lemma": "einfangen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10630
+  },
+  {
+    "id": "abheben.v",
+    "lemma": "abheben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10659
+  },
+  {
+    "id": "weiblich.adj",
+    "lemma": "weiblich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10660
+  },
+  {
+    "id": "tippen.v",
+    "lemma": "tippen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10662
+  },
+  {
+    "id": "fügen.v",
+    "lemma": "fügen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10666
+  },
+  {
+    "id": "klicken.v",
+    "lemma": "klicken",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10681
+  },
+  {
+    "id": "überstürzen.v",
+    "lemma": "überstürzen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10684
+  },
+  {
+    "id": "östlich.adj",
+    "lemma": "östlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10687
+  },
+  {
+    "id": "wiegen.v",
+    "lemma": "wiegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10690
+  },
+  {
+    "id": "währenddessen.adv",
+    "lemma": "währenddessen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 10692
+  },
+  {
+    "id": "töricht.adj",
+    "lemma": "töricht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10693
+  },
+  {
+    "id": "ausrauben.v",
+    "lemma": "ausrauben",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10694
+  },
+  {
+    "id": "immun.adj",
+    "lemma": "immun",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10712
+  },
+  {
+    "id": "wegrennen.v",
+    "lemma": "wegrennen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10722
+  },
+  {
+    "id": "verfügen.v",
+    "lemma": "verfügen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10727
+  },
+  {
+    "id": "einberufen.v",
+    "lemma": "einberufen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10734
+  },
+  {
+    "id": "ablaufen.v",
+    "lemma": "ablaufen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10739
+  },
+  {
+    "id": "verschweigen.v",
+    "lemma": "verschweigen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10750
+  },
+  {
+    "id": "fortgehen.v",
+    "lemma": "fortgehen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10763
+  },
+  {
+    "id": "äußern.v",
+    "lemma": "äußern",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10768
+  },
+  {
+    "id": "biegen.v",
+    "lemma": "biegen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10775
+  },
+  {
+    "id": "liebevoll.adj",
+    "lemma": "liebevoll",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10781
+  },
+  {
+    "id": "zurückverfolgen.v",
+    "lemma": "zurückverfolgen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10785
+  },
+  {
+    "id": "ausbrechen.v",
+    "lemma": "ausbrechen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10788
+  },
+  {
+    "id": "speisen.v",
+    "lemma": "speisen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10791
+  },
+  {
+    "id": "verfallen.v",
+    "lemma": "verfallen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10792
+  },
+  {
+    "id": "kauen.v",
+    "lemma": "kauen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10803
+  },
+  {
+    "id": "erwachen.v",
+    "lemma": "erwachen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10805
+  },
+  {
+    "id": "ungestört.adj",
+    "lemma": "ungestört",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10809
+  },
+  {
+    "id": "auswählen.v",
+    "lemma": "auswählen",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10828
+  },
+  {
+    "id": "kassieren.v",
+    "lemma": "kassieren",
+    "pos": "verb",
+    "grammar": {},
+    "rank": 10832
+  },
+  {
+    "id": "unterdrückt.adj",
+    "lemma": "unterdrückt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10867
+  },
+  {
+    "id": "freigegeben.adj",
+    "lemma": "freigegeben",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10874
+  },
+  {
+    "id": "ausdrücklich.adj",
+    "lemma": "ausdrücklich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10878
+  },
+  {
+    "id": "ungeschickt.adj",
+    "lemma": "ungeschickt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10880
+  },
+  {
+    "id": "zuversichtlich.adj",
+    "lemma": "zuversichtlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10901
+  },
+  {
+    "id": "gewillt.adj",
+    "lemma": "gewillt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10906
+  },
+  {
+    "id": "zäh.adj",
+    "lemma": "zäh",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10915
+  },
+  {
+    "id": "starr.adj",
+    "lemma": "starr",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10940
+  },
+  {
+    "id": "entzückt.adj",
+    "lemma": "entzückt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10965
+  },
+  {
+    "id": "bevorzugt.adj",
+    "lemma": "bevorzugt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 10985
+  },
+  {
+    "id": "unzufrieden.adj",
+    "lemma": "unzufrieden",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11011
+  },
+  {
+    "id": "beschämt.adj",
+    "lemma": "beschämt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11012
+  },
+  {
+    "id": "lästig.adj",
+    "lemma": "lästig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11013
+  },
+  {
+    "id": "optimistisch.adj",
+    "lemma": "optimistisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11021
+  },
+  {
+    "id": "sympathisch.adj",
+    "lemma": "sympathisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11053
+  },
+  {
+    "id": "verwöhnt.adj",
+    "lemma": "verwöhnt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11054
+  },
+  {
+    "id": "finanziell.adj",
+    "lemma": "finanziell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11061
+  },
+  {
+    "id": "einmalig.adj",
+    "lemma": "einmalig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11079
+  },
+  {
+    "id": "depressiv.adj",
+    "lemma": "depressiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11082
+  },
+  {
+    "id": "selig.adj",
+    "lemma": "selig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11086
+  },
+  {
+    "id": "angesagt.adj",
+    "lemma": "angesagt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11206
+  },
+  {
+    "id": "giftig.adj",
+    "lemma": "giftig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11222
+  },
+  {
+    "id": "sonderbar.adj",
+    "lemma": "sonderbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11231
+  },
+  {
+    "id": "hartnäckig.adj",
+    "lemma": "hartnäckig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11247
+  },
+  {
+    "id": "unbemerkt.adj",
+    "lemma": "unbemerkt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11255
+  },
+  {
+    "id": "deprimierend.adj",
+    "lemma": "deprimierend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11263
+  },
+  {
+    "id": "aufgeklärt.adj",
+    "lemma": "aufgeklärt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11279
+  },
+  {
+    "id": "kriminell.adj",
+    "lemma": "kriminell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11295
+  },
+  {
+    "id": "originell.adj",
+    "lemma": "originell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11359
+  },
+  {
+    "id": "nahezu.adv",
+    "lemma": "nahezu",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 11365
+  },
+  {
+    "id": "gehorsam.adj",
+    "lemma": "gehorsam",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11368
+  },
+  {
+    "id": "eigen.adj",
+    "lemma": "eigen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11383
+  },
+  {
+    "id": "raffiniert.adj",
+    "lemma": "raffiniert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11394
+  },
+  {
+    "id": "geheimnisvoll.adj",
+    "lemma": "geheimnisvoll",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11425
+  },
+  {
+    "id": "unangebracht.adj",
+    "lemma": "unangebracht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11427
+  },
+  {
+    "id": "mehrfach.adj",
+    "lemma": "mehrfach",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11446
+  },
+  {
+    "id": "auffällig.adj",
+    "lemma": "auffällig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11454
+  },
+  {
+    "id": "unvorstellbar.adj",
+    "lemma": "unvorstellbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11472
+  },
+  {
+    "id": "ehrgeizig.adj",
+    "lemma": "ehrgeizig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11482
+  },
+  {
+    "id": "kaltblütig.adj",
+    "lemma": "kaltblütig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11488
+  },
+  {
+    "id": "sonderlich.adj",
+    "lemma": "sonderlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11495
+  },
+  {
+    "id": "zärtlich.adj",
+    "lemma": "zärtlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11502
+  },
+  {
+    "id": "relevant.adj",
+    "lemma": "relevant",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11526
+  },
+  {
+    "id": "instabil.adj",
+    "lemma": "instabil",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11531
+  },
+  {
+    "id": "blutig.adj",
+    "lemma": "blutig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11549
+  },
+  {
+    "id": "oberflächlich.adj",
+    "lemma": "oberflächlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11552
+  },
+  {
+    "id": "anderswo.adv",
+    "lemma": "anderswo",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 11573
+  },
+  {
+    "id": "unerhört.adj",
+    "lemma": "unerhört",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11601
+  },
+  {
+    "id": "inoffiziell.adj",
+    "lemma": "inoffiziell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11607
+  },
+  {
+    "id": "angepasst.adj",
+    "lemma": "angepasst",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11635
+  },
+  {
+    "id": "inakzeptabel.adj",
+    "lemma": "inakzeptabel",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11662
+  },
+  {
+    "id": "verschlüsselt.adj",
+    "lemma": "verschlüsselt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11696
+  },
+  {
+    "id": "zerbrechlich.adj",
+    "lemma": "zerbrechlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11724
+  },
+  {
+    "id": "liebenswürdig.adj",
+    "lemma": "liebenswürdig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11736
+  },
+  {
+    "id": "chaotisch.adj",
+    "lemma": "chaotisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11739
+  },
+  {
+    "id": "spaßig.adj",
+    "lemma": "spaßig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11766
+  },
+  {
+    "id": "link.adj",
+    "lemma": "link",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11781
+  },
+  {
+    "id": "endlos.adj",
+    "lemma": "endlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11841
+  },
+  {
+    "id": "dermaßen.adv",
+    "lemma": "dermaßen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 11847
+  },
+  {
+    "id": "unbesiegbar.adj",
+    "lemma": "unbesiegbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11876
+  },
+  {
+    "id": "beeinträchtigt.adj",
+    "lemma": "beeinträchtigt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11923
+  },
+  {
+    "id": "gezielt.adj",
+    "lemma": "gezielt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11938
+  },
+  {
+    "id": "vergeblich.adj",
+    "lemma": "vergeblich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11956
+  },
+  {
+    "id": "genetisch.adj",
+    "lemma": "genetisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 11997
+  },
+  {
+    "id": "unverändert.adj",
+    "lemma": "unverändert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12004
+  },
+  {
+    "id": "durchdacht.adj",
+    "lemma": "durchdacht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12049
+  },
+  {
+    "id": "moralisch.adj",
+    "lemma": "moralisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12058
+  },
+  {
+    "id": "korrupt.adj",
+    "lemma": "korrupt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12083
+  },
+  {
+    "id": "festgelegt.adj",
+    "lemma": "festgelegt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12105
+  },
+  {
+    "id": "grauenhaft.adj",
+    "lemma": "grauenhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12164
+  },
+  {
+    "id": "sinnvoll.adj",
+    "lemma": "sinnvoll",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12168
+  },
+  {
+    "id": "einsatzbereit.adj",
+    "lemma": "einsatzbereit",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12190
+  },
+  {
+    "id": "berechtigt.adj",
+    "lemma": "berechtigt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12217
+  },
+  {
+    "id": "rücksichtslos.adj",
+    "lemma": "rücksichtslos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12239
+  },
+  {
+    "id": "wörtlich.adj",
+    "lemma": "wörtlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12258
+  },
+  {
+    "id": "düster.adj",
+    "lemma": "düster",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12284
+  },
+  {
+    "id": "dauerhaft.adj",
+    "lemma": "dauerhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12302
+  },
+  {
+    "id": "ungefährlich.adj",
+    "lemma": "ungefährlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12317
+  },
+  {
+    "id": "verstreut.adj",
+    "lemma": "verstreut",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12325
+  },
+  {
+    "id": "beschränkt.adj",
+    "lemma": "beschränkt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12357
+  },
+  {
+    "id": "verehrt.adj",
+    "lemma": "verehrt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12378
+  },
+  {
+    "id": "magisch.adj",
+    "lemma": "magisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12394
+  },
+  {
+    "id": "bedeutungslos.adj",
+    "lemma": "bedeutungslos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12431
+  },
+  {
+    "id": "zornig.adj",
+    "lemma": "zornig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12439
+  },
+  {
+    "id": "religiös.adj",
+    "lemma": "religiös",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12448
+  },
+  {
+    "id": "motiviert.adj",
+    "lemma": "motiviert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12453
+  },
+  {
+    "id": "schlank.adj",
+    "lemma": "schlank",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12455
+  },
+  {
+    "id": "inszeniert.adj",
+    "lemma": "inszeniert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12514
+  },
+  {
+    "id": "circa.adv",
+    "lemma": "circa",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 12531
+  },
+  {
+    "id": "abwesend.adj",
+    "lemma": "abwesend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12545
+  },
+  {
+    "id": "demnach.adv",
+    "lemma": "demnach",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 12592
+  },
+  {
+    "id": "leichtsinnig.adj",
+    "lemma": "leichtsinnig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12596
+  },
+  {
+    "id": "wählerisch.adj",
+    "lemma": "wählerisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12621
+  },
+  {
+    "id": "flüchtig.adj",
+    "lemma": "flüchtig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12633
+  },
+  {
+    "id": "gefordert.adj",
+    "lemma": "gefordert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12651
+  },
+  {
+    "id": "erstmals.adv",
+    "lemma": "erstmals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 12665
+  },
+  {
+    "id": "gemischt.adj",
+    "lemma": "gemischt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12718
+  },
+  {
+    "id": "wissenschaftlich.adj",
+    "lemma": "wissenschaftlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12733
+  },
+  {
+    "id": "aufgeweckt.adj",
+    "lemma": "aufgeweckt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12790
+  },
+  {
+    "id": "verwundbar.adj",
+    "lemma": "verwundbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12792
+  },
+  {
+    "id": "beleidigend.adj",
+    "lemma": "beleidigend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12799
+  },
+  {
+    "id": "verblüffend.adj",
+    "lemma": "verblüffend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12835
+  },
+  {
+    "id": "anerkannt.adj",
+    "lemma": "anerkannt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12860
+  },
+  {
+    "id": "katholisch.adj",
+    "lemma": "katholisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12868
+  },
+  {
+    "id": "physisch.adj",
+    "lemma": "physisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12884
+  },
+  {
+    "id": "höllisch.adj",
+    "lemma": "höllisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12916
+  },
+  {
+    "id": "entzündet.adj",
+    "lemma": "entzündet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 12932
+  },
+  {
+    "id": "bekloppt.adj",
+    "lemma": "bekloppt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13021
+  },
+  {
+    "id": "unverletzt.adj",
+    "lemma": "unverletzt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13032
+  },
+  {
+    "id": "vollendet.adj",
+    "lemma": "vollendet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13050
+  },
+  {
+    "id": "unmittelbar.adj",
+    "lemma": "unmittelbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13063
+  },
+  {
+    "id": "hinab.adv",
+    "lemma": "hinab",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 13065
+  },
+  {
+    "id": "grässlich.adj",
+    "lemma": "grässlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13068
+  },
+  {
+    "id": "beabsichtigt.adj",
+    "lemma": "beabsichtigt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13074
+  },
+  {
+    "id": "einwandfrei.adj",
+    "lemma": "einwandfrei",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13079
+  },
+  {
+    "id": "schlampig.adj",
+    "lemma": "schlampig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13081
+  },
+  {
+    "id": "unpassend.adj",
+    "lemma": "unpassend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13112
+  },
+  {
+    "id": "größtenteils.adv",
+    "lemma": "größtenteils",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 13139
+  },
+  {
+    "id": "eingeweiht.adj",
+    "lemma": "eingeweiht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13148
+  },
+  {
+    "id": "psychisch.adj",
+    "lemma": "psychisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13169
+  },
+  {
+    "id": "rechtmäßig.adj",
+    "lemma": "rechtmäßig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13188
+  },
+  {
+    "id": "aufdringlich.adj",
+    "lemma": "aufdringlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13220
+  },
+  {
+    "id": "abstoßend.adj",
+    "lemma": "abstoßend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13222
+  },
+  {
+    "id": "griechisch.adj",
+    "lemma": "griechisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13233
+  },
+  {
+    "id": "homosexuell.adj",
+    "lemma": "homosexuell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13236
+  },
+  {
+    "id": "nebeneinander.adv",
+    "lemma": "nebeneinander",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 13250
+  },
+  {
+    "id": "gepflegt.adj",
+    "lemma": "gepflegt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13264
+  },
+  {
+    "id": "heikel.adj",
+    "lemma": "heikel",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13276
+  },
+  {
+    "id": "untreu.adj",
+    "lemma": "untreu",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13313
+  },
+  {
+    "id": "liebenswert.adj",
+    "lemma": "liebenswert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13319
+  },
+  {
+    "id": "gänzlich.adj",
+    "lemma": "gänzlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13347
+  },
+  {
+    "id": "geborgen.adj",
+    "lemma": "geborgen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13359
+  },
+  {
+    "id": "artig.adj",
+    "lemma": "artig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13388
+  },
+  {
+    "id": "effizient.adj",
+    "lemma": "effizient",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13455
+  },
+  {
+    "id": "eingeführt.adj",
+    "lemma": "eingeführt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13473
+  },
+  {
+    "id": "armselig.adj",
+    "lemma": "armselig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13481
+  },
+  {
+    "id": "ehrenhaft.adj",
+    "lemma": "ehrenhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13515
+  },
+  {
+    "id": "bösartig.adj",
+    "lemma": "bösartig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13525
+  },
+  {
+    "id": "exklusiv.adj",
+    "lemma": "exklusiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13560
+  },
+  {
+    "id": "nacheinander.adv",
+    "lemma": "nacheinander",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 13582
+  },
+  {
+    "id": "erfrischend.adj",
+    "lemma": "erfrischend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13590
+  },
+  {
+    "id": "launisch.adj",
+    "lemma": "launisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13591
+  },
+  {
+    "id": "erworben.adj",
+    "lemma": "erworben",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13621
+  },
+  {
+    "id": "geachtet.adj",
+    "lemma": "geachtet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13681
+  },
+  {
+    "id": "zauberhaft.adj",
+    "lemma": "zauberhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13693
+  },
+  {
+    "id": "kostbar.adj",
+    "lemma": "kostbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13703
+  },
+  {
+    "id": "woraus.adv",
+    "lemma": "woraus",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 13707
+  },
+  {
+    "id": "verletzlich.adj",
+    "lemma": "verletzlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13752
+  },
+  {
+    "id": "vielversprechend.adj",
+    "lemma": "vielversprechend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13794
+  },
+  {
+    "id": "pur.adj",
+    "lemma": "pur",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13796
+  },
+  {
+    "id": "undeutlich.adj",
+    "lemma": "undeutlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13802
+  },
+  {
+    "id": "nachsichtig.adj",
+    "lemma": "nachsichtig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13818
+  },
+  {
+    "id": "tüchtig.adj",
+    "lemma": "tüchtig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13827
+  },
+  {
+    "id": "künstlich.adj",
+    "lemma": "künstlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13856
+  },
+  {
+    "id": "geschmacklos.adj",
+    "lemma": "geschmacklos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13890
+  },
+  {
+    "id": "unwiderstehlich.adj",
+    "lemma": "unwiderstehlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13904
+  },
+  {
+    "id": "glaubwürdig.adj",
+    "lemma": "glaubwürdig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 13940
+  },
+  {
+    "id": "ununterbrochen.adj",
+    "lemma": "ununterbrochen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14002
+  },
+  {
+    "id": "selbstsüchtig.adj",
+    "lemma": "selbstsüchtig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14039
+  },
+  {
+    "id": "traumhaft.adj",
+    "lemma": "traumhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14048
+  },
+  {
+    "id": "enttäuschend.adj",
+    "lemma": "enttäuschend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14049
+  },
+  {
+    "id": "halbwegs.adv",
+    "lemma": "halbwegs",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 14064
+  },
+  {
+    "id": "insgeheim.adv",
+    "lemma": "insgeheim",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 14085
+  },
+  {
+    "id": "blendend.adj",
+    "lemma": "blendend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14094
+  },
+  {
+    "id": "verschlagen.adj",
+    "lemma": "verschlagen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14105
+  },
+  {
+    "id": "nobel.adj",
+    "lemma": "nobel",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14155
+  },
+  {
+    "id": "bewundernswert.adj",
+    "lemma": "bewundernswert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14200
+  },
+  {
+    "id": "angeschlagen.adj",
+    "lemma": "angeschlagen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14209
+  },
+  {
+    "id": "schmeichelhaft.adj",
+    "lemma": "schmeichelhaft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14228
+  },
+  {
+    "id": "akzeptabel.adj",
+    "lemma": "akzeptabel",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14277
+  },
+  {
+    "id": "grundsätzlich.adj",
+    "lemma": "grundsätzlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14286
+  },
+  {
+    "id": "intim.adj",
+    "lemma": "intim",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14299
+  },
+  {
+    "id": "unfreundlich.adj",
+    "lemma": "unfreundlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14315
+  },
+  {
+    "id": "getarnt.adj",
+    "lemma": "getarnt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14343
+  },
+  {
+    "id": "primitiv.adj",
+    "lemma": "primitiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14375
+  },
+  {
+    "id": "verschwommen.adj",
+    "lemma": "verschwommen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14381
+  },
+  {
+    "id": "geizig.adj",
+    "lemma": "geizig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14442
+  },
+  {
+    "id": "skeptisch.adj",
+    "lemma": "skeptisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14446
+  },
+  {
+    "id": "göttlich.adj",
+    "lemma": "göttlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14449
+  },
+  {
+    "id": "atemberaubend.adj",
+    "lemma": "atemberaubend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14489
+  },
+  {
+    "id": "herzlos.adj",
+    "lemma": "herzlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14500
+  },
+  {
+    "id": "schlapp.adj",
+    "lemma": "schlapp",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14540
+  },
+  {
+    "id": "dreist.adj",
+    "lemma": "dreist",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14560
+  },
+  {
+    "id": "finster.adj",
+    "lemma": "finster",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14576
+  },
+  {
+    "id": "fünfmal.adv",
+    "lemma": "fünfmal",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 14583
+  },
+  {
+    "id": "rassistisch.adj",
+    "lemma": "rassistisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14603
+  },
+  {
+    "id": "unvermeidlich.adj",
+    "lemma": "unvermeidlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14644
+  },
+  {
+    "id": "edel.adj",
+    "lemma": "edel",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14669
+  },
+  {
+    "id": "behutsam.adj",
+    "lemma": "behutsam",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14688
+  },
+  {
+    "id": "hundertprozentig.adj",
+    "lemma": "hundertprozentig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14690
+  },
+  {
+    "id": "rechtlich.adj",
+    "lemma": "rechtlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14728
+  },
+  {
+    "id": "vulgär.adj",
+    "lemma": "vulgär",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14811
+  },
+  {
+    "id": "ungünstig.adj",
+    "lemma": "ungünstig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14819
+  },
+  {
+    "id": "verspielt.adj",
+    "lemma": "verspielt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14839
+  },
+  {
+    "id": "selbstständig.adj",
+    "lemma": "selbstständig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14857
+  },
+  {
+    "id": "ungestraft.adj",
+    "lemma": "ungestraft",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14878
+  },
+  {
+    "id": "miserabel.adj",
+    "lemma": "miserabel",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14907
+  },
+  {
+    "id": "autorisiert.adj",
+    "lemma": "autorisiert",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14915
+  },
+  {
+    "id": "regelrecht.adj",
+    "lemma": "regelrecht",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14924
+  },
+  {
+    "id": "bedeutend.adj",
+    "lemma": "bedeutend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14927
+  },
+  {
+    "id": "aktuell.adj",
+    "lemma": "aktuell",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14940
+  },
+  {
+    "id": "machbar.adj",
+    "lemma": "machbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14944
+  },
+  {
+    "id": "zynisch.adj",
+    "lemma": "zynisch",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14954
+  },
+  {
+    "id": "bedrohlich.adj",
+    "lemma": "bedrohlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 14969
+  },
+  {
+    "id": "unverantwortlich.adj",
+    "lemma": "unverantwortlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15005
+  },
+  {
+    "id": "glänzend.adj",
+    "lemma": "glänzend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15015
+  },
+  {
+    "id": "unangemessen.adj",
+    "lemma": "unangemessen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15025
+  },
+  {
+    "id": "kitschig.adj",
+    "lemma": "kitschig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15030
+  },
+  {
+    "id": "roh.adj",
+    "lemma": "roh",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15093
+  },
+  {
+    "id": "impulsiv.adj",
+    "lemma": "impulsiv",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15135
+  },
+  {
+    "id": "feierlich.adj",
+    "lemma": "feierlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15139
+  },
+  {
+    "id": "allesamt.adv",
+    "lemma": "allesamt",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 15142
+  },
+  {
+    "id": "betrübt.adj",
+    "lemma": "betrübt",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15157
+  },
+  {
+    "id": "jämmerlich.adj",
+    "lemma": "jämmerlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15181
+  },
+  {
+    "id": "problemlos.adj",
+    "lemma": "problemlos",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15185
+  },
+  {
+    "id": "unterhaltsam.adj",
+    "lemma": "unterhaltsam",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15197
+  },
+  {
+    "id": "jährlich.adj",
+    "lemma": "jährlich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15220
+  },
+  {
+    "id": "vertrauenswürdig.adj",
+    "lemma": "vertrauenswürdig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15225
+  },
+  {
+    "id": "nachlässig.adj",
+    "lemma": "nachlässig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15236
+  },
+  {
+    "id": "ausgerichtet.adj",
+    "lemma": "ausgerichtet",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15238
+  },
+  {
+    "id": "unbedeutend.adj",
+    "lemma": "unbedeutend",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15261
+  },
+  {
+    "id": "geschwollen.adj",
+    "lemma": "geschwollen",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15290
+  },
+  {
+    "id": "allemal.adv",
+    "lemma": "allemal",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 15326
+  },
+  {
+    "id": "vorzüglich.adj",
+    "lemma": "vorzüglich",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15334
+  },
+  {
+    "id": "beieinander.adv",
+    "lemma": "beieinander",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 15336
+  },
+  {
+    "id": "unschlagbar.adj",
+    "lemma": "unschlagbar",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15344
+  },
+  {
+    "id": "unvernünftig.adj",
+    "lemma": "unvernünftig",
+    "pos": "adjective",
+    "grammar": {},
+    "rank": 15356
+  },
+  {
+    "id": "einigermaßen.adv",
+    "lemma": "einigermaßen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 15394
+  },
+  {
+    "id": "üblicherweise.adv",
+    "lemma": "üblicherweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 16481
+  },
+  {
+    "id": "folgendermaßen.adv",
+    "lemma": "folgendermaßen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 16535
+  },
+  {
+    "id": "freilich.adv",
+    "lemma": "freilich",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 17177
+  },
+  {
+    "id": "aufwärts.adv",
+    "lemma": "aufwärts",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 17758
+  },
+  {
+    "id": "derweil.adv",
+    "lemma": "derweil",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 18095
+  },
+  {
+    "id": "ansatzweise.adv",
+    "lemma": "ansatzweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 18701
+  },
+  {
+    "id": "hierzu.adv",
+    "lemma": "hierzu",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 18712
+  },
+  {
+    "id": "zwischendurch.adv",
+    "lemma": "zwischendurch",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 18817
+  },
+  {
+    "id": "beispielsweise.adv",
+    "lemma": "beispielsweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 19155
+  },
+  {
+    "id": "auswärts.adv",
+    "lemma": "auswärts",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 19534
+  },
+  {
+    "id": "einerseits.adv",
+    "lemma": "einerseits",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 19764
+  },
+  {
+    "id": "gleichermaßen.adv",
+    "lemma": "gleichermaßen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 19914
+  },
+  {
+    "id": "hierüber.adv",
+    "lemma": "hierüber",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 21140
+  },
+  {
+    "id": "fortan.adv",
+    "lemma": "fortan",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 21486
+  },
+  {
+    "id": "ehemals.adv",
+    "lemma": "ehemals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 22004
+  },
+  {
+    "id": "nichtsdestotrotz.adv",
+    "lemma": "nichtsdestotrotz",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 22140
+  },
+  {
+    "id": "nunmehr.adv",
+    "lemma": "nunmehr",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 22218
+  },
+  {
+    "id": "hierauf.adv",
+    "lemma": "hierauf",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 22406
+  },
+  {
+    "id": "oftmals.adv",
+    "lemma": "oftmals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 22691
+  },
+  {
+    "id": "bergauf.adv",
+    "lemma": "bergauf",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 24003
+  },
+  {
+    "id": "vorab.adv",
+    "lemma": "vorab",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 24948
+  },
+  {
+    "id": "ironischerweise.adv",
+    "lemma": "ironischerweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 25243
+  },
+  {
+    "id": "zirka.adv",
+    "lemma": "zirka",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 25256
+  },
+  {
+    "id": "unterdessen.adv",
+    "lemma": "unterdessen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 25828
+  },
+  {
+    "id": "rundherum.adv",
+    "lemma": "rundherum",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 25856
+  },
+  {
+    "id": "mitunter.adv",
+    "lemma": "mitunter",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 25968
+  },
+  {
+    "id": "insofern.adv",
+    "lemma": "insofern",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 26123
+  },
+  {
+    "id": "fürwahr.adv",
+    "lemma": "fürwahr",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 26256
+  },
+  {
+    "id": "vorzugsweise.adv",
+    "lemma": "vorzugsweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 26328
+  },
+  {
+    "id": "zeitweise.adv",
+    "lemma": "zeitweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 26484
+  },
+  {
+    "id": "fälschlicherweise.adv",
+    "lemma": "fälschlicherweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 26725
+  },
+  {
+    "id": "allzeit.adv",
+    "lemma": "allzeit",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 27506
+  },
+  {
+    "id": "demzufolge.adv",
+    "lemma": "demzufolge",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 28013
+  },
+  {
+    "id": "überraschenderweise.adv",
+    "lemma": "überraschenderweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 30394
+  },
+  {
+    "id": "rundum.adv",
+    "lemma": "rundum",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 31221
+  },
+  {
+    "id": "eigens.adv",
+    "lemma": "eigens",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 31397
+  },
+  {
+    "id": "woraufhin.adv",
+    "lemma": "woraufhin",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 32550
+  },
+  {
+    "id": "verständlicherweise.adv",
+    "lemma": "verständlicherweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 34238
+  },
+  {
+    "id": "inwieweit.adv",
+    "lemma": "inwieweit",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 34610
+  },
+  {
+    "id": "schätzungsweise.adv",
+    "lemma": "schätzungsweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 34622
+  },
+  {
+    "id": "schlichtweg.adv",
+    "lemma": "schlichtweg",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 35365
+  },
+  {
+    "id": "zumeist.adv",
+    "lemma": "zumeist",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 36004
+  },
+  {
+    "id": "minder.adv",
+    "lemma": "minder",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 36905
+  },
+  {
+    "id": "hierzulande.adv",
+    "lemma": "hierzulande",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 37348
+  },
+  {
+    "id": "hierdurch.adv",
+    "lemma": "hierdurch",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 42060
+  },
+  {
+    "id": "abermals.adv",
+    "lemma": "abermals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 42658
+  },
+  {
+    "id": "alsbald.adv",
+    "lemma": "alsbald",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 43470
+  },
+  {
+    "id": "mitnichten.adv",
+    "lemma": "mitnichten",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 43827
+  },
+  {
+    "id": "indes.adv",
+    "lemma": "indes",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 45609
+  },
+  {
+    "id": "allenfalls.adv",
+    "lemma": "allenfalls",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 47441
+  },
+  {
+    "id": "gleichwohl.adv",
+    "lemma": "gleichwohl",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 49148
+  },
+  {
+    "id": "zusehends.adv",
+    "lemma": "zusehends",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 50692
+  },
+  {
+    "id": "baldmöglichst.adv",
+    "lemma": "baldmöglichst",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 51555
+  },
+  {
+    "id": "infolgedessen.adv",
+    "lemma": "infolgedessen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 52618
+  },
+  {
+    "id": "überdies.adv",
+    "lemma": "überdies",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 52711
+  },
+  {
+    "id": "typischerweise.adv",
+    "lemma": "typischerweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 55645
+  },
+  {
+    "id": "gottlob.adv",
+    "lemma": "gottlob",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 57792
+  },
+  {
+    "id": "vormals.adv",
+    "lemma": "vormals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 58614
+  },
+  {
+    "id": "idealerweise.adv",
+    "lemma": "idealerweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 61019
+  },
+  {
+    "id": "einstmals.adv",
+    "lemma": "einstmals",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 62622
+  },
+  {
+    "id": "gegebenenfalls.adv",
+    "lemma": "gegebenenfalls",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 65971
+  },
+  {
+    "id": "zwangsweise.adv",
+    "lemma": "zwangsweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 68438
+  },
+  {
+    "id": "desgleichen.adv",
+    "lemma": "desgleichen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 88066
+  },
+  {
+    "id": "beiderseits.adv",
+    "lemma": "beiderseits",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": 98879
+  },
+  {
+    "id": "vergleichsweise.adv",
+    "lemma": "vergleichsweise",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": null
+  },
+  {
+    "id": "durchweg.adv",
+    "lemma": "durchweg",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": null
+  },
+  {
+    "id": "kurzerhand.adv",
+    "lemma": "kurzerhand",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": null
+  },
+  {
+    "id": "indessen.adv",
+    "lemma": "indessen",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": null
+  },
+  {
+    "id": "vielerorts.adv",
+    "lemma": "vielerorts",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": null
+  },
+  {
+    "id": "weithin.adv",
+    "lemma": "weithin",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": null
+  },
+  {
+    "id": "zeitlebens.adv",
+    "lemma": "zeitlebens",
+    "pos": "adverb",
+    "grammar": {},
+    "rank": null
+  }
+]

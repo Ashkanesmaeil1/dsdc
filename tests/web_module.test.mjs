@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.11/',import.meta.url);
+const root=new URL('../assets/0.9.12/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -665,3 +665,20 @@ expandedReview['study-learn'].click();assert.equal(expandedReview['study-learn']
 expandedReview.results.querySelector('.learn-primary').click();expandedReview.entry.querySelector('.learn-primary').click();
 assert(expandedReview.entry.textContent.includes('Der zentrale Bereich'));
 console.log('PASS v0.9.11 1000 first meanings, plural-only nouns, homonym grammar fixes and retained study data');
+for(const [q,definition,example] of [
+ ['Taube','gurrt','auf dem Dach'],['Zoll','Grenzübertritt','fällt Zoll an'],
+ ['mitgehen','zu Fuß','zum Markt'],['hierzu','Zu dieser Sache','eine Frage'],
+ ['zuverlässig','verlassen','Die Uhr läuft']
+]){
+ input(q);
+ assert(nodes.entry.querySelector('.definition').textContent.includes(definition),q);
+ assert(nodes.entry.querySelector('.example').textContent.includes(example),q);
+ assert(nodes.entry.querySelector('.usage-note').textContent.includes('Erstbedeutung'),q);
+}
+for (const [q,article,plural] of [['Taube','die','Tauben'],['Zoll','der','Zölle'],['Siegel','das','Siegel'],['Rhythmus','der','Rhythmen']]){
+ input(q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ assert(block.textContent.includes(plural),q);
+}
+console.log('PASS v0.9.12 definitions, examples, notes and noun grammar');

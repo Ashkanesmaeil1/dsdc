@@ -1,0 +1,134 @@
+{
+  "Rhythmus": {
+    "article": "der",
+    "plural": "Rhythmen"
+  },
+  "Siegel": {
+    "article": "das",
+    "plural": "Siegel"
+  },
+  "Shirt": {
+    "article": "das",
+    "plural": "Shirts"
+  },
+  "Flüssigkeit": {
+    "article": "die",
+    "plural": "Flüssigkeiten"
+  },
+  "Invasion": {
+    "article": "die",
+    "plural": "Invasionen"
+  },
+  "Zoll": {
+    "article": "der",
+    "plural": "Zölle",
+    "note": "Gemeint ist hier die Abgabe, nicht die Maßeinheit."
+  },
+  "Diät": {
+    "article": "die",
+    "plural": "Diäten"
+  },
+  "Benimm": {
+    "article": "der",
+    "plural": null
+  },
+  "Schal": {
+    "article": "der",
+    "plural": "Schals",
+    "note": "Auch der Plural „Schale“ ist möglich."
+  },
+  "Ausbruch": {
+    "article": "der",
+    "plural": "Ausbrüche"
+  },
+  "Tuch": {
+    "article": "das",
+    "plural": "Tücher",
+    "note": "Für Stoffsorten gibt es auch den Plural „Tuche“."
+  },
+  "Beleidigung": {
+    "article": "die",
+    "plural": "Beleidigungen"
+  },
+  "Motto": {
+    "article": "das",
+    "plural": "Mottos"
+  },
+  "Handschrift": {
+    "article": "die",
+    "plural": "Handschriften"
+  },
+  "Uhrzeit": {
+    "article": "die",
+    "plural": "Uhrzeiten"
+  },
+  "Geschlecht": {
+    "article": "das",
+    "plural": "Geschlechter"
+  },
+  "Gewahrsam": {
+    "article": "der",
+    "plural": null
+  },
+  "Parfüm": {
+    "article": "das",
+    "plural": "Parfüms"
+  },
+  "Routine": {
+    "article": "die",
+    "plural": "Routinen"
+  },
+  "Umkreis": {
+    "article": "der",
+    "plural": "Umkreise"
+  },
+  "Arabisch": {
+    "article": "das",
+    "plural": null
+  },
+  "Tausch": {
+    "article": "der",
+    "plural": null
+  },
+  "Anstand": {
+    "article": "der",
+    "plural": null
+  },
+  "Chemie": {
+    "article": "die",
+    "plural": null
+  },
+  "Gramm": {
+    "article": "das",
+    "plural": "Gramm",
+    "note": "Nach Zahlen bleibt die Einheit unverändert."
+  },
+  "Kritik": {
+    "article": "die",
+    "plural": "Kritiken"
+  },
+  "Fälschung": {
+    "article": "die",
+    "plural": "Fälschungen"
+  },
+  "Wrack": {
+    "article": "das",
+    "plural": "Wracks"
+  },
+  "Quarantäne": {
+    "article": "die",
+    "plural": "Quarantänen"
+  },
+  "Taube": {
+    "article": "die",
+    "plural": "Tauben",
+    "note": "Hier ist der Vogel gemeint."
+  },
+  "Dauer": {
+    "article": "die",
+    "plural": null
+  },
+  "Basketball": {
+    "note": "Hier ist der Ball gemeint. Für die Sportart verwendet man gewöhnlich keinen Plural."
+  }
+}
