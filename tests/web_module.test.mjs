@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.15/',import.meta.url);
+const root=new URL('../assets/0.9.16/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -730,3 +730,25 @@ for(const [q,article,plural,example] of [
 input('aufdrehen');assert(nodes.entry.querySelector('.example').textContent.includes('Dreh den Wasserhahn auf'));
 input('waagerecht');assert(nodes.entry.querySelector('.definition').textContent.includes('Wasser'));
 console.log('PASS v0.9.15 noun readings, plural forms, verb and adjective');
+for(const [q,lemma,article,example] of [
+ ['Schweineställe','Schweinestall','der','Bauer'],
+ ['Stammgäste','Stammgast','der','Café'],
+ ['Spektren','Spektrum','das','Angebot'],
+ ['Bauteile','Bauteil','das','defekte'],
+ ['Traummänner','Traummann','der','Sie traf'],
+ ['Laderäume','Laderaum','der','voll'],
+ ['Boxershorts','Boxershorts','die','Schrank'],
+ ['Rentier','Rentier','das','Schlitten'],
+ ['Otter','Otter','der','Fische']
+]){
+ input(q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(title().replaceAll('·',''),lemma,q);
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ assert(block.querySelector('.example').textContent.includes(example),q);
+}
+input('ausrechnen');assert(nodes.entry.querySelector('.example').textContent.includes('rechnen den Preis aus'));
+input('umkrempeln');assert(nodes.entry.querySelector('.example').textContent.includes('krempelte mein Leben um'));
+input('aufwändig');assert(nodes.entry.querySelector('.usage-note').textContent.includes('aufwendig'));
+input('hellhörig');assert(nodes.entry.querySelector('.definition').textContent.includes('Nachbarräumen'));
+console.log('PASS v0.9.16 corrected noun searches, plural-only and homonym readings, separable verbs, spelling note and adjective');

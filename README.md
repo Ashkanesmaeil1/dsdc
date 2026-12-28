@@ -1,7 +1,13 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.15**. Independent German-language learner's dictionary.
+Current release: **v0.9.16**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.16 – more than half the vocabulary has a first meaning
+
+**11,887 of 20,000 spellings (59.435%)** now have a definition. This [batch](editorial/v0916/) gives 1,354 nouns, 341 verbs and 305 adjectives an original German definition and an example each. It includes 251 grammar or usage updates. The dictionary now contains 17,256 senses and 14,559 examples including phrases. Another 8,113 spellings need a first definition. The 5,769 older senses without examples remain a separate task.
+
+Examples to try include *Stammgäste* for the corrected plural of *Stammgast*, *Otter* for an article-dependent meaning and *umkrempeln* for a separated verb. See the [report](data-reports/v0916_meanings.json) and [build instructions](BULK-EDITORIAL.md). Automated tests cover every exact spelling, 970 indexed forms in this batch, preserved content and IDs, simulated offline use and study storage. Initial assets total 1,626,545 bytes. The entries are drafts pending linguistic review. Physical device checks are pending.
 
 ## v0.9.15 – 2,000 new definitions and a smaller download
 

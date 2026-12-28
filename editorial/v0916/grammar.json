@@ -1,0 +1,856 @@
+{
+  "Emotion": {
+    "article": "die"
+  },
+  "Zofe": {
+    "article": "die",
+    "plural": "Zofen"
+  },
+  "Tratsch": {
+    "article": "der"
+  },
+  "Fluchtversuch": {
+    "article": "der",
+    "plural": "Fluchtversuche"
+  },
+  "Skrupel": {
+    "article": "der",
+    "plural": "Skrupel",
+    "note": "Meist im Plural gebraucht, zum Beispiel „keine Skrupel haben“."
+  },
+  "Titelbild": {
+    "article": "das",
+    "plural": "Titelbilder"
+  },
+  "Münster": {
+    "article": "das",
+    "note": "Hier ist die Kirche gemeint. Der gleichlautende Stadtname steht normalerweise ohne Artikel."
+  },
+  "Pflegeeltern": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Pflegeeltern"
+  },
+  "Gag": {
+    "article": "der",
+    "plural": "Gags"
+  },
+  "Ehrenmann": {
+    "article": "der",
+    "plural": "Ehrenmänner"
+  },
+  "Waggon": {
+    "article": "der",
+    "plural": "Waggons"
+  },
+  "Schätzung": {
+    "article": "die"
+  },
+  "Zutat": {
+    "article": "die"
+  },
+  "Übereinkunft": {
+    "article": "die",
+    "plural": "Übereinkünfte"
+  },
+  "Makel": {
+    "article": "der",
+    "plural": "Makel"
+  },
+  "Straßensperre": {
+    "article": "die",
+    "plural": "Straßensperren"
+  },
+  "Gleichheit": {
+    "article": "die"
+  },
+  "Quadratmeter": {
+    "article": "der"
+  },
+  "Programmierung": {
+    "article": "die"
+  },
+  "Erbschaft": {
+    "article": "die",
+    "plural": "Erbschaften"
+  },
+  "Mikroskop": {
+    "article": "das"
+  },
+  "Gelehrter": {
+    "article": "der",
+    "plural": "Gelehrte",
+    "note": "Mit bestimmtem Artikel heißt es „der Gelehrte“, im Plural „die Gelehrten“."
+  },
+  "Wohlbefinden": {
+    "article": "das"
+  },
+  "Doktortitel": {
+    "article": "der",
+    "plural": "Doktortitel"
+  },
+  "Selbstwertgefühl": {
+    "article": "das"
+  },
+  "Schulzeit": {
+    "article": "die"
+  },
+  "Schornstein": {
+    "article": "der"
+  },
+  "Reflex": {
+    "article": "der",
+    "plural": "Reflexe"
+  },
+  "Abweichung": {
+    "article": "die"
+  },
+  "Verfolgungsjagd": {
+    "article": "die",
+    "plural": "Verfolgungsjagden"
+  },
+  "Direktion": {
+    "article": "die",
+    "plural": "Direktionen"
+  },
+  "Petition": {
+    "article": "die"
+  },
+  "Modul": {
+    "article": "das",
+    "plural": "Module",
+    "note": "Hier heißt es „das Modul“. Die Bezeichnung „der Modul“ kommt in bestimmten Fachsprachen vor."
+  },
+  "Weingut": {
+    "article": "das",
+    "plural": "Weingüter"
+  },
+  "Eingangstür": {
+    "article": "die"
+  },
+  "Videokamera": {
+    "article": "die",
+    "plural": "Videokameras"
+  },
+  "Burrito": {
+    "article": "der"
+  },
+  "Steward": {
+    "article": "der",
+    "plural": "Stewards"
+  },
+  "Chefarzt": {
+    "article": "der",
+    "plural": "Chefärzte"
+  },
+  "Kaktus": {
+    "article": "der",
+    "plural": "Kakteen / Kaktusse"
+  },
+  "Vorwahl": {
+    "article": "die",
+    "note": "Hier ist die Telefonvorwahl gemeint."
+  },
+  "Eroberer": {
+    "article": "der",
+    "plural": "Eroberer"
+  },
+  "Provokation": {
+    "article": "die",
+    "plural": "Provokationen"
+  },
+  "Mobiltelefon": {
+    "article": "das"
+  },
+  "Sättigung": {
+    "article": "die"
+  },
+  "Suspendierung": {
+    "article": "die"
+  },
+  "Vertuschung": {
+    "article": "die"
+  },
+  "Pipeline": {
+    "article": "die",
+    "plural": "Pipelines"
+  },
+  "Thermometer": {
+    "article": "das"
+  },
+  "Untersuchungshaft": {
+    "article": "die"
+  },
+  "Spieluhr": {
+    "article": "die"
+  },
+  "Empfehlungsschreiben": {
+    "article": "das",
+    "plural": "Empfehlungsschreiben"
+  },
+  "Vorschau": {
+    "article": "die"
+  },
+  "Kiosk": {
+    "article": "der",
+    "plural": "Kioske"
+  },
+  "Weinberg": {
+    "article": "der"
+  },
+  "Körpertemperatur": {
+    "article": "die"
+  },
+  "Jazzmusik": {
+    "article": "die"
+  },
+  "Entzündung": {
+    "article": "die"
+  },
+  "Betonung": {
+    "article": "die"
+  },
+  "Wendepunkt": {
+    "article": "der",
+    "plural": "Wendepunkte"
+  },
+  "Mundharmonika": {
+    "article": "die",
+    "plural": "Mundharmonikas"
+  },
+  "Sensor": {
+    "article": "der",
+    "plural": "Sensoren"
+  },
+  "Absicherung": {
+    "article": "die"
+  },
+  "Dingsbums": {
+    "article": "das"
+  },
+  "Projektor": {
+    "article": "der",
+    "plural": "Projektoren"
+  },
+  "Radiosender": {
+    "article": "der",
+    "plural": "Radiosender"
+  },
+  "Gleichgültigkeit": {
+    "article": "die"
+  },
+  "Disko": {
+    "article": "die",
+    "plural": "Diskos"
+  },
+  "Typhus": {
+    "article": "der"
+  },
+  "Kommunion": {
+    "article": "die"
+  },
+  "Spargel": {
+    "article": "der",
+    "note": "Für das Gemüse als Speise verwendet man meist den Singular."
+  },
+  "Schulhof": {
+    "article": "der",
+    "plural": "Schulhöfe"
+  },
+  "Ablösung": {
+    "article": "die"
+  },
+  "Abreibung": {
+    "article": "die"
+  },
+  "Armbanduhr": {
+    "article": "die"
+  },
+  "Gleichberechtigung": {
+    "article": "die"
+  },
+  "Vermählung": {
+    "article": "die"
+  },
+  "Plädoyer": {
+    "article": "das",
+    "plural": "Plädoyers"
+  },
+  "Parole": {
+    "article": "die",
+    "plural": "Parolen"
+  },
+  "Überlegenheit": {
+    "article": "die"
+  },
+  "Pein": {
+    "article": "die"
+  },
+  "Bombenanschlag": {
+    "article": "der",
+    "plural": "Bombenanschläge"
+  },
+  "Rosenkranz": {
+    "article": "der"
+  },
+  "Interface": {
+    "article": "das",
+    "plural": "Interfaces"
+  },
+  "Säuberung": {
+    "article": "die"
+  },
+  "Gerichtsverhandlung": {
+    "article": "die"
+  },
+  "Drummer": {
+    "article": "der",
+    "plural": "Drummer"
+  },
+  "Gegenüberstellung": {
+    "article": "die"
+  },
+  "Rentier": {
+    "article": "das",
+    "note": "Hier ist das Tier gemeint. Für einen Mann, der von seinem Vermögen lebt, heißt es „der Rentier“."
+  },
+  "Begleiterin": {
+    "article": "die",
+    "plural": "Begleiterinnen"
+  },
+  "Kollision": {
+    "article": "die"
+  },
+  "Beschleunigung": {
+    "article": "die"
+  },
+  "Unkosten": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Unkosten"
+  },
+  "Telefonanruf": {
+    "article": "der",
+    "plural": "Telefonanrufe"
+  },
+  "Patriotismus": {
+    "article": "der"
+  },
+  "Edelstein": {
+    "article": "der",
+    "plural": "Edelsteine"
+  },
+  "Alimente": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Alimente",
+    "note": "Das Wort wird im Plural gebraucht."
+  },
+  "Aorta": {
+    "article": "die",
+    "plural": "Aorten"
+  },
+  "Tuberkulose": {
+    "article": "die"
+  },
+  "Klugheit": {
+    "article": "die"
+  },
+  "Kassiererin": {
+    "article": "die",
+    "plural": "Kassiererinnen"
+  },
+  "Piste": {
+    "article": "die",
+    "plural": "Pisten"
+  },
+  "Kot": {
+    "article": "der"
+  },
+  "Weltrekord": {
+    "article": "der",
+    "plural": "Weltrekorde"
+  },
+  "Verwüstung": {
+    "article": "die"
+  },
+  "Dart": {
+    "article": "der",
+    "plural": "Darts"
+  },
+  "Eingebung": {
+    "article": "die"
+  },
+  "Python": {
+    "article": "der",
+    "note": "Für die Schlange ist auch „die Python“ gebräuchlich."
+  },
+  "Abhandlung": {
+    "article": "die"
+  },
+  "Laderaum": {
+    "article": "der",
+    "plural": "Laderäume"
+  },
+  "Unterzahl": {
+    "article": "die"
+  },
+  "Hilfsmittel": {
+    "article": "das",
+    "plural": "Hilfsmittel"
+  },
+  "Nachwelt": {
+    "article": "die"
+  },
+  "Bungalow": {
+    "article": "der",
+    "plural": "Bungalows"
+  },
+  "Strophe": {
+    "article": "die",
+    "plural": "Strophen"
+  },
+  "Zensur": {
+    "article": "die"
+  },
+  "Bereicherung": {
+    "article": "die",
+    "plural": "Bereicherungen"
+  },
+  "Otter": {
+    "article": "der",
+    "plural": "Otter",
+    "note": "Das Säugetier heißt „der Otter“, die Schlange „die Otter“."
+  },
+  "Sellerie": {
+    "article": "der",
+    "note": "In Österreich ist auch „die Sellerie“ üblich."
+  },
+  "Diagramm": {
+    "article": "das"
+  },
+  "Nötigung": {
+    "article": "die"
+  },
+  "Fraktur": {
+    "article": "die"
+  },
+  "Bestrahlung": {
+    "article": "die"
+  },
+  "Ankunftszeit": {
+    "article": "die"
+  },
+  "Direktive": {
+    "article": "die",
+    "plural": "Direktiven"
+  },
+  "Equipment": {
+    "article": "das"
+  },
+  "Fernsehserie": {
+    "article": "die",
+    "plural": "Fernsehserien"
+  },
+  "Gegenangriff": {
+    "article": "der",
+    "plural": "Gegenangriffe"
+  },
+  "Auswirkung": {
+    "article": "die"
+  },
+  "Dingsda": {
+    "article": "das"
+  },
+  "Immobilie": {
+    "article": "die",
+    "plural": "Immobilien"
+  },
+  "Zucht": {
+    "article": "die"
+  },
+  "Zubehör": {
+    "article": "das",
+    "plural": null
+  },
+  "Befruchtung": {
+    "article": "die"
+  },
+  "Tsunami": {
+    "article": "der",
+    "plural": "Tsunamis"
+  },
+  "Zuwendung": {
+    "article": "die"
+  },
+  "Streitmacht": {
+    "article": "die",
+    "plural": "Streitmächte"
+  },
+  "Folie": {
+    "article": "die",
+    "plural": "Folien"
+  },
+  "Projektion": {
+    "article": "die"
+  },
+  "Abzweigung": {
+    "article": "die"
+  },
+  "Entbindung": {
+    "article": "die"
+  },
+  "Waschsalon": {
+    "article": "der"
+  },
+  "Fügung": {
+    "article": "die"
+  },
+  "Rehabilitation": {
+    "article": "die"
+  },
+  "Hektik": {
+    "article": "die"
+  },
+  "Handarbeit": {
+    "article": "die",
+    "plural": "Handarbeiten"
+  },
+  "Pensionierung": {
+    "article": "die",
+    "plural": "Pensionierungen"
+  },
+  "Feedback": {
+    "article": "das",
+    "plural": "Feedbacks"
+  },
+  "Röntgenbild": {
+    "article": "das",
+    "plural": "Röntgenbilder"
+  },
+  "Milieu": {
+    "article": "das",
+    "plural": "Milieus"
+  },
+  "Konkubine": {
+    "article": "die",
+    "plural": "Konkubinen"
+  },
+  "Gefängnisstrafe": {
+    "article": "die",
+    "plural": "Gefängnisstrafen"
+  },
+  "Polster": {
+    "article": "das"
+  },
+  "Gemeinsamkeit": {
+    "article": "die"
+  },
+  "Sehkraft": {
+    "article": "die"
+  },
+  "Allgemeinheit": {
+    "article": "die"
+  },
+  "Algebra": {
+    "article": "die"
+  },
+  "Hotline": {
+    "article": "die",
+    "plural": "Hotlines"
+  },
+  "Abendschule": {
+    "article": "die",
+    "plural": "Abendschulen"
+  },
+  "Automat": {
+    "article": "der"
+  },
+  "Mausoleum": {
+    "article": "das",
+    "plural": "Mausoleen"
+  },
+  "Fernsteuerung": {
+    "article": "die",
+    "plural": "Fernsteuerungen"
+  },
+  "Physiologie": {
+    "article": "die"
+  },
+  "Boxershorts": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Boxershorts",
+    "note": "Hier steht das Wort im Plural. Auch „die Boxershorts“ im Singular ist gebräuchlich."
+  },
+  "Buchführung": {
+    "article": "die"
+  },
+  "Altenheim": {
+    "article": "das",
+    "plural": "Altenheime"
+  },
+  "Ketzerei": {
+    "article": "die"
+  },
+  "Startbahn": {
+    "article": "die"
+  },
+  "Schaft": {
+    "article": "der",
+    "plural": "Schäfte"
+  },
+  "Lehrplan": {
+    "article": "der",
+    "plural": "Lehrpläne"
+  },
+  "Schlafplatz": {
+    "article": "der",
+    "plural": "Schlafplätze"
+  },
+  "Rocker": {
+    "article": "der",
+    "plural": "Rocker"
+  },
+  "Gicht": {
+    "article": "die",
+    "plural": null
+  },
+  "Bergung": {
+    "article": "die"
+  },
+  "Sphinx": {
+    "article": "die"
+  },
+  "Teilhaber": {
+    "plural": "Teilhaber"
+  },
+  "Auslieferung": {
+    "plural": "Auslieferungen"
+  },
+  "Etikett": {
+    "plural": "Etiketten / Etiketts"
+  },
+  "Terrain": {
+    "plural": "Terrains"
+  },
+  "Lexikon": {
+    "plural": "Lexika / Lexiken"
+  },
+  "Dienststelle": {
+    "plural": "Dienststellen"
+  },
+  "Anwaltskanzlei": {
+    "plural": "Anwaltskanzleien"
+  },
+  "Pizzeria": {
+    "plural": "Pizzerien / Pizzerias"
+  },
+  "Thronfolger": {
+    "plural": "Thronfolger"
+  },
+  "Konstruktion": {
+    "plural": "Konstruktionen"
+  },
+  "Ernennung": {
+    "plural": "Ernennungen"
+  },
+  "Intervention": {
+    "plural": "Interventionen"
+  },
+  "Regent": {
+    "plural": "Regenten"
+  },
+  "Aufforderung": {
+    "plural": "Aufforderungen"
+  },
+  "Adaption": {
+    "plural": "Adaptionen"
+  },
+  "Amtszeit": {
+    "plural": "Amtszeiten"
+  },
+  "Alk": {
+    "plural": null
+  },
+  "Paragraph": {
+    "plural": "Paragraphen"
+  },
+  "Zusammentreffen": {
+    "plural": "Zusammentreffen"
+  },
+  "Aktivierung": {
+    "plural": "Aktivierungen"
+  },
+  "Verlegung": {
+    "plural": "Verlegungen"
+  },
+  "Schweinestall": {
+    "plural": "Schweineställe"
+  },
+  "Belegschaft": {
+    "plural": "Belegschaften"
+  },
+  "Sporthalle": {
+    "plural": "Sporthallen"
+  },
+  "Watt": {
+    "plural": "Watt",
+    "note": "Nach Zahlen bleibt die Einheit unverändert."
+  },
+  "Wanderung": {
+    "plural": "Wanderungen"
+  },
+  "Spiritus": {
+    "plural": null
+  },
+  "Punktzahl": {
+    "plural": "Punktzahlen"
+  },
+  "Gottheit": {
+    "plural": "Gottheiten"
+  },
+  "Biografie": {
+    "plural": "Biografien"
+  },
+  "Konvention": {
+    "plural": "Konventionen"
+  },
+  "Nominierung": {
+    "plural": "Nominierungen"
+  },
+  "Umbau": {
+    "plural": "Umbauten"
+  },
+  "Vikar": {
+    "plural": "Vikare"
+  },
+  "Vize": {
+    "plural": "Vizes"
+  },
+  "Evangelium": {
+    "plural": "Evangelien"
+  },
+  "Kriegsgebiet": {
+    "plural": "Kriegsgebiete"
+  },
+  "Rachefeldzug": {
+    "plural": "Rachefeldzüge"
+  },
+  "Traummann": {
+    "plural": "Traummänner"
+  },
+  "Anbau": {
+    "plural": "Anbauten"
+  },
+  "Diva": {
+    "plural": "Diven / Divas"
+  },
+  "Heimreise": {
+    "plural": "Heimreisen"
+  },
+  "Umstellung": {
+    "plural": "Umstellungen"
+  },
+  "Beige": {
+    "plural": null
+  },
+  "Meteor": {
+    "plural": "Meteore"
+  },
+  "Stammgast": {
+    "plural": "Stammgäste"
+  },
+  "Wegweiser": {
+    "plural": "Wegweiser"
+  },
+  "Vergnügungspark": {
+    "plural": "Vergnügungsparks"
+  },
+  "Spektrum": {
+    "plural": "Spektren"
+  },
+  "Bauteil": {
+    "plural": "Bauteile"
+  },
+  "Fazit": {
+    "plural": "Fazits"
+  },
+  "Dschinn": {
+    "plural": "Dschinns"
+  },
+  "Dynamik": {
+    "plural": "Dynamiken"
+  },
+  "Teamwork": {
+    "plural": null
+  },
+  "Weltfrieden": {
+    "plural": null
+  },
+  "Plunder": {
+    "plural": null
+  },
+  "Lungenkrebs": {
+    "plural": null
+  },
+  "Infrarot": {
+    "plural": null
+  },
+  "Galle": {
+    "plural": null
+  },
+  "Brokkoli": {
+    "plural": null
+  },
+  "Hafer": {
+    "plural": null
+  },
+  "Petersilie": {
+    "plural": null
+  },
+  "Hungerstreik": {
+    "plural": "Hungerstreiks"
+  },
+  "Endeffekt": {
+    "plural": null
+  },
+  "Anhieb": {
+    "plural": null
+  },
+  "Kilogramm": {
+    "plural": "Kilogramm",
+    "note": "Bei Mengenangaben bleibt „Kilogramm“ unverändert."
+  },
+  "Karat": {
+    "plural": "Karat",
+    "note": "Nach einer Zahl bleibt „Karat“ unverändert."
+  },
+  "Gegenseitigkeit": {
+    "plural": null
+  },
+  "Homosexualität": {
+    "plural": null
+  },
+  "Glückseligkeit": {
+    "plural": null
+  },
+  "Glut": {
+    "plural": null
+  },
+  "Portrait": {
+    "note": "Auch „Porträt“ ist üblich."
+  },
+  "Tropf": {
+    "note": "Hier ist eine Person gemeint. Der Ausdruck „am Tropf hängen“ kann sich auch auf eine Infusion beziehen."
+  },
+  "Körperteil": {
+    "note": "Auch „das Körperteil“ ist gebräuchlich."
+  },
+  "aufwändig": {
+    "note": "Auch die Schreibung „aufwendig“ ist richtig."
+  },
+  "Anwohner": {
+    "note": "Bei einer Frau heißt es „die Anwohnerin“."
+  }
+}

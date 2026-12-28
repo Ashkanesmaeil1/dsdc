@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.16 initial definitions
+
+The 11 editorial files in editorial/v0916 contain 2,000 original German first meanings and examples. The grammar file records 251 selected grammar or usage updates. Each edited record retains its source credits and carries a DSDC draft attribution pending independent linguistic review. Queue ranks come from the acquisition reports for v0.9.4–v0.9.7 using FrequencyWords (CC BY-SA 4.0). No external dictionary definitions, examples or recordings were imported.
+
 ## v0.9.15 initial definitions
 
 The 11 editorial files in editorial/v0915 contain 2,000 original German first meanings and 2,000 examples. The grammar file records 166 selected patches. Each newly defined record retains its original credits and carries a DSDC draft attribution pending independent linguistic review. Queue ranks come from the acquisition reports for v0.9.4–v0.9.7 using FrequencyWords (CC BY-SA 4.0). The compact representation preserves the source metadata. No external definitions, examples or recordings were imported.
