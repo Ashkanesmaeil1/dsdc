@@ -159,3 +159,18 @@ python scripts/bulk_editorial.py build --inline-articles --prior assets/0.9.18 \
 Schema 5 embeds eligible single-sense articles directly in their core row. The former active flag can hold an array of the definition, example and optional usage-note suffix. The owning record supplies the ID. In that example only, a tilde stands for an exact, case-sensitive occurrence of the lemma. If the original example contains a literal tilde, the article stays in the content pack with an explicit ID. Complex articles keep their full structure.
 
 Run the six release checks above. The Python verifier rebuilds the release, exercises all five formats and checks literal tildes and repeated words. The JavaScript tests compare all records to Python, verify the previous release with the new encoder, and reject malformed embedded data or two articles for the same record.
+
+## Reproduce v0.9.20
+
+The saved queue contains all 2,113 empty records in v0.9.19. The 24 PSV files group them by original word class. The queue retains the original metadata for input checks. The report uses the edited word classes. The 505 patches include corrections from adjective to adverb and adverb to preposition. Entry IDs remain stable. For proper names normally used without an article, the build removes inherited articles, gender, plurals and plural search forms.
+
+```sh
+python scripts/bulk_editorial.py build --inline-articles --dense-gzip --prior assets/0.9.19 \
+  --queue editorial/v0920/queue.json --input editorial/v0920/batch*.psv \
+  --grammar editorial/v0920/grammar.json --release 0.9.20 \
+  --out assets/0.9.20 --report data-reports/v0920_meanings.json
+```
+
+The optional dense gzip flag requires the libdeflate shared library on the build host. It uses level 12 and compares every decompressed byte with the original UTF-8 data before writing. Both files are ordinary gzip with schema 5 JSON and work with the existing browser decoder. Earlier build commands retain Python gzip at level 9.
+
+Run the six release checks above. They now verify that every previously empty record received a definition and an example, all earlier senses remain unchanged and a saved favorite such as Postkarte is eligible for flashcard review.

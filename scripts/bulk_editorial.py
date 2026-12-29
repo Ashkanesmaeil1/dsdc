@@ -25,8 +25,43 @@ def canonical(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
 
 
-def write_gzip(path, value):
-    path.write_bytes(gzip.compress(canonical(value).encode(), compresslevel=9, mtime=0))
+def dense_gzip(data):
+    """Use libdeflate's high-compression encoder at build time only."""
+    import ctypes as c
+    from ctypes.util import find_library
+    name = find_library('deflate')
+    if not name:
+        raise RuntimeError('--dense-gzip requires libdeflate on the build host')
+    lib = c.CDLL(name)
+    alloc = lib.libdeflate_alloc_compressor
+    alloc.argtypes, alloc.restype = (c.c_int,), c.c_void_p
+    bound = lib.libdeflate_gzip_compress_bound
+    bound.argtypes, bound.restype = (c.c_void_p, c.c_size_t), c.c_size_t
+    compress = lib.libdeflate_gzip_compress
+    compress.argtypes = (c.c_void_p, c.c_char_p, c.c_size_t, c.c_void_p, c.c_size_t)
+    compress.restype = c.c_size_t
+    release = lib.libdeflate_free_compressor
+    release.argtypes, release.restype = (c.c_void_p,), None
+    encoder = alloc(12)
+    if not encoder:
+        raise RuntimeError('cannot allocate libdeflate compressor')
+    try:
+        size = bound(encoder, len(data))
+        buf = c.create_string_buffer(size)
+        count = compress(encoder, data, len(data), buf, size)
+        if not count:
+            raise RuntimeError('gzip compression failed')
+        result = buf[:count]
+        if gzip.decompress(result) != data:
+            raise ValueError('compressed dictionary changed during round trip')
+        return result
+    finally:
+        release(encoder)
+
+
+def write_gzip(path, value, *, dense=False):
+    data = canonical(value).encode()
+    path.write_bytes(dense_gzip(data) if dense else gzip.compress(data, compresslevel=9, mtime=0))
 
 
 # Schema 2 omits only exact defaults. Nonstandard IDs, syllabification,
@@ -259,6 +294,12 @@ def write_queue(dest, queue):
 
 def grammar_patch(entry, patch):
     grammar = entry['grammar']
+    if 'pos' in patch:
+        entry['pos'] = patch['pos']
+    if patch.get('properName'):
+        for field in ('article', 'gender', 'plural'):
+            grammar.pop(field, None)
+        entry['forms'] = [f for f in entry['forms'] if f['tag'] != 'plural']
     if 'article' in patch:
         grammar['article'] = patch['article']
         if not patch.get('pluralOnly') and entry['lemma'] != 'Ferien':
@@ -312,15 +353,23 @@ def apply(entries, queue, inputs, patches, release):
         raise ValueError('queue contains an already defined spelling')
     if set(texts)!=set(words) or not set(patches)<=set(words):
         raise ValueError('missing/unexpected material: '+str(set(words)^set(texts)))
+    prior_pos = {row['lemma']: by_id[row['id']]['pos'] for row in queue}
     for word,patch in patches.items():
-        if not isinstance(patch,dict) or not set(patch)<={'article','plural','genitive','note','pluralOnly'}:
+        if not isinstance(patch,dict) or not set(patch)<={'article','plural','genitive','note','pluralOnly','pos','properName'}:
             raise ValueError('unknown grammar patch: '+word)
+        pos = prior_pos[word]
+        if 'pos' in patch and ((pos,patch['pos']) not in {('adjective','adverb'),('adverb','preposition')}
+                or not set(patch) <= {'pos','note'}):
+            raise ValueError('invalid word class correction: '+word)
+        if 'properName' in patch and (pos != 'noun' or patch['properName'] is not True
+                or not set(patch) <= {'properName','note','genitive'}):
+            raise ValueError('invalid proper name: '+word)
         if 'article' in patch and patch['article'] not in ('die','der','das'):
             raise ValueError('invalid article: '+word)
         if 'pluralOnly' in patch and (patch['pluralOnly'] is not True or patch.get('article')!='die' or not patch.get('plural')):
             raise ValueError('invalid plural-only noun: '+word)
         for key,value in patch.items():
-            if key=='pluralOnly': continue
+            if key in ('pluralOnly','properName'): continue
             if key!='plural' or value is not None:
                 if not isinstance(value,str) or not value.strip():
                     raise ValueError('empty grammar patch: '+word)
@@ -352,8 +401,8 @@ def apply(entries, queue, inputs, patches, release):
             'emptySenses':sum(not s['examples'] for e in entries for s in e['senses']),
             'examples':sum(len(s['examples']) for e in entries for s in e['senses']+e.get('phrases',[])),
             'newHeadwords':len(queue),'newSenses':len(queue),'newExamples':len(queue),
-            'newByPos':dict(Counter(row['pos'] for row in queue)),
-            'grammarPatched':len(patches),'entries':[{k:r[k] for k in ('id','lemma','pos','rank')} for r in queue]}
+            'newByPos':dict(Counter(by_id[row['id']]['pos'] for row in queue)),
+            'grammarPatched':len(patches),'entries':[dict(id=r['id'],lemma=r['lemma'],pos=by_id[r['id']]['pos'],rank=r['rank']) for r in queue]}
 
 
 def main():
@@ -371,6 +420,7 @@ def main():
     b.add_argument('--short-articles', action='store_true', help='write schema 3 packs including compact core')
     b.add_argument('--short-nouns', action='store_true', help='schema 4 with lossless regular noun rows')
     b.add_argument('--inline-articles', action='store_true', help='schema 5 with short articles on their core records')
+    b.add_argument('--dense-gzip', action='store_true', help='use libdeflate level 12 for smaller standard gzip packs')
     args=parser.parse_args()
     entries=load_dictionary(args.prior)
     if args.cmd=='plan':
@@ -384,8 +434,8 @@ def main():
     if (args.out/'dictionary.json.gz').exists():
         raise ValueError('choose a versioned output without legacy dictionary')
     args.out.mkdir(parents=True,exist_ok=True)
-    write_gzip(args.out/'dictionary-core.json.gz',core)
-    write_gzip(args.out/'dictionary-content.json.gz',content)
+    write_gzip(args.out/'dictionary-core.json.gz',core,dense=args.dense_gzip)
+    write_gzip(args.out/'dictionary-content.json.gz',content,dense=args.dense_gzip)
     report['compressedDictionaryBytes']=sum((args.out/n).stat().st_size for n in ('dictionary-core.json.gz','dictionary-content.json.gz'))
     report['sourceTableSize']=len(core['sources'])
     args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

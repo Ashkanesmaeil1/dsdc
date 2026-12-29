@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.19/',import.meta.url);
+const root=new URL('../assets/0.9.20/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -603,16 +603,22 @@ input('Geduld');assert.equal(nodes.entry.querySelector('.article-word').textCont
 input('Monaten');assert.equal(title(),'Monat');assert(nodes.entry.textContent.includes('seit einem Monat'));
 input('Viertel');assert.equal(nodes.entry.querySelectorAll('.sense').length,3);assert.equal(nodes.entry.querySelectorAll('.example').length,9);
 input('zugesehen');assert.equal(title(),'zusehen');
-input('Postkarte');assert(nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
+input('Postkarte');assert(!nodes.entry.textContent.includes('Stichwort im Aufbau'));
+assert(nodes.entry.querySelector('.example').textContent.includes('Postkarte aus Rom'));
 records.set('dsdc-study-v1',JSON.stringify({favorites:['glück.noun','postkarte.noun'],history:['glück.noun'],reviews:{}}));
 const upgraded=await setupStudy();
 assert.equal(upgraded['study-favorites'].textContent,'Favoriten (2)');
 assert.equal(upgraded['study-history'].textContent,'Verlauf (1)');
-upgraded['study-learn'].click();assert.equal(upgraded['study-learn'].textContent,'Lernen (1)');
+upgraded['study-learn'].click();assert.equal(upgraded['study-learn'].textContent,'Lernen (2)');
 upgraded.results.querySelector('.learn-primary').click();
 assert.equal(upgraded.entry.querySelector('.flashcard-word').textContent,'das Glück');
 upgraded.entry.querySelector('.learn-primary').click();
-assert(upgraded.entry.textContent.includes('Ein günstiger Zufall'));assert(upgraded.entry.textContent.includes('Ein tiefes Gefühl'));
+assert(upgraded.entry.textContent.includes('Ein günstiger Zufall'));
+assert(upgraded.entry.textContent.includes('Ein tiefes Gefühl'));
+upgraded.entry.querySelector('.good').click();
+assert.equal(upgraded.entry.querySelector('.flashcard-word').textContent,'die Postkarte');
+upgraded.entry.querySelector('.learn-primary').click();
+assert(upgraded.entry.textContent.includes('ohne Umschlag'));
 console.log('PASS v0.9.8 original definitions, grammar, inflections and previously saved draft becoming reviewable');
 
 for (const [form,id,article] of [['Schilder','schild.noun_2','das'],['Schilde','schild.noun','der'],['Schocks','schock.noun','der'],['Schocke','schock.noun_2','das']]){
@@ -630,7 +636,7 @@ input('Bauer');assert(nodes.entry.querySelector('.declension').textContent.inclu
 records.set('dsdc-study-v1',JSON.stringify({favorites:['bestehen.v','postkarte.noun'],history:['bestehen.v'],reviews:{}}));
 const batch2=await setupStudy();
 assert.equal(batch2['study-favorites'].textContent,'Favoriten (2)');
-batch2['study-learn'].click();assert.equal(batch2['study-learn'].textContent,'Lernen (1)');
+batch2['study-learn'].click();assert.equal(batch2['study-learn'].textContent,'Lernen (2)');
 batch2.results.querySelector('.learn-primary').click();
 batch2.entry.querySelector('.learn-primary').click();
 assert(batch2.entry.textContent.includes('Bei einer Prüfung'));assert(batch2.entry.textContent.includes('Sich aus bestimmten Teilen'));
@@ -644,7 +650,7 @@ input('Belohnung');assert(nodes.entry.querySelector('.example').textContent.incl
 input('beibringen');assert(nodes.entry.querySelector('.usage-note').textContent.includes('Erstbedeutung'));
 records.set('dsdc-study-v1',JSON.stringify({favorites:['belohnung.noun','postkarte.noun'],history:['belohnung.noun'],reviews:{}}));
 const bulk=await setupStudy();
-bulk['study-learn'].click();assert.equal(bulk['study-learn'].textContent,'Lernen (1)');
+bulk['study-learn'].click();assert.equal(bulk['study-learn'].textContent,'Lernen (2)');
 bulk.results.querySelector('.learn-primary').click();bulk.entry.querySelector('.learn-primary').click();
 assert(bulk.entry.textContent.includes('Anerkennung für eine Leistung'));
 console.log('PASS v0.9.10 500-word pilot content, corrected articles, original drafts and flashcard');
@@ -661,7 +667,7 @@ input('Gehälter');assert(nodes.results.querySelectorAll('.result').some(x=>x.da
 input('besagt');assert(nodes.entry.querySelector('.definition').textContent.includes('vorhergehenden'));
 records.set('dsdc-study-v1',JSON.stringify({favorites:['zentrum.noun','postkarte.noun'],history:['zentrum.noun'],reviews:{}}));
 const expandedReview=await setupStudy();
-expandedReview['study-learn'].click();assert.equal(expandedReview['study-learn'].textContent,'Lernen (1)');
+expandedReview['study-learn'].click();assert.equal(expandedReview['study-learn'].textContent,'Lernen (2)');
 expandedReview.results.querySelector('.learn-primary').click();expandedReview.entry.querySelector('.learn-primary').click();
 assert(expandedReview.entry.textContent.includes('Der zentrale Bereich'));
 console.log('PASS v0.9.11 1000 first meanings, plural-only nouns, homonym grammar fixes and retained study data');
@@ -710,7 +716,7 @@ input('abwischen');assert(nodes.entry.querySelector('.example').textContent.incl
 input('unverheiratet');assert(nodes.entry.querySelector('.definition').textContent.includes('Ehe'));
 records.set('dsdc-study-v1',JSON.stringify({favorites:['jugendamt.noun','postkarte.noun'],history:[],reviews:{}}));
 const newReview=await setupStudy();
-newReview['study-learn'].click();assert.equal(newReview['study-learn'].textContent,'Lernen (1)');
+newReview['study-learn'].click();assert.equal(newReview['study-learn'].textContent,'Lernen (2)');
 newReview.results.querySelector('.learn-primary').click();newReview.entry.querySelector('.learn-primary').click();
 assert(newReview.entry.textContent.includes('Unterstützung von Kindern'));
 console.log('PASS v0.9.14 noun grammar, verb, adjective and saved draft in study');
@@ -809,3 +815,22 @@ assert(nodes.entry.querySelector('.example').textContent.includes('Rechne die Su
 assert(nodes.entry.querySelector('.usage-note').textContent.includes('Trennbar'));
 input('ruchlos');assert(nodes.entry.querySelector('.definition').textContent.includes('Gewissen'));
 console.log('PASS v0.9.19 inline articles, corrected plurals, separated verb and adjective');
+
+for(const [q,lemma,article,example] of [
+ ['Lehrämter','Lehramt','das','studiert Deutsch und Kunst'],
+ ['Kampfverbände','Kampfverband','der','zog sich zurück'],
+ ['Bestimmungswörter','Bestimmungswort','das','Haustür'],
+ ['Drittmittel','Drittmittel','die','Universität'],
+ ['Graphen','Graph','der','eine Gerade']
+]){
+ input(q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(title().replaceAll('·',''),lemma,q);
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ assert(block.querySelector('.example').textContent.includes(example),q);
+}
+input('wider');assert(nodes.entry.textContent.includes('Präposition'));
+input('zuweilen');assert(nodes.entry.textContent.includes('Adverb'));
+input('Edgar');assert(!nodes.entry.querySelector('.article-word'));
+assert(nodes.entry.querySelector('.example').textContent.includes('namens Edgar'));
+console.log('PASS v0.9.20 plurals, word classes and article-free names');

@@ -1,0 +1,1734 @@
+{
+  "gemäß": {
+    "note": "Als Adjektiv mit Dativ. Auch als Präposition, etwa „gemäß dem Vertrag“."
+  },
+  "power": {
+    "note": "Selten, aus dem Französischen. Nicht mit dem Substantiv „die Power“ verwechseln."
+  },
+  "sogleich": {
+    "pos": "adverb",
+    "note": "In der Alltagssprache meist „sofort“."
+  },
+  "spezial": {
+    "note": "Meist nachgestellt und unverändert, besonders in Produktnamen."
+  },
+  "quick": {
+    "note": "Vor allem in „quick und munter“."
+  },
+  "kurtz": {
+    "note": "Historisch. Heute „kurz“ schreiben."
+  },
+  "zuweilen": {
+    "pos": "adverb",
+    "note": "Eher schriftsprachlich."
+  },
+  "gelinde": {
+    "note": "Häufig in der Wendung „gelinde gesagt“."
+  },
+  "bisweilen": {
+    "pos": "adverb",
+    "note": "Gehoben."
+  },
+  "schwerlich": {
+    "pos": "adverb"
+  },
+  "stet": {
+    "note": "Meist vor einem Substantiv, etwa „ein steter Begleiter“."
+  },
+  "oberer": {
+    "note": "Gebeugte Form, etwa „ein oberer Rand“, „die obere Etage“, „das obere Fach“."
+  },
+  "vornehmlich": {
+    "pos": "adverb"
+  },
+  "beamten": {
+    "note": "Form von „beamen“, etwa „wir beamten“. „Die Beamten“ ist ein Substantiv im Plural."
+  },
+  "stehenbleiben": {
+    "note": "Bei einer Bewegung heute „stehen bleiben“."
+  },
+  "verborgen": {
+    "note": "Als Verb vor allem in Österreich. Als Partizip von „verbergen“ bedeutet es „versteckt“."
+  },
+  "bumsen": {
+    "note": "Umgangssprachlich auch derb für „Sex haben“."
+  },
+  "modern": {
+    "note": "Anders als beim Adjektiv „modern“ liegt die Betonung hier auf der ersten Silbe."
+  },
+  "verpissen": {
+    "note": "Vulgär. Sich verpissen."
+  },
+  "flachlegen": {
+    "note": "In Bezug auf Personen auch derb für „mit jemandem Sex haben“."
+  },
+  "wichsen": {
+    "note": "In anderen Zusammenhängen auch derb für „masturbieren“."
+  },
+  "letzen": {
+    "note": "Veraltet, reflexiv mit „an“ und Dativ."
+  },
+  "wohlwollen": {
+    "note": "Veraltend. Mit Dativ, etwa „ihm wohlwollen“."
+  },
+  "liegenlassen": {
+    "note": "Wörtlich getrennt, etwa „die Zeitung liegen lassen“."
+  },
+  "pollen": {
+    "note": "Fachsprache der Informatik, aus dem Englischen „to poll“."
+  },
+  "bestreben": {
+    "note": "Meist „bestrebt sein, etwas zu tun“."
+  },
+  "radfahren": {
+    "note": "Heute „Rad fahren“. Das Substantiv schreibt man „das Radfahren“."
+  },
+  "frommen": {
+    "note": "Mit Dativ."
+  },
+  "bekanntgeben": {
+    "note": "Auch „bekannt geben“. Trennbar."
+  },
+  "liegenbleiben": {
+    "note": "Auch „liegen bleiben“."
+  },
+  "sitzenbleiben": {
+    "note": "Übertragen auch „sitzen bleiben“."
+  },
+  "bekanntmachen": {
+    "note": "Hier „jemanden mit jemandem bekannt machen“."
+  },
+  "haltmachen": {
+    "note": "Auch „Halt machen“."
+  },
+  "übrigbleiben": {
+    "note": "Auch „übrig bleiben“."
+  },
+  "zusammenrollen": {
+    "note": "Trennbar. Er rollt zusammen, hat zusammengerollt."
+  },
+  "erwehren": {
+    "note": "Sich einer Sache (Genitiv) erwehren."
+  },
+  "abhelfen": {
+    "note": "Mit Dativ. Er hilft ab, hat abgeholfen."
+  },
+  "anbandeln": {
+    "note": "Mit jemandem (Dativ) anbandeln."
+  },
+  "fortziehen": {
+    "note": "Er zieht fort, ist fortgezogen."
+  },
+  "zugutekommen": {
+    "note": "Trennbar, mit Dativ. Es kommt uns zugute."
+  },
+  "anpingen": {
+    "note": "Umgangssprachlich, trennbar."
+  },
+  "obliegen": {
+    "note": "Mit Dativ. Die Aufgabe obliegt ihr."
+  },
+  "liebäugeln": {
+    "note": "Mit etwas (Dativ) liebäugeln."
+  },
+  "ausloten": {
+    "note": "Trennbar. Sie lotet aus, hat ausgelotet."
+  },
+  "entstammen": {
+    "note": "Mit Dativ, etwa „einer Familie entstammen“."
+  },
+  "versterben": {
+    "note": "Gehoben. Sie verstirbt, ist verstorben."
+  },
+  "wider": {
+    "pos": "preposition",
+    "note": "Mit Akkusativ. „Wider“ bedeutet „gegen“, „wieder“ bedeutet „noch einmal“."
+  },
+  "verzerrt": {
+    "note": "Hier adverbial gebraucht. Auch als Adjektiv, etwa „ein verzerrtes Bild“."
+  },
+  "aka": {
+    "note": "Englisch „also known as“. Auch „a.k.a.“."
+  },
+  "Indianer": {
+    "note": "Besser den Namen des jeweiligen Volkes oder eine selbst gewählte Bezeichnung verwenden."
+  },
+  "Jude": {
+    "note": "Weibliche Form „Jüdin“."
+  },
+  "Rasse": {
+    "note": "Für Menschen ist diese Einteilung wissenschaftlich unhaltbar und rassistisch."
+  },
+  "Adrian": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Vietnam": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Wünsch": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Schwuchtel": {
+    "note": "Diskriminierend. Nicht als Anrede verwenden."
+  },
+  "Flecken": {
+    "article": "der",
+    "plural": "Flecken"
+  },
+  "Somit": {
+    "plural": "Somiten",
+    "note": "Fachwort der Biologie. Das kleingeschriebene „somit“ bedeutet „also“."
+  },
+  "Alptraum": {
+    "note": "Auch „Albtraum“."
+  },
+  "Edgar": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Merk": {
+    "plural": "Merke"
+  },
+  "Prostituierte": {
+    "article": "die",
+    "plural": "Prostituierten",
+    "note": "Eine Prostituierte, die Prostituierte, die Prostituierten."
+  },
+  "Fritz": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Aspirin": {
+    "plural": null,
+    "note": "Markenname."
+  },
+  "Borg": {
+    "plural": null,
+    "note": "Heute meist „auf Kredit“."
+  },
+  "Angestellte": {
+    "article": "die",
+    "plural": "Angestellten"
+  },
+  "Quere": {
+    "note": "Jemandem (Dativ) in die Quere kommen."
+  },
+  "Want": {
+    "article": "die",
+    "note": "In der Seefahrt auch „das Want“."
+  },
+  "Beamte": {
+    "article": "der",
+    "plural": "Beamten",
+    "note": "Der Beamte, ein Beamter, die Beamten."
+  },
+  "Speed": {
+    "plural": null
+  },
+  "Jugendliche": {
+    "article": "die",
+    "plural": "Jugendlichen"
+  },
+  "Neger": {
+    "note": "Rassistisch. Nicht als Personenbezeichnung verwenden."
+  },
+  "Venus": {
+    "article": "die"
+  },
+  "Amigo": {
+    "note": "Umgangssprachlich."
+  },
+  "Adele": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Kat": {
+    "article": "der"
+  },
+  "Zigeuner": {
+    "article": "der",
+    "note": "Diskriminierend. Die Selbstbezeichnung der jeweiligen Gruppe verwenden."
+  },
+  "Verbündete": {
+    "article": "die",
+    "plural": "Verbündeten"
+  },
+  "Crack": {
+    "plural": null
+  },
+  "Zutaten": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Zutaten",
+    "note": "Hier nur im Plural."
+  },
+  "Puff": {
+    "plural": "Puffs"
+  },
+  "Eingeweide": {
+    "note": "Meist im Plural."
+  },
+  "Wisch": {
+    "article": "der"
+  },
+  "Rothaarige": {
+    "article": "die"
+  },
+  "Schweinehund": {
+    "note": "Auch als grobe Beschimpfung gebraucht."
+  },
+  "Abgeordneter": {
+    "article": "der",
+    "plural": "Abgeordneten",
+    "note": "Nach dem bestimmten Artikel „der Abgeordnete“, ohne Artikel etwa „ein Abgeordneter“."
+  },
+  "Malte": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Pipi": {
+    "article": "das"
+  },
+  "Schießpulver": {
+    "plural": null
+  },
+  "Port": {
+    "plural": "Ports"
+  },
+  "Durchsuchung": {
+    "article": "die"
+  },
+  "Angehörige": {
+    "article": "die",
+    "plural": "Angehörigen"
+  },
+  "Amerikanisch": {
+    "plural": null
+  },
+  "Kalle": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Verbündeter": {
+    "article": "der",
+    "plural": "Verbündeten",
+    "note": "Nach dem bestimmten Artikel „der Verbündete“, ohne Artikel etwa „ein Verbündeter“."
+  },
+  "Kriegsführung": {
+    "article": "die"
+  },
+  "Wicht": {
+    "article": "der"
+  },
+  "Email": {
+    "article": "das",
+    "note": "Auch „Emaille“. Eine elektronische Nachricht schreibt man „E-Mail“."
+  },
+  "Zehntausend": {
+    "article": "die"
+  },
+  "Behinderte": {
+    "article": "die",
+    "plural": "Behinderten"
+  },
+  "Hauser": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Homosexuelle": {
+    "article": "die",
+    "plural": "Homosexuellen"
+  },
+  "Area": {
+    "article": "die",
+    "plural": "Areas"
+  },
+  "Rumpelstilzchen": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Amazonas": {
+    "article": "der"
+  },
+  "Zehnte": {
+    "article": "der"
+  },
+  "Selbstmörder": {
+    "note": "Neutraler ist „ein Mann, der durch Suizid gestorben ist“."
+  },
+  "Tory": {
+    "article": "der",
+    "plural": "Torys"
+  },
+  "Pik": {
+    "article": "das",
+    "note": "Bei der Kartenfarbe meist ohne Artikel."
+  },
+  "Geisteskrankheit": {
+    "article": "die",
+    "plural": "Geisteskrankheiten"
+  },
+  "Queue": {
+    "article": "das",
+    "note": "Beim Billard auch „der Queue“."
+  },
+  "Dito": {
+    "note": "Als Adverb klein, etwa „Ich auch, dito!“."
+  },
+  "Helge": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Liberale": {
+    "article": "die",
+    "plural": "Liberalen"
+  },
+  "Rothaut": {
+    "note": "Rassistisch. Keine neutrale Personenbezeichnung."
+  },
+  "Acid": {
+    "article": "das",
+    "plural": null
+  },
+  "Schütz": {
+    "note": "Im Wasserbau nicht mit „der Schütze“ verwechseln."
+  },
+  "Zwölfte": {
+    "article": "die",
+    "plural": "Zwölften"
+  },
+  "Cluster": {
+    "article": "das",
+    "note": "Auch „der Cluster“."
+  },
+  "Schwinge": {
+    "article": "die",
+    "plural": "Schwingen"
+  },
+  "Gesetzgebung": {
+    "article": "die"
+  },
+  "Mittelmäßigkeit": {
+    "article": "die"
+  },
+  "Ökonomie": {
+    "article": "die"
+  },
+  "Forschungsprojekt": {
+    "article": "das",
+    "plural": "Forschungsprojekte"
+  },
+  "Witterung": {
+    "article": "die"
+  },
+  "Umkleidekabine": {
+    "article": "die",
+    "plural": "Umkleidekabinen"
+  },
+  "Klamm": {
+    "article": "die"
+  },
+  "Regentin": {
+    "plural": "Regentinnen"
+  },
+  "Genom": {
+    "article": "das"
+  },
+  "Eheschließung": {
+    "plural": "Eheschließungen"
+  },
+  "Analogie": {
+    "plural": "Analogien"
+  },
+  "Beamtin": {
+    "note": "Männliche Form „der Beamte“, „ein Beamter“."
+  },
+  "Gastwirt": {
+    "article": "der",
+    "plural": "Gastwirte"
+  },
+  "Kader": {
+    "article": "der"
+  },
+  "Isolierung": {
+    "article": "die"
+  },
+  "Weißrussland": {
+    "properName": true,
+    "note": "Eigenname. Meist ohne Artikel."
+  },
+  "Stack": {
+    "article": "der",
+    "plural": "Stacks"
+  },
+  "Geldmittel": {
+    "note": "Meist im Plural."
+  },
+  "Weichteile": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Weichteile",
+    "note": "Hier nur im Plural."
+  },
+  "Franchise": {
+    "plural": "Franchises",
+    "note": "Je nach Bedeutung auch feminin."
+  },
+  "Tschick": {
+    "plural": "Tschick / Tschicks",
+    "note": "Auch „die Tschick“."
+  },
+  "Species": {
+    "note": "Heute deutsch „Spezies“."
+  },
+  "Wutz": {
+    "article": "die"
+  },
+  "Reisekosten": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Reisekosten",
+    "note": "Hier nur im Plural."
+  },
+  "Blag": {
+    "note": "Regional auch „der Blag“."
+  },
+  "Bediensteter": {
+    "article": "der",
+    "plural": "Bediensteten",
+    "note": "Nach dem bestimmten Artikel „der Bedienstete“, ohne Artikel etwa „ein Bediensteter“."
+  },
+  "Auszubildende": {
+    "article": "die",
+    "plural": "Auszubildenden"
+  },
+  "Fahrenheit": {
+    "properName": true,
+    "note": "Nach dem Physiker Daniel Gabriel Fahrenheit. Die Einheit heißt „Grad Fahrenheit“."
+  },
+  "Leutchen": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Leutchen",
+    "note": "Hier nur im Plural."
+  },
+  "Gangart": {
+    "article": "die",
+    "plural": "Gangarten"
+  },
+  "Extravaganz": {
+    "article": "die",
+    "plural": "Extravaganzen"
+  },
+  "Konstrukteur": {
+    "article": "der",
+    "plural": "Konstrukteure"
+  },
+  "Asoziale": {
+    "article": "die",
+    "plural": "Asozialen",
+    "note": "Abwertend und historisch belastet."
+  },
+  "Knäuel": {
+    "article": "das"
+  },
+  "Erbteil": {
+    "article": "der",
+    "note": "Auch „das Erbteil“."
+  },
+  "Textur": {
+    "article": "die",
+    "plural": "Texturen"
+  },
+  "Kurswechsel": {
+    "article": "der",
+    "plural": "Kurswechsel"
+  },
+  "Gruppenleiter": {
+    "article": "der",
+    "plural": "Gruppenleiter"
+  },
+  "Piefke": {
+    "note": "Spöttisch, kann beleidigen."
+  },
+  "Achtziger": {
+    "note": "Als Jahrzehnt im Plural. Auch „die Achtzigerjahre“."
+  },
+  "Mosel": {
+    "article": "die"
+  },
+  "Macro": {
+    "article": "das",
+    "plural": "Macros",
+    "note": "Im Deutschen „Makro“."
+  },
+  "Kokos": {
+    "plural": null,
+    "note": "Hier ohne Plural."
+  },
+  "Varietee": {
+    "note": "Heute meist „Varieté“."
+  },
+  "Palatschinken": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Palatschinken",
+    "note": "Pluralform. Im Singular heißt es „die Palatschinke“."
+  },
+  "Panter": {
+    "note": "Heute üblich „Panther“."
+  },
+  "Unterhaltszahlung": {
+    "article": "die",
+    "plural": "Unterhaltszahlungen"
+  },
+  "Abschreibung": {
+    "article": "die"
+  },
+  "Zweitwohnung": {
+    "article": "die"
+  },
+  "Präposition": {
+    "article": "die"
+  },
+  "Finalist": {
+    "article": "der",
+    "plural": "Finalisten"
+  },
+  "Bewährungsprobe": {
+    "article": "die",
+    "plural": "Bewährungsproben"
+  },
+  "Widerstandsfähigkeit": {
+    "article": "die"
+  },
+  "Barockmusik": {
+    "plural": null
+  },
+  "Staatsminister": {
+    "article": "der",
+    "plural": "Staatsminister"
+  },
+  "Bruttoinlandsprodukt": {
+    "article": "das",
+    "plural": "Bruttoinlandsprodukte"
+  },
+  "Fabrikbesitzer": {
+    "article": "der",
+    "plural": "Fabrikbesitzer"
+  },
+  "Gedankenaustausch": {
+    "article": "der",
+    "note": "Meist im Singular."
+  },
+  "Musikkapelle": {
+    "article": "die",
+    "plural": "Musikkapellen"
+  },
+  "Verdopplung": {
+    "article": "die",
+    "plural": "Verdopplungen"
+  },
+  "Derivat": {
+    "article": "das",
+    "plural": "Derivate"
+  },
+  "Zifferblatt": {
+    "note": "Auch „Ziffernblatt“."
+  },
+  "Zwangsvorstellung": {
+    "article": "die"
+  },
+  "Vorkasse": {
+    "article": "die"
+  },
+  "Flachzange": {
+    "article": "die",
+    "plural": "Flachzangen"
+  },
+  "Neuausrichtung": {
+    "article": "die",
+    "plural": "Neuausrichtungen"
+  },
+  "Pharmazeutik": {
+    "plural": null
+  },
+  "Hemmstoff": {
+    "article": "der",
+    "plural": "Hemmstoffe"
+  },
+  "Fachbuch": {
+    "article": "das",
+    "plural": "Fachbücher"
+  },
+  "Präferenz": {
+    "article": "die"
+  },
+  "Lokalität": {
+    "plural": "Lokalitäten"
+  },
+  "Nuntius": {
+    "plural": "Nuntien"
+  },
+  "Kreuzfahrer": {
+    "article": "der",
+    "plural": "Kreuzfahrer"
+  },
+  "Zuordnung": {
+    "article": "die",
+    "plural": "Zuordnungen"
+  },
+  "Herablassung": {
+    "article": "die"
+  },
+  "Transkription": {
+    "article": "die"
+  },
+  "Instruktion": {
+    "article": "die",
+    "plural": "Instruktionen"
+  },
+  "Massenware": {
+    "article": "die"
+  },
+  "Erdhügel": {
+    "article": "der",
+    "plural": "Erdhügel"
+  },
+  "Basecap": {
+    "article": "das",
+    "note": "Auch „die Basecap“."
+  },
+  "Ziffernblatt": {
+    "note": "Auch „Zifferblatt“."
+  },
+  "Rotunde": {
+    "article": "die",
+    "plural": "Rotunden"
+  },
+  "Hochdeutsch": {
+    "plural": null,
+    "note": "Im Gegensatz zu Mundart oder Dialekt."
+  },
+  "Weiterleitung": {
+    "article": "die"
+  },
+  "Alge": {
+    "article": "die"
+  },
+  "Finalrunde": {
+    "article": "die",
+    "plural": "Finalrunden"
+  },
+  "Vermögensverwaltung": {
+    "article": "die"
+  },
+  "Gewährleistung": {
+    "article": "die"
+  },
+  "Verallgemeinerung": {
+    "article": "die"
+  },
+  "Kinokasse": {
+    "article": "die",
+    "plural": "Kinokassen"
+  },
+  "Bolschewiki": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Bolschewiki",
+    "note": "Hier nur im Plural."
+  },
+  "Zugverkehr": {
+    "article": "der"
+  },
+  "Verirrung": {
+    "article": "die"
+  },
+  "Ruptur": {
+    "article": "die",
+    "plural": "Rupturen"
+  },
+  "Richtfest": {
+    "article": "das",
+    "plural": "Richtfeste"
+  },
+  "Redundanz": {
+    "article": "die"
+  },
+  "Fachliteratur": {
+    "article": "die"
+  },
+  "Profisport": {
+    "article": "der"
+  },
+  "Bauchlandung": {
+    "article": "die"
+  },
+  "Musikgeschichte": {
+    "article": "die"
+  },
+  "Stichelei": {
+    "article": "die"
+  },
+  "Kastell": {
+    "article": "das",
+    "plural": "Kastelle"
+  },
+  "Querbalken": {
+    "article": "der",
+    "plural": "Querbalken"
+  },
+  "Verdickung": {
+    "article": "die"
+  },
+  "Bewerb": {
+    "plural": "Bewerbe"
+  },
+  "Ganzheit": {
+    "article": "die"
+  },
+  "Realisierung": {
+    "article": "die",
+    "plural": "Realisierungen"
+  },
+  "Webdesign": {
+    "article": "das"
+  },
+  "Wandschirm": {
+    "article": "der",
+    "plural": "Wandschirme"
+  },
+  "Rechnungswesen": {
+    "article": "das"
+  },
+  "Demarkationslinie": {
+    "article": "die",
+    "plural": "Demarkationslinien"
+  },
+  "Pfandrecht": {
+    "article": "das",
+    "plural": "Pfandrechte"
+  },
+  "Zielsetzung": {
+    "article": "die",
+    "plural": "Zielsetzungen"
+  },
+  "Kopplung": {
+    "article": "die"
+  },
+  "Audit": {
+    "article": "das",
+    "plural": "Audits"
+  },
+  "Zusammenlegung": {
+    "article": "die",
+    "plural": "Zusammenlegungen"
+  },
+  "Entität": {
+    "article": "die",
+    "plural": "Entitäten"
+  },
+  "Kultivierung": {
+    "article": "die"
+  },
+  "Bemalung": {
+    "article": "die",
+    "plural": "Bemalungen"
+  },
+  "Urahn": {
+    "article": "der",
+    "plural": "Urahnen"
+  },
+  "Anhebung": {
+    "article": "die",
+    "plural": "Anhebungen"
+  },
+  "Pfarre": {
+    "article": "die",
+    "plural": "Pfarren"
+  },
+  "Präsidentenwahl": {
+    "article": "die"
+  },
+  "Aborigine": {
+    "article": "der",
+    "note": "Als Sammelbezeichnung werden häufig „Aborigines“ oder „Aboriginal People“ verwendet."
+  },
+  "Dezimierung": {
+    "article": "die",
+    "plural": "Dezimierungen"
+  },
+  "Schwefelwasserstoff": {
+    "article": "der"
+  },
+  "Seilschaft": {
+    "article": "die",
+    "plural": "Seilschaften"
+  },
+  "Fisimatenten": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Fisimatenten",
+    "note": "Umgangssprachlich. Nur im Plural, besonders „keine Fisimatenten machen“."
+  },
+  "Bevölkerungsgruppe": {
+    "article": "die",
+    "plural": "Bevölkerungsgruppen"
+  },
+  "Ordensbruder": {
+    "article": "der",
+    "plural": "Ordensbrüder"
+  },
+  "Mikrometer": {
+    "article": "der",
+    "note": "Für die Längeneinheit auch „das Mikrometer“. Das Zeichen ist µm."
+  },
+  "Ovation": {
+    "article": "die",
+    "plural": "Ovationen",
+    "note": "Meist im Plural, etwa „stehende Ovationen“."
+  },
+  "Infinitiv": {
+    "article": "der"
+  },
+  "Triebfeder": {
+    "article": "die",
+    "plural": "Triebfedern"
+  },
+  "Besteigung": {
+    "article": "die"
+  },
+  "Festplatz": {
+    "article": "der",
+    "plural": "Festplätze"
+  },
+  "Positionierung": {
+    "plural": "Positionierungen"
+  },
+  "Kartograph": {
+    "note": "Auch „Kartograf“."
+  },
+  "Assessor": {
+    "article": "der",
+    "plural": "Assessoren"
+  },
+  "Wirtschaftswunder": {
+    "article": "das"
+  },
+  "Bezeugung": {
+    "article": "die"
+  },
+  "Lehramt": {
+    "plural": "Lehrämter"
+  },
+  "Backfisch": {
+    "note": "Früher auch Bezeichnung für ein Mädchen im Jugendalter."
+  },
+  "Belletristik": {
+    "article": "die"
+  },
+  "Betriebsanleitung": {
+    "article": "die"
+  },
+  "Weiterführung": {
+    "plural": "Weiterführungen"
+  },
+  "Kurkuma": {
+    "plural": null
+  },
+  "Wasserstraße": {
+    "plural": "Wasserstraßen"
+  },
+  "Lokalkolorit": {
+    "article": "das"
+  },
+  "Streckenabschnitt": {
+    "plural": "Streckenabschnitte"
+  },
+  "Stapellauf": {
+    "article": "der",
+    "plural": "Stapelläufe"
+  },
+  "Entscheidungsspiel": {
+    "article": "das",
+    "plural": "Entscheidungsspiele"
+  },
+  "Multiplikation": {
+    "article": "die",
+    "plural": "Multiplikationen"
+  },
+  "Beglaubigung": {
+    "article": "die"
+  },
+  "Makro": {
+    "article": "das",
+    "plural": "Makros"
+  },
+  "Heimarbeit": {
+    "article": "die"
+  },
+  "Naturpark": {
+    "article": "der",
+    "plural": "Naturparks"
+  },
+  "Einwohnermeldeamt": {
+    "article": "das",
+    "plural": "Einwohnermeldeämter"
+  },
+  "Unterrichtung": {
+    "article": "die"
+  },
+  "Familienangehöriger": {
+    "article": "der",
+    "plural": "Familienangehörigen",
+    "note": "Nach dem bestimmten Artikel „der Familienangehörige“, ohne Artikel etwa „ein Familienangehöriger“."
+  },
+  "Leitbild": {
+    "article": "das",
+    "plural": "Leitbilder"
+  },
+  "Auswanderung": {
+    "article": "die"
+  },
+  "Okkupation": {
+    "article": "die",
+    "plural": "Okkupationen"
+  },
+  "Weichsel": {
+    "plural": null
+  },
+  "Demontage": {
+    "article": "die",
+    "plural": "Demontageen"
+  },
+  "Verrenkung": {
+    "article": "die"
+  },
+  "Türpfosten": {
+    "article": "der",
+    "plural": "Türpfosten"
+  },
+  "Gesamtwerk": {
+    "article": "das",
+    "plural": "Gesamtwerke"
+  },
+  "Einzäunung": {
+    "article": "die",
+    "plural": "Einzäunungen"
+  },
+  "Zähigkeit": {
+    "article": "die"
+  },
+  "Dissoziation": {
+    "article": "die"
+  },
+  "Leu": {
+    "note": "In der Dichtung."
+  },
+  "Wasserkraftwerk": {
+    "plural": "Wasserkraftwerke"
+  },
+  "Spezifikation": {
+    "plural": "Spezifikationen"
+  },
+  "Absorption": {
+    "article": "die"
+  },
+  "Konkursverwalter": {
+    "article": "der",
+    "plural": "Konkursverwalter"
+  },
+  "Mitmensch": {
+    "article": "der",
+    "plural": "Mitmenschen"
+  },
+  "Dreiländereck": {
+    "article": "das",
+    "plural": "Dreiländerecke"
+  },
+  "Filetstück": {
+    "article": "das",
+    "plural": "Filetstücke"
+  },
+  "Kampfverband": {
+    "plural": "Kampfverbände"
+  },
+  "Einsetzung": {
+    "article": "die",
+    "plural": "Einsetzungen"
+  },
+  "Nachbarland": {
+    "article": "das",
+    "plural": "Nachbarländer"
+  },
+  "Musikrichtung": {
+    "article": "die",
+    "plural": "Musikrichtungen"
+  },
+  "Membrane": {
+    "note": "Auch „Membran“."
+  },
+  "Reklamation": {
+    "article": "die"
+  },
+  "Ratio": {
+    "article": "die"
+  },
+  "Stagnation": {
+    "article": "die"
+  },
+  "Ausgleichszahlung": {
+    "article": "die",
+    "plural": "Ausgleichszahlungen"
+  },
+  "Glaubensgemeinschaft": {
+    "article": "die"
+  },
+  "Schneetreiben": {
+    "article": "das"
+  },
+  "Krebserkrankung": {
+    "article": "die",
+    "plural": "Krebserkrankungen"
+  },
+  "Kryptographie": {
+    "note": "Auch „Kryptografie“."
+  },
+  "Beschimpfung": {
+    "article": "die"
+  },
+  "Beduine": {
+    "article": "der",
+    "plural": "Beduinen"
+  },
+  "Wertsteigerung": {
+    "article": "die",
+    "plural": "Wertsteigerungen"
+  },
+  "Evaluierung": {
+    "article": "die",
+    "plural": "Evaluierungen"
+  },
+  "Physiognomie": {
+    "article": "die",
+    "plural": "Physiognomien"
+  },
+  "Zuweisung": {
+    "article": "die"
+  },
+  "Eskadron": {
+    "article": "die",
+    "plural": "Eskadronen"
+  },
+  "Körperlichkeit": {
+    "article": "die"
+  },
+  "Kernspintomographie": {
+    "note": "Auch „Kernspintomografie“ oder „Magnetresonanztomografie“."
+  },
+  "Nanometer": {
+    "article": "der"
+  },
+  "Aar": {
+    "plural": "Aare"
+  },
+  "Hauptstrom": {
+    "article": "der",
+    "plural": "Hauptströme"
+  },
+  "Gemeindevorsteher": {
+    "article": "der",
+    "plural": "Gemeindevorsteher"
+  },
+  "Pulk": {
+    "article": "der"
+  },
+  "Opportunismus": {
+    "article": "der"
+  },
+  "Kundenkreis": {
+    "article": "der",
+    "plural": "Kundenkreise"
+  },
+  "Pflanzer": {
+    "article": "der",
+    "plural": "Pflanzer"
+  },
+  "Christbaumschmuck": {
+    "plural": null
+  },
+  "Caesium": {
+    "note": "Auch „Cäsium“."
+  },
+  "Zahnersatz": {
+    "plural": null
+  },
+  "Forstwirtschaft": {
+    "article": "die"
+  },
+  "Rockmusiker": {
+    "article": "der",
+    "plural": "Rockmusiker"
+  },
+  "Demagogie": {
+    "article": "die"
+  },
+  "Tachometer": {
+    "article": "der"
+  },
+  "Gewölle": {
+    "article": "das",
+    "plural": "Gewölle"
+  },
+  "Grundstock": {
+    "article": "der",
+    "plural": "Grundstöcke"
+  },
+  "Stornierung": {
+    "article": "die",
+    "plural": "Stornierungen"
+  },
+  "Stimmabgabe": {
+    "article": "die",
+    "plural": "Stimmabgabeen"
+  },
+  "Kreislaufkollaps": {
+    "article": "der",
+    "plural": "Kreislaufkollapse"
+  },
+  "Umschaltung": {
+    "article": "die",
+    "plural": "Umschaltungen"
+  },
+  "Siphon": {
+    "article": "der"
+  },
+  "Sicherungsverwahrung": {
+    "note": "Juristischer Fachbegriff."
+  },
+  "Fußgängerbrücke": {
+    "article": "die",
+    "plural": "Fußgängerbrücken"
+  },
+  "Tiefenmesser": {
+    "article": "der",
+    "plural": "Tiefenmesser"
+  },
+  "Selbstversorgung": {
+    "article": "die"
+  },
+  "Gedankenstrich": {
+    "article": "der"
+  },
+  "Replikation": {
+    "article": "die",
+    "plural": "Replikationen"
+  },
+  "Ablagerung": {
+    "article": "die"
+  },
+  "Aktionspotential": {
+    "note": "Auch „Aktionspotenzial“."
+  },
+  "Amtsbezirk": {
+    "plural": "Amtsbezirke"
+  },
+  "Amtsperiode": {
+    "plural": "Amtsperioden"
+  },
+  "Anbaugebiet": {
+    "plural": "Anbaugebiete"
+  },
+  "Anfangsphase": {
+    "plural": "Anfangsphasen"
+  },
+  "Archipel": {
+    "article": "der"
+  },
+  "Ausstellungsraum": {
+    "article": "der"
+  },
+  "Baudenkmal": {
+    "plural": "Baudenkmäler"
+  },
+  "Benennung": {
+    "plural": "Benennungen"
+  },
+  "Besiedlung": {
+    "plural": "Besiedlungen"
+  },
+  "Besteuerung": {
+    "plural": "Besteuerungen"
+  },
+  "Bestimmungswort": {
+    "plural": "Bestimmungswörter"
+  },
+  "Bestrebung": {
+    "article": "die"
+  },
+  "Bildungseinrichtung": {
+    "article": "die"
+  },
+  "Bluttat": {
+    "article": "die",
+    "plural": "Bluttaten"
+  },
+  "Blütenhülle": {
+    "plural": "Blütenhüllen"
+  },
+  "Bohrung": {
+    "article": "die"
+  },
+  "Bundeshauptstadt": {
+    "plural": "Bundeshauptstädte"
+  },
+  "Bundespräsident": {
+    "note": "Weibliche Form „Bundespräsidentin“."
+  },
+  "Bundestagswahl": {
+    "article": "die"
+  },
+  "Calcium": {
+    "note": "Auch „Kalzium“."
+  },
+  "Charterflug": {
+    "article": "der",
+    "plural": "Charterflüge"
+  },
+  "Chromosom": {
+    "article": "das"
+  },
+  "Delegierter": {
+    "article": "der",
+    "note": "Nach dem bestimmten Artikel „der Delegierte“, ohne Artikel etwa „ein Delegierter“."
+  },
+  "Denkmalverzeichnis": {
+    "plural": "Denkmalverzeichnisse"
+  },
+  "Depolarisierung": {
+    "plural": "Depolarisierungen"
+  },
+  "Dienstleistungssektor": {
+    "plural": "Dienstleistungssektoren"
+  },
+  "Dorfanger": {
+    "plural": "Dorfanger"
+  },
+  "Drittmittel": {
+    "article": "die",
+    "pluralOnly": true,
+    "plural": "Drittmittel",
+    "note": "Hier nur im Plural."
+  },
+  "Eilzug": {
+    "article": "der"
+  },
+  "Einbau": {
+    "plural": "Einbauten"
+  },
+  "Eingliederung": {
+    "plural": "Eingliederungen"
+  },
+  "Einordnung": {
+    "plural": "Einordnungen"
+  },
+  "Einzugsgebiet": {
+    "plural": "Einzugsgebiete"
+  },
+  "Eisenbahnstrecke": {
+    "article": "die"
+  },
+  "Empfangsgebäude": {
+    "plural": "Empfangsgebäude"
+  },
+  "Erläuterung": {
+    "article": "die"
+  },
+  "Errichtung": {
+    "plural": "Errichtungen"
+  },
+  "Fahrspur": {
+    "article": "die"
+  },
+  "Feierlichkeit": {
+    "article": "die"
+  },
+  "Fernsehfilm": {
+    "article": "der",
+    "plural": "Fernsehfilme"
+  },
+  "Fernstraße": {
+    "plural": "Fernstraßen"
+  },
+  "Fluggerät": {
+    "article": "das",
+    "plural": "Fluggeräte"
+  },
+  "Flurname": {
+    "article": "der"
+  },
+  "Fußweg": {
+    "plural": "Fußwege"
+  },
+  "Fährschiff": {
+    "article": "das",
+    "plural": "Fährschiffe"
+  },
+  "Gattungsbegriff": {
+    "plural": "Gattungsbegriffe"
+  },
+  "Gebäudekomplex": {
+    "plural": "Gebäudekomplexe"
+  },
+  "Gebäudeteil": {
+    "article": "der"
+  },
+  "Gedenktafel": {
+    "plural": "Gedenktafeln"
+  },
+  "Generalinspekteur": {
+    "plural": "Generalinspekteuren"
+  },
+  "Gerichtsbezirk": {
+    "plural": "Gerichtsbezirke"
+  },
+  "Geschehnis": {
+    "article": "das",
+    "plural": "Geschehnisse"
+  },
+  "Gleiskörper": {
+    "plural": "Gleiskörper"
+  },
+  "Graph": {
+    "article": "der",
+    "note": "Mathematik. Genitiv „des Graphen“, Plural „die Graphen“."
+  },
+  "Gutshof": {
+    "plural": "Gutshöfe"
+  },
+  "Habilitation": {
+    "plural": "Habilitationen"
+  },
+  "Handelszentrum": {
+    "plural": "Handelszentren"
+  },
+  "Hauptort": {
+    "plural": "Hauptorte"
+  },
+  "Herausgabe": {
+    "article": "die"
+  },
+  "Hinterlassenschaft": {
+    "article": "die",
+    "plural": "Hinterlassenschaften"
+  },
+  "Hochphase": {
+    "plural": "Hochphasen"
+  },
+  "Höhenzug": {
+    "article": "der",
+    "plural": "Höhenzüge"
+  },
+  "Industriebetrieb": {
+    "article": "der"
+  },
+  "Jagdflugzeug": {
+    "article": "das"
+  },
+  "Kartellamt": {
+    "plural": "Kartellämter"
+  },
+  "Kernstadt": {
+    "plural": "Kernstädte"
+  },
+  "Kirchengebäude": {
+    "plural": "Kirchengebäude"
+  },
+  "Klassifikation": {
+    "plural": "Klassifikationen"
+  },
+  "Konfession": {
+    "plural": "Konfessionen"
+  },
+  "Konzeption": {
+    "plural": "Konzeptionen"
+  },
+  "Konzertreise": {
+    "article": "die",
+    "plural": "Konzertreisen"
+  },
+  "Kuratorium": {
+    "plural": "Kuratorien"
+  },
+  "Landeshauptstadt": {
+    "plural": "Landeshauptstädte"
+  },
+  "Landgemeinde": {
+    "plural": "Landgemeinden"
+  },
+  "Lesart": {
+    "article": "die"
+  },
+  "Liberalisierung": {
+    "plural": "Liberalisierungen"
+  },
+  "Lokalbahn": {
+    "article": "die",
+    "plural": "Lokalbahnen"
+  },
+  "Luftstreitkraft": {
+    "article": "die",
+    "note": "Meist im Plural „Luftstreitkräfte“."
+  },
+  "Mannschaftskapitän": {
+    "plural": "Mannschaftskapitäne"
+  },
+  "Mikroorganismus": {
+    "article": "der",
+    "plural": "Mikroorganismen"
+  },
+  "Militäraktion": {
+    "article": "die",
+    "plural": "Militäraktionen"
+  },
+  "Modernisierung": {
+    "plural": "Modernisierungen"
+  },
+  "Mundart": {
+    "article": "die"
+  },
+  "Nahverkehr": {
+    "plural": null
+  },
+  "Nebenlager": {
+    "article": "das",
+    "plural": "Nebenlager"
+  },
+  "Nekropole": {
+    "plural": "Nekropolen"
+  },
+  "Neubaustrecke": {
+    "plural": "Neubaustrecken"
+  },
+  "Notation": {
+    "plural": "Notationen"
+  },
+  "Oratorium": {
+    "plural": "Oratorien"
+  },
+  "Osmane": {
+    "article": "der"
+  },
+  "Parlamentspräsident": {
+    "plural": "Parlamentspräsidenten"
+  },
+  "Patriarch": {
+    "article": "der",
+    "plural": "Patriarchen"
+  },
+  "Pendant": {
+    "article": "das",
+    "plural": "Pendants"
+  },
+  "Plateau": {
+    "plural": "Plateaus"
+  },
+  "Polyeder": {
+    "article": "das"
+  },
+  "Preisträger": {
+    "plural": "Preisträger"
+  },
+  "Primat": {
+    "article": "der",
+    "plural": "Primaten"
+  },
+  "Qualitätsmanagement": {
+    "article": "das"
+  },
+  "Quäker": {
+    "article": "der",
+    "plural": "Quäker"
+  },
+  "Ratsherr": {
+    "plural": "Ratsherren"
+  },
+  "Rebfläche": {
+    "article": "die",
+    "plural": "Rebflächen"
+  },
+  "Rechtsextremist": {
+    "article": "der",
+    "plural": "Rechtsextremisten"
+  },
+  "Reichsdeputationshauptschluss": {
+    "article": "der"
+  },
+  "Räumlichkeit": {
+    "article": "die"
+  },
+  "Rückspiel": {
+    "plural": "Rückspiele"
+  },
+  "Sanierung": {
+    "plural": "Sanierungen"
+  },
+  "Satteldach": {
+    "plural": "Satteldächer"
+  },
+  "Schreibweise": {
+    "plural": "Schreibweisen"
+  },
+  "Schriftart": {
+    "article": "die"
+  },
+  "Seelsorger": {
+    "article": "der",
+    "plural": "Seelsorger"
+  },
+  "Seestreitkraft": {
+    "article": "die",
+    "note": "Meist im Plural „Seestreitkräfte“."
+  },
+  "Seeufer": {
+    "article": "das",
+    "plural": "Seeufer"
+  },
+  "Selbstdarstellung": {
+    "plural": "Selbstdarstellungen"
+  },
+  "Spannweite": {
+    "plural": "Spannweiten"
+  },
+  "Spielklasse": {
+    "plural": "Spielklassen"
+  },
+  "Sportverein": {
+    "plural": "Sportvereine"
+  },
+  "Staatschef": {
+    "note": "Weibliche Form „Staatschefin“."
+  },
+  "Stadtbefestigung": {
+    "plural": "Stadtbefestigungen"
+  },
+  "Stadtgemeinde": {
+    "plural": "Stadtgemeinden"
+  },
+  "Stallung": {
+    "article": "die"
+  },
+  "Stammsitz": {
+    "plural": "Stammsitze"
+  },
+  "Stausee": {
+    "plural": "Stauseen"
+  },
+  "Stengel": {
+    "note": "Heute „Stängel“."
+  },
+  "Streitigkeit": {
+    "article": "die",
+    "plural": "Streitigkeiten"
+  },
+  "Streitkraft": {
+    "note": "Meist im Plural „Streitkräfte“."
+  },
+  "Streubesitz": {
+    "plural": null
+  },
+  "Studienreise": {
+    "article": "die"
+  },
+  "Synode": {
+    "plural": "Synoden"
+  },
+  "Terz": {
+    "article": "die",
+    "plural": "Terzen"
+  },
+  "Tochtergesellschaft": {
+    "plural": "Tochtergesellschaften"
+  },
+  "Typlokalität": {
+    "note": "Fachwort aus der Biologie."
+  },
+  "Umbenennung": {
+    "plural": "Umbenennungen"
+  },
+  "Umgestaltung": {
+    "plural": "Umgestaltungen"
+  },
+  "Universalbank": {
+    "plural": "Universalbanken"
+  },
+  "Unregelmäßigkeit": {
+    "article": "die"
+  },
+  "Unterscheidung": {
+    "plural": "Unterscheidungen"
+  },
+  "Uraufführung": {
+    "plural": "Uraufführungen"
+  },
+  "Varietät": {
+    "plural": "Varietäten"
+  },
+  "Verbrauchsteuer": {
+    "article": "die",
+    "plural": "Verbrauchsteuern"
+  },
+  "Verbreitungsgebiet": {
+    "plural": "Verbreitungsgebiete"
+  },
+  "Verkehrsverbindung": {
+    "plural": "Verkehrsverbindungen"
+  },
+  "Verwaltungseinheit": {
+    "plural": "Verwaltungseinheiten"
+  },
+  "Verwaltungsgebiet": {
+    "plural": "Verwaltungsgebiete"
+  },
+  "Verwaltungsgemeinschaft": {
+    "plural": "Verwaltungsgemeinschaften"
+  },
+  "Volkswirtschaft": {
+    "plural": "Volkswirtschaften"
+  },
+  "Wandmalerei": {
+    "article": "die",
+    "plural": "Wandmalereien"
+  },
+  "Webbrowser": {
+    "plural": "Webbrowser"
+  },
+  "Weiterentwicklung": {
+    "plural": "Weiterentwicklungen"
+  },
+  "Weltkugel": {
+    "plural": "Weltkugeln"
+  },
+  "Wendeschleife": {
+    "article": "die",
+    "plural": "Wendeschleifen"
+  },
+  "Widrigkeit": {
+    "article": "die",
+    "plural": "Widrigkeiten"
+  },
+  "Wirtschaftsraum": {
+    "article": "der"
+  },
+  "Zahlungsmittel": {
+    "article": "das",
+    "plural": "Zahlungsmittel"
+  },
+  "Zuschnitt": {
+    "note": "Auch für die Form oder Gestaltung eines Kleidungsstücks."
+  }
+}

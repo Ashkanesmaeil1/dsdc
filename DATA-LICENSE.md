@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.9.20 initial definitions
+
+The 24 PSV files in editorial/v0920 contain independently written German definitions and examples for the last 2,113 previously undefined spellings. Selected spellings, word forms and usage were checked against public lexical references, including Duden and Wiktionary. No external dictionary prose, commercial database or recordings were imported. Each record retains its source credits and carries a DSDC draft attribution. The saved queue retains available ranks from the acquisition reports based on FrequencyWords (CC BY-SA 4.0). The grammar file covers 505 entries. Independent linguistic review is pending, including rare words, names, word classes and register.
+
 ## v0.9.19 initial definitions
 
 The 21 PSV files in editorial/v0919 add 2,000 original German explanations and examples for existing spellings. The accompanying grammar file covers 400 entries. Existing source attributions remain with each record, alongside the new DSDC draft credit. The saved queue reuses the acquisition reports' ranks derived from FrequencyWords (CC BY-SA 4.0). No third-party dictionary prose or recordings were added. Independent language review is pending.

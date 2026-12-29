@@ -1,11 +1,11 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.9.19/search.mjs';
-const base=new URL('../assets/0.9.19/',import.meta.url);
-import {hydrateDictionary} from '../assets/0.9.19/dictionary.mjs';
+import {createSearch} from '../assets/0.9.20/search.mjs';
+const base=new URL('../assets/0.9.20/',import.meta.url);
+import {hydrateDictionary} from '../assets/0.9.20/dictionary.mjs';
 const read=name=>JSON.parse(zlib.gunzipSync(fs.readFileSync(new URL(name,base))));
-let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.9.19');const parseMs=performance.now()-start;
+let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.9.20');const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;
 const report=JSON.parse(fs.readFileSync(new URL('../data-reports/v097_headwords.json',import.meta.url),'utf8'));
 const ids=new Set(report.entries.map(x=>x.id)), times=[];
@@ -25,6 +25,7 @@ const wildcard=timed(['*schaft','*ung','an*','ver*','?aus','*lich'],'wildcard');
 console.log('PASS',JSON.stringify({count:times.length,parseMs,indexMs,exact:{p50:times[Math.floor(times.length*.5)],p95:times[Math.floor(times.length*.95)]},prefix,fuzzy,wildcard}));
 const spellings=new Set(entries.map(e=>e.lemma.normalize('NFC')));
 assert.equal(spellings.size,20000);
+assert(entries.every(e=>e.senses.length>0&&e.editorialStatus!=='headword_draft'));
 for(const word of spellings) assert.equal(lookup(word)[0]?.entry.lemma.normalize('NFC'),word,word);
 console.log('PASS all 20,000 exact spellings rank first');
 const meaningBatch=JSON.parse(fs.readFileSync(new URL('../data-reports/v099_meanings.json',import.meta.url),'utf8'));
@@ -46,13 +47,13 @@ for(const e of pilot.entries) {
 }
 console.log('PASS all 500 pilot entries and indexed forms');
 const core=read('dictionary-core.json.gz'),content=read('dictionary-content.json.gz');
-assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.9.19'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.9.19'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.9.19'));
+assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.9.20'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.9.20'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.9.20'));
 console.log('PASS packed data mismatched, missing and duplicate article rejection');
-for(const version of ['0911','0912','0913','0914','0915','0916','0917','0918','0919']){
+for(const version of ['0911','0912','0913','0914','0915','0916','0917','0918','0919','0920']){
  const batch=JSON.parse(fs.readFileSync(new URL('../data-reports/v'+version+'_meanings.json',import.meta.url),'utf8'));
- assert.equal(batch.entries.length,['0914','0915','0916','0917','0918','0919'].includes(version)?2000:1000);
+ assert.equal(batch.entries.length,version==='0920'?2113:['0914','0915','0916','0917','0918','0919'].includes(version)?2000:1000);
  let forms=0;
  for(const {lemma,id} of batch.entries){
   const result=lookup(lemma,{grouped:false}).find(x=>x.entry.id===id);

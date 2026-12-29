@@ -1,7 +1,15 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.19**. Independent German-language learner's dictionary.
+Current release: **v0.9.20**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.20 – all 20,000 spellings have a first meaning
+
+**20,000 of 20,000 searchable spellings (100%)** now have at least one German definition. The [last first-meaning batch](editorial/v0920/) adds 2,113 original definitions and 2,113 examples across 1,505 nouns, 410 verbs, 190 adjectives, 7 adverbs and 1 preposition. The [report](data-reports/v0920_meanings.json) lists the records and counts 505 grammar or usage updates. There are 20,278 lexical records, 25,369 senses and 22,672 examples including phrases.
+
+Try *Lehrämter* to find *das Lehramt*, *wider* for a preposition or *Postkarte* for a word that now enters flashcard review if you saved it earlier. Initial assets total 1,606,098 bytes, 6,787 fewer than in v0.9.19, using [build-time gzip compression](BULK-EDITORIAL.md). Tests cover all spellings, 1,135 indexed forms in this batch, earlier articles, study data and simulated offline use.
+
+The definitions are editorial drafts. The [next pass](ROADMAP.md) covers additional common meanings. Examples are still missing from 5,769 older senses. Independent language review and physical device checks are pending.
 
 ## v0.9.19 – 2,000 first meanings and examples
 

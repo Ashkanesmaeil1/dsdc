@@ -2,20 +2,20 @@ import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
-import {hydrateDictionary} from '../assets/0.9.19/dictionary.mjs';
-import {hydrateDictionary as previous} from '../assets/0.9.18/dictionary.mjs';
+import {hydrateDictionary} from '../assets/0.9.20/dictionary.mjs';
+import {hydrateDictionary as previous} from '../assets/0.9.19/dictionary.mjs';
 
 const read=(version,name)=>JSON.parse(gunzipSync(readFileSync(new URL(
  `../assets/${version}/dictionary-${name}.json.gz`,import.meta.url))));
 const python=code=>JSON.parse(execFileSync('python',['-c',
  'from scripts.bulk_editorial import *\n'+code],
  {cwd:new URL('../',import.meta.url),maxBuffer:128*1024*1024}));
-const old=previous(read('0.9.18','core'),read('0.9.18','content'),'0.9.18');
-const [core,content]=python("print(canonical(encode(load_dictionary(Path('assets/0.9.18')), 'trial', inline_articles=True)))");
+const old=previous(read('0.9.19','core'),read('0.9.19','content'),'0.9.19');
+const [core,content]=python("print(canonical(encode(load_dictionary(Path('assets/0.9.19')), 'trial', inline_articles=True)))");
 const decoded=hydrateDictionary(core,content,'trial');
 assert.deepEqual(decoded,old);
 const inline=r=>Array.isArray(r)?r[4]:r.hasArticle;
-assert.equal(core.entries.filter(r=>Array.isArray(inline(r))).length,13500);
+assert.equal(core.entries.filter(r=>Array.isArray(inline(r))).length,15500);
 const n=core.entries.findIndex(Array.isArray);
 assert(n>=0);
 const sample=core.entries[n];
@@ -47,8 +47,8 @@ for(const change of [{noStatus:false},{noStatus:true,editorialStatus:'draft'},{p
 assert.throws(()=>hydrateDictionary(core,{...content,schema:1},'trial'));
 console.log('PASS schema 5 restores all',old.length,'predecessor records, independent defaults, invalid inputs');
 if(!process.argv.includes('--trial')){
- const actual=hydrateDictionary(read('0.9.19','core'),read('0.9.19','content'),'0.9.19');
- const reference=python("print(canonical(load_dictionary(Path('assets/0.9.19'))))");
+ const actual=hydrateDictionary(read('0.9.20','core'),read('0.9.20','content'),'0.9.20');
+ const reference=python("print(canonical(load_dictionary(Path('assets/0.9.20'))))");
  assert.deepEqual(actual,reference);
  console.log('PASS full production dictionary matches Python decoder');
 }
