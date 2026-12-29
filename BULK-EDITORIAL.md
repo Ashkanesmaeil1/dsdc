@@ -144,3 +144,18 @@ python scripts/bulk_editorial.py build --short-nouns --prior assets/0.9.17 \
 Schema 4 retains schema 3 article IDs. A regular noun can use `[lemma, article, plural, sourceIndices, active]`. A plus sign at the beginning of the plural introduces a suffix appended to the lemma. A single plus sign means the plural equals the lemma. A null value means no plural is recorded. The active flag indicates an original draft with an article. Gender, default IDs and indexed forms are restored in both decoders. Only rows that reproduce the input exactly use this shorthand. Other rows, including nonstandard forms, continue to use the full object.
 
 Run the six release checks above. The compact test verifies all previous records in JavaScript and compares the current production data to the Python output. The Python verifier also checks reconstruction from the saved queue and malformed noun records. Older releases still use their original build flags.
+
+## Reproduce v0.9.19
+
+The saved queue selects 1,404 nouns, 297 verbs and 299 adjectives from v0.9.18. The ranks are from the existing acquisition reports. The 21 input files follow rank order within each word class, with some groups and individual words deferred. The grammar file contains 400 entries.
+
+```sh
+python scripts/bulk_editorial.py build --inline-articles --prior assets/0.9.18 \
+  --queue editorial/v0919/queue.json --input editorial/v0919/batch*.psv \
+  --grammar editorial/v0919/grammar.json --release 0.9.19 \
+  --out assets/0.9.19 --report data-reports/v0919_meanings.json
+```
+
+Schema 5 embeds eligible single-sense articles directly in their core row. The former active flag can hold an array of the definition, example and optional usage-note suffix. The owning record supplies the ID. In that example only, a tilde stands for an exact, case-sensitive occurrence of the lemma. If the original example contains a literal tilde, the article stays in the content pack with an explicit ID. Complex articles keep their full structure.
+
+Run the six release checks above. The Python verifier rebuilds the release, exercises all five formats and checks literal tildes and repeated words. The JavaScript tests compare all records to Python, verify the previous release with the new encoder, and reject malformed embedded data or two articles for the same record.

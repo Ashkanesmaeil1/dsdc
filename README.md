@@ -1,7 +1,13 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.18**. Independent German-language learner's dictionary.
+Current release: **v0.9.19**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.9.19 – 2,000 first meanings and examples
+
+**17,887 of 20,000 searchable spellings (89.435%)** now have a first definition. The [new batch](editorial/v0919/) covers 1,404 nouns, 297 verbs and 299 adjectives. There are 23,256 senses and 20,559 examples including phrases. Another 2,113 spellings need a first definition. The 5,769 older senses lacking examples remain a separate task.
+
+Try *Kontrabässe* to find *der Kontrabass*, *nachrechnen* for a separable verb or *ruchlos* for an adjective. The [report](data-reports/v0919_meanings.json) records 400 grammar or usage updates. Tests verify all 20,000 spellings and 1,007 indexed forms in this batch. The [revised storage format](BULK-EDITORIAL.md) saves 80,575 bytes compared with the same dictionary in schema 4. Initial assets total 1,612,885 bytes, up 441 bytes since v0.9.18. Independent language review and physical device testing are pending.
 
 ## v0.9.18 – 2,000 more nouns with examples
 

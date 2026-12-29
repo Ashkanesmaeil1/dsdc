@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.18/',import.meta.url);
+const root=new URL('../assets/0.9.19/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -788,3 +788,24 @@ for(const [q,lemma,article,example] of [
 }
 input('Telephon');assert(nodes.entry.querySelector('.usage-note').textContent.includes('Telefon'));
 console.log('PASS v0.9.18 regular and irregular plurals, article corrections and spelling notes');
+
+for(const [q,lemma,article,example] of [
+ ['Güterbahnhöfe','Güterbahnhof','der','Der Zug endet am Güterbahnhof.'],
+ ['Kontrabässe','Kontrabass','der','Jazzband'],
+ ['Stabsärzte','Stabsarzt','der','untersucht die Soldaten'],
+ ['Metadaten','Metadaten','die','Aufnahmedatum'],
+ ['Röteln','Röteln','die','geimpft'],
+ ['Atomreaktor','Atomreaktor','der','abgeschaltet'],
+ ['Fachkräfte','Fachkraft','die','Lagerlogistik']
+]){
+ input(q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(title().replaceAll('·',''),lemma,q);
+ assert.equal(block.querySelector('.article-word').textContent,article,q);
+ assert(block.querySelector('.example').textContent.includes(example),q);
+}
+input('nachrechnen');
+assert(nodes.entry.querySelector('.example').textContent.includes('Rechne die Summe bitte nach!'));
+assert(nodes.entry.querySelector('.usage-note').textContent.includes('Trennbar'));
+input('ruchlos');assert(nodes.entry.querySelector('.definition').textContent.includes('Gewissen'));
+console.log('PASS v0.9.19 inline articles, corrected plurals, separated verb and adjective');

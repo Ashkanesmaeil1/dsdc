@@ -133,8 +133,21 @@ def compact_noun(row):
     return raw if expand_noun(raw) == row else row
 
 
+def unpack_inline(row):
+    """Extract a short article from its own core row without mutating either pack."""
+    active = row[4] if isinstance(row, list) and len(row) == 5 else (
+        row.get('hasArticle', False) if isinstance(row, dict) else False)
+    if type(active) is bool:
+        return row, None
+    if (not isinstance(active, list) or len(active) not in (2, 3)
+            or not all(isinstance(s, str) and s.strip() for s in active)):
+        raise ValueError('invalid inline article')
+    base = row[:4] + [True] if isinstance(row, list) else dict(row, hasArticle=True)
+    return base, active
+
+
 def decode(core, content):
-    if core['schema'] not in (1, 2, 3, 4) or content['schema'] != core['schema'] or core['release'] != content['release']:
+    if core['schema'] not in (1, 2, 3, 4, 5) or content['schema'] != core['schema'] or core['release'] != content['release']:
         raise ValueError('incompatible dictionary assets')
     articles = {}
     for row in content['articles']:
@@ -146,7 +159,10 @@ def decode(core, content):
     entries = []
     seen = set()
     for row in core['entries']:
-        if core['schema'] == 4:
+        inline = None
+        if core['schema'] == 5:
+            row, inline = unpack_inline(row)
+        if core['schema'] >= 4:
             row = expand_noun(row)
         e = expand_row(row) if core['schema'] >= 2 else dict(row)
         if e['id'] in seen:
@@ -156,6 +172,11 @@ def decode(core, content):
             raise ValueError('invalid source index')
         e['provenance'] = [core['sources'][i] for i in e['provenance']]
         article = articles.pop(e['id'], None)
+        if inline is not None:
+            if article is not None:
+                raise ValueError('duplicate inline article '+e['id'])
+            example = inline[1].replace('~', e['lemma'])
+            article = expand_article([e['id'], inline[0], example, *inline[2:]])
         if e.pop('hasArticle',False) != (article is not None):
             raise ValueError('missing or unexpected article '+e['id'])
         e['senses'] = article['senses'] if article else []
@@ -174,9 +195,10 @@ def load_dictionary(path):
     return decode(read_gzip(path/'dictionary-core.json.gz'), read_gzip(path/'dictionary-content.json.gz'))
 
 
-def encode(entries, release, *, compact=False, short_articles=False, short_nouns=False):
+def encode(entries, release, *, compact=False, short_articles=False, short_nouns=False, inline_articles=False):
+    short_nouns = short_nouns or inline_articles
     short_articles = short_articles or short_nouns
-    schema = 4 if short_nouns else 3 if short_articles else 2 if compact else 1
+    schema = 5 if inline_articles else 4 if short_nouns else 3 if short_articles else 2 if compact else 1
     sources, source_index, core, articles = [], {}, [], []
     for entry in entries:
         row = {k: v for k, v in entry.items() if k not in ('senses', 'phrases', 'provenance')}
@@ -188,15 +210,25 @@ def encode(entries, release, *, compact=False, short_articles=False, short_nouns
                 sources.append(source)
             indices.append(source_index[key])
         row['provenance'] = indices
+        inline = None
         if entry['senses'] or 'phrases' in entry:
             row['hasArticle'] = True
             article = {'id': entry['id'], 'senses': entry['senses']}
             if 'phrases' in entry:
                 article['phrases'] = entry['phrases']
-            articles.append(compact_article(article) if short_articles else article)
+            packed = compact_article(article) if short_articles else article
+            # Keep literal tildes in external articles. Only the inline example
+            # reserves this character for exact, case-sensitive lemma occurrences.
+            if inline_articles and isinstance(packed, list) and '~' not in packed[2]:
+                inline = [packed[1], packed[2].replace(entry['lemma'], '~'), *packed[3:]]
+            else:
+                articles.append(packed)
         if schema >= 2:
             row = compact_row(row)
-        core.append(compact_noun(row) if short_nouns else row)
+        packed_row = compact_noun(row) if short_nouns else row
+        if inline is not None:
+            packed_row[4 if isinstance(packed_row, list) else 'hasArticle'] = inline
+        core.append(packed_row)
     return ({'schema': schema, 'release': release, 'sources': sources, 'entries': core},
             {'schema': schema, 'release': release, 'articles': articles})
 
@@ -338,6 +370,7 @@ def main():
     b.add_argument('--compact', action='store_true', help='write schema 2 packs')
     b.add_argument('--short-articles', action='store_true', help='write schema 3 packs including compact core')
     b.add_argument('--short-nouns', action='store_true', help='schema 4 with lossless regular noun rows')
+    b.add_argument('--inline-articles', action='store_true', help='schema 5 with short articles on their core records')
     args=parser.parse_args()
     entries=load_dictionary(args.prior)
     if args.cmd=='plan':
@@ -345,7 +378,7 @@ def main():
         write_queue(args.dest,plan(entries,args.ranks,args.count,set(args.exclude)))
         return
     report=apply(entries,read_json(args.queue),args.input,read_json(args.grammar),args.release)
-    core,content=encode(entries,args.release,compact=args.compact,short_articles=args.short_articles,short_nouns=args.short_nouns)
+    core,content=encode(entries,args.release,compact=args.compact,short_articles=args.short_articles,short_nouns=args.short_nouns,inline_articles=args.inline_articles)
     if decode(core, content)!=entries:
         raise ValueError('encoding round trip changed records')
     if (args.out/'dictionary.json.gz').exists():

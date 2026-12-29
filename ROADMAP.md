@@ -2,20 +2,20 @@
 
 **Editorial phase active.** Acquisition reached 20,000 searchable spellings in v0.9.7. Feature expansion remains paused. The current priority is useful German definitions for the existing vocabulary.
 
-## 1. Verified status (v0.9.18)
+## 1. Verified status (v0.9.19)
 
-| Metric | v0.9.17 | v0.9.18 |
+| Metric | v0.9.18 | v0.9.19 |
 |---|---:|---:|
 | Unique NFC headwords | 20,000 | 20,000 |
 | Lexical records | 20,278 | 20,278 |
-| Headwords with at least one definition | 13,887 | 15,887 |
-| Headword-only drafts | 6,113 | 4,113 |
-| Senses | 19,256 | 21,256 |
+| Headwords with at least one definition | 15,887 | 17,887 |
+| Headword-only drafts | 4,113 | 2,113 |
+| Senses | 21,256 | 23,256 |
 | Senses lacking examples | 5,769 | 5,769 |
-| Examples including phrases | 16,559 | 18,559 |
+| Examples including phrases | 18,559 | 20,559 |
 | Human / active bundled synthetic recordings | 144 / 1,890 | unchanged |
 
-The new batch raises first-definition coverage from 69.435% to 79.435%. Each new noun has one example. The remaining 4,113 drafts include 2,909 nouns, 707 verbs, 494 adjectives and 3 adverbs. Another 113 definitions reach 80%. Two batches of 2,000 plus 113 would cover the remaining spellings if all are suitable. Review ambiguous word classes, proper names, spelling variants and sensitive register before inclusion.
+First-definition coverage rose from 79.435% to 89.435%. Each of the 2,000 new senses has an example. The remaining 2,113 drafts include 1,505 nouns, 410 verbs, 195 adjectives and 3 adverbs. Another 113 definitions will bring coverage to 90%. The next pass should address the remaining entries, checking ambiguous word classes, inflections, spelling variants, proper names and sensitive register before publication. Review doubtful headwords individually even if that requires a smaller batch.
 
 ## 2. Acquisition milestones
 
@@ -34,7 +34,7 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
 - Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The meaning phase began with 17,833 drafts. Review questionable lemmas and grammar during editing.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- The packed dictionary now separates searchable record data and article content. Deduplicated provenance retains exact original metadata. Both packs load in parallel, are cached on installation, and are reassembled locally. Schema 4 stores the article and plural of 10,303 regular noun records once and reconstructs all fields exactly. This saves 76,699 compressed core bytes versus schema 3 with the same content. The initial assets total 1,612,444 bytes, leaving 37,556 bytes under the 1.65 MB test budget. Measure the next batch before releasing and check any further optimizations against both decoders. Real-device checks are pending.
+- Both dictionary packs load in parallel and are cached locally. Schema 5 stores 15,500 short articles with their headwords. Longer articles remain in the content pack with explicit IDs. Both decoders reconstruct the same 20,278 records. This saves 80,575 compressed bytes over schema 4 for the same dictionary. Initial assets total 1,612,885 bytes, leaving 37,115 bytes below the 1.65 MB test budget. Check the next batch against the same budget before release. Physical device tests are pending.
 
 ## 4. Editorial phase (accelerated, in progress)
 
@@ -94,3 +94,5 @@ Report headword count, fully defined headword count, headword-only draft count, 
 - v0.9.17 — 2,000 first meanings and examples, 310 grammar or usage updates and 998 indexed forms tested. Schema 3 preserves IDs in short articles. The decoder recovered every previous entry even when article order changed. Extended articles retain their full structure.
 
 - v0.9.18 — 2,000 first definitions for nouns and 2,000 examples. The batch includes 489 grammar or usage changes and 1,394 indexed forms. All prior meanings, audio, IDs and source credits are retained. Coverage is 79.435%.
+
+- v0.9.19 — 2,000 first definitions and examples for 1,404 nouns, 297 verbs and 299 adjectives. The batch includes 400 grammar or usage updates and 1,007 indexed forms. Tests verify prior meanings, source credits, IDs, audio, study data and simulated offline operation.
