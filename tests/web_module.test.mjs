@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.10.0/',import.meta.url);
+const root=new URL('../assets/0.10.1/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -43,8 +43,8 @@ input('Bäume');assert.equal(title(),'Baum');assert(nodes.entry.textContent.incl
 input('gegangen');assert.equal(title(),'ge·hen');
 const conjugation=nodes.entry.querySelector('.conjugation');assert(conjugation&&conjugation.textContent.includes('Präsens')&&conjugation.textContent.includes('gingen')&&conjugation.textContent.includes('Konjunktiv II'));assert(!nodes.entry.textContent.includes('[object Object]'));
 nodes.entry.querySelector('.ref').click();assert.equal(title(),'lau·fen');
-input('gescheft','similar');assert.equal(nodes.results.querySelector('.result').querySelector('.result-name').textContent,'Geschäft');
-input('*schaft','wildcard');assert(nodes.results.querySelectorAll('.result-name').some(x=>x.textContent==='Freundschaft'));
+input('gescheft','similar');assert.equal(nodes.results.querySelector('.result').querySelector('.result-name').textContent,'Ge·schäft');
+input('*schaft','wildcard');assert(nodes.results.querySelectorAll('.result-name').some(x=>x.textContent==='Freund·schaft'));
 input('unknownzz');assert.equal(nodes.count.textContent,'0 Treffer');assert(nodes.entry.textContent.includes('Keine Treffer'));
 nodes.mode.value='normal';nodes.clear.click();assert.equal(nodes.query.value,'');assert.equal(nodes.count.textContent,'20000 Treffer · 50 angezeigt');
 input('Haus');nodes.results.querySelector('.result').click();assert.equal(nodes.layout.dataset.detailOpen,'true');nodes.entry.querySelector('.back').click();assert.equal(nodes.layout.dataset.detailOpen,'false');
@@ -53,7 +53,7 @@ input('Bank');assert.equal(nodes.results.querySelectorAll('.result-name').filter
 assert.equal(nodes.entry.querySelectorAll('.homonym-tab').length,3);
 assert.equal(nodes.entry.querySelector('.entry-block').dataset.entryId,'bank.noun');
 assert(nodes.entry.textContent.includes('auf die lange Bank schieben'));
-assert(nodes.entry.textContent.includes('Banküberweisung'));
+assert(nodes.entry.textContent.includes('Bank·ü·ber·wei·sung'));
 assert(nodes.entry.textContent.includes('kein Plural / nur Singular'));
 await nodes.entry.querySelector('.speak-button').click();assert(recorded.at(-1).url.startsWith('data:audio/ogg;base64,'));
 assert(nodes.entry.textContent.includes('Jeuwre'));
@@ -62,7 +62,7 @@ input('Banken');assert.equal(nodes.entry.querySelector('.entry-block').dataset.e
 nodes.entry.querySelectorAll('.homonym-tab')[2].click();assert(nodes.results.querySelectorAll('.result').find(x=>x.dataset.lemma==='Bank').className.includes('active'));await speakBank();assert.equal(recorded.at(-1).rate,1);assert.equal(nodes.entry.querySelector('.entry-block').dataset.entryId,'bank.noun_3');
 assert(nodes.entry.querySelector('.entry-block').textContent.includes('die Bank sprengen'));
 input('Bänke');assert.equal(nodes.entry.querySelector('.entry-block').dataset.entryId,'bank.noun');
-input('Bank');const park=nodes.entry.querySelectorAll('.ref').find(x=>x.textContent==='Parkbank');park.click();
+input('Bank');const park=nodes.entry.querySelectorAll('.ref').find(x=>x.textContent==='Park·bank');park.click();
 assert.equal(title(),'Park·bank');assert.equal(nodes.query.value,'Parkbank');
 const playCurrent=()=>nodes.entry.querySelector('.speak-button').click();
 const playFour=async(word)=>{
@@ -152,7 +152,7 @@ for(const [q,id] of [['ist gegangen','gehen.v'],['hat genommen','nehmen.verb'],[
  input(q);assert.equal(nodes.entry.querySelector('.entry-block').dataset.entryId,id,q);
 }
 await playFour('müssen');
-input('Ärzte');assert.equal(title(),'Arzt');assert(nodes.entry.textContent.includes('Ärztin'));assert(nodes.entry.textContent.includes('Arztpraxis'));
+input('Ärzte');assert.equal(title(),'Arzt');assert(nodes.entry.textContent.includes('Ärztin'));assert(nodes.entry.textContent.includes('Arzt·pra·xis'));
 await playCurrent();await playCurrent();assert.deepEqual(recorded.slice(-2).map(x=>x.rate),[1,.70]);assert(recorded.at(-1).url.startsWith('data:audio/ogg;base64,'));assert(nodes.entry.textContent.includes('Kampy'));assert.equal(nodes.entry.querySelector('.voice-status').textContent,'');
 assert(!nodes.entry.textContent.includes('Normal (100 %)'));
 assert(!nodes.entry.textContent.includes('Langsam (70 %)'));
@@ -249,7 +249,7 @@ for(const [word,id,expected,perfect,imperative] of [
  input(perfect);assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),perfect);
 }
 input('mieten');assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId==='mieten.verb_2'));
-input('kosten');assert(nodes.entry.querySelectorAll('.homonym-tab').length===2);assert(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='kosten').length===1);
+input('kosten');assert(nodes.entry.querySelectorAll('.homonym-tab').length===2);assert(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='kos·ten').length===1);
 for(const [q,id] of [['bestellte','bestellen.verb'],['reservierst','reservieren.verb'],['gebucht','buchen.verb'],['gemietet','mieten.verb'],['verkaufte','verkaufen.verb'],['gewählt','wahlen.verb'],['probiert','probieren.verb']]){
  input(q);assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),q);
 }
@@ -303,7 +303,7 @@ for(const [q,id] of [['isst','essen.verb'],['aß','essen.verb'],['getrunken','tr
  assert(nodes.entry.querySelectorAll('.entry-block').some(b=>b.dataset.entryId===id),q);
 }
 input('backen');assert.equal(nodes.entry.querySelectorAll('.homonym-tab').length,2);
-assert.equal(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='backen').length,1);
+assert.equal(nodes.results.querySelectorAll('.result-name').filter(x=>x.textContent==='ba·cken').length,1);
 input('waschen');assert(nodes.entry.textContent.includes('Ich wasche mir die Hände'));assert(nodes.entry.textContent.includes('Ich wasche mich'));
 input('anziehen');assert(nodes.entry.textContent.includes('Ich ziehe mir einen Pullover an'));assert(nodes.entry.textContent.includes('Ich ziehe mich'));
 assert(requests.some(u=>u.includes('assets/0.6.6/audio-new-066.json.gz')));
@@ -575,34 +575,34 @@ input('Fieber');assert(nodes.entry.querySelector('.declension').textContent.incl
 input('Diagnose');await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'Diagnose');
 console.log('PASS pilot batch 3 health vocabulary, noun forms, polysemy and TTS fallback');
 
-input('Monat');assert.equal(title(),'Monat');assert.equal(nodes.entry.querySelector('.article-word').textContent,'der');
+input('Monat');assert.equal(title(),'Mo·nat');assert.equal(nodes.entry.querySelector('.article-word').textContent,'der');
 assert(nodes.entry.textContent.includes('Monate'));assert(!nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
 assert.equal(nodes.entry.querySelectorAll('.sense').length,2);assert(nodes.entry.textContent.includes('UniMorph'));
 await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'Monat');
 input('Monate');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='monat.noun'));
-input('wiederholen');assert.equal(title(),'wiederholen');assert.equal(nodes.entry.querySelectorAll('.sense').length,3);
+input('wiederholen');assert.equal(title(),'wie·der·ho·len');assert.equal(nodes.entry.querySelectorAll('.sense').length,3);
 nodes.entry.querySelector('.favorite-button').click();assert.equal(nodes.entry.querySelector('.favorite-button').textContent,'★');
 nodes['study-favorites'].click();assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='wiederholen.v'));
 console.log('PASS activated drafts, plural search, device speech and favorites');
 
-input('freiwillig');assert.equal(title(),'freiwillig');assert(nodes.entry.textContent.includes('Adjektiv'));assert(!nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));assert.equal(nodes.entry.querySelectorAll('.sense').length,1);
-input('Postkarte');assert.equal(title(),'Postkarte');assert.equal(nodes.entry.querySelector('.article-word').textContent,'die');assert(nodes.entry.textContent.includes('Postkarten'));
+input('freiwillig');assert.equal(title(),'frei·wil·lig');assert(nodes.entry.textContent.includes('Adjektiv'));assert(!nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));assert.equal(nodes.entry.querySelectorAll('.sense').length,1);
+input('Postkarte');assert.equal(title(),'Post·kar·te');assert.equal(nodes.entry.querySelector('.article-word').textContent,'die');assert(nodes.entry.textContent.includes('Postkarten'));
 input('Postkarten');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='postkarte.noun'));
-input('behindern');assert.equal(title(),'behindern');assert(nodes.entry.textContent.includes('Verb'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'behindern');
+input('behindern');assert.equal(title(),'be·hin·dern');assert(nodes.entry.textContent.includes('Verb'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'behindern');
 console.log('PASS v0.9.5 adjective, noun and verb display, plural search, draft labels, device TTS');
 
 input('Glück');assert.equal(title(),'Glück');assert.equal(nodes.entry.querySelector('.article-word').textContent,'das');assert(nodes.entry.textContent.includes('OdeNet'));assert(nodes.entry.textContent.includes('German-GSD'));assert(!nodes.entry.textContent.includes('Bedeutungen und Beispiele folgen'));
-input('Leute');assert.equal(title(),'Leute');assert(nodes.entry.textContent.includes('die Leute'));
-input('Verfügung');assert.equal(title(),'Verfügung');assert(nodes.entry.textContent.includes('Verfügungen'));
+input('Leute');assert.equal(title(),'Leu·te');assert(nodes.entry.textContent.includes('die Leute'));
+input('Verfügung');assert.equal(title(),'Ver·fü·gung');assert(nodes.entry.textContent.includes('Verfügungen'));
 input('Verfügungen');assert(nodes.results.querySelectorAll('.result').some(x=>x.dataset.id==='verfügung.noun'));
 input('stets');assert.equal(title(),'stets');assert(nodes.entry.textContent.includes('Adverb'));assert(nodes.entry.textContent.includes('Schriftsprache'));await nodes.entry.querySelector('.speak-button').click();assert.equal(spoken.at(-1).text,'stets');
-input('begrüßen');assert.equal(title(),'begrüßen');assert(nodes.entry.textContent.includes('Verb'));
+input('begrüßen');assert.equal(title(),'be·grü·ßen');assert(nodes.entry.textContent.includes('Verb'));
 console.log('PASS v0.9.6 multisource nouns, plural-only entries, adverbs, verbs, provenance and device TTS');
 
 input('Geduld');assert.equal(nodes.entry.querySelector('.article-word').textContent,'die');
-input('Monaten');assert.equal(title(),'Monat');assert(nodes.entry.textContent.includes('seit einem Monat'));
+input('Monaten');assert.equal(title(),'Mo·nat');assert(nodes.entry.textContent.includes('seit einem Monat'));
 input('Viertel');assert.equal(nodes.entry.querySelectorAll('.sense').length,3);assert.equal(nodes.entry.querySelectorAll('.example').length,9);
-input('zugesehen');assert.equal(title(),'zusehen');
+input('zugesehen');assert.equal(title(),'zu·se·hen');
 input('Postkarte');assert(!nodes.entry.textContent.includes('Stichwort im Aufbau'));
 assert(nodes.entry.querySelector('.example').textContent.includes('Postkarte aus Rom'));
 records.set('dsdc-study-v1',JSON.stringify({favorites:['glück.noun','postkarte.noun'],history:['glück.noun'],reviews:{}}));
@@ -616,7 +616,7 @@ upgraded.entry.querySelector('.learn-primary').click();
 assert(upgraded.entry.textContent.includes('Ein günstiger Zufall'));
 assert(upgraded.entry.textContent.includes('Ein tiefes Gefühl'));
 upgraded.entry.querySelector('.good').click();
-assert.equal(upgraded.entry.querySelector('.flashcard-word').textContent,'die Postkarte');
+assert.equal(upgraded.entry.querySelector('.flashcard-word').textContent,'die Post·kar·te');
 upgraded.entry.querySelector('.learn-primary').click();
 assert(upgraded.entry.textContent.includes('ohne Umschlag'));
 console.log('PASS v0.9.8 original definitions, grammar, inflections and previously saved draft becoming reviewable');
@@ -629,7 +629,7 @@ for (const [form,id,article] of [['Schilder','schild.noun_2','das'],['Schilde','
  assert.equal(nodes.entry.querySelectorAll('.homonym-tab').length,2);
 }
 for(const [form,word] of [['nachgesehen','nachsehen'],['rausgefunden','rausfinden'],['reingegangen','reingehen'],['überfiel','überfallen'],['wandte','wenden'],['gewendet','wenden']]){
- input(form);assert.equal(title(),word,form);
+ input(form);assert.equal(title().replaceAll('·',''),word,form);
 }
 input('Aufnahme');assert.equal(nodes.entry.querySelectorAll('.sense').length,5);assert.equal(nodes.entry.querySelectorAll('.example').length,15);
 input('Bauer');assert(nodes.entry.querySelector('.declension').textContent.includes('dem Bauern'));
@@ -864,3 +864,25 @@ enriched.entry.querySelector('.learn-primary').click();
 assert.equal(enriched.entry.querySelectorAll('.example').length,6);
 assert(enriched.entry.textContent.includes('Gemeinsam festlegen'));
 console.log('PASS v0.10.0 separated and joined forms, conjugations and saved flashcards');
+
+for(const [word,reading] of [['angehen','an·ge·hen'],['Universität','U·ni·ver·si·tät'],
+ ['Haus','Haus'],['Übung','Ü·bung'],['verbinden','ver·bin·den']]){
+ for(const query of [word,reading]){
+  input(query);
+  assert.equal(title(),reading);
+  const first=nodes.results.querySelector('.result');
+  assert.equal(first.dataset.lemma,word);
+  assert.equal(first.querySelector('.result-name').textContent,reading);
+ }
+}
+input('vertrittst');assert.equal(title(),'ver·tre·ten');
+input('hat verbunden');
+assert.equal(title(),'ver·bin·den');
+assert.equal(nodes.entry.querySelectorAll('.example').length,12);
+assert(nodes.entry.querySelector('.conjugation').textContent.includes('verband'));
+assert(nodes.entry.textContent.includes('Kannst du mir den Finger verbinden?'));
+input('Ausdrucke');assert.equal(title(),'Aus·druck');
+input('Ausdrücke');assert.equal(title(),'Aus·druck');
+input('Blocks');assert.equal(title(),'Block');
+input('glatt');assert.equal(nodes.entry.querySelectorAll('.sense').length,3);
+console.log('PASS v0.10.1 visible reading breaks, dotted queries, sentences and plural variants');

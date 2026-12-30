@@ -1,5 +1,11 @@
 # DSDC development data – provenance and reuse
 
+## v0.10.1 learner readings and multiple meanings
+
+The [reading index](editorial/v0101/readings.txt) adapts boundary data from the [German Wortliste, revision 4330a0b](https://github.com/hyphenation/languages-german/blob/4330a0b1254e88615cb4c83e4b3dc2f0810c76d9/wortliste). See the [MIT copyright and permission notice](editorial/v0101/WORTLISTE-LICENSE.txt), also included in the shipped decoder. Of the 20,000 existing DSDC spellings, 18,451 matched usable entries in the source before editorial adjustments. Existing readings, individual corrections and suggested boundaries from Pyphen 0.17.2 with de_DE patterns helped fill gaps. A [German Wiktionary comparison list](https://gist.github.com/msiemens/2aac63cf8d1b88c48d33c9c82f8f8e15) was used to flag differences. The patterns, comparison list and tools are not bundled. The index normalizes separators to middle dots and allows learner divisions such as *A·bend*, even where a one-letter line break would be inappropriate in typesetting.
+
+The 200 expanded records retain their credits, first sense IDs and original example sentences. DSDC supplied the German explanations, patterns, extra examples, grammar notes and verb paradigms in [editorial/v0101](editorial/v0101/). All new material remains draft content. No commercial dictionary text, recordings or proprietary databases were added.
+
 ## v0.10.0 multiple meanings
 
 The 50 existing records keep their lexical IDs, source credits, initial sense IDs and original example sentences. DSDC revised the first definitions, separating previously combined uses, and wrote 200 additional meanings and 700 additional examples. The patterns, grammar notes and base paradigms in editorial/v0100 are DSDC editorial drafts. The build combines the supplied base forms and separable prefixes for conjugation tables, search and broad IPA. Selected auxiliary choices and irregular forms were checked against public Duden spelling and grammar entries. No third-party definitions, example sentences, recordings or commercial database were imported. All edits retain draft status pending independent German language review.

@@ -188,3 +188,21 @@ The build reads v0.9.20 and the six editorial files in editorial/v0100. Each bra
 The paradigm file contains a base infinitive, broad IPA, participle, singular imperative options and six forms each for present, simple past and Konjunktiv II. A final `=` repeats the simple past series for regular verbs. The person order is ich, du, er/sie/es, wir, ihr, sie/Sie. The build creates separate and joined verb forms, infinitives with zu, perfect forms, imperatives and selected reflexive forms. It retains all conjugation cells and stores each distinct spelling only once for search.
 
 External articles are grouped by source revision and part of speech before gzip compression. The core stays in its original order, and both decoders join the articles by stable ID. The release verifier also runs the earlier first-pass tests, compares all untouched entries with the prior version, checks example retention, unique additions and form coverage, and reconstructs the new packs. The browser modules and audio index are copied from v0.9.20 with only the version check in main.mjs updated.
+
+## Reproduce v0.10.1
+
+Run from the repository root with the same libdeflate installation as the previous batch.
+
+```sh
+python scripts/build_polysemy_v0101.py
+python tests/verify_release.py
+for suite in sw study headwords web_module compact; do node tests/$suite.test.mjs || exit 1; done
+```
+
+The build reads v0.10.0 and [editorial/v0101](editorial/v0101/) and regenerates the core, content and report. The release-specific browser files, including the decoder with the MIT notice, are checked in. No online dictionary or hyphenation tool is needed to reproduce the release.
+
+Each first row contains the exact headword, usage pattern, definition and two new examples separated by pipes. The original sentence remains the first example. A continuation starts with a plus sign and contains a pattern, definition and three examples. Each primary row must select a unique single-sense draft. The builder checks duplicate examples against the entire previous release and the current batch. Verb rows in paradigms.psv supply infinitive, broad IPA, participle, auxiliary, third-person present, simple past, Konjunktiv II and imperative options. An equals sign reuses the past for the subjunctive.
+
+Keep readings.txt as one UTF-8 display string per distinct spelling, including unchanged monosyllables. Stripping the middle dots must recover the original spelling exactly. Recheck loanwords, compounds and unusual readings when editing. Keep the source notice with any distributions of the derived data.
+
+Schema 6 stores the dotted heading once. Both decoders recover plain spellings before constructing IDs and inflections. Simple regular records can use four fields, while compact noun rows keep five. Repeated sequences of form tags are indexed once and expanded with the corresponding texts. The release tests compare every decoded record with the Python build, exercise all 20,000 plain and learner spellings, and check original sentences, study state, media and the previous release.

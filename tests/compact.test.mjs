@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
-import {hydrateDictionary} from '../assets/0.10.0/dictionary.mjs';
+import {hydrateDictionary} from '../assets/0.10.1/dictionary.mjs';
 import {hydrateDictionary as previous} from '../assets/0.9.20/dictionary.mjs';
 
 const read=(version,name)=>JSON.parse(gunzipSync(readFileSync(new URL(
@@ -50,8 +50,26 @@ for(const change of [{noStatus:false},{noStatus:true,editorialStatus:'draft'},{p
 assert.throws(()=>hydrateDictionary(core,{...content,schema:1},'trial'));
 console.log('PASS schema 5 restores all',old.length,'predecessor records, independent defaults, invalid inputs');
 if(!process.argv.includes('--trial')){
- const actual=hydrateDictionary(read('0.10.0','core'),read('0.10.0','content'),'0.10.0');
- const reference=python("print(canonical(load_dictionary(Path('assets/0.10.0'))))");
+ const actual=hydrateDictionary(read('0.10.1','core'),read('0.10.1','content'),'0.10.1');
+ const reference=python("print(canonical(load_dictionary(Path('assets/0.10.1'))))");
  assert.deepEqual(actual,reference);
  console.log('PASS full production dictionary matches Python decoder');
 }
+
+const release='0.10.1', next=read(release,'core'), nextContent=read(release,'content');
+assert.equal(next.schema,6);
+for(const value of ['·Haus','Haus·','an··ge·hen','',null]){
+ const row=next.entries.find(r=>Array.isArray(r)&&r.length===4);
+ assert.throws(()=>hydrateDictionary({...next,entries:[[value,...row.slice(1)]]},{...nextContent,articles:[]},release));
+}
+for(const formTags of [null,[[]],[[false]]]){
+ assert.throws(()=>hydrateDictionary({...next,formTags},nextContent,release));
+}
+const idx=next.entries.findIndex(r=>Number.isInteger(r.forms?.[0]));
+assert(idx>=0);
+for(const forms of [[-1,'a'],[next.formTags.length,'a'],[0,null],[0]]){
+ const entries=next.entries.slice();
+ entries[idx]={...entries[idx],forms};
+ assert.throws(()=>hydrateDictionary({...next,entries},nextContent,release));
+}
+console.log('PASS invalid schema 6 readings and shared form tags rejected');

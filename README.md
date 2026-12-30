@@ -1,7 +1,15 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.10.0**. Independent German-language learner's dictionary.
+Current release: **v0.10.1**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.10.1 – reading breaks and 200 expanded articles
+
+Search for *angehen* or *an·ge·hen*. Both open **an·ge·hen**. All 20,000 spellings have a [reading entry](editorial/v0101/readings.txt). Of these, 18,632 show middle dots. The remaining 1,368 include one-syllable words such as *Haus* and special spellings such as *U-Bahn*. These are learner-oriented spelling divisions. Pronunciation can vary, particularly for loanwords. Search results, article headings, links to entries and study cards show the reading. Audio uses the original spelling, and sentences retain normal spelling.
+
+The [second polysemy batch](data-reports/v0101_polysemy.json) expands 60 verbs, 80 nouns and 60 adjectives. Each of the 524 resulting senses has a usage pattern and three examples. The net increase is **324 meanings and 1,372 examples**. Try *verbinden* for a bridge, a phone call, a wound and a memory, or compare the plurals *Ausdrücke* and *Ausdrucke*. The verbs include conjugations and broad IPA.
+
+The current totals are 25,893 senses and 24,744 examples including phrases. Initial assets total 1,515,528 bytes. See the [roadmap](ROADMAP.md) for coverage, the [source notes](DATA-LICENSE.md) for reading data and the [build guide](BULK-EDITORIAL.md) for reproducibility. The editorial data and reading breaks await independent language review.
 
 ## v0.10.0 – multiple meanings of 50 common separable verbs
 

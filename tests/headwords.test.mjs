@@ -1,11 +1,11 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.10.0/search.mjs';
-const base=new URL('../assets/0.10.0/',import.meta.url);
-import {hydrateDictionary} from '../assets/0.10.0/dictionary.mjs';
+import {createSearch} from '../assets/0.10.1/search.mjs';
+const base=new URL('../assets/0.10.1/',import.meta.url);
+import {hydrateDictionary} from '../assets/0.10.1/dictionary.mjs';
 const read=name=>JSON.parse(zlib.gunzipSync(fs.readFileSync(new URL(name,base))));
-let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.10.0');const parseMs=performance.now()-start;
+let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.10.1');const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;
 const report=JSON.parse(fs.readFileSync(new URL('../data-reports/v097_headwords.json',import.meta.url),'utf8'));
 const ids=new Set(report.entries.map(x=>x.id)), times=[];
@@ -41,8 +41,9 @@ console.log('PASS indexed forms in meaning batch',checkedForms);
 
 const pilot=JSON.parse(fs.readFileSync(new URL('../data-reports/v0910_meanings.json',import.meta.url),'utf8'));
 const pass=JSON.parse(fs.readFileSync(new URL('../data-reports/v0100_polysemy.json',import.meta.url),'utf8'));
-const expanded=new Map(pass.entries.map(e=>[e.id,e]));
-assert.equal(expanded.size,50);
+const secondPass=JSON.parse(fs.readFileSync(new URL('../data-reports/v0101_polysemy.json',import.meta.url),'utf8'));
+const expanded=new Map([...pass.entries,...secondPass.entries].map(e=>[e.id,e]));
+assert.equal(expanded.size,250);
 const checkSenseCount=(result,id)=>{
  const updated=expanded.get(id);
  assert(result,id);
@@ -56,9 +57,9 @@ for(const e of pilot.entries) {
 }
 console.log('PASS all 500 pilot entries and indexed forms');
 const core=read('dictionary-core.json.gz'),content=read('dictionary-content.json.gz');
-assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.10.0'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.10.0'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.10.0'));
+assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.10.1'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.10.1'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.10.1'));
 console.log('PASS packed data mismatched, missing and duplicate article rejection');
 for(const version of ['0911','0912','0913','0914','0915','0916','0917','0918','0919','0920']){
  const batch=JSON.parse(fs.readFileSync(new URL('../data-reports/v'+version+'_meanings.json',import.meta.url),'utf8'));
@@ -88,3 +89,24 @@ for(const {lemma,id,searchForms} of pass.entries){
 }
 assert.equal(allForms.size,1726);
 console.log('PASS all 50 polysemous verbs and',allForms.size,'distinct inflected searches');
+
+const readings=new Map();
+for(const e of entries){
+ assert.equal(e.syllables.replaceAll('·',''),e.lemma);
+ assert(e.syllables.split('·').every(Boolean));
+ if(readings.has(e.lemma))assert.equal(readings.get(e.lemma),e.syllables);
+ readings.set(e.lemma,e.syllables);
+}
+for(const [word,text] of readings)assert.equal(lookup(text)[0]?.entry.lemma,word,text);
+assert.equal([...readings.values()].filter(s=>s.includes('·')).length,18632);
+let formTotal=0;
+for(const {lemma,id,searchForms} of secondPass.entries){
+ const result=lookup(lemma,{grouped:false}).find(x=>x.entry.id===id);
+ checkSenseCount(result,id);
+ const forms=new Set(result.entry.forms.map(f=>f.text));
+ assert.equal(forms.size,searchForms,id);
+ for(const text of forms)assert(lookup(text,{grouped:false}).some(x=>x.entry.id===id),id+' '+text);
+ formTotal+=forms.size;
+}
+assert.equal(formTotal,secondPass.searchForms);
+console.log('PASS 20,000 learner display searches, 200 expanded entries and',formTotal,'indexed forms');

@@ -1,9 +1,7 @@
-"""Verify the first polysemy release against the complete first pass."""
-import copy
+"""Verify the shipped v0.10.1 data and preserve earlier regression checks."""
 from collections import Counter
 import os
 from pathlib import Path
-import re
 import subprocess
 import sys
 
@@ -11,117 +9,94 @@ ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
 sys.path.insert(0, str(ROOT / 'scripts'))
 from bulk_editorial import FIRST_NOTE, load_dictionary, read_gzip, read_json
-from build_polysemy_v0100 import (
-    PRIOR, SOURCE, TARGET, REPORT, PERSONS, CREDIT, apply, pack, senses_for, totals,
-)
+from build_polysemy_v0101 import (PRIOR, SOURCE, TARGET, REPORT, PERSONS, RELEASE,
+                                 apply, pack, totals)
 
-# Keep the initial-definition, grammar-patch and legacy codec regression checks.
-subprocess.run([sys.executable, 'tests/verify_first_pass.py'], check=True)
-before = load_dictionary(PRIOR)
-data = load_dictionary(TARGET)
+subprocess.run([sys.executable, 'tests/verify_polysemy_v0100.py'], check=True)
+before, current = load_dictionary(PRIOR), load_dictionary(TARGET)
 report = read_json(REPORT)
-assert report['version'] == TARGET.name == '0.10.0'
-assert totals(before) == report['before']
-assert totals(data) == report['after'] == dict(
-    records=20278, headwords=20000, definedHeadwords=20000, multipleSenseRecords=1708,
-    senses=25569, emptySenses=5769, examples=23372)
-assert Counter(min(3, len(s['examples'])) for e in data for s in e['senses']) == {
-    0: 5769, 1: 17702, 2: 1126, 3: 972}
-assert [e['id'] for e in data] == [e['id'] for e in before]
-assert len({s['id'] for e in data for s in e['senses']}) == 25569
-assert all(e['senses'] and e.get('editorialStatus') != 'headword_draft' for e in data)
+assert report['version'] == RELEASE == '0.10.1'
+assert report['before'] == totals(before)
+assert report['after'] == totals(current) == dict(
+    records=20278, headwords=20000, definedHeadwords=20000, multipleSenseRecords=1908,
+    senses=25893, emptySenses=5769, examples=24744)
+assert (report['newSenses'], report['newExamples']) == (324, 1372)
+assert (report['changedReadings'], report['readingCount'], report['syllabifiedHeadwords']) == (
+    17113, 20000, 18632)
+assert Counter(min(3, len(s['examples'])) for e in current for s in e['senses']) == {
+    0: 5769, 1: 17502, 2: 1126, 3: 1496}
+assert len({e['lemma'] for e in current if len(e['senses']) > 1}) == 1821
+assert len({e['lemma'] for e in current if any(s['examples'] for s in e['senses'])}) == 18276
 edited = {row['id']: row for row in report['entries']}
-assert len(edited) == len(report['entries']) == report['editedVerbs'] == 50
-old_examples = {ex.casefold() for e in before for s in e['senses'] + e.get('phrases', [])
-                for ex in s['examples']}
-new_examples, new_senses, forms = [], [], set()
-by_lemma = {}
-for old, entry in zip(before, data):
-    key = entry['id']
+assert len(edited) == len({row['lemma'] for row in edited.values()}) == 200
+counts, readings, forms = Counter(), {}, {}
+seen = {ex.casefold() for e in before for s in e['senses'] + e.get('phrases', []) for ex in s['examples']}
+for old, e in zip(before, current, strict=True):
+    word, key, text = e['lemma'], e['id'], e['syllables']
+    assert key == old['id'] and word == old['lemma']
+    assert text.replace('·', '') == word and all(text.split('·')), word
+    assert readings.setdefault(word, text) == text
     if key not in edited:
-        assert old == entry, key
+        assert e == dict(old, syllables=text), word
         continue
-    lemma = entry['lemma']
-    by_lemma[lemma] = entry
-    assert old['pos'] == entry['pos'] == 'verb'
-    assert entry['editorialStatus'] == 'original_draft'
-    for field in set(old) | set(entry):
-        if field not in {'syllables', 'grammar', 'forms', 'pronunciation', 'senses', 'provenance'}:
-            assert entry[field] == old[field], (key, field)
-    assert entry['provenance'] == old['provenance'] + [CREDIT]
-    assert entry['pronunciation']['ipa'].count('ˈ') == 1
-    assert dict(entry['pronunciation'], ipa='') == old['pronunciation']
-    assert entry['syllables'].replace('·', '') == lemma
-    first, = old['senses']
-    assert first['id'] == entry['senses'][0]['id']
-    assert first['examples'] == entry['senses'][0]['examples'][:1]
-    assert len({s['definition'] for s in entry['senses']}) == edited[key]['senses'] >= 2
-    new_senses.extend(entry['senses'][1:])
-    spellings = {f['text'] for f in entry['forms']}
-    assert len(spellings) == len(entry['forms']) == edited[key]['searchForms']
-    assert lemma not in spellings
-    forms.update(spellings)
-    grammar = entry['grammar']
-    assert grammar['separable'] and tuple(grammar['conjugation']) == PERSONS
-    assert grammar['participle'] in spellings
-    for person in PERSONS:
-        row = grammar['conjugation'][person]
-        assert set(row) == {'present', 'past', 'perfect', 'subjunctive'}
-        for tense in ('present', 'past', 'subjunctive'):
-            stem, prefix = row[tense].split()
-            assert row[tense] in spellings
-            assert prefix + stem in spellings | {lemma}
-        for perfect in row['perfect'].split(' / '):
-            assert perfect in spellings
-    for i, sense in enumerate(entry['senses'], 1):
-        assert sense['id'] == f'{key}.{i}' and sense['pattern'].strip()
-        assert FIRST_NOTE not in sense.get('usageNote', '')
-        assert len(sense['examples']) == 3
-        for j, example in enumerate(sense['examples']):
-            tokens = set(re.findall(r'\w+', example.casefold()))
-            assert any(set(form.casefold().split()) <= tokens for form in spellings | {lemma}), example
-            if (i, j) != (1, 0):
-                new_examples.append(example.casefold())
-assert len(new_senses) == report['newSenses'] == 200
-assert len(new_examples) == len(set(new_examples)) == report['newExamples'] == 700
-assert not old_examples.intersection(new_examples)
-assert len(forms) == report['searchForms'] == 1726
-for lemma, expected in {
-    'ausmachen': {'machte aus', 'ausgemacht', 'auszumachen'},
-    'eintreten': {'trat ein', 'trittst ein', 'eintritt', 'hat eingetreten', 'ist eingetreten'},
-    'einziehen': {'zieht ein', 'zöge ein', 'ist eingezogen', 'hat eingezogen'},
-    'vornehmen': {'nimmst dir vor', 'habe mir vorgenommen', 'vorzunehmen'},
-    'einstellen': {'stellst dich ein', 'hat sich eingestellt'},
-    'durchgehen': {'bin durchgegangen', 'ging durch', 'durchzugehen'},
-    'abbrechen': {'brich ab', 'bricht ab', 'abbrach', 'hat abgebrochen', 'ist abgebrochen'},
-    'zurückgehen': {'ging zurück', 'zurückzugehen', 'zurückgegangen'},
+    counts[e['pos']] += 1
+    assert e['editorialStatus'] == old['editorialStatus'] == 'original_draft'
+    assert e['provenance'][:-1] == old['provenance']
+    assert e['provenance'][-1]['revision'] == 'v0.10.1'
+    assert e['pronunciation']['audio'] == old['pronunciation']['audio']
+    assert len(e['senses']) == edited[key]['senses'] >= 2
+    assert e['senses'][0]['id'] == old['senses'][0]['id']
+    assert e['senses'][0]['examples'][:1] == old['senses'][0]['examples']
+    assert len({s['definition'] for s in e['senses']}) == len(e['senses'])
+    for number, sense in enumerate(e['senses'], 1):
+        assert sense['id'] == f'{key}.{number}'
+        assert sense['pattern'].strip() and FIRST_NOTE not in sense.get('usageNote', '')
+        assert len(sense['examples']) == len(set(sense['examples'])) == 3
+        for ex in sense['examples'][1 if number == 1 else 0:]:
+            assert ex.casefold() not in seen and '·' not in ex, ex
+            seen.add(ex.casefold())
+    forms[word] = {f['text'] for f in e['forms']}
+    assert len(forms[word]) == edited[key]['searchForms']
+    if e['pos'] != 'verb':
+        assert all(f in e['forms'] for f in old['forms'])
+        continue
+    assert 'ˈ' in e['pronunciation']['ipa']
+    table = e['grammar']['conjugation']
+    assert set(table) == set(PERSONS)
+    for row in table.values():
+        assert set(row) == {'present', 'past', 'subjunctive', 'perfect'}
+        for value in row.values():
+            assert set(value.split(' / ')) <= forms[word] | {word}, (word, value)
+assert 'vertritst' not in forms['vertreten']
+assert counts == report['byPos'] == {'verb': 60, 'noun': 80, 'adjective': 60}
+assert len(readings) == 20000 and sum('·' in text for text in readings.values()) == 18632
+for text in ['an·ge·hen', 'U·ni·ver·si·tät', 'auf·ste·hen', 'Kran·ken·haus', 'Smart·phone',
+             'ver·bin·den', 'Ü·bung', 'ler·nen', 'A·bend', 'Haus', 'Deutsch', 'S-Bahn']:
+    assert readings[text.replace('·', '')] == text, text
+for word, checks in {
+    'verbinden': {'verbindest', 'verbandest', 'verbände', 'hat verbunden'},
+    'vertreten': {'vertrittst', 'vertretet', 'vertraten', 'verträte'},
+    'senden': {'sendete', 'sandte', 'hat gesendet', 'hat gesandt'},
+    'stoßen': {'stößt', 'stieß', 'hat sich gestoßen', 'ist gestoßen'},
+    'verfahren': {'verfährst', 'verfuhr', 'habe mich verfahren', 'ist verfahren'},
+    'entwickeln': {'entwickle', 'entwickelst', 'haben uns entwickelt'},
+    'übersehen': {'übersiehst', 'übersah', 'überseht'},
+    'rechnen': {'rechnest', 'rechnet', 'rechneten'},
+    'Ausdruck': {'Ausdrucke', 'Ausdrücke'}, 'Block': {'Blöcke', 'Blocks'},
 }.items():
-    assert expected <= {f['text'] for f in by_lemma[lemma]['forms']}, lemma
-print('PASS 50 enriched articles, 200 added senses, 700 new examples and 1,726 indexed forms')
-
-original = next(e for e in before if e['lemma'] == 'ausmachen')
-rows = [['etwas ausmachen', 'Eine Aufgabe erledigen.', '=', 'Das ist neu.', 'Er macht es aus.'],
-        ['etwas ausmachen', 'Etwas erkennen.', 'Ich sehe ihn.', 'Sie sieht ihn.', 'Er sieht ihn.']]
-for field, replacement in [(0, ''), (1, rows[0][1]), (2, '='), (3, 'Das ist neu.'), (4, '~')]:
-    malformed = copy.deepcopy(rows)
-    malformed[1][field] = replacement
-    try:
-        senses_for(original, malformed, set())
-    except ValueError:
-        continue
-    raise AssertionError('Invalid editorial row accepted')
-assert apply(before, sorted(SOURCE.glob('verbs-*.psv'))) == {
-    k: v for k, v in report.items() if k != 'compressedDictionaryBytes'}
-assert before == data
+    assert checks <= forms[word], (word, checks - forms[word])
+assert apply(before) == {k: v for k, v in report.items() if k != 'compressedDictionaryBytes'}
+assert before == current
 packs = [TARGET / f'dictionary-{part}.json.gz' for part in ('core', 'content')]
-assert pack(data) == tuple(map(read_gzip, packs))
+assert pack(current) == tuple(map(read_gzip, packs))
 assert sum(p.stat().st_size for p in packs) == report['compressedDictionaryBytes']
-for name in ['dictionary.mjs', 'study.mjs', 'search.mjs', 'audio-index.json.gz']:
+for name in ['study.mjs', 'audio-index.json.gz']:
     assert (TARGET / name).read_bytes() == (PRIOR / name).read_bytes()
-assert (TARGET / 'main.mjs').read_bytes() == (PRIOR / 'main.mjs').read_bytes().replace(
-    b'0.9.20', b'0.10.0')
-assert './assets/0.10.0/main.mjs' in Path('index.html').read_text()
-assert "VERSION='0.10.0'" in Path('sw.js').read_text()
+assert (SOURCE / 'WORTLISTE-LICENSE.txt').read_text().split('\n--\n')[0] in (
+    TARGET / 'dictionary.mjs').read_text()
+assert './assets/0.10.1/main.mjs' in Path('index.html').read_text()
+assert "VERSION='0.10.1'" in Path('sw.js').read_text()
 size = sum(p.stat().st_size for p in TARGET.iterdir()) + Path('index.html').stat().st_size
-assert size < 1650000, size
-print('PASS prior entries, sources, audio, deterministic pack round trip and initial bytes', size)
+assert size < 1628438, size
+print('PASS 20,000 readings, 200 revised articles, 324 added senses and 1,372 new examples')
+print('PASS source credits, inflections, original examples, unchanged audio, deterministic pack and initial bytes', size)

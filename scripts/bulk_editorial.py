@@ -181,7 +181,72 @@ def unpack_inline(row):
     return base, active
 
 
+# Schema 6 stores the dotted heading once. Plain spelling is the lossless
+# concatenation of the segments. Repeated form tags share a layout.
+def pack_readings(entries, release):
+    rows = (dict(e, syllables=e['lemma']) for e in entries)
+    core, content = encode(rows, release, inline_articles=True)
+    core['schema'] = content['schema'] = 6
+    layouts = Counter(tuple(f['tag'] for f in e['forms']) for e in entries)
+    keys = [k for k, count in layouts.items() if k and count > 1]
+    core['formTags'] = [list(k) for k in keys]
+    ids = {k: i for i, k in enumerate(keys)}
+    for i, (r, e) in enumerate(zip(core['entries'], entries)):
+        text = e['syllables']
+        if text.replace('·', '') != e['lemma'] or not all(text.split('·')):
+            raise ValueError('Invalid reading: ' + text)
+        if isinstance(r, list):
+            r[0] = text
+            continue
+        r['lemma'] = text
+        if r.get('forms') and all(set(f) == {'text', 'tag'} for f in r['forms']):
+            key = tuple(f['tag'] for f in r['forms'])
+            if key in ids:
+                r['forms'] = [ids[key], *(f['text'] for f in r['forms'])]
+        if (set(r) == {'lemma', 'pos', 'provenance', 'editorialStatus', 'hasArticle'}
+                and r['editorialStatus'] == 'original_draft' and r['pos'] in SUFFIXES):
+            core['entries'][i] = [text, r['pos'], r['provenance'], r['hasArticle']]
+    return core, content
+
+
+def unpack_readings(core, content):
+    tags = core['formTags']
+    if (not isinstance(tags, list) or any(not isinstance(seq, list) or not seq
+            or not all(isinstance(t, str) and t for t in seq) for seq in tags)):
+        raise ValueError('Invalid form tags')
+    entries = []
+    for r in core['entries']:
+        reading = r[0] if isinstance(r, list) else r['lemma']
+        if not isinstance(reading, str) or not all(reading.split('·')):
+            raise ValueError('Invalid reading')
+        word = reading.replace('·', '')
+        if isinstance(r, list):
+            if len(r) == 4 and r[1] in SUFFIXES:
+                row = dict(lemma=word, pos=r[1], provenance=r[2],
+                           editorialStatus='original_draft', hasArticle=r[3])
+            else:
+                base, inline = unpack_inline([word, *r[1:]])
+                row = expand_noun(base)
+                if inline is not None:
+                    row['hasArticle'] = inline
+        else:
+            row = dict(r, lemma=word)
+            forms = row.get('forms')
+            if forms and not isinstance(forms[0], dict):
+                index = forms[0]
+                if (type(index) is not int or not 0 <= index < len(tags)
+                        or len(tags[index]) != len(forms)-1
+                        or not all(isinstance(t, str) and t for t in forms[1:])):
+                    raise ValueError('Invalid form layout')
+                row['forms'] = [dict(text=t, tag=k) for t,k in zip(forms[1:], tags[index])]
+        row['syllables'] = reading
+        entries.append(row)
+    return dict(core, schema=5, entries=entries), dict(content, schema=5)
+
+
 def decode(core, content):
+    if core['schema'] == content['schema'] == 6:
+        core, content = unpack_readings(core, content)
     if core['schema'] not in (1, 2, 3, 4, 5) or content['schema'] != core['schema'] or core['release'] != content['release']:
         raise ValueError('incompatible dictionary assets')
     articles = {}

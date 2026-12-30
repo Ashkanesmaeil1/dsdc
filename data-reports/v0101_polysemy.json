@@ -1,0 +1,1436 @@
+{
+  "version": "0.10.1",
+  "before": {
+    "records": 20278,
+    "headwords": 20000,
+    "definedHeadwords": 20000,
+    "multipleSenseRecords": 1708,
+    "senses": 25569,
+    "emptySenses": 5769,
+    "examples": 23372
+  },
+  "after": {
+    "records": 20278,
+    "headwords": 20000,
+    "definedHeadwords": 20000,
+    "multipleSenseRecords": 1908,
+    "senses": 25893,
+    "emptySenses": 5769,
+    "examples": 24744
+  },
+  "editedHeadwords": 200,
+  "byPos": {
+    "verb": 60,
+    "noun": 80,
+    "adjective": 60
+  },
+  "changedReadings": 17113,
+  "readingCount": 20000,
+  "syllabifiedHeadwords": 18632,
+  "newSenses": 324,
+  "newExamples": 1372,
+  "searchForms": 1283,
+  "entries": [
+    {
+      "id": "verbinden.v",
+      "lemma": "verbinden",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 18
+    },
+    {
+      "id": "rechnen.v",
+      "lemma": "rechnen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 14
+    },
+    {
+      "id": "vertreten.v",
+      "lemma": "vertreten",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 18
+    },
+    {
+      "id": "betrachten.v",
+      "lemma": "betrachten",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 13
+    },
+    {
+      "id": "übersehen.v",
+      "lemma": "übersehen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 19
+    },
+    {
+      "id": "heben.v",
+      "lemma": "heben",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 19
+    },
+    {
+      "id": "schieben.v",
+      "lemma": "schieben",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 19
+    },
+    {
+      "id": "leihen.v",
+      "lemma": "leihen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 37
+    },
+    {
+      "id": "brennen.v",
+      "lemma": "brennen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 19
+    },
+    {
+      "id": "löschen.v",
+      "lemma": "löschen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 15
+    },
+    {
+      "id": "bilden.v",
+      "lemma": "bilden",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "bestimmen.v",
+      "lemma": "bestimmen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "übertragen.v",
+      "lemma": "übertragen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 19
+    },
+    {
+      "id": "verlegen.v",
+      "lemma": "verlegen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 14
+    },
+    {
+      "id": "bedienen.v",
+      "lemma": "bedienen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 33
+    },
+    {
+      "id": "streichen.v",
+      "lemma": "streichen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 23
+    },
+    {
+      "id": "reißen.v",
+      "lemma": "reißen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 21
+    },
+    {
+      "id": "stürzen.v",
+      "lemma": "stürzen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 38
+    },
+    {
+      "id": "eröffnen.v",
+      "lemma": "eröffnen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 13
+    },
+    {
+      "id": "entwickeln.v",
+      "lemma": "entwickeln",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 33
+    },
+    {
+      "id": "senden.v",
+      "lemma": "senden",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 24
+    },
+    {
+      "id": "haken.v",
+      "lemma": "haken",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 15
+    },
+    {
+      "id": "tauschen.v",
+      "lemma": "tauschen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 15
+    },
+    {
+      "id": "schalten.v",
+      "lemma": "schalten",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "wecken.v",
+      "lemma": "wecken",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 15
+    },
+    {
+      "id": "fällen.v",
+      "lemma": "fällen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 15
+    },
+    {
+      "id": "pflegen.v",
+      "lemma": "pflegen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 15
+    },
+    {
+      "id": "vertragen.v",
+      "lemma": "vertragen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 38
+    },
+    {
+      "id": "betrügen.v",
+      "lemma": "betrügen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 18
+    },
+    {
+      "id": "knacken.v",
+      "lemma": "knacken",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 15
+    },
+    {
+      "id": "baden.v",
+      "lemma": "baden",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "stoßen.v",
+      "lemma": "stoßen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 47
+    },
+    {
+      "id": "sichern.v",
+      "lemma": "sichern",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 33
+    },
+    {
+      "id": "begehen.v",
+      "lemma": "begehen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 18
+    },
+    {
+      "id": "fordern.v",
+      "lemma": "fordern",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "entdecken.v",
+      "lemma": "entdecken",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "heulen.v",
+      "lemma": "heulen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 15
+    },
+    {
+      "id": "verhandeln.v",
+      "lemma": "verhandeln",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 14
+    },
+    {
+      "id": "begrüßen.v",
+      "lemma": "begrüßen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 13
+    },
+    {
+      "id": "studieren.v",
+      "lemma": "studieren",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 14
+    },
+    {
+      "id": "beißen.v",
+      "lemma": "beißen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 16
+    },
+    {
+      "id": "bremsen.v",
+      "lemma": "bremsen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 14
+    },
+    {
+      "id": "tauchen.v",
+      "lemma": "tauchen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 20
+    },
+    {
+      "id": "ruhen.v",
+      "lemma": "ruhen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 15
+    },
+    {
+      "id": "versagen.v",
+      "lemma": "versagen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "täuschen.v",
+      "lemma": "täuschen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 34
+    },
+    {
+      "id": "scheiden.v",
+      "lemma": "scheiden",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 20
+    },
+    {
+      "id": "füllen.v",
+      "lemma": "füllen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 15
+    },
+    {
+      "id": "schmeißen.v",
+      "lemma": "schmeißen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 16
+    },
+    {
+      "id": "spenden.v",
+      "lemma": "spenden",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 14
+    },
+    {
+      "id": "verfahren.v",
+      "lemma": "verfahren",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 43
+    },
+    {
+      "id": "verwickeln.v",
+      "lemma": "verwickeln",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 33
+    },
+    {
+      "id": "locken.v",
+      "lemma": "locken",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 15
+    },
+    {
+      "id": "erheben.v",
+      "lemma": "erheben",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 37
+    },
+    {
+      "id": "rasen.v",
+      "lemma": "rasen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 19
+    },
+    {
+      "id": "verteilen.v",
+      "lemma": "verteilen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 14
+    },
+    {
+      "id": "vergehen.v",
+      "lemma": "vergehen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 18
+    },
+    {
+      "id": "klingeln.v",
+      "lemma": "klingeln",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 15
+    },
+    {
+      "id": "versetzen.v",
+      "lemma": "versetzen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 32
+    },
+    {
+      "id": "fesseln.v",
+      "lemma": "fesseln",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 15
+    },
+    {
+      "id": "flügel.noun",
+      "lemma": "Flügel",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 0
+    },
+    {
+      "id": "abschluss.noun",
+      "lemma": "Abschluss",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "anzeige.noun",
+      "lemma": "Anzeige",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "stellung.noun",
+      "lemma": "Stellung",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "jugend.noun",
+      "lemma": "Jugend",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "figur.noun",
+      "lemma": "Figur",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "kette.noun",
+      "lemma": "Kette",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "höhe.noun",
+      "lemma": "Höhe",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "wäsche.noun",
+      "lemma": "Wäsche",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "hintergrund.noun",
+      "lemma": "Hintergrund",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "motiv.noun",
+      "lemma": "Motiv",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "gewicht.noun",
+      "lemma": "Gewicht",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "einstellung.noun",
+      "lemma": "Einstellung",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "ausdruck.noun",
+      "lemma": "Ausdruck",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 2
+    },
+    {
+      "id": "knopf.noun",
+      "lemma": "Knopf",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "rad.noun",
+      "lemma": "Rad",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "netz.noun",
+      "lemma": "Netz",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "sender.noun",
+      "lemma": "Sender",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "abstand.noun",
+      "lemma": "Abstand",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "ladung.noun",
+      "lemma": "Ladung",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "bau.noun",
+      "lemma": "Bau",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 2
+    },
+    {
+      "id": "ausgang.noun",
+      "lemma": "Ausgang",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "strecke.noun",
+      "lemma": "Strecke",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "aussicht.noun",
+      "lemma": "Aussicht",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "muster.noun",
+      "lemma": "Muster",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "modell.noun",
+      "lemma": "Modell",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "block.noun",
+      "lemma": "Block",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 2
+    },
+    {
+      "id": "aufzug.noun",
+      "lemma": "Aufzug",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "amt.noun",
+      "lemma": "Amt",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "marke.noun",
+      "lemma": "Marke",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "schalter.noun",
+      "lemma": "Schalter",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "anlage.noun",
+      "lemma": "Anlage",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "betrieb.noun",
+      "lemma": "Betrieb",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "absatz.noun",
+      "lemma": "Absatz",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "messe.noun",
+      "lemma": "Messe",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "satz.noun",
+      "lemma": "Satz",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "abschnitt.noun",
+      "lemma": "Abschnitt",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "beleg.noun",
+      "lemma": "Beleg",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "blatt.noun",
+      "lemma": "Blatt",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "haltung.noun",
+      "lemma": "Haltung",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "note.noun",
+      "lemma": "Note",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "welle.noun",
+      "lemma": "Welle",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "schokolade.noun",
+      "lemma": "Schokolade",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "garage.noun",
+      "lemma": "Garage",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "mauer.noun",
+      "lemma": "Mauer",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "technik.noun",
+      "lemma": "Technik",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "gemeinde.noun",
+      "lemma": "Gemeinde",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "fantasie.noun",
+      "lemma": "Fantasie",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "führung.noun",
+      "lemma": "Führung",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "material.noun",
+      "lemma": "Material",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "widerstand.noun",
+      "lemma": "Widerstand",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "teller.noun",
+      "lemma": "Teller",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "original.noun",
+      "lemma": "Original",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "revolution.noun",
+      "lemma": "Revolution",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "rätsel.noun",
+      "lemma": "Rätsel",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "kopie.noun",
+      "lemma": "Kopie",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "deck.noun",
+      "lemma": "Deck",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "bibliothek.noun",
+      "lemma": "Bibliothek",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "legende.noun",
+      "lemma": "Legende",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "übung.noun",
+      "lemma": "Übung",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "schwäche.noun",
+      "lemma": "Schwäche",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "lieferung.noun",
+      "lemma": "Lieferung",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "wirkung.noun",
+      "lemma": "Wirkung",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "treffer.noun",
+      "lemma": "Treffer",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "krone.noun",
+      "lemma": "Krone",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "kapitel.noun",
+      "lemma": "Kapitel",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "paket.noun",
+      "lemma": "Paket",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "schmuck.noun",
+      "lemma": "Schmuck",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "protokoll.noun",
+      "lemma": "Protokoll",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "gegenwart.noun",
+      "lemma": "Gegenwart",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "stift.noun",
+      "lemma": "Stift",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "sitzung.noun",
+      "lemma": "Sitzung",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "blitz.noun",
+      "lemma": "Blitz",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "rand.noun",
+      "lemma": "Rand",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "generation.noun",
+      "lemma": "Generation",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "kultur.noun",
+      "lemma": "Kultur",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "draht.noun",
+      "lemma": "Draht",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 1
+    },
+    {
+      "id": "feder.noun",
+      "lemma": "Feder",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "schicht.noun",
+      "lemma": "Schicht",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 1
+    },
+    {
+      "id": "schein.noun",
+      "lemma": "Schein",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 1
+    },
+    {
+      "id": "weich.adj",
+      "lemma": "weich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "erschöpft.adj",
+      "lemma": "erschöpft",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "taub.adj",
+      "lemma": "taub",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "herzlich.adj",
+      "lemma": "herzlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "großzügig.adj",
+      "lemma": "großzügig",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "mächtig.adj",
+      "lemma": "mächtig",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "reizend.adj",
+      "lemma": "reizend",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "ordentlich.adj",
+      "lemma": "ordentlich",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "hell.adj",
+      "lemma": "hell",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "schmutzig.adj",
+      "lemma": "schmutzig",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "trocken.adj",
+      "lemma": "trocken",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "aufmerksam.adj",
+      "lemma": "aufmerksam",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "verschlossen.adj",
+      "lemma": "verschlossen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "billig.adj",
+      "lemma": "billig",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "gerissen.adj",
+      "lemma": "gerissen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "besetzt.adj",
+      "lemma": "besetzt",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "glatt.adj",
+      "lemma": "glatt",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "stabil.adj",
+      "lemma": "stabil",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "gespannt.adj",
+      "lemma": "gespannt",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "faul.adj",
+      "lemma": "faul",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "sanft.adj",
+      "lemma": "sanft",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "dünn.adj",
+      "lemma": "dünn",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "aktiv.adj",
+      "lemma": "aktiv",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "breit.adj",
+      "lemma": "breit",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "wertvoll.adj",
+      "lemma": "wertvoll",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "unsicher.adj",
+      "lemma": "unsicher",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "nüchtern.adj",
+      "lemma": "nüchtern",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "regelmäßig.adj",
+      "lemma": "regelmäßig",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "empfindlich.adj",
+      "lemma": "empfindlich",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "bequem.adj",
+      "lemma": "bequem",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "gewöhnlich.adj",
+      "lemma": "gewöhnlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "privat.adj",
+      "lemma": "privat",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "fabelhaft.adj",
+      "lemma": "fabelhaft",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "logisch.adj",
+      "lemma": "logisch",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "fit.adj",
+      "lemma": "fit",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "gebunden.adj",
+      "lemma": "gebunden",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "umgekehrt.adj",
+      "lemma": "umgekehrt",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "abhängig.adj",
+      "lemma": "abhängig",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "reichlich.adj",
+      "lemma": "reichlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "flach.adj",
+      "lemma": "flach",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "genial.adj",
+      "lemma": "genial",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "köstlich.adj",
+      "lemma": "köstlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "romantisch.adj",
+      "lemma": "romantisch",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "gemütlich.adj",
+      "lemma": "gemütlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "ohnmächtig.adj",
+      "lemma": "ohnmächtig",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "gründlich.adj",
+      "lemma": "gründlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "anständig.adj",
+      "lemma": "anständig",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "menschlich.adj",
+      "lemma": "menschlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "elend.adj",
+      "lemma": "elend",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "angebracht.adj",
+      "lemma": "angebracht",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "frech.adj",
+      "lemma": "frech",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "ausgeschlossen.adj",
+      "lemma": "ausgeschlossen",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "öffentlich.adj",
+      "lemma": "öffentlich",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "niedlich.adj",
+      "lemma": "niedlich",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "umwerfend.adj",
+      "lemma": "umwerfend",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "gebildet.adj",
+      "lemma": "gebildet",
+      "senses": 2,
+      "examples": 6,
+      "searchForms": 0
+    },
+    {
+      "id": "rau.adj",
+      "lemma": "rau",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "zart.adj",
+      "lemma": "zart",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "fremd.adj",
+      "lemma": "fremd",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    },
+    {
+      "id": "blass.adj",
+      "lemma": "blass",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 0
+    }
+  ],
+  "compressedDictionaryBytes": 1439579
+}
