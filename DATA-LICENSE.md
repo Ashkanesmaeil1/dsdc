@@ -1,5 +1,9 @@
 # DSDC development data – provenance and reuse
 
+## v0.10.0 multiple meanings
+
+The 50 existing records keep their lexical IDs, source credits, initial sense IDs and original example sentences. DSDC revised the first definitions, separating previously combined uses, and wrote 200 additional meanings and 700 additional examples. The patterns, grammar notes and base paradigms in editorial/v0100 are DSDC editorial drafts. The build combines the supplied base forms and separable prefixes for conjugation tables, search and broad IPA. Selected auxiliary choices and irregular forms were checked against public Duden spelling and grammar entries. No third-party definitions, example sentences, recordings or commercial database were imported. All edits retain draft status pending independent German language review.
+
 ## v0.9.20 initial definitions
 
 The 24 PSV files in editorial/v0920 contain independently written German definitions and examples for the last 2,113 previously undefined spellings. Selected spellings, word forms and usage were checked against public lexical references, including Duden and Wiktionary. No external dictionary prose, commercial database or recordings were imported. Each record retains its source credits and carries a DSDC draft attribution. The saved queue retains available ranks from the acquisition reports based on FrequencyWords (CC BY-SA 4.0). The grammar file covers 505 entries. Independent linguistic review is pending, including rare words, names, word classes and register.

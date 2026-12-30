@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const root=new URL('../assets/0.9.20/',import.meta.url);
+const root=new URL('../assets/0.10.0/',import.meta.url);
 const search=fs.readFileSync(new URL('search.mjs',root),'utf8').replace(/^export /gm,'');
 const main=fs.readFileSync(new URL('main.mjs',root),'utf8').replace(/^import .*?;\s*$/gm,'').replace('import.meta.url',JSON.stringify(new URL('main.mjs',root).href)).replace(/\nstart\(\);/,'\nglobalThis.ready=start();');
 const study=fs.readFileSync(new URL('study.mjs',root),'utf8').replace(/^export /gm,'');
@@ -834,3 +834,33 @@ input('zuweilen');assert(nodes.entry.textContent.includes('Adverb'));
 input('Edgar');assert(!nodes.entry.querySelector('.article-word'));
 assert(nodes.entry.querySelector('.example').textContent.includes('namens Edgar'));
 console.log('PASS v0.9.20 plurals, word classes and article-free names');
+
+for(const [q,lemma,count,example,perfect] of [
+ ['machte aus','ausmachen',6,'Termin ausgemacht','hat ausgemacht'],
+ ['abnimmt','abnehmen',8,'Die Lautstärke nahm langsam ab.','hat abgenommen'],
+ ['einzuziehen','einziehen',7,'Die Bank hat den Betrag zweimal eingezogen.','hat eingezogen / ist eingezogen'],
+ ['schloss ab','abschließen',4,'Haustür abzuschließen','hat abgeschlossen'],
+ ['ist durchgegangen','durchgehen',5,'Rechnungen noch einmal durchgegangen','ist durchgegangen'],
+ ['komme mir vor','vorkommen',4,'wie ein Gast','ist vorgekommen'],
+ ['nimmt sich vor','vornehmen',3,'mehr zu lesen','hat vorgenommen']
+]){
+ input(q);
+ assert.equal(title().replaceAll('·',''),lemma,q);
+ const block=nodes.entry.querySelector('.entry-block');
+ assert.equal(block.querySelectorAll('.sense').length,count,q);
+ assert.equal(block.querySelectorAll('.pattern').length,count,q);
+ assert.equal(block.querySelectorAll('.example').length,count*3,q);
+ assert(block.textContent.includes(example),q);
+ assert(block.querySelector('.conjugation').textContent.includes(perfect),q);
+ assert(block.querySelector('.ipa').textContent.includes('ˈ'),q);
+ assert(!block.textContent.includes('Erstbedeutung im Aufbau'),q);
+}
+records.set('dsdc-study-v1',JSON.stringify({favorites:['ausmachen.v'],history:['ausmachen.v'],reviews:{}}));
+const enriched=await setupStudy();
+enriched['study-learn'].click();
+assert.equal(enriched['study-learn'].textContent,'Lernen (1)');
+enriched.results.querySelector('.learn-primary').click();
+enriched.entry.querySelector('.learn-primary').click();
+assert.equal(enriched.entry.querySelectorAll('.example').length,6);
+assert(enriched.entry.textContent.includes('Gemeinsam festlegen'));
+console.log('PASS v0.10.0 separated and joined forms, conjugations and saved flashcards');

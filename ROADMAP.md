@@ -1,28 +1,31 @@
 # DSDC — Master Roadmap to 20,000 Headwords
 
-**All 20,000 searchable spellings have a first meaning.** Acquisition reached the target in v0.9.7 and the first-definition pass finished in v0.9.20. Feature expansion remains paused. The next priority is further common meanings of high-frequency words.
+**Phase 3 is active.** The 20,000 searchable spellings acquired by v0.9.7 all had a first definition by v0.9.20. The current goal is to distinguish everyday meanings with useful sentence patterns and examples. Feature expansion remains paused.
 
-## 1. Verified status (v0.9.20)
+## 1. Verified status (v0.10.0)
 
-| Metric | v0.9.19 | v0.9.20 |
+| Metric | v0.9.20 | v0.10.0 |
 |---|---:|---:|
 | Unique NFC headwords | 20,000 | 20,000 |
 | Lexical records | 20,278 | 20,278 |
-| Headwords with at least one definition | 17,887 | 20,000 |
-| Headword-only drafts | 2,113 | 0 |
-| Senses | 23,256 | 25,369 |
+| Headwords with at least one definition | 20,000 | 20,000 |
+| Headword-only drafts | 0 | 0 |
+| Lexical records with multiple senses | 1,658 | 1,708 |
+| Senses | 25,369 | 25,569 |
 | Senses lacking examples | 5,769 | 5,769 |
-| Examples including phrases | 20,559 | 22,672 |
+| Examples including phrases | 22,672 | 23,372 |
 | Human / active bundled synthetic recordings | 144 / 1,890 | unchanged |
 
-First-definition coverage rose from 89.435% to 100%. Each of the 2,113 added senses has a distinct example. All 20,278 lexical records now contain a meaning. Of the 20,000 spellings, 18,276 have at least one example attached directly to a sense. The other 1,724 have none. Counts for individual senses exclude examples attached to phrases.
+The first 50 revised verbs have 250 meanings and 750 examples. Fifty earlier example sentences are included in those 750. The net increase is 200 meanings and 700 examples. The 1,708 multi-sense records correspond to 1,621 spellings with at least one multi-sense article. Homonyms retain separate IDs. A single-sense record can be appropriate for a word with only one common meaning.
 
-| Examples per sense | Senses in v0.9.20 |
-|---|---:|
-| None | 5,769 |
-| One | 17,752 |
-| Two | 1,126 |
-| Three or more | 722 |
+| Examples per sense | v0.9.20 | v0.10.0 |
+|---|---:|---:|
+| None | 5,769 | 5,769 |
+| One | 17,752 | 17,702 |
+| Two | 1,126 | 1,126 |
+| Three or more | 722 | 972 |
+
+Counting examples attached directly to a sense, 18,276 spellings have at least one and 1,724 have none. Phrase examples are counted separately from direct sense coverage.
 
 ## 2. Acquisition milestones
 
@@ -41,13 +44,13 @@ Batch sizes are targets, not promises: use different open lexical datasets and s
 - Conservative automated filters: skip existing headwords, spelling variants and inflected forms (case-folded for collision checks); exclude nominalized verb/adjective candidates, ambiguous noun gender, nouns without attested plural, and a small manual exclusion list. Keep noun gender/plural and attested verb infinitives, without fabricated senses, IPA, or conjugations. The frequency ranking is approximate, not a CEFR classification. Human language review is pending; this pass is not complete lexical coverage.
 - Acquisition reached 20,000 searchable spellings in v0.9.7. The last 5,000 each had support from at least two datasets. The meaning phase began with 17,833 drafts. Review questionable lemmas and grammar during editing.
 - Preserve existing IDs, articles, definitions, examples, audio mappings and learning data. Independently verify every new headword is searchable; run DOM/search, study and offline cache tests before direct main update. Track the number of missing definitions separately from existing senses without examples.
-- Both dictionary packs load in parallel and are cached locally. Schema 5 embeds 17,613 short articles. Longer articles remain in the content pack with explicit IDs. Both decoders reconstruct the same 20,278 records. Build-time gzip compression saves 85,468 bytes compared with Python gzip level 9 on the same JSON. Initial assets total 1,606,098 bytes, leaving 43,902 bytes below the 1.65 MB test budget. Check future batches against this limit. Physical device tests are pending.
+- Both dictionary packs load in parallel and are cached locally. Schema 5 embeds 17,563 short articles. Longer articles are stored separately and joined by ID. The build groups external articles by source revision and word class for compression and indexes each distinct form of a revised verb once. All conjugation cells remain available. Initial assets total 1,628,438 bytes, leaving 21,562 bytes below the 1.65 MB test budget. Check future batches against this limit. Physical device tests are pending.
 
 ## 4. Editorial phases
 
 1. **Acquisition complete.** Preserve the 20,000 searchable spellings, stable IDs and source credits.
 2. **First definitions complete.** Preserve earlier senses and examples. Keep first-pass articles marked as drafts pending review.
-3. **Next – multiple meanings.** Start with frequent verbs, nouns and function words. Distinguish everyday senses by context and grammatical pattern. Include an original example with each new sense, clarify register and separate homonyms where needed. Check rare words and ambiguous classifications individually.
+3. **Active – multiple meanings.** The first 50 separable verbs are in v0.10.0. Next, check common verbs such as *verbinden*, *rechnen* and *vertreten* for missing everyday meanings, then address frequent nouns and function words. Distinguish everyday senses by context and grammatical pattern. Include an original example with each new sense, clarify register and separate homonyms where needed. Check rare words and ambiguous classifications individually.
 4. **Examples.** Address the 5,769 older senses without examples, prioritizing the 1,724 spellings with no direct sense example. Work toward three natural examples per typical sense.
 5. **Enrichment.** Add collocations, idioms, related words, inflections, IPA and audio.
 6. **Quality review.** Arrange independent German language review and test on physical devices. Track first-definition coverage separately from article completeness. Resume feature development only with owner approval.
@@ -106,3 +109,5 @@ Report headword count, headwords with at least one definition, headword-only dra
 - v0.9.19 — 2,000 first definitions and examples for 1,404 nouns, 297 verbs and 299 adjectives. The batch includes 400 grammar or usage updates and 1,007 indexed forms. Tests verify prior meanings, source credits, IDs, audio, study data and simulated offline operation.
 
 - v0.9.20 — The final 2,113 first definitions and examples bring coverage to 20,000 spellings. The batch includes 505 grammar or usage updates and 1,135 indexed forms. The initial download shrank by 6,787 bytes. Prior records retain their IDs and source credits.
+
+- v0.10.0 — Started the polysemy pass with 50 separable verbs, 200 added senses and 700 added examples. All 250 edited senses have a pattern and three examples each. Tests cover 1,726 new search forms, conjugations, existing favorites, unchanged entries and simulated offline updates.

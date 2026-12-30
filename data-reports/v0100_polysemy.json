@@ -1,0 +1,378 @@
+{
+  "version": "0.10.0",
+  "before": {
+    "records": 20278,
+    "headwords": 20000,
+    "definedHeadwords": 20000,
+    "multipleSenseRecords": 1658,
+    "senses": 25369,
+    "emptySenses": 5769,
+    "examples": 22672
+  },
+  "after": {
+    "records": 20278,
+    "headwords": 20000,
+    "definedHeadwords": 20000,
+    "multipleSenseRecords": 1708,
+    "senses": 25569,
+    "emptySenses": 5769,
+    "examples": 23372
+  },
+  "editedVerbs": 50,
+  "newSenses": 200,
+  "newExamples": 700,
+  "searchForms": 1726,
+  "entries": [
+    {
+      "id": "ausmachen.v",
+      "lemma": "ausmachen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 24
+    },
+    {
+      "id": "einstellen.v",
+      "lemma": "einstellen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 43
+    },
+    {
+      "id": "abnehmen.v",
+      "lemma": "abnehmen",
+      "senses": 8,
+      "examples": 24,
+      "searchForms": 34
+    },
+    {
+      "id": "einfallen.v",
+      "lemma": "einfallen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 32
+    },
+    {
+      "id": "abgeben.v",
+      "lemma": "abgeben",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 53
+    },
+    {
+      "id": "angehen.v",
+      "lemma": "angehen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 35
+    },
+    {
+      "id": "anstellen.v",
+      "lemma": "anstellen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 43
+    },
+    {
+      "id": "aufgehen.v",
+      "lemma": "aufgehen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 30
+    },
+    {
+      "id": "einnehmen.v",
+      "lemma": "einnehmen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 34
+    },
+    {
+      "id": "einsetzen.v",
+      "lemma": "einsetzen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 41
+    },
+    {
+      "id": "ausfallen.v",
+      "lemma": "ausfallen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 32
+    },
+    {
+      "id": "vorkommen.v",
+      "lemma": "vorkommen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 51
+    },
+    {
+      "id": "abhalten.v",
+      "lemma": "abhalten",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 28
+    },
+    {
+      "id": "anlegen.v",
+      "lemma": "anlegen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 43
+    },
+    {
+      "id": "ausgeben.v",
+      "lemma": "ausgeben",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 53
+    },
+    {
+      "id": "vorgehen.v",
+      "lemma": "vorgehen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 30
+    },
+    {
+      "id": "losgehen.v",
+      "lemma": "losgehen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 30
+    },
+    {
+      "id": "zurückgehen.v",
+      "lemma": "zurückgehen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 30
+    },
+    {
+      "id": "durchgehen.v",
+      "lemma": "durchgehen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 30
+    },
+    {
+      "id": "eingehen.v",
+      "lemma": "eingehen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 30
+    },
+    {
+      "id": "auflegen.v",
+      "lemma": "auflegen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 24
+    },
+    {
+      "id": "ausrichten.v",
+      "lemma": "ausrichten",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 23
+    },
+    {
+      "id": "auftreten.v",
+      "lemma": "auftreten",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 33
+    },
+    {
+      "id": "abschließen.v",
+      "lemma": "abschließen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 30
+    },
+    {
+      "id": "antreten.v",
+      "lemma": "antreten",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 38
+    },
+    {
+      "id": "aufstellen.v",
+      "lemma": "aufstellen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 43
+    },
+    {
+      "id": "anschließen.v",
+      "lemma": "anschließen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 49
+    },
+    {
+      "id": "einziehen.v",
+      "lemma": "einziehen",
+      "senses": 7,
+      "examples": 21,
+      "searchForms": 37
+    },
+    {
+      "id": "aufbrechen.v",
+      "lemma": "aufbrechen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 39
+    },
+    {
+      "id": "anzeigen.v",
+      "lemma": "anzeigen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 24
+    },
+    {
+      "id": "abbrechen.v",
+      "lemma": "abbrechen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 39
+    },
+    {
+      "id": "ablegen.v",
+      "lemma": "ablegen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 24
+    },
+    {
+      "id": "abziehen.v",
+      "lemma": "abziehen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 37
+    },
+    {
+      "id": "eintreten.v",
+      "lemma": "eintreten",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 38
+    },
+    {
+      "id": "auslösen.v",
+      "lemma": "auslösen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 22
+    },
+    {
+      "id": "aufheben.v",
+      "lemma": "aufheben",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 32
+    },
+    {
+      "id": "abschneiden.v",
+      "lemma": "abschneiden",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 28
+    },
+    {
+      "id": "absetzen.v",
+      "lemma": "absetzen",
+      "senses": 8,
+      "examples": 24,
+      "searchForms": 41
+    },
+    {
+      "id": "vornehmen.v",
+      "lemma": "vornehmen",
+      "senses": 3,
+      "examples": 9,
+      "searchForms": 53
+    },
+    {
+      "id": "einrichten.v",
+      "lemma": "einrichten",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 42
+    },
+    {
+      "id": "abstellen.v",
+      "lemma": "abstellen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 24
+    },
+    {
+      "id": "ansprechen.v",
+      "lemma": "ansprechen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 34
+    },
+    {
+      "id": "einholen.v",
+      "lemma": "einholen",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 24
+    },
+    {
+      "id": "aufsetzen.v",
+      "lemma": "aufsetzen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 41
+    },
+    {
+      "id": "einlegen.v",
+      "lemma": "einlegen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 24
+    },
+    {
+      "id": "angeben.v",
+      "lemma": "angeben",
+      "senses": 4,
+      "examples": 12,
+      "searchForms": 34
+    },
+    {
+      "id": "anmachen.v",
+      "lemma": "anmachen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 24
+    },
+    {
+      "id": "aufziehen.v",
+      "lemma": "aufziehen",
+      "senses": 6,
+      "examples": 18,
+      "searchForms": 37
+    },
+    {
+      "id": "nachgehen.v",
+      "lemma": "nachgehen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 30
+    },
+    {
+      "id": "aufkommen.v",
+      "lemma": "aufkommen",
+      "senses": 5,
+      "examples": 15,
+      "searchForms": 32
+    }
+  ],
+  "compressedDictionaryBytes": 1554989
+}

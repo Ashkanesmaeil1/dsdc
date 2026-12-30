@@ -1,11 +1,11 @@
 // Validate every newly released lemma through the actual indexed search.
 import fs from 'node:fs';import zlib from 'node:zlib';
 import {performance} from 'node:perf_hooks';import assert from 'node:assert/strict';
-import {createSearch} from '../assets/0.9.20/search.mjs';
-const base=new URL('../assets/0.9.20/',import.meta.url);
-import {hydrateDictionary} from '../assets/0.9.20/dictionary.mjs';
+import {createSearch} from '../assets/0.10.0/search.mjs';
+const base=new URL('../assets/0.10.0/',import.meta.url);
+import {hydrateDictionary} from '../assets/0.10.0/dictionary.mjs';
 const read=name=>JSON.parse(zlib.gunzipSync(fs.readFileSync(new URL(name,base))));
-let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.9.20');const parseMs=performance.now()-start;
+let start=performance.now();const entries=hydrateDictionary(read('dictionary-core.json.gz'),read('dictionary-content.json.gz'),'0.10.0');const parseMs=performance.now()-start;
 start=performance.now();const lookup=createSearch(entries);const indexMs=performance.now()-start;
 const report=JSON.parse(fs.readFileSync(new URL('../data-reports/v097_headwords.json',import.meta.url),'utf8'));
 const ids=new Set(report.entries.map(x=>x.id)), times=[];
@@ -40,16 +40,25 @@ for(const entry of entries.filter(e=>editedIds.has(e.id))){
 console.log('PASS indexed forms in meaning batch',checkedForms);
 
 const pilot=JSON.parse(fs.readFileSync(new URL('../data-reports/v0910_meanings.json',import.meta.url),'utf8'));
+const pass=JSON.parse(fs.readFileSync(new URL('../data-reports/v0100_polysemy.json',import.meta.url),'utf8'));
+const expanded=new Map(pass.entries.map(e=>[e.id,e]));
+assert.equal(expanded.size,50);
+const checkSenseCount=(result,id)=>{
+ const updated=expanded.get(id);
+ assert(result,id);
+ assert.equal(result.entry.senses.length,updated?.senses??1,id);
+ assert(result.entry.senses.every(s=>s.examples.length===(updated?3:1)),id);
+};
 for(const e of pilot.entries) {
  const result=lookup(e.lemma,{grouped:false}).find(x=>x.entry.id===e.id);
- assert(result&&result.entry.senses.length===1&&result.entry.senses[0].examples.length===1,e.id);
+ checkSenseCount(result,e.id);
  for(const form of result.entry.forms)assert(lookup(form.text,{grouped:false}).some(x=>x.entry.id===e.id),e.id+' '+form.text);
 }
 console.log('PASS all 500 pilot entries and indexed forms');
 const core=read('dictionary-core.json.gz'),content=read('dictionary-content.json.gz');
-assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.9.20'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.9.20'));
-assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.9.20'));
+assert.throws(()=>hydrateDictionary(core,{...content,release:'wrong'},'0.10.0'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:content.articles.slice(1)},'0.10.0'));
+assert.throws(()=>hydrateDictionary(core,{...content,articles:[...content.articles,content.articles[0]]},'0.10.0'));
 console.log('PASS packed data mismatched, missing and duplicate article rejection');
 for(const version of ['0911','0912','0913','0914','0915','0916','0917','0918','0919','0920']){
  const batch=JSON.parse(fs.readFileSync(new URL('../data-reports/v'+version+'_meanings.json',import.meta.url),'utf8'));
@@ -57,7 +66,7 @@ for(const version of ['0911','0912','0913','0914','0915','0916','0917','0918','0
  let forms=0;
  for(const {lemma,id} of batch.entries){
   const result=lookup(lemma,{grouped:false}).find(x=>x.entry.id===id);
-  assert(result&&result.entry.senses.length===1&&result.entry.senses[0].examples.length===1,id);
+  checkSenseCount(result,id);
   for(const form of result.entry.forms){
    assert(lookup(form.text,{grouped:false}).some(x=>x.entry.id===id),id+' '+form.text);
    forms++;
@@ -65,3 +74,17 @@ for(const version of ['0911','0912','0913','0914','0915','0916','0917','0918','0
  }
  console.log('PASS v'+version, batch.entries.length,'initial meanings and indexed forms',forms);
 }
+
+const allForms=new Set();
+for(const {lemma,id,searchForms} of pass.entries){
+ const result=lookup(lemma,{grouped:false}).find(x=>x.entry.id===id);
+ checkSenseCount(result,id);
+ const distinct=new Set(result.entry.forms.map(f=>f.text));
+ assert.equal(distinct.size,searchForms,id);
+ for(const form of distinct){
+  assert(lookup(form,{grouped:false}).some(x=>x.entry.id===id&&x.match===form),id+' '+form);
+  allForms.add(form);
+ }
+}
+assert.equal(allForms.size,1726);
+console.log('PASS all 50 polysemous verbs and',allForms.size,'distinct inflected searches');

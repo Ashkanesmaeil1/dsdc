@@ -174,3 +174,17 @@ python scripts/bulk_editorial.py build --inline-articles --dense-gzip --prior as
 The optional dense gzip flag requires the libdeflate shared library on the build host. It uses level 12 and compares every decompressed byte with the original UTF-8 data before writing. Both files are ordinary gzip with schema 5 JSON and work with the existing browser decoder. Earlier build commands retain Python gzip at level 9.
 
 Run the six release checks above. They now verify that every previously empty record received a definition and an example, all earlier senses remain unchanged and a saved favorite such as Postkarte is eligible for flashcard review.
+
+## Reproduce v0.10.0
+
+From the repository root with Python and the libdeflate shared library available, run the following command and then the six release checks above.
+
+```sh
+python scripts/build_polysemy_v0100.py
+```
+
+The build reads v0.9.20 and the six editorial files in editorial/v0100. Each bracketed heading gives a syllabified verb and its perfect auxiliary. The value `both` is used when different senses take different auxiliaries. Each following line supplies the sentence pattern, definition, three examples and an optional usage note, separated by vertical bars. In the first row only, the first example field must be `=`. This retains the previous sentence under its original sense ID. When splitting a combined definition, the first reading is the one illustrated by that sentence.
+
+The paradigm file contains a base infinitive, broad IPA, participle, singular imperative options and six forms each for present, simple past and Konjunktiv II. A final `=` repeats the simple past series for regular verbs. The person order is ich, du, er/sie/es, wir, ihr, sie/Sie. The build creates separate and joined verb forms, infinitives with zu, perfect forms, imperatives and selected reflexive forms. It retains all conjugation cells and stores each distinct spelling only once for search.
+
+External articles are grouped by source revision and part of speech before gzip compression. The core stays in its original order, and both decoders join the articles by stable ID. The release verifier also runs the earlier first-pass tests, compares all untouched entries with the prior version, checks example retention, unique additions and form coverage, and reconstructs the new packs. The browser modules and audio index are copied from v0.9.20 with only the version check in main.mjs updated.

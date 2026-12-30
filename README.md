@@ -1,7 +1,15 @@
 # DSDC – German–German Dictionary
 
-Current release: **v0.9.20**. Independent German-language learner's dictionary.
+Current release: **v0.10.0**. Independent German-language learner's dictionary.
 [Open the dictionary](https://ashkanesmaeil1.github.io/dsdc/).
+
+## v0.10.0 – multiple meanings of 50 common separable verbs
+
+The [first polysemy batch](editorial/v0100/) revises 50 single-sense drafts. Each of the 250 resulting meanings has its own sentence pattern and three examples. The earlier example stays with its original sense ID. This adds **200 senses and 700 examples** to the dictionary, bringing the totals to 25,569 senses and 23,372 examples including phrases. All 20,000 spellings remain searchable.
+
+Try *ausmachen* to compare turning off a device, arranging a meeting and being bothered by something. Look up *nimmt sich vor*, *einzuziehen* or *abnimmt* to find the corresponding infinitives. Each revised verb has a conjugation table, syllable breaks and broad IPA. The [release report](data-reports/v0100_polysemy.json) counts 1,726 distinct search forms for the 50 verbs. The [build](BULK-EDITORIAL.md) uses the same browser decoder, audio assets and study storage.
+
+Initial assets total 1,628,438 bytes. The meanings, forms and transcriptions are editorial drafts pending independent review. The [roadmap](ROADMAP.md) tracks the separate backlog of 5,769 older senses without examples.
 
 ## v0.9.20 – all 20,000 spellings have a first meaning
 
